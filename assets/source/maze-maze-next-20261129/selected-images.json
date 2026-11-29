@@ -1,0 +1,78 @@
+{
+  "schema": "scene_image_selected_manifest_v1",
+  "batch": "maze-maze-next-20261129",
+  "selected_images": [
+    {
+      "room": "MAZE-3",
+      "runtime_room": 68,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-68-state-1",
+      "original": "assets/source/maze-maze-next-20261129/originals/room-68-state-1.png",
+      "original_sha256": "72ea5fbb69da620ab313888a9d7d01f48bc22da3056d15ceb1430d0719f7aa69",
+      "prompt": "assets/source/maze-maze-next-20261129/prompts/room-68-state-1.md",
+      "prompt_sha256": "2126dfa9f14673a2233f607bbcbce22b111680a06791c10f8487bfb4a26c96ba",
+      "status": "approved"
+    },
+    {
+      "room": "MAZE-3",
+      "runtime_room": 68,
+      "runtime_state": 2,
+      "symbolic_state": "VISIBILITY-DARK",
+      "asset_key": "room-68-state-2",
+      "original": "assets/source/maze-maze-next-20261129/originals/room-68-state-2.png",
+      "original_sha256": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+      "prompt": "assets/source/maze-maze-next-20261129/prompts/room-68-state-2.md",
+      "prompt_sha256": "8475ec41d8642a87c5114ee4f2a5c8372f948721156fc1f746c79cb3323cddde",
+      "status": "approved"
+    },
+    {
+      "room": "MAZE-5",
+      "runtime_room": 167,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-167-state-1",
+      "original": "assets/source/maze-maze-next-20261129/originals/room-167-state-1.png",
+      "original_sha256": "eccbe7b909842cfbf3c4e59ab2dfcd7fbe3e68fc426ccc51fba673a5a2ab2510",
+      "prompt": "assets/source/maze-maze-next-20261129/prompts/room-167-state-1.md",
+      "prompt_sha256": "b591ee121ee783ec87cba52b9742f567ce739d1068a58e0316db93868755f0a4",
+      "status": "approved"
+    },
+    {
+      "room": "MAZE-5",
+      "runtime_room": 167,
+      "runtime_state": 2,
+      "symbolic_state": "VISIBILITY-DARK",
+      "asset_key": "room-167-state-2",
+      "original": "assets/source/maze-maze-next-20261129/originals/room-167-state-2.png",
+      "original_sha256": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+      "prompt": "assets/source/maze-maze-next-20261129/prompts/room-167-state-2.md",
+      "prompt_sha256": "8475ec41d8642a87c5114ee4f2a5c8372f948721156fc1f746c79cb3323cddde",
+      "status": "approved"
+    },
+    {
+      "room": "DEAD-END-2",
+      "runtime_room": 65,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-65-state-1",
+      "original": "assets/source/maze-maze-next-20261129/originals/room-65-state-1.png",
+      "original_sha256": "349c366f728434c3fd113bee19b40ce8d76e2bcc63cc65e0f9ff76fbf7d26624",
+      "prompt": "assets/source/maze-maze-next-20261129/prompts/room-65-state-1.md",
+      "prompt_sha256": "a04923399a9804f4d712aaf9b323e2547656820721dcd19cfe9ea12ad2c7d07e",
+      "status": "approved"
+    },
+    {
+      "room": "DEAD-END-2",
+      "runtime_room": 65,
+      "runtime_state": 2,
+      "symbolic_state": "VISIBILITY-DARK",
+      "asset_key": "room-65-state-2",
+      "original": "assets/source/maze-maze-next-20261129/originals/room-65-state-2.png",
+      "original_sha256": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+      "prompt": "assets/source/maze-maze-next-20261129/prompts/room-65-state-2.md",
+      "prompt_sha256": "8475ec41d8642a87c5114ee4f2a5c8372f948721156fc1f746c79cb3323cddde",
+      "status": "approved"
+    }
+  ]
+}

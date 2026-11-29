@@ -402,35 +402,83 @@ rooms:
   -
     id: "DEAD-END-1"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "DEAD-END-2"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "DEAD-END-3"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "DEAD-END-4"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "DEAD-END-5"
     status: "ready"
@@ -518,11 +566,23 @@ rooms:
   -
     id: "EAST-OF-CHASM"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "EAST-OF-HOUSE"
     status: "ready"
@@ -1086,123 +1146,303 @@ rooms:
   -
     id: "MAZE-1"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "MAZE-10"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "MAZE-11"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "MAZE-12"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "MAZE-13"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "MAZE-14"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "MAZE-15"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "MAZE-2"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "MAZE-3"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "MAZE-4"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "MAZE-5"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "MAZE-6"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "MAZE-7"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "MAZE-8"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "MAZE-9"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "MINE-1"
     status: "ready"
@@ -1747,11 +1987,23 @@ rooms:
   -
     id: "STUDIO"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "TIMBER-ROOM"
     status: "ready"
@@ -1799,11 +2051,23 @@ rooms:
   -
     id: "TROLL-ROOM"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "TWISTING-PASSAGE"
     status: "ready"

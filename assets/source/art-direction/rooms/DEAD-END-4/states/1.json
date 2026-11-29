@@ -6,19 +6,11 @@
   "runtime_room": 55,
   "runtime_state": 1,
   "symbolic_state": "INITIAL",
-  "condition": true,
-  "extracted_states": [
-    {
-      "id": "INITIAL",
-      "condition": {
-        "op": "true"
-      },
-      "source_refs": [
-        "SRC-ROOM-DEAD-END-4"
-      ],
-      "method": "equivalent_static_predicate_and_matching_presentation_text"
-    }
-  ],
+  "condition": {
+    "ref": "LIT",
+    "ne": 0
+  },
+  "extracted_states": [],
   "description_ids": [
     "LDESC"
   ],
@@ -47,13 +39,11 @@
     ]
   },
   "state_artistic": {
-    "visual_treatment": "Depict the complete room presentation described above.",
+    "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
     "omit_source_dressing": []
   },
   "invariants": {
-    "canonical_text": [
-      "You have come to a dead end in the maze."
-    ],
+    "canonical_text": [],
     "artistic": {
       "continuity": [
         "MAZE"
@@ -66,7 +56,9 @@
       ]
     }
   },
-  "changes": [],
+  "changes": [
+    "You have come to a dead end in the maze."
+  ],
   "reference": null,
   "asset_key": "room-55-state-1",
   "target": {
@@ -78,7 +70,7 @@
     "source_aspect": "4:3 landscape",
     "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
   },
-  "prompt": "Create one complete static illustration of Dead End.\n\nViewpoint: Stand just inside the approach facing the termination of the route.\n\nThe scene establishes these features: You have come to a dead end in the maze.\n\nComposition: Use the closed end and cramped approach as the defining shapes; preserve the known approach direction from the exit data, without adding a hidden door or marker.\n\nAppearance of this illustration: Depict the complete room presentation described above.\n\nLighting and color: Low brown-gray illustrative fill; darkness deepens toward edges.\n\nShared world design: Consistent tight gray-brown passage treatment. Do not add marks, numbers, different colored doors or other navigation clues. Each room retains its own asset even if prompts are similar.\n\nStyle: Painterly adventure-game illustration recalling fine late-1980s and early-1990s computer artwork; natural proportions, restrained brushwork, readable silhouettes and broad tonal masses. Aim for roughly 256 visually significant colors, broad related color regions, controlled shading and clear dark/light separation. No exact RGB-count requirement, photographic color noise, excessive gradients or microtextures.\n\nKeep this room camera, underlying architecture, terrain layout, light direction and palette consistent across its variants. Depict the complete scene, including the appearance stated above.\n\nLandscape source composition near 4:3. Final scene is 256 by 159 pixels. Allow safe center cropping to 256:159, keeping essential subjects inside the central 82.8 percent of source height and away from the side boundaries. Use clear silhouettes and broad readable shapes at that final size.\n\nExclude game UI, borders, captions, labels, readable lettering, photographic detail, pixel grids and enlarged pixels. Do not add characters, significant props, openings or events beyond the established scene. Do not depict an action in progress or a before/after collage.\n",
+  "prompt": "Create one complete static illustration of Dead End.\n\nViewpoint: Stand just inside the approach facing the termination of the route.\n\nThe scene establishes these features: You have come to a dead end in the maze.\n\nComposition: Use the closed end and cramped approach as the defining shapes; preserve the known approach direction from the exit data, without adding a hidden door or marker.\n\nAppearance of this illustration: Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.\n\nLighting and color: Low brown-gray illustrative fill; darkness deepens toward edges.\n\nShared world design: Consistent tight gray-brown passage treatment. Do not add marks, numbers, different colored doors or other navigation clues. Each room retains its own asset even if prompts are similar.\n\nStyle: Painterly adventure-game illustration recalling fine late-1980s and early-1990s computer artwork; natural proportions, restrained brushwork, readable silhouettes and broad tonal masses. Aim for roughly 256 visually significant colors, broad related color regions, controlled shading and clear dark/light separation. No exact RGB-count requirement, photographic color noise, excessive gradients or microtextures.\n\nKeep this room camera, underlying architecture, terrain layout, light direction and palette consistent across its variants. Depict the complete scene, including the appearance stated above.\n\nLandscape source composition near 4:3. Final scene is 256 by 159 pixels. Allow safe center cropping to 256:159, keeping essential subjects inside the central 82.8 percent of source height and away from the side boundaries. Use clear silhouettes and broad readable shapes at that final size.\n\nExclude game UI, borders, captions, labels, readable lettering, photographic detail, pixel grids and enlarged pixels. Do not add characters, significant props, openings or events beyond the established scene. Do not depict an action in progress or a before/after collage.\n",
   "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
   "provenance": {
     "scene_file": "assets/source/scene-facts/dead-end-4.scene.json",
@@ -89,10 +81,16 @@
       "expression": "<ROOM DEAD-END-4 (IN ROOMS) (DESC \"Dead End\") (LDESC \"You have come to a dead end in the maze.\") (SOUTH TO MAZE-12) (FLAGS RLANDBIT MAZEBIT)>"
     },
     "mapping_file": "generated-zil/woh-state-ids.json",
-    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "mapping_sha256": "1826e174cd280e6cd8533f4f27428dca1e4c270113986f4e9f9a1cc0dadbcb95",
     "dictionary_file": "generated-room-states/room-states.yaml",
-    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
-    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+    "dictionary_sha256": "4403df879797ebcd3f6204d84c42cdd9487c9fa7ad3c31e19bd288712b190e6c",
+    "story_sha256": "9d821a3b535115b4b8c84ddcd9f971be987a84245e821a5d0fe27e3aaabf9e12"
   },
-  "unresolved": []
+  "unresolved": [
+    {
+      "kind": "legacy_state_relationship_unresolved",
+      "state": "INITIAL",
+      "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+    }
+  ]
 }

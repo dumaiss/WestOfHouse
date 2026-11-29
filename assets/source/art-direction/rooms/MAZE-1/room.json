@@ -116,7 +116,7 @@
       "MAZE"
     ],
     "camera": "Low human eye level within a cramped twisting passage.",
-    "composition": "Repeat the shared maze proportions and material treatment without unique decorative navigation clues. Preserve only source-established exits and, where described, the skeleton.",
+    "composition": "Repeat the shared maze proportions and material treatment without unique decorative navigation clues. Depict only plain stone passage forms supported by the room description and exit data; do not add a skeleton or other room-specific prop.",
     "lighting_palette": "Dim gray-brown stone; broad readable edges with deep corners.",
     "assumptions": [
       "Shared passage finish and camera are artistic; all-alike descriptions must stay visually confusable."

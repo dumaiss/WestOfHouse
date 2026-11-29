@@ -1,0 +1,11 @@
+{
+  "checked_before_selection": true,
+  "inputs": {
+    "assets/source/art-direction/manifest.json": "dd628d763139e78a8ca1d644cd54982cb956f2f88b7e5f331821fcc7271bc472",
+    "generated-zil/woh-state-ids.json": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "generated-room-states/room-states.yaml": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+    "tools/scene-art/direction.json": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a",
+    "tools/scene-art/runtime-room-ids.json": "69464b2115c78a0e1e759fc8979485a5c61a0a9b4d7ca171dbda1a4f45fcf6d8"
+  }
+}

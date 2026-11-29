@@ -1,0 +1,40 @@
+{
+  "encoder": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "mode": "yae",
+  "size": "256x159",
+  "resample": "box",
+  "yjk_quality": "optimized",
+  "pairs": [
+    {
+      "asset_key": "room-30-state-1",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        988
+      ],
+      "rgb_path": "assets/review/frigid-river-shores-20261129/rgb/room-30-state-1.png",
+      "rgb_sha256": "7dfdadf111225681a9ba23fd8542a3cc79a551016ff8f2a179202bd7776901cf",
+      "kimg_path": "assets/build/frigid-river-shores-20261129/room-30-state-1.img",
+      "kimg_sha256": "2ad768c248ca63dd794be56fcdb12e46891ec6d8db804c0fff36c70c27912b22",
+      "yae_preview_path": "assets/review/frigid-river-shores-20261129/yae/room-30-state-1.png",
+      "yae_preview_sha256": "cda178ab833e60a64817bb73d91d7bf29190d6495ed7152ff867b15fe1442517"
+    },
+    {
+      "asset_key": "room-120-state-1",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        988
+      ],
+      "rgb_path": "assets/review/frigid-river-shores-20261129/rgb/room-120-state-1.png",
+      "rgb_sha256": "0e07680877330c115c1c8bb5f249bb0a43071c49ed18d93d587f551f62293ca3",
+      "kimg_path": "assets/build/frigid-river-shores-20261129/room-120-state-1.img",
+      "kimg_sha256": "1b7341f1fea7038c8d5726bbd202f87cb6a35b0fd19ac22e9f7c6e481ec9e696",
+      "yae_preview_path": "assets/review/frigid-river-shores-20261129/yae/room-120-state-1.png",
+      "yae_preview_sha256": "89e43fc54df5721921d55f93d28c9b87ebcc5817cd0c24c3b9c648f459cb5557"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Use case: precise-object-edit.
+Asset: one complete independent illustration for GRATING-CLEARING, runtime room 143 state 2 (LOOK-7292436AE4FD).
+Image 1 is the edit target: approved GRATING-CLEARING state 1, room-143-state-1.png. It establishes the exact camera, forest ring, southbound trail, ground plane, grate location, leaf scatter, palette and painterly treatment.
+Change only the grating-state appearance: remove the visible metal grate and the dark descent completely. Restore continuous leaf-covered forest ground over the former grate location, with a clear, readable low pile of fallen leaves there. No metal edge, bars, opening, stair, hole or dark void may remain.
+Preserve the viewpoint, crop compatibility, tree positions and silhouettes, trail, soil, foliage, lighting direction, palette, brushwork, and all other unchanged scenery. The destination state has no visible grating or descent. Canonical dressing includes a pile of leaves on the ground.
+
+Return one complete independent illustration, never a collage or comparison. Keep the landscape composition near 4:3 and allow safe center cropping to 256x159, keeping all essential features inside the central 82.8 percent of source height and away from side boundaries. Painterly adventure-game illustration with natural proportions, broad readable tonal masses and restrained detail. No UI, captions, borders, lettering, photographic noise, pixel grid or enlarged-pixel effect. Do not add characters, additional significant props or unrecorded passages.

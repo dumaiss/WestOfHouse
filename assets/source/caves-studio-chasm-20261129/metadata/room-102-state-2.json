@@ -1,0 +1,63 @@
+{
+  "schema": "woh_scene_generation_metadata_v1",
+  "asset_key": "room-102-state-2",
+  "room": "TROLL-ROOM",
+  "runtime_room": 102,
+  "runtime_state": 2,
+  "symbolic_state": "VISIBILITY-DARK",
+  "original": "assets/source/caves-studio-chasm-20261129/originals/room-102-state-2.png",
+  "original_sha256": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+  "original_size": [
+    1448,
+    1086
+  ],
+  "prompt": "assets/source/caves-studio-chasm-20261129/prompts/room-102-state-2.md",
+  "prompt_sha256": "c87730b234e7dc74e33a31070b338126d6e605015f527c9e00ec92c81a469ec5",
+  "method": "image_gen_builtin",
+  "tool": "image_gen.imagegen",
+  "selected_generation_call": null,
+  "reference_roles": [],
+  "reference_policy": "CAVES world direction text only; no approved CAVES artwork available.",
+  "crop_box": [
+    0,
+    93,
+    1448,
+    992
+  ],
+  "rgb_preview": "assets/review/caves-studio-chasm-20261129/rgb/room-102-state-2.png",
+  "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+  "kimg": "assets/build/caves-studio-chasm-20261129/room-102-state-2.img",
+  "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+  "yae_preview": "assets/review/caves-studio-chasm-20261129/yae/room-102-state-2.png",
+  "yae_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+  "conversion": {
+    "encoder": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+    "mode": "yae",
+    "size": [
+      256,
+      159
+    ],
+    "resample": "BOX",
+    "yjk_quality": "optimized"
+  },
+  "hotspot_json": "assets/source/caves-studio-chasm-20261129/hotspots/room-102-state-2.json",
+  "hotspot_json_sha256": "ea92f6de34fde68fba5814621490c36255cb1e857b4584572e1bf8ce308169d3",
+  "wht1": "assets/build/caves-studio-chasm-20261129/room-102-state-2.wht",
+  "wht1_sha256": "017f40f708b7fd9a1d6f54eb3c1d1afa18b7d39fb1786b4672823096de14a091",
+  "wht1_bytes": 48,
+  "hotspot_count": 0,
+  "mapping_sha256": "82511297dede3ee7cdee547cb842bd4eb41f8eaf714c0b8515176b7b22c4b54c",
+  "dictionary_sha256": "f57d5b7c43e500b0b55d90f42b432895c370df5b2e7ac702dda38f2ac61ba061",
+  "direction_sha256": "1b1f45028b0f8703ca3c92d297ffcf9cf50b21eabfeb619737790b94b1657045",
+  "story_sha256": "7e949dd546073a122f42b64d46eba279b5974fb055a57549534b72cc09d796c0",
+  "specification": "assets/source/art-direction/rooms/TROLL-ROOM/states/2.json",
+  "specification_sha256": "3751bfff7f4b5ff18808fe8bf5ee27308def3ba63cec5b615d757e7e68791220",
+  "phase1_prompt": "assets/source/art-direction/rooms/TROLL-ROOM/prompts/2.md",
+  "phase1_prompt_sha256": "de94e755e8224d1a69426a9bf75d9727d103334258c871e8d6607c96ab5db343",
+  "zil_source_sha256": {
+    "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+    "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+    "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+    "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schema": "woh_illustration_job_v1",
+  "batch": "frigid-river-north-20261128",
+  "room": "CLIFF-MIDDLE",
+  "runtime_room": 26,
+  "continuity_groups": [
+    "FRIGID-RIVER"
+  ],
+  "status": "approved",
+  "mode": "generate-and-review",
+  "inputs": {
+    "runtime_mapping": "generated-zil/woh-state-ids.json",
+    "runtime_mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "room_specification": "assets/source/art-direction/rooms/CLIFF-MIDDLE/room.json",
+    "room_specification_sha256": "e95dbc9c9312af0716831573542ad78e0c17643dcf4fa9dd3e126cd62b344ab1",
+    "story_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "vendor/infocom-zork1/gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e"
+    },
+    "direction_sha256": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a",
+    "zil_source_hashes": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "vendor/infocom-zork1/gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e"
+    }
+  },
+  "visibility_review": {
+    "status": "passed",
+    "evidence": [
+      "Runtime mapping and room-state registry both assign listed positive states; room flags include ONBIT, avoiding darkness ambiguity.",
+      "Canonical source room descriptions and all listed state facts were checked; no unresolved state specification facts."
+    ],
+    "blocking_questions": []
+  },
+  "references": [
+    {
+      "role": "shared_visual_style_and_landscape",
+      "path": "tools/scene-art/direction.json",
+      "sha256": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a"
+    },
+    {
+      "role": "FRIGID-RIVER material identity and continuity",
+      "path": "assets/source/art-direction/world/continuity.json",
+      "sha256": "10e778384d35355230bfca9559d5df976db2cef41954bbb9a1a8587f602a6d63"
+    },
+    {
+      "role": "same-group companion room brief",
+      "path": "assets/source/art-direction/rooms/CANYON-VIEW/prompts/1.md",
+      "sha256": "075a4786477b9ca7ba232a5650f7547c9309b22ef7402ba2e8e6855eece21d09"
+    }
+  ],
+  "anchor_state": 1,
+  "states": [
+    {
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-26-state-1",
+      "specification": "assets/source/art-direction/rooms/CLIFF-MIDDLE/states/1.json",
+      "specification_sha256": "16e3443d6089dd06d15c8243778c0cba17d9deb63ac56c7477f40f6b13773c86",
+      "phase1_prompt": "assets/source/art-direction/rooms/CLIFF-MIDDLE/prompts/1.md",
+      "phase1_prompt_sha256": "086835ce49e5fc39cba400a4d00cc73eef7cadb3162054d62b19af31f4565600",
+      "status": "approved",
+      "generation_prompt": "assets/source/frigid-river-north-20261128/prompts/room-26-state-1.md",
+      "original": "originals/room-26-state-1.png",
+      "generation_metadata": "metadata/room-26-state-1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_preview": "../../review/frigid-river-north-20261128/rgb/room-26-state-1.png",
+      "yae_preview": "../../review/frigid-river-north-20261128/yae/room-26-state-1.png",
+      "kimg": "../../review/frigid-river-north-20261128/kimg/room-26-state-1.img",
+      "output_hashes": {
+        "original_sha256": "d40448ecd801b49bd87fcc2ea52e29b66132b9c88b61140bea65574ad7b13124",
+        "prompt_sha256": "f547be44450d61b103271f70b77f783462eebff748fc2793ace011ad040bd2f7",
+        "rgb_sha256": "ea1c28534a18057499130081b8f818de72e834ffcc6e4dd020aeec10be35c4f3",
+        "kimg_sha256": "452dc69d57f43c50e490ba6d13d7a168a46652e0cb622ffd1318bdebeb9ef974",
+        "yae_preview_sha256": "2ff18daacc1c410f268ad19e8aa16d95153aeb7b43a3c8386efbf91a5e8f2513",
+        "hotspot_json_sha256": "599af9a8fc19adc18d26ced2848bc0c837cf5c9d03bd6f482510b544c8f80a29",
+        "hotspot_binary_sha256": "69a0e2ab82c928561e8e0c81507e75e16825530f2392120121369322ee83b091"
+      },
+      "hotspot_observations": "assets/source/frigid-river-north-20261128/hotspots/observations.json",
+      "hotspot_json": "assets/source/frigid-river-north-20261128/hotspots/room-26-state-1.json",
+      "hotspot_binary": "assets/review/frigid-river-north-20261128/hotspots/binary/room-26-state-1.wht"
+    }
+  ],
+  "limits": {
+    "maximum_calls_per_image": 2,
+    "calls_used": 1
+  },
+  "approval": {
+    "artwork": "approved",
+    "authorized_by_user": "User instruction in chat",
+    "packaging_authorized": false,
+    "recorded_at": "2026-11-28"
+  },
+  "blocked_reasons": []
+}

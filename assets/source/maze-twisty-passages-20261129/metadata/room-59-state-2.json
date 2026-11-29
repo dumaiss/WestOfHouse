@@ -1,0 +1,41 @@
+{
+  "schema": "woh_scene_image_generation_metadata_v1",
+  "batch": "maze-twisty-passages-20261129",
+  "room": "MAZE-10",
+  "runtime_room": 59,
+  "runtime_state": 2,
+  "symbolic_state": "VISIBILITY-DARK",
+  "asset_key": "room-59-state-2",
+  "operation": "deterministic-black",
+  "selected_original": "assets/source/maze-twisty-passages-20261129/originals/room-59-state-2.png",
+  "selected_original_sha256": "2a1f708a7b07b1703d629999a26a42ee0badc3185453eb89e9ac41b38e583c2d",
+  "source_size": [
+    1590,
+    989
+  ],
+  "phase1_specification": "assets/source/art-direction/rooms/MAZE-10/states/2.json",
+  "phase1_specification_sha256": "863a925185a515028efc4509d1c1697b5eaafd8b06a03d072145e49e413bc2dc",
+  "exact_prompt": "assets/source/maze-twisty-passages-20261129/prompts/room-59-state-2.md",
+  "exact_prompt_sha256": "bb8afe914c4bb46ebc1467361d6c1417c3a8b3f90faf099a59f2de24dcd58474",
+  "crop_box": [
+    0,
+    1,
+    1590,
+    988
+  ],
+  "rgb_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+  "yae_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+  "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+  "tool": "Pillow exact RGB black",
+  "tool_output_path": null,
+  "generation_call_count": 0,
+  "generation_history": [],
+  "reference_assets": [
+    {
+      "path": "assets/source/maze-twisty-passages-20261129/originals/room-59-state-1.png",
+      "role": "same-room lit geometry reference",
+      "sha256": "08d92ad5056ae0ad6f6b3e52dcbaf2103bad7d838ca36ff609e11cc5437de7a8"
+    }
+  ],
+  "review_status": "awaiting_user_review"
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 167,
+  "state": 1,
+  "room_name": "MAZE-5",
+  "binding": "mapped",
+  "asset_key": "room-167-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/maze-maze-next-20261129/rgb/room-167-state-1.png",
+    "sha256": "dd14190d3f6e5abe111824a7a60ba18be3aa0e2f432d7e5b4fb68893eaae578e",
+    "original_path": "assets/source/maze-maze-next-20261129/originals/room-167-state-1.png",
+    "original_sha256": "eccbe7b909842cfbf3c4e59ab2dfcd7fbe3e68fc426ccc51fba673a5a2ab2510",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [],
+  "unresolved": [
+    {
+      "object_id": "BONES",
+      "status": "uncertain",
+      "detail": "Skeleton is visible, but no source-validated image hotspot action/menu adapter was authored."
+    }
+  ],
+  "localization": {
+    "method": "Visual inspection of final RGB crop; no directional exits localized because source exit data supplies no camera orientation.",
+    "observations": "assets/source/maze-maze-next-20261129/hotspots/observations.json",
+    "observations_sha256": "bc99ba384c3c94fab3fbce0f6b4a5f269c6dd8fd17dc8b3d8ce7589191667803"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/maze-5.scene.json",
+    "scene_sha256": "84f63943926f7bbe6ccedaf1e5994546d096df844af1972ceb480feadcb76094",
+    "phase1_specification": "assets/source/art-direction/rooms/MAZE-5/states/1.json",
+    "pilot_manifest": "assets/source/maze-maze-next-20261129/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    }
+  },
+  "overlap_policy": "No regions; therefore no overlap."
+}

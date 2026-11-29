@@ -1,0 +1,57 @@
+{
+  "schema": "woh_scene_generation_metadata_v1",
+  "asset_key": "room-102-state-1",
+  "room": "TROLL-ROOM",
+  "runtime_room": 102,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "original": "assets/source/caves-studio-chasm-20261129/originals/room-102-state-1.png",
+  "original_sha256": "8906ebd60df7bb2c7676e1a32a81a2fa4b1030f78a7c98a9fab13dbf01c590f2",
+  "original_size": [
+    1448,
+    1086
+  ],
+  "prompt": "assets/source/caves-studio-chasm-20261129/prompts/room-102-state-1.md",
+  "prompt_sha256": "fd645f2bb4aa3ffea3fb072fc039b12d07a04ab9428a767dc116b3ccf54538a3",
+  "method": "image_gen_builtin",
+  "tool": "image_gen.imagegen",
+  "selected_generation_call": 4,
+  "reference_roles": [],
+  "reference_policy": "CAVES world direction text only; no approved CAVES artwork available.",
+  "crop_box": [
+    0,
+    93,
+    1448,
+    992
+  ],
+  "rgb_preview": "assets/review/caves-studio-chasm-20261129/rgb/room-102-state-1.png",
+  "rgb_sha256": "1380b5053468e79dcb913ca0ea38ce02a3c1b3387fb766576fd4f6f95a44ea78",
+  "kimg": "assets/build/caves-studio-chasm-20261129/room-102-state-1.img",
+  "kimg_sha256": "f1ba4942d4c06a43e0a54fa8ac9ff63d13980071b522c85f3e52bf0cd8a0cea6",
+  "yae_preview": "assets/review/caves-studio-chasm-20261129/yae/room-102-state-1.png",
+  "yae_sha256": "8850e59fdbe5e90c0f9c8a479834bef5e968fd8ef59fd3810b22cc7e2e7bfe9e",
+  "conversion": {
+    "encoder": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+    "mode": "yae",
+    "size": [
+      256,
+      159
+    ],
+    "resample": "BOX",
+    "yjk_quality": "optimized"
+  },
+  "hotspot_json": "assets/source/caves-studio-chasm-20261129/hotspots/room-102-state-1.json",
+  "hotspot_json_sha256": "9d4763c23ff544a7cd2fc5c91647a8a81a6f17402247d1696724f1afb48287a3",
+  "wht1": "assets/build/caves-studio-chasm-20261129/room-102-state-1.wht",
+  "wht1_sha256": "551afca614f899e164c53388d7ac4582bb00b086449560f58095116186bfab47",
+  "wht1_bytes": 152,
+  "hotspot_count": 4,
+  "mapping_sha256": "82511297dede3ee7cdee547cb842bd4eb41f8eaf714c0b8515176b7b22c4b54c",
+  "dictionary_sha256": "f57d5b7c43e500b0b55d90f42b432895c370df5b2e7ac702dda38f2ac61ba061",
+  "direction_sha256": "1b1f45028b0f8703ca3c92d297ffcf9cf50b21eabfeb619737790b94b1657045",
+  "story_sha256": "7e949dd546073a122f42b64d46eba279b5974fb055a57549534b72cc09d796c0",
+  "specification": "assets/source/art-direction/rooms/TROLL-ROOM/states/1.json",
+  "specification_sha256": "b1b099bdc4b4a3781d2d738f9c42e0be20bb5306cc534105cca73c033183031e",
+  "phase1_prompt": "assets/source/art-direction/rooms/TROLL-ROOM/prompts/1.md",
+  "phase1_prompt_sha256": "d938f94b61d4cd6171b894422fd0a6402e0dd30ec14adfd53e0ae87697d98f77"
+}

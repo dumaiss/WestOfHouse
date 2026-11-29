@@ -16,9 +16,9 @@
     "rooms_processed": 110,
     "rooms_ready": 101,
     "rooms_not_ready": 9,
-    "single_state_rooms": 82,
-    "multiple_state_rooms": 28,
-    "resolved_states": 149,
+    "single_state_rooms": 60,
+    "multiple_state_rooms": 50,
+    "resolved_states": 171,
     "unresolved_states": 31,
     "ambiguous_states": 2,
     "contradictory_states": 2,
@@ -1375,7 +1375,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -1392,7 +1393,24 @@
             "file": "1dungeon.zil",
             "line": 1575
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -1405,7 +1423,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -1422,7 +1441,24 @@
             "file": "1dungeon.zil",
             "line": 1592
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -1435,7 +1471,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -1452,7 +1489,24 @@
             "file": "1dungeon.zil",
             "line": 1629
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -1465,7 +1519,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -1482,7 +1537,24 @@
             "file": "1dungeon.zil",
             "line": 1688
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -1678,7 +1750,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -1695,7 +1768,24 @@
             "file": "1dungeon.zil",
             "line": 1494
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -3169,7 +3259,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -3186,7 +3277,24 @@
             "file": "1dungeon.zil",
             "line": 1538
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -3199,7 +3307,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -3216,7 +3325,24 @@
             "file": "1dungeon.zil",
             "line": 1648
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -3229,7 +3355,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -3246,7 +3373,24 @@
             "file": "1dungeon.zil",
             "line": 1657
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -3259,7 +3403,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -3276,7 +3421,24 @@
             "file": "1dungeon.zil",
             "line": 1677
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -3289,7 +3451,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -3306,7 +3469,24 @@
             "file": "1dungeon.zil",
             "line": 1695
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -3319,7 +3499,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -3336,7 +3517,24 @@
             "file": "1dungeon.zil",
             "line": 1705
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -3349,7 +3547,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -3366,7 +3565,24 @@
             "file": "1dungeon.zil",
             "line": 1715
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -3379,7 +3595,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -3396,7 +3613,24 @@
             "file": "1dungeon.zil",
             "line": 1548
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -3409,7 +3643,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -3426,7 +3661,24 @@
             "file": "1dungeon.zil",
             "line": 1557
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -3439,7 +3691,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -3456,7 +3709,24 @@
             "file": "1dungeon.zil",
             "line": 1566
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -3469,7 +3739,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -3486,7 +3757,24 @@
             "file": "1dungeon.zil",
             "line": 1582
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -3499,7 +3787,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -3516,7 +3805,24 @@
             "file": "1dungeon.zil",
             "line": 1599
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -3529,7 +3835,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -3546,7 +3853,24 @@
             "file": "1dungeon.zil",
             "line": 1609
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -3559,7 +3883,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -3576,7 +3901,24 @@
             "file": "1dungeon.zil",
             "line": 1620
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -3589,7 +3931,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -3606,7 +3949,24 @@
             "file": "1dungeon.zil",
             "line": 1636
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -5601,7 +5961,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -5618,7 +5979,24 @@
             "file": "1dungeon.zil",
             "line": 1518
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -5769,7 +6147,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -5786,7 +6165,24 @@
             "file": "1dungeon.zil",
             "line": 1479
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }

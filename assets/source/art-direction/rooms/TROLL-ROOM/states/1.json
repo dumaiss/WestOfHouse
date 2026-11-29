@@ -6,7 +6,10 @@
   "runtime_room": 102,
   "runtime_state": 1,
   "symbolic_state": "INITIAL",
-  "condition": true,
+  "condition": {
+    "ref": "LIT",
+    "ne": 0
+  },
   "extracted_states": [],
   "description_ids": [
     "LDESC"
@@ -38,13 +41,11 @@
     ]
   },
   "state_artistic": {
-    "visual_treatment": "Depict the complete room presentation described above.",
+    "visual_treatment": "Depict the complete lit room presentation. The shared darkness gate is inactive while LIT is nonzero.",
     "omit_source_dressing": []
   },
   "invariants": {
-    "canonical_text": [
-      "This is a small room with passages to the east and south and a\nforbidding hole leading west. Bloodstains and deep scratches\n(perhaps made by an axe) mar the walls."
-    ],
+    "canonical_text": [],
     "artistic": {
       "continuity": [
         "CAVES"
@@ -57,7 +58,9 @@
       ]
     }
   },
-  "changes": [],
+  "changes": [
+    "This is a small room with passages to the east and south and a\nforbidding hole leading west. Bloodstains and deep scratches\n(perhaps made by an axe) mar the walls."
+  ],
   "reference": null,
   "asset_key": "room-102-state-1",
   "target": {
@@ -69,7 +72,7 @@
     "source_aspect": "4:3 landscape",
     "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
   },
-  "prompt": "Create one complete static illustration of The Troll Room.\n\nViewpoint: Stand clear of the central space looking toward the western hole.\n\nThe scene establishes these features: This is a small room with passages to the east and south and a forbidding hole leading west. Bloodstains and deep scratches (perhaps made by an axe) mar the walls.\n\nComposition: Retain east/south passages and the forbidding western opening, with bloodstains and deep wall scratches. Use the source-listed troll and bloody axe as the coarse room presentation.\n\nAppearance of this illustration: Depict the complete room presentation described above.\n\nCanonical room dressing: A nasty-looking troll, brandishing a bloody axe, blocks all passages out of the room. Preserve this coarse room presentation unless the state description above specifies a different appearance.\n\nLighting and color: Low neutral fill, restrained dark red stains and rough gray-brown rock.\n\nShared world design: Broad cool gray and brown stone planes and soft non-diegetic illustrative fill. Do not add common fixtures to unrelated rooms.\n\nStyle: Painterly adventure-game illustration recalling fine late-1980s and early-1990s computer artwork; natural proportions, restrained brushwork, readable silhouettes and broad tonal masses. Aim for roughly 256 visually significant colors, broad related color regions, controlled shading and clear dark/light separation. No exact RGB-count requirement, photographic color noise, excessive gradients or microtextures.\n\nKeep this room camera, underlying architecture, terrain layout, light direction and palette consistent across its variants. Depict the complete scene, including the appearance stated above.\n\nLandscape source composition near 4:3. Final scene is 256 by 159 pixels. Allow safe center cropping to 256:159, keeping essential subjects inside the central 82.8 percent of source height and away from the side boundaries. Use clear silhouettes and broad readable shapes at that final size.\n\nExclude game UI, borders, captions, labels, readable lettering, photographic detail, pixel grids and enlarged pixels. Do not add characters, significant props, openings or events beyond the established scene. Do not depict an action in progress or a before/after collage.\n",
+  "prompt": "Create one complete static illustration of The Troll Room.\n\nViewpoint: Stand clear of the central space looking toward the western hole.\n\nThe scene establishes these features: This is a small room with passages to the east and south and a forbidding hole leading west. Bloodstains and deep scratches (perhaps made by an axe) mar the walls.\n\nComposition: Retain east/south passages and the forbidding western opening, with bloodstains and deep wall scratches. Use the source-listed troll and bloody axe as the coarse room presentation.\n\nAppearance of this illustration: Depict the complete lit room presentation. The shared darkness gate is inactive while LIT is nonzero.\n\nCanonical room dressing: A nasty-looking troll, brandishing a bloody axe, blocks all passages out of the room. Preserve this coarse room presentation unless the state description above specifies a different appearance.\n\nLighting and color: Low neutral fill, restrained dark red stains and rough gray-brown rock.\n\nShared world design: Broad cool gray and brown stone planes and soft non-diegetic illustrative fill. Do not add common fixtures to unrelated rooms.\n\nStyle: Painterly adventure-game illustration recalling fine late-1980s and early-1990s computer artwork; natural proportions, restrained brushwork, readable silhouettes and broad tonal masses. Aim for roughly 256 visually significant colors, broad related color regions, controlled shading and clear dark/light separation. No exact RGB-count requirement, photographic color noise, excessive gradients or microtextures.\n\nKeep this room camera, underlying architecture, terrain layout, light direction and palette consistent across its variants. Depict the complete scene, including the appearance stated above.\n\nLandscape source composition near 4:3. Final scene is 256 by 159 pixels. Allow safe center cropping to 256:159, keeping essential subjects inside the central 82.8 percent of source height and away from the side boundaries. Use clear silhouettes and broad readable shapes at that final size.\n\nExclude game UI, borders, captions, labels, readable lettering, photographic detail, pixel grids and enlarged pixels. Do not add characters, significant props, openings or events beyond the established scene. Do not depict an action in progress or a before/after collage.\n",
   "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
   "provenance": {
     "scene_file": "assets/source/scene-facts/troll-room.scene.json",
@@ -80,10 +83,10 @@
       "expression": "<ROOM TROLL-ROOM (IN ROOMS) (LDESC \"This is a small room with passages to the east and south and a\\nforbidding hole leading west. Bloodstains and deep scratches\\n(perhaps made by an axe) mar the walls.\") (DESC \"The Troll Room\") (SOUTH TO CELLAR) (EAST TO EW-PASSAGE IF TROLL-FLAG ELSE \"The troll fends you off with a menacing gesture.\") (WEST TO MAZE-1 IF TROLL-FLAG ELSE \"The troll fends you off with a menacing gesture.\") (FLAGS RLANDBIT) (ACTION TROLL-ROOM-F)>"
     },
     "mapping_file": "generated-zil/woh-state-ids.json",
-    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "mapping_sha256": "82511297dede3ee7cdee547cb842bd4eb41f8eaf714c0b8515176b7b22c4b54c",
     "dictionary_file": "generated-room-states/room-states.yaml",
-    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
-    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+    "dictionary_sha256": "f57d5b7c43e500b0b55d90f42b432895c370df5b2e7ac702dda38f2ac61ba061",
+    "story_sha256": "7e949dd546073a122f42b64d46eba279b5974fb055a57549534b72cc09d796c0"
   },
   "unresolved": [
     {

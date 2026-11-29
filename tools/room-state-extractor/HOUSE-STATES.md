@@ -30,10 +30,13 @@ This uses any available game light source; carrying an unlit lantern is still
 dark. Moving the portable rope does not create another room image.
 
 The shared `DESCRIBE-ROOM` darkness branch runs before a room-specific
-description. The earlier extraction missed that gate. The extractor now
-includes it for these two explicitly reviewed rooms; other underground rooms
-still need a separate visibility review. The native resolver only reads the
-cached global and never calls `LIT?`, which has parser side effects.
+description. The earlier extraction missed that gate. The extractor includes
+it for explicitly reviewed rooms: Attic, Cellar, Studio, East of Chasm and
+Troll Room. Studio is room 94, East of Chasm is room 71, and Troll Room is
+room 102. Their state 1 remains `INITIAL` when `LIT` is nonzero, and state 2
+is `VISIBILITY-DARK` when `LIT` is zero. Other underground rooms still need a
+separate visibility review. The native resolver only reads the cached global and never calls
+`LIT?`, which has parser side effects.
 
 Living Room is **room 193**, observing only `MAGIC-FLAG`, `RUG-MOVED` and
 `TRAP-DOOR.OPENBIT`:

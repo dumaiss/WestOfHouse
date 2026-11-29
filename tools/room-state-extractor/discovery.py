@@ -16,7 +16,13 @@ MUTATIONS = {'SETG', 'FSET', 'FCLEAR', 'MOVE', 'REMOVE', 'REMOVE-CAREFULLY', 'PU
 PRESENTATION_FLAGS = {'INVISIBLE', 'OPENBIT', 'ONBIT', 'NDESCBIT', 'TOUCHBIT', 'MUNGBIT'}
 # Explicitly reviewed house-area coverage. Other underground rooms need their
 # own visibility review before their existing presentation identities change.
-HOUSE_VISIBILITY_ROOMS = {'ATTIC', 'CELLAR'}
+REVIEWED_DARKNESS_ROOMS = {
+    'ATTIC', 'CELLAR', 'STUDIO', 'EAST-OF-CHASM', 'TROLL-ROOM',
+    'MAZE-1', 'MAZE-4', 'DEAD-END-1', 'MAZE-3', 'MAZE-5', 'DEAD-END-2',
+    'MAZE-6', 'MAZE-7', 'MAZE-8',
+    'DEAD-END-3', 'MAZE-14', 'MAZE-15',
+    'MAZE-9', 'MAZE-10', 'MAZE-11', 'MAZE-13', 'MAZE-12', 'DEAD-END-4', 'MAZE-2'
+}
 
 
 @dataclass
@@ -461,13 +467,13 @@ class Discovery:
         return self.states
 
     def house_visibility_states(self):
-        """Apply the source's shared darkness gate to the reviewed house rooms.
+        """Apply the source's shared darkness gate to explicitly reviewed rooms.
 
         Read the already computed LIT VM word; do not inspect lantern inventory,
         call LIT? (which has parser side effects), or add another image key.
         Existing lit identities stay unchanged; VISIBILITY-DARK sorts after them.
         """
-        if self.room not in HOUSE_VISIBILITY_ROOMS:
+        if self.room not in REVIEWED_DARKNESS_ROOMS:
             return
         routine = self.source.index['ROUTINE'].get('DESCRIBE-ROOM')
         if routine is None or 'LIT' not in self.source.index['GLOBAL']:

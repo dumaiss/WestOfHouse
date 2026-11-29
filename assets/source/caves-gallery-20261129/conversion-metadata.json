@@ -1,0 +1,25 @@
+{
+  "encoder": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "mode": "yae",
+  "size": "256x159",
+  "resample": "box",
+  "yjk_quality": "optimized",
+  "pairs": [
+    {
+      "asset_key": "room-148-state-1",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ],
+      "rgb_path": "assets/review/caves-gallery-20261129/rgb/room-148-state-1.png",
+      "rgb_sha256": "75163ce95d1f141fe40e73a6fe02f2a9f82b99a81c4a1df09cb442f7f6a5048a",
+      "kimg_path": "assets/build/caves-gallery-20261129/room-148-state-1.img",
+      "kimg_sha256": "3d3da9c1a62a50c89b9f26515fb3c81b4d6077ce515a2a45806067c989ddea6f",
+      "yae_preview_path": "assets/review/caves-gallery-20261129/yae/room-148-state-1.png",
+      "yae_preview_sha256": "8f78a438162fbba065dae69afe267eab0f73960a1545d2a55b308d8b123596f9"
+    }
+  ]
+}

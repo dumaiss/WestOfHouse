@@ -1,0 +1,236 @@
+{
+  "schema": "woh_scene_image_batch_v1",
+  "batch": "maze-twisty-passages-20261129",
+  "status": "approved",
+  "continuity_group": "MAZE",
+  "selected_rooms": [
+    "MAZE-9",
+    "MAZE-10",
+    "MAZE-11"
+  ],
+  "limits": {
+    "maximum_rooms": 3,
+    "maximum_image_generation_calls": 12,
+    "image_generation_calls_used": 6
+  },
+  "selection_basis": "Next three eligible rooms in the saved White House traversal queue after the user-approved maze segment: MAZE-9, MAZE-10 and MAZE-11.",
+  "completed_user_decision": "VISIBILITY-DARK state 2 uses exact pure black when LIT is zero, as directed by the user.",
+  "runtime_binding": {
+    "story_sha256": "fc7a5c948b6ff677ebc2b747f8dd2dfb38616da72f608831a3bd3c8be52c03df",
+    "compiled_story": "/tmp/woh-maze-next/ZORK1.Z3",
+    "room_bindings": {
+      "MAZE-9": 60,
+      "MAZE-10": 59,
+      "MAZE-11": 58
+    },
+    "compiled_data_sha256": "91e9810a4e0320e083f32ef0541fce292d7d96da01d5b64452066fd58778fbac",
+    "verified_against": "Current-source instrumented ZILf story and matching ZAP; all 110 room symbols present and prior room numbers unchanged."
+  },
+  "input_hashes": {
+    "assets/source/art-direction/manifest.json": "789a195027b087f4fd285741d36e9b1fedfe3fc47a7fd139d7dad489b3922d2b",
+    "generated-zil/woh-state-ids.json": "9c42b2a24999631b6100c1ed3c99e0af47a9570f513125d6a6bc6f677f2a5531",
+    "generated-room-states/room-states.yaml": "96d68c45154b7ca64cae50853d64dd6b7447a7550a35bd2edecddc156637c09f",
+    "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+    "tools/scene-art/direction.json": "084d26da1648970439bd39b61cb2f095b6a64b20c086de75364b784c4d806ea8",
+    "tools/scene-art/runtime-room-ids.json": "b6fa9ba1d25d30f504a4d1a4cb996ed336adaf093c0d05398d47d04ccdc0fbf2"
+  },
+  "reference": {
+    "path": "assets/source/maze-dark-trio-20261129/originals/room-53-state-1.png",
+    "role": "approved shared maze masonry, camera, palette and style reference (lit MAZE-14)",
+    "sha256": "69ba97f666decc1f4f244b0251d22ae1ebe129327dfd6df3e43a27e49d5883ca"
+  },
+  "rooms": [
+    {
+      "room": "MAZE-9",
+      "runtime_room": 60,
+      "status": "approved",
+      "continuity_group": "MAZE",
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "asset_key": "room-60-state-1",
+          "original": "assets/source/maze-twisty-passages-20261129/originals/room-60-state-1.png",
+          "original_sha256": "3e87799c4b4494302a9d82b87ba2a8d7649955f77b79bd9b7c46fd809c38f0ac",
+          "exact_prompt": "assets/source/maze-twisty-passages-20261129/prompts/room-60-state-1.md",
+          "prompt_sha256": "818a841e62ac20760b3337f8b782784879cb2d6c9a54069645ece4979cffa800",
+          "metadata": "assets/source/maze-twisty-passages-20261129/metadata/room-60-state-1.json",
+          "metadata_sha256": "36e1c110578ccdc0d2fc48910616659a3e193b1686bd3aa33ece6aa51bf94668",
+          "status": "approved",
+          "rgb_preview": "assets/source/maze-twisty-passages-20261129/previews/rgb/room-60-state-1.png",
+          "yae_preview": "assets/source/maze-twisty-passages-20261129/previews/yae/room-60-state-1.png",
+          "kimg": "assets/source/maze-twisty-passages-20261129/build/room-60-state-1.img",
+          "hotspot_json": "assets/source/maze-twisty-passages-20261129/hotspots/scenes/room-60-state-1.json",
+          "wht1": "assets/source/maze-twisty-passages-20261129/hotspots/binary/room-60-state-1.wht",
+          "crop_box": [
+            0,
+            0,
+            1591,
+            988
+          ],
+          "operation": "generate_then_precise_edit"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-60-state-2",
+          "original": "assets/source/maze-twisty-passages-20261129/originals/room-60-state-2.png",
+          "original_sha256": "5311f441aa35234a82ad296614b1a1d798449948ffc1c5e8cc651464ad04eca0",
+          "exact_prompt": "assets/source/maze-twisty-passages-20261129/prompts/room-60-state-2.md",
+          "prompt_sha256": "bb8afe914c4bb46ebc1467361d6c1417c3a8b3f90faf099a59f2de24dcd58474",
+          "metadata": "assets/source/maze-twisty-passages-20261129/metadata/room-60-state-2.json",
+          "metadata_sha256": "791aa7ce405a5919f337f9d2e0d4fa1a7b42cbbb52b3390b1d0c1bdd6562806e",
+          "status": "approved",
+          "rgb_preview": "assets/source/maze-twisty-passages-20261129/previews/rgb/room-60-state-2.png",
+          "yae_preview": "assets/source/maze-twisty-passages-20261129/previews/yae/room-60-state-2.png",
+          "kimg": "assets/source/maze-twisty-passages-20261129/build/room-60-state-2.img",
+          "hotspot_json": "assets/source/maze-twisty-passages-20261129/hotspots/scenes/room-60-state-2.json",
+          "wht1": "assets/source/maze-twisty-passages-20261129/hotspots/binary/room-60-state-2.wht",
+          "crop_box": [
+            0,
+            0,
+            1591,
+            988
+          ],
+          "operation": "deterministic-black"
+        }
+      ],
+      "blocking_question": null
+    },
+    {
+      "room": "MAZE-10",
+      "runtime_room": 59,
+      "status": "approved",
+      "continuity_group": "MAZE",
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "asset_key": "room-59-state-1",
+          "original": "assets/source/maze-twisty-passages-20261129/originals/room-59-state-1.png",
+          "original_sha256": "08d92ad5056ae0ad6f6b3e52dcbaf2103bad7d838ca36ff609e11cc5437de7a8",
+          "exact_prompt": "assets/source/maze-twisty-passages-20261129/prompts/room-59-state-1.md",
+          "prompt_sha256": "818a841e62ac20760b3337f8b782784879cb2d6c9a54069645ece4979cffa800",
+          "metadata": "assets/source/maze-twisty-passages-20261129/metadata/room-59-state-1.json",
+          "metadata_sha256": "17ce2bb53ea8af8328f6ff5c72bad8b1cafee6f07983121e3fa7f511c7f60aaa",
+          "status": "approved",
+          "rgb_preview": "assets/source/maze-twisty-passages-20261129/previews/rgb/room-59-state-1.png",
+          "yae_preview": "assets/source/maze-twisty-passages-20261129/previews/yae/room-59-state-1.png",
+          "kimg": "assets/source/maze-twisty-passages-20261129/build/room-59-state-1.img",
+          "hotspot_json": "assets/source/maze-twisty-passages-20261129/hotspots/scenes/room-59-state-1.json",
+          "wht1": "assets/source/maze-twisty-passages-20261129/hotspots/binary/room-59-state-1.wht",
+          "crop_box": [
+            0,
+            1,
+            1590,
+            988
+          ],
+          "operation": "generate_then_precise_edit"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-59-state-2",
+          "original": "assets/source/maze-twisty-passages-20261129/originals/room-59-state-2.png",
+          "original_sha256": "2a1f708a7b07b1703d629999a26a42ee0badc3185453eb89e9ac41b38e583c2d",
+          "exact_prompt": "assets/source/maze-twisty-passages-20261129/prompts/room-59-state-2.md",
+          "prompt_sha256": "bb8afe914c4bb46ebc1467361d6c1417c3a8b3f90faf099a59f2de24dcd58474",
+          "metadata": "assets/source/maze-twisty-passages-20261129/metadata/room-59-state-2.json",
+          "metadata_sha256": "db78478d4b301c6ef709d07902a2f58b3acc2285f98072c7292fbbf802ad5cc8",
+          "status": "approved",
+          "rgb_preview": "assets/source/maze-twisty-passages-20261129/previews/rgb/room-59-state-2.png",
+          "yae_preview": "assets/source/maze-twisty-passages-20261129/previews/yae/room-59-state-2.png",
+          "kimg": "assets/source/maze-twisty-passages-20261129/build/room-59-state-2.img",
+          "hotspot_json": "assets/source/maze-twisty-passages-20261129/hotspots/scenes/room-59-state-2.json",
+          "wht1": "assets/source/maze-twisty-passages-20261129/hotspots/binary/room-59-state-2.wht",
+          "crop_box": [
+            0,
+            1,
+            1590,
+            988
+          ],
+          "operation": "deterministic-black"
+        }
+      ],
+      "blocking_question": null
+    },
+    {
+      "room": "MAZE-11",
+      "runtime_room": 58,
+      "status": "approved",
+      "continuity_group": "MAZE",
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "asset_key": "room-58-state-1",
+          "original": "assets/source/maze-twisty-passages-20261129/originals/room-58-state-1.png",
+          "original_sha256": "048f5d345e25045493d52ba38cb69b15848849d55bdcf6d3828410c5c195cd62",
+          "exact_prompt": "assets/source/maze-twisty-passages-20261129/prompts/room-58-state-1.md",
+          "prompt_sha256": "818a841e62ac20760b3337f8b782784879cb2d6c9a54069645ece4979cffa800",
+          "metadata": "assets/source/maze-twisty-passages-20261129/metadata/room-58-state-1.json",
+          "metadata_sha256": "0ec0f5fe2bc9397fb20eb7869de3edc6183b7f8df54cfbf780d272ba3e98e990",
+          "status": "approved",
+          "rgb_preview": "assets/source/maze-twisty-passages-20261129/previews/rgb/room-58-state-1.png",
+          "yae_preview": "assets/source/maze-twisty-passages-20261129/previews/yae/room-58-state-1.png",
+          "kimg": "assets/source/maze-twisty-passages-20261129/build/room-58-state-1.img",
+          "hotspot_json": "assets/source/maze-twisty-passages-20261129/hotspots/scenes/room-58-state-1.json",
+          "wht1": "assets/source/maze-twisty-passages-20261129/hotspots/binary/room-58-state-1.wht",
+          "crop_box": [
+            0,
+            1,
+            1590,
+            988
+          ],
+          "operation": "generate_then_precise_edit"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-58-state-2",
+          "original": "assets/source/maze-twisty-passages-20261129/originals/room-58-state-2.png",
+          "original_sha256": "2a1f708a7b07b1703d629999a26a42ee0badc3185453eb89e9ac41b38e583c2d",
+          "exact_prompt": "assets/source/maze-twisty-passages-20261129/prompts/room-58-state-2.md",
+          "prompt_sha256": "bb8afe914c4bb46ebc1467361d6c1417c3a8b3f90faf099a59f2de24dcd58474",
+          "metadata": "assets/source/maze-twisty-passages-20261129/metadata/room-58-state-2.json",
+          "metadata_sha256": "72448d34e7086889d0980f9ccef4ff9264522b52dbb307e1c0e30741555a0b41",
+          "status": "approved",
+          "rgb_preview": "assets/source/maze-twisty-passages-20261129/previews/rgb/room-58-state-2.png",
+          "yae_preview": "assets/source/maze-twisty-passages-20261129/previews/yae/room-58-state-2.png",
+          "kimg": "assets/source/maze-twisty-passages-20261129/build/room-58-state-2.img",
+          "hotspot_json": "assets/source/maze-twisty-passages-20261129/hotspots/scenes/room-58-state-2.json",
+          "wht1": "assets/source/maze-twisty-passages-20261129/hotspots/binary/room-58-state-2.wht",
+          "crop_box": [
+            0,
+            1,
+            1590,
+            988
+          ],
+          "operation": "deterministic-black"
+        }
+      ],
+      "blocking_question": null
+    }
+  ],
+  "review_paths": [
+    "assets/review/maze-twisty-passages-20261129/review.md",
+    "assets/review/maze-twisty-passages-20261129/contact-sheet-originals.png",
+    "assets/review/maze-twisty-passages-20261129/contact-sheet-rgb.png",
+    "assets/review/maze-twisty-passages-20261129/contact-sheet-yae.png",
+    "assets/review/maze-twisty-passages-20261129/hotspot-contact-sheet.png"
+  ],
+  "validation": {
+    "scene_art_generation": "passed for 110 rooms and 156 state pairs",
+    "hotspot_generation": "6 scenes, 0 hotspots, 12 warnings, 0 errors",
+    "conversion": "6 pairs converted to 256x159 RGB/YJK+YAE and KIMG yae optimized",
+    "wht1": "six WHT1 binaries decoded; pair identities and empty tables checked"
+  },
+  "unresolved_questions": [
+    "Source establishes maze exit directions but not their camera-facing locations; directional hotspots are left unassigned."
+  ],
+  "packaging_authorized": false,
+  "user_approval": {
+    "artwork": "approved",
+    "packaging_authorized": false
+  }
+}

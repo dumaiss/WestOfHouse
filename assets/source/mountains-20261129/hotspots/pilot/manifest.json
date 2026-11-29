@@ -1,0 +1,21 @@
+{
+  "schema": "woh_scene_hotspot_pilot_v1",
+  "records": [
+    {
+      "asset_key": "room-239-state-1",
+      "room": "MOUNTAINS",
+      "runtime_room": 239,
+      "runtime_state": 1,
+      "binding": "mapped",
+      "original": "/home/kitamura/Documents/WestOfHouse/assets/source/mountains-20261129/originals/room-239-state-1.png",
+      "rgb_preview": "/home/kitamura/Documents/WestOfHouse/assets/review/mountains-20261129/rgb/room-239-state-1.png",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "phase1_specification": "assets/source/art-direction/rooms/MOUNTAINS/states/1.json"
+    }
+  ]
+}

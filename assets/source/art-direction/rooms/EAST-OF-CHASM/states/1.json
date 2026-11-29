@@ -6,19 +6,11 @@
   "runtime_room": 71,
   "runtime_state": 1,
   "symbolic_state": "INITIAL",
-  "condition": true,
-  "extracted_states": [
-    {
-      "id": "INITIAL",
-      "condition": {
-        "op": "true"
-      },
-      "source_refs": [
-        "SRC-ROOM-EAST-OF-CHASM"
-      ],
-      "method": "equivalent_static_predicate_and_matching_presentation_text"
-    }
-  ],
+  "condition": {
+    "ref": "LIT",
+    "ne": 0
+  },
+  "extracted_states": [],
   "description_ids": [
     "LDESC"
   ],
@@ -47,13 +39,11 @@
     ]
   },
   "state_artistic": {
-    "visual_treatment": "Depict the complete room presentation described above.",
+    "visual_treatment": "Depict the complete lit room presentation. The shared darkness gate is inactive while LIT is nonzero.",
     "omit_source_dressing": []
   },
   "invariants": {
-    "canonical_text": [
-      "You are on the east edge of a chasm, the bottom of which cannot be\nseen. A narrow passage goes north, and the path you are on continues\nto the east."
-    ],
+    "canonical_text": [],
     "artistic": {
       "continuity": [
         "CAVES"
@@ -66,7 +56,9 @@
       ]
     }
   },
-  "changes": [],
+  "changes": [
+    "You are on the east edge of a chasm, the bottom of which cannot be\nseen. A narrow passage goes north, and the path you are on continues\nto the east."
+  ],
   "reference": null,
   "asset_key": "room-71-state-1",
   "target": {
@@ -78,7 +70,7 @@
     "source_aspect": "4:3 landscape",
     "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
   },
-  "prompt": "Create one complete static illustration of East of Chasm.\n\nViewpoint: Stand at the eastern rim and look obliquely across the unseen-depth cleft.\n\nThe scene establishes these features: You are on the east edge of a chasm, the bottom of which cannot be seen. A narrow passage goes north, and the path you are on continues to the east.\n\nComposition: Show the north passage and the eastward continuation of the current path, with no bridge or visible bottom.\n\nAppearance of this illustration: Depict the complete room presentation described above.\n\nLighting and color: Deep cool cleft shadow against muted stone.\n\nShared world design: Broad cool gray and brown stone planes and soft non-diegetic illustrative fill. Do not add common fixtures to unrelated rooms.\n\nStyle: Painterly adventure-game illustration recalling fine late-1980s and early-1990s computer artwork; natural proportions, restrained brushwork, readable silhouettes and broad tonal masses. Aim for roughly 256 visually significant colors, broad related color regions, controlled shading and clear dark/light separation. No exact RGB-count requirement, photographic color noise, excessive gradients or microtextures.\n\nKeep this room camera, underlying architecture, terrain layout, light direction and palette consistent across its variants. Depict the complete scene, including the appearance stated above.\n\nLandscape source composition near 4:3. Final scene is 256 by 159 pixels. Allow safe center cropping to 256:159, keeping essential subjects inside the central 82.8 percent of source height and away from the side boundaries. Use clear silhouettes and broad readable shapes at that final size.\n\nExclude game UI, borders, captions, labels, readable lettering, photographic detail, pixel grids and enlarged pixels. Do not add characters, significant props, openings or events beyond the established scene. Do not depict an action in progress or a before/after collage.\n",
+  "prompt": "Create one complete static illustration of East of Chasm.\n\nViewpoint: Stand at the eastern rim and look obliquely across the unseen-depth cleft.\n\nThe scene establishes these features: You are on the east edge of a chasm, the bottom of which cannot be seen. A narrow passage goes north, and the path you are on continues to the east.\n\nComposition: Show the north passage and the eastward continuation of the current path, with no bridge or visible bottom.\n\nAppearance of this illustration: Depict the complete lit room presentation. The shared darkness gate is inactive while LIT is nonzero.\n\nLighting and color: Deep cool cleft shadow against muted stone.\n\nShared world design: Broad cool gray and brown stone planes and soft non-diegetic illustrative fill. Do not add common fixtures to unrelated rooms.\n\nStyle: Painterly adventure-game illustration recalling fine late-1980s and early-1990s computer artwork; natural proportions, restrained brushwork, readable silhouettes and broad tonal masses. Aim for roughly 256 visually significant colors, broad related color regions, controlled shading and clear dark/light separation. No exact RGB-count requirement, photographic color noise, excessive gradients or microtextures.\n\nKeep this room camera, underlying architecture, terrain layout, light direction and palette consistent across its variants. Depict the complete scene, including the appearance stated above.\n\nLandscape source composition near 4:3. Final scene is 256 by 159 pixels. Allow safe center cropping to 256:159, keeping essential subjects inside the central 82.8 percent of source height and away from the side boundaries. Use clear silhouettes and broad readable shapes at that final size.\n\nExclude game UI, borders, captions, labels, readable lettering, photographic detail, pixel grids and enlarged pixels. Do not add characters, significant props, openings or events beyond the established scene. Do not depict an action in progress or a before/after collage.\n",
   "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
   "provenance": {
     "scene_file": "assets/source/scene-facts/east-of-chasm.scene.json",
@@ -89,10 +81,16 @@
       "expression": "<ROOM EAST-OF-CHASM (IN ROOMS) (LDESC \"You are on the east edge of a chasm, the bottom of which cannot be\\nseen. A narrow passage goes north, and the path you are on continues\\nto the east.\") (DESC \"East of Chasm\") (NORTH TO CELLAR) (EAST TO GALLERY) (DOWN \"The chasm probably leads straight to the infernal regions.\") (FLAGS RLANDBIT) (PSEUDO \"CHASM\" CHASM-PSEUDO)>"
     },
     "mapping_file": "generated-zil/woh-state-ids.json",
-    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "mapping_sha256": "82511297dede3ee7cdee547cb842bd4eb41f8eaf714c0b8515176b7b22c4b54c",
     "dictionary_file": "generated-room-states/room-states.yaml",
-    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
-    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+    "dictionary_sha256": "f57d5b7c43e500b0b55d90f42b432895c370df5b2e7ac702dda38f2ac61ba061",
+    "story_sha256": "7e949dd546073a122f42b64d46eba279b5974fb055a57549534b72cc09d796c0"
   },
-  "unresolved": []
+  "unresolved": [
+    {
+      "kind": "legacy_state_relationship_unresolved",
+      "state": "INITIAL",
+      "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+    }
+  ]
 }

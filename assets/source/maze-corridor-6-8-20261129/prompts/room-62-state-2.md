@@ -1,0 +1,1 @@
+Deterministic state derivation; no image-generation call. The shared VISIBILITY-DARK room state is exact pure RGB black (0,0,0) at every source pixel. No geometry, silhouettes, lights, eyes, highlights, objects or texture.

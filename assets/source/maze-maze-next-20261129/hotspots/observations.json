@@ -1,0 +1,88 @@
+{
+  "schema": "scene_hotspot_observations_v1",
+  "batch": "maze-maze-next-20261129",
+  "records": [
+    {
+      "room": "MAZE-3",
+      "runtime_room": 68,
+      "runtime_state": 1,
+      "preview_sha256": "4bfe3dc5a143936d39efc0605695c4c689b404a12df1ca98b2b54e656535d2fa",
+      "visible_targets": [],
+      "source_exits": [
+        "EXIT-WEST",
+        "EXIT-NORTH",
+        "EXIT-UP"
+      ],
+      "unresolved": [],
+      "observation": "The lit passage contains similarly formed openings, but no source-proven camera orientation maps them to compass exits; directional hotspots intentionally absent."
+    },
+    {
+      "room": "MAZE-3",
+      "runtime_room": 68,
+      "runtime_state": 2,
+      "preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "visible_targets": [],
+      "source_exits": [
+        "EXIT-WEST",
+        "EXIT-NORTH",
+        "EXIT-UP"
+      ],
+      "unresolved": [],
+      "observation": "Pitch-black state: no visible geometry or click targets."
+    },
+    {
+      "room": "MAZE-5",
+      "runtime_room": 167,
+      "runtime_state": 1,
+      "preview_sha256": "dd14190d3f6e5abe111824a7a60ba18be3aa0e2f432d7e5b4fb68893eaae578e",
+      "visible_targets": [
+        "BONES"
+      ],
+      "source_exits": [
+        "EXIT-EAST",
+        "EXIT-NORTH",
+        "EXIT-SW"
+      ],
+      "unresolved": [],
+      "observation": "The lit passage contains similarly formed openings, but no source-proven camera orientation maps them to compass exits; directional hotspots intentionally absent."
+    },
+    {
+      "room": "MAZE-5",
+      "runtime_room": 167,
+      "runtime_state": 2,
+      "preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "visible_targets": [],
+      "source_exits": [
+        "EXIT-EAST",
+        "EXIT-NORTH",
+        "EXIT-SW"
+      ],
+      "unresolved": [],
+      "observation": "Pitch-black state: no visible geometry or click targets."
+    },
+    {
+      "room": "DEAD-END-2",
+      "runtime_room": 65,
+      "runtime_state": 1,
+      "preview_sha256": "c3bd41db745c4559ca6eb76e206712af92e719bf11f1d3a9524d9cce660279e1",
+      "visible_targets": [],
+      "source_exits": [
+        "EXIT-WEST"
+      ],
+      "unresolved": [],
+      "observation": "The camera faces the closed terminus; the source-listed approach is behind viewpoint, no hotspot authored."
+    },
+    {
+      "room": "DEAD-END-2",
+      "runtime_room": 65,
+      "runtime_state": 2,
+      "preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "visible_targets": [],
+      "source_exits": [
+        "EXIT-WEST"
+      ],
+      "unresolved": [],
+      "observation": "Pitch-black state: no visible geometry or click targets."
+    }
+  ]
+}

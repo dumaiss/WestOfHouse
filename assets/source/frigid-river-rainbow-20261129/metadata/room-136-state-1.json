@@ -1,0 +1,47 @@
+{
+  "schema": "woh_image_generation_metadata_v1",
+  "batch": "frigid-river-rainbow-20261129",
+  "asset_key": "room-136-state-1",
+  "tool": "built-in imagegen",
+  "selected_original_path": "assets/source/frigid-river-rainbow-20261129/originals/room-136-state-1.png",
+  "selected_original_sha256": "fe20c6d3bb404b14b9e1ea1ea7eed08a7fffd82c4b1e1e6714f1a2d2677d2698",
+  "selected_dimensions": [
+    1448,
+    1086
+  ],
+  "mode": "RGB",
+  "calls": [
+    {
+      "call_index": 1,
+      "operation": "generate",
+      "tool": "built-in imagegen",
+      "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-1a5b524a-5920-4556-afed-514d3f88dbd2.png",
+      "output_sha256": "fe20c6d3bb404b14b9e1ea1ea7eed08a7fffd82c4b1e1e6714f1a2d2677d2698",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGB",
+      "prompt_path": "assets/source/frigid-river-rainbow-20261129/prompts/room-136-state-1-call-1.md",
+      "prompt_sha256": "668b1a31dfae02048a78a7dae716bde15ef2276775507f0f528d83641c29c7a4",
+      "selected": true,
+      "review": "Anchor accepted.",
+      "seed": null,
+      "model_metadata": "Not exposed by tool result.",
+      "tool_reference_images": []
+    }
+  ],
+  "continuity_references": [
+    {
+      "path": "assets/source/frigid-river-north-20261128/originals/room-25-state-1.png",
+      "sha256": "763917e44c71bee1e148d9678a0c0d9542cbe07ce381497867651dffe8a01333",
+      "role": "approved river canyon / waterfall palette and distant watercourse"
+    },
+    {
+      "path": "assets/source/frigid-river-north-20261128/originals/room-27-state-1.png",
+      "sha256": "828dfe29d65c17ee907418e5d0264e4b5d080b7d8bd4ee273741dd647209c2c5",
+      "role": "approved pale cliff material, rocky ledges and dark teal river"
+    }
+  ],
+  "reference_policy": "New anchors use approved CANYON-VIEW and CANYON-BOTTOM as textual geology/material guides only; no reference images were attached. Rainbow state 2 edit targets the selected state 1 image."
+}

@@ -1,0 +1,134 @@
+{
+  "schema": "woh_hotspot_visual_observations_v1",
+  "method": "Visual inspection of each final 256x159 RGB preview; rectangles were estimated directly in final-pixel coordinates.",
+  "scenes": {
+    "room-136-state-1": {
+      "image_sha256": "2bd2402b47a0862719b8d4bbe5c030a486b0d93e3fc21e11b574eb97ae03e860",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "RAINBOW",
+          "label": "Rainbow",
+          "rect": [
+            100,
+            0,
+            150,
+            74
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The translucent rainbow is clearly visible arcing over the Falls in the upper-right portion of the final RGB crop."
+        },
+        {
+          "id": "h2",
+          "object_id": "EXIT-SW",
+          "label": "SW path",
+          "rect": [
+            0,
+            73,
+            87,
+            84
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The single narrow rocky path continues away along the left foreground; it is the explicitly described southwest path."
+        }
+      ],
+      "unresolved": [
+        {
+          "object_id": "POT-OF-GOLD",
+          "status": "not_visible",
+          "detail": "The object is source-marked INVISIBLE in this INITIAL state; it is intentionally omitted."
+        }
+      ]
+    },
+    "room-28-state-1": {
+      "image_sha256": "33fd7ecf0c7fe3db0f932f6543702fa44c713c589920f4c622e80d62f0d6d20a",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "RAINBOW",
+          "label": "Rainbow",
+          "rect": [
+            0,
+            93,
+            256,
+            66
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The solid rainbow forms the broad foreground walking surface underfoot across the width of the final crop."
+        }
+      ],
+      "unresolved": []
+    },
+    "room-29-state-1": {
+      "image_sha256": "7d0682ceb1ad28f7e3f62a2d936e66b82c7257b3cd463bd973de3b6e9c9b7929",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "RAINBOW",
+          "label": "Rainbow",
+          "rect": [
+            0,
+            24,
+            126,
+            65
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The ordinary translucent rainbow arches over the Falls to the west in this source-mapped state."
+        },
+        {
+          "id": "h2",
+          "object_id": "EXIT-NORTH",
+          "label": "Path",
+          "rect": [
+            188,
+            0,
+            68,
+            57
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "The only visible path lies on the upper-right cliff edge and serves as the source-described north-end path; screen side to compass direction is an art interpretation."
+        }
+      ],
+      "unresolved": []
+    },
+    "room-29-state-2": {
+      "image_sha256": "9ca85eaa412a4d8cfe445a36814aa44af03c8eed4ae5bcc4092399f1a00e1261",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "RAINBOW",
+          "label": "Rainbow",
+          "rect": [
+            0,
+            24,
+            175,
+            70
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The opaque, thickened rainbow causeway is clearly visible arching over the Falls; the rectangle follows the full bridge span and avoids the north-end path."
+        },
+        {
+          "id": "h2",
+          "object_id": "EXIT-NORTH",
+          "label": "Path",
+          "rect": [
+            188,
+            0,
+            68,
+            57
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "The same upper-right cliff path is the only source-described north-end path, unchanged from state 1."
+        }
+      ],
+      "unresolved": []
+    }
+  }
+}

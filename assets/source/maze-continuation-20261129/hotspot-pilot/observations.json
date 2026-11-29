@@ -1,0 +1,83 @@
+{
+  "method": "Visual review of the exact final 256x159 RGB crops. MAZE-13 and MAZE-12 have no placed objects; DEAD-END-4 has no placed objects. Maze exit directions are source-backed but their locations are not established by the art; no directional hotspot is assigned. Darkness states are entirely black and have empty hotspot lists.",
+  "scenes": {
+    "room-54-state-1": {
+      "image_sha256": "241c836239e34f0e0e4b31cc87007e472327bff3eb7830e7b2931059f0b67840",
+      "hotspots": [],
+      "unresolved": [
+        {
+          "object_id": "EXIT-EAST",
+          "status": "uncertain",
+          "detail": "Source defines exit east to MAZE-9, but no camera-facing location is established by the art; no directional hotspot is assigned."
+        },
+        {
+          "object_id": "EXIT-DOWN",
+          "status": "uncertain",
+          "detail": "Source defines exit down to MAZE-12, but no camera-facing location is established by the art; no directional hotspot is assigned."
+        },
+        {
+          "object_id": "EXIT-SOUTH",
+          "status": "uncertain",
+          "detail": "Source defines exit south to MAZE-10, but no camera-facing location is established by the art; no directional hotspot is assigned."
+        },
+        {
+          "object_id": "EXIT-WEST",
+          "status": "uncertain",
+          "detail": "Source defines exit west to MAZE-11, but no camera-facing location is established by the art; no directional hotspot is assigned."
+        }
+      ]
+    },
+    "room-54-state-2": {
+      "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "hotspots": [],
+      "unresolved": []
+    },
+    "room-56-state-1": {
+      "image_sha256": "8110f96cf3368656e018eeefa42983b60c6bdd81d50ba12d94d9d4c9e5e1fd07",
+      "hotspots": [],
+      "unresolved": [
+        {
+          "object_id": "EXIT-SW",
+          "status": "uncertain",
+          "detail": "Source defines exit sw to MAZE-11, but no camera-facing location is established by the art; no directional hotspot is assigned."
+        },
+        {
+          "object_id": "EXIT-EAST",
+          "status": "uncertain",
+          "detail": "Source defines exit east to MAZE-13, but no camera-facing location is established by the art; no directional hotspot is assigned."
+        },
+        {
+          "object_id": "EXIT-UP",
+          "status": "uncertain",
+          "detail": "Source defines exit up to MAZE-9, but no camera-facing location is established by the art; no directional hotspot is assigned."
+        },
+        {
+          "object_id": "EXIT-NORTH",
+          "status": "uncertain",
+          "detail": "Source defines exit north to DEAD-END-4, but no camera-facing location is established by the art; no directional hotspot is assigned."
+        }
+      ]
+    },
+    "room-56-state-2": {
+      "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "hotspots": [],
+      "unresolved": []
+    },
+    "room-55-state-1": {
+      "image_sha256": "c9ba4665e2ad32735a61931e8a804449eae4b23a479d03bff873ca574cf6f641",
+      "hotspots": [],
+      "unresolved": [
+        {
+          "object_id": "EXIT-SOUTH",
+          "status": "uncertain",
+          "detail": "Source defines exit south to MAZE-12, but no camera-facing location is established by the art; no directional hotspot is assigned."
+        }
+      ]
+    },
+    "room-55-state-2": {
+      "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "hotspots": [],
+      "unresolved": []
+    }
+  }
+}

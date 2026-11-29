@@ -1,0 +1,170 @@
+{
+  "schema": "woh_forest_batch_conversion_v1",
+  "target": [
+    256,
+    159
+  ],
+  "resampling": "center aspect crop then Pillow BOX to 256x159",
+  "encoder_path": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "encoder_mode": "yae",
+  "quality": "optimized",
+  "preview": "decoded with ZephyrOS kimg.py preview; host preview, not hardware",
+  "records": [
+    {
+      "room": "GRATING-CLEARING",
+      "runtime_room": 143,
+      "runtime_state": 1,
+      "asset_key": "room-143-state-1",
+      "original": "assets/source/forest-trails-20261128/originals/room-143-state-1.png",
+      "original_sha256": "a5799e431c821fec482dce94211c3a8485e93e15e38a177314956e4d8cb27ab7",
+      "original_size": [
+        1591,
+        989
+      ],
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "rgb_preview": "assets/review/forest-trails-20261128/rgb/room-143-state-1.png",
+      "rgb_sha256": "147c8af02cb93b31b308e4358fd4259065d28b1dad225671f183a4604df05cb1",
+      "yae_kimg": "assets/review/forest-trails-20261128/kimg/room-143-state-1.img",
+      "yae_kimg_sha256": "fd5fcaf12dade30c41706977964759824ab5558fb1a50624d1ea966442baa93b",
+      "yae_preview": "assets/review/forest-trails-20261128/yae/room-143-state-1.png",
+      "yae_preview_sha256": "77f9dfdf7a5f5de11e89260f5e02470f371d09887fe57c82c0f56aa232caa62a",
+      "kimg_bytes": 40720,
+      "kimg_mode": 3,
+      "hotspot_json": "assets/review/forest-trails-20261128/hotspots/scenes/room-143-state-1.json",
+      "hotspot_binary": "assets/review/forest-trails-20261128/hotspots/binary/room-143-state-1.wht",
+      "hotspot_binary_sha256": "3b2cd810ba59dbc6cc64693f8a3baab8ffa3cb598f93a4b3b23c74e3f29654e7",
+      "hotspot_preview": "assets/review/forest-trails-20261128/hotspots/annotated/room-143-state-1.png",
+      "hotspot_preview_sha256": "4fd6a85bc8669a2307832692ef150e2786f4835300074b2d59d17ae7735b8e6a"
+    },
+    {
+      "room": "GRATING-CLEARING",
+      "runtime_room": 143,
+      "runtime_state": 2,
+      "asset_key": "room-143-state-2",
+      "original": "assets/source/forest-trails-20261128/originals/room-143-state-2.png",
+      "original_sha256": "347c5b6d1730d6f51d85bc95ef1b67becbc22fe3a55ccfb89944196b1d632a10",
+      "original_size": [
+        1591,
+        989
+      ],
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "rgb_preview": "assets/review/forest-trails-20261128/rgb/room-143-state-2.png",
+      "rgb_sha256": "b5ea24e19d0c5b09bf85e4531d537282579f7a249c64c362cacfb23e66871c4c",
+      "yae_kimg": "assets/review/forest-trails-20261128/kimg/room-143-state-2.img",
+      "yae_kimg_sha256": "1c4b4879371bf7dbf63f7822000ab081c0c087c4f48fa07fb493a1b62046788d",
+      "yae_preview": "assets/review/forest-trails-20261128/yae/room-143-state-2.png",
+      "yae_preview_sha256": "1a28d832b76752108ff2275fbd75eb5ebd44595ced428e8f280aab0dcf6884da",
+      "kimg_bytes": 40720,
+      "kimg_mode": 3,
+      "hotspot_json": "assets/review/forest-trails-20261128/hotspots/scenes/room-143-state-2.json",
+      "hotspot_binary": "assets/review/forest-trails-20261128/hotspots/binary/room-143-state-2.wht",
+      "hotspot_binary_sha256": "bbdfa30b3edb7b2e00038ba0e00571096dc8d9cb7272f6a4328ea73568ffdd09",
+      "hotspot_preview": "assets/review/forest-trails-20261128/hotspots/annotated/room-143-state-2.png",
+      "hotspot_preview_sha256": "ef53126156e4340122814e5f3ae310d118cfdf902a04807ee1e15077f0e3957b"
+    },
+    {
+      "room": "GRATING-CLEARING",
+      "runtime_room": 143,
+      "runtime_state": 3,
+      "asset_key": "room-143-state-3",
+      "original": "assets/source/forest-trails-20261128/originals/room-143-state-3.png",
+      "original_sha256": "c47866027706a909f3af0e407bd228479e63919555422b6ad102faac0f2cdcae",
+      "original_size": [
+        1591,
+        989
+      ],
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "rgb_preview": "assets/review/forest-trails-20261128/rgb/room-143-state-3.png",
+      "rgb_sha256": "b62164f6567484faf36b8c436cd0797e11d24122ce16507f159bfb3c3a4ba77e",
+      "yae_kimg": "assets/review/forest-trails-20261128/kimg/room-143-state-3.img",
+      "yae_kimg_sha256": "4ad1480e7f665feef438060f99ebfb4bd9eeb46592e49daf06edd18a53d637b4",
+      "yae_preview": "assets/review/forest-trails-20261128/yae/room-143-state-3.png",
+      "yae_preview_sha256": "2a24d0b90a7abb094a9c39a65e68ec9677ee313c770153b118de4d651483b7c5",
+      "kimg_bytes": 40720,
+      "kimg_mode": 3,
+      "hotspot_json": "assets/review/forest-trails-20261128/hotspots/scenes/room-143-state-3.json",
+      "hotspot_binary": "assets/review/forest-trails-20261128/hotspots/binary/room-143-state-3.wht",
+      "hotspot_binary_sha256": "ac9a1013fcb3f3023868f75204492af4b1e811823abdc7ac997d84e3ef88f14a",
+      "hotspot_preview": "assets/review/forest-trails-20261128/hotspots/annotated/room-143-state-3.png",
+      "hotspot_preview_sha256": "da592f4b69007e338a952063a71a7c944778e9c26c6ee54d4ecca4b9b5cd5e66"
+    },
+    {
+      "room": "CLEARING",
+      "runtime_room": 74,
+      "runtime_state": 1,
+      "asset_key": "room-74-state-1",
+      "original": "assets/source/forest-trails-20261128/originals/room-74-state-1.png",
+      "original_sha256": "cf6b50a55870a9222fc54ce49c4d47c1513d438099ce7e6af97a630cf93d7de9",
+      "original_size": [
+        1591,
+        989
+      ],
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "rgb_preview": "assets/review/forest-trails-20261128/rgb/room-74-state-1.png",
+      "rgb_sha256": "b5bd72aa05d56c2e2e8737a0dd944f56cfafd7bc1e99abd946258c34e25ecaf4",
+      "yae_kimg": "assets/review/forest-trails-20261128/kimg/room-74-state-1.img",
+      "yae_kimg_sha256": "58ad81c1919756ab93e8cadf55ac006ecff6866162673b7f5e1e01dec02a1e54",
+      "yae_preview": "assets/review/forest-trails-20261128/yae/room-74-state-1.png",
+      "yae_preview_sha256": "f68ceef30b093fae54d09f51f61fbf30b10c08652f314a6aeb4fa23a86cfd1cb",
+      "kimg_bytes": 40720,
+      "kimg_mode": 3,
+      "hotspot_json": "assets/review/forest-trails-20261128/hotspots/scenes/room-74-state-1.json",
+      "hotspot_binary": "assets/review/forest-trails-20261128/hotspots/binary/room-74-state-1.wht",
+      "hotspot_binary_sha256": "e58015fbbb7c506848dda23369e97bc710e6357aa6474e170fb6d7acd39582b8",
+      "hotspot_preview": "assets/review/forest-trails-20261128/hotspots/annotated/room-74-state-1.png",
+      "hotspot_preview_sha256": "53f339962abbd72ad38580253e47c69448ba2a0f5dd4126ec66b5d9d084c53c0"
+    },
+    {
+      "room": "PATH",
+      "runtime_room": 75,
+      "runtime_state": 1,
+      "asset_key": "room-75-state-1",
+      "original": "assets/source/forest-trails-20261128/originals/room-75-state-1.png",
+      "original_sha256": "4cef315d7c58ebd3407c467d9fa078c532919ffb051bdc1d50c15595680402eb",
+      "original_size": [
+        1591,
+        988
+      ],
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ],
+      "rgb_preview": "assets/review/forest-trails-20261128/rgb/room-75-state-1.png",
+      "rgb_sha256": "2aac7fb2ea6e721e71398013cef072029de3e0ac0503dcef52a60c46a7a71292",
+      "yae_kimg": "assets/review/forest-trails-20261128/kimg/room-75-state-1.img",
+      "yae_kimg_sha256": "732f1994939922ba9060367f71905bbaca1b77b918bee8275f4ce8785a214c7c",
+      "yae_preview": "assets/review/forest-trails-20261128/yae/room-75-state-1.png",
+      "yae_preview_sha256": "d07fd6b94c7eceb19e35556de3df2768b430654f576e5fc034928a33ead48d10",
+      "kimg_bytes": 40720,
+      "kimg_mode": 3,
+      "hotspot_json": "assets/review/forest-trails-20261128/hotspots/scenes/room-75-state-1.json",
+      "hotspot_binary": "assets/review/forest-trails-20261128/hotspots/binary/room-75-state-1.wht",
+      "hotspot_binary_sha256": "0b06c93a1a5293b7c73281e79c78b8d13593bf6c169d664be6c5aca3f7ed3dfa",
+      "hotspot_preview": "assets/review/forest-trails-20261128/hotspots/annotated/room-75-state-1.png",
+      "hotspot_preview_sha256": "bbc6fcd8c873b048b428f6286570518953bde9ad4e611e422abdeff6a2ca6417"
+    }
+  ]
+}

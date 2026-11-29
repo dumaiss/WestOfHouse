@@ -1571,10 +1571,31 @@
           "asset_key": "room-66-state-1",
           "specification": "rooms/DEAD-END-1/states/1.json",
           "prompt": "rooms/DEAD-END-1/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-66-state-2",
+          "specification": "rooms/DEAD-END-1/states/2.json",
+          "prompt": "rooms/DEAD-END-1/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "DEAD-END-2",
@@ -1588,10 +1609,31 @@
           "asset_key": "room-65-state-1",
           "specification": "rooms/DEAD-END-2/states/1.json",
           "prompt": "rooms/DEAD-END-2/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-65-state-2",
+          "specification": "rooms/DEAD-END-2/states/2.json",
+          "prompt": "rooms/DEAD-END-2/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "DEAD-END-3",
@@ -1605,10 +1647,31 @@
           "asset_key": "room-61-state-1",
           "specification": "rooms/DEAD-END-3/states/1.json",
           "prompt": "rooms/DEAD-END-3/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-61-state-2",
+          "specification": "rooms/DEAD-END-3/states/2.json",
+          "prompt": "rooms/DEAD-END-3/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "DEAD-END-4",
@@ -1622,10 +1685,31 @@
           "asset_key": "room-55-state-1",
           "specification": "rooms/DEAD-END-4/states/1.json",
           "prompt": "rooms/DEAD-END-4/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-55-state-2",
+          "specification": "rooms/DEAD-END-4/states/2.json",
+          "prompt": "rooms/DEAD-END-4/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "DEAD-END-5",
@@ -1711,10 +1795,30 @@
           "asset_key": "room-71-state-1",
           "specification": "rooms/EAST-OF-CHASM/states/1.json",
           "prompt": "rooms/EAST-OF-CHASM/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-71-state-2",
+          "specification": "rooms/EAST-OF-CHASM/states/2.json",
+          "prompt": "rooms/EAST-OF-CHASM/prompts/2.md"
         }
       ],
-      "diagnostics": [],
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
       "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        },
         {
           "id": "ACTION-STATE-2",
           "condition": {
@@ -3502,10 +3606,31 @@
           "asset_key": "room-70-state-1",
           "specification": "rooms/MAZE-1/states/1.json",
           "prompt": "rooms/MAZE-1/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-70-state-2",
+          "specification": "rooms/MAZE-1/states/2.json",
+          "prompt": "rooms/MAZE-1/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "MAZE-10",
@@ -3519,10 +3644,31 @@
           "asset_key": "room-59-state-1",
           "specification": "rooms/MAZE-10/states/1.json",
           "prompt": "rooms/MAZE-10/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-59-state-2",
+          "specification": "rooms/MAZE-10/states/2.json",
+          "prompt": "rooms/MAZE-10/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "MAZE-11",
@@ -3536,10 +3682,31 @@
           "asset_key": "room-58-state-1",
           "specification": "rooms/MAZE-11/states/1.json",
           "prompt": "rooms/MAZE-11/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-58-state-2",
+          "specification": "rooms/MAZE-11/states/2.json",
+          "prompt": "rooms/MAZE-11/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "MAZE-12",
@@ -3553,10 +3720,31 @@
           "asset_key": "room-56-state-1",
           "specification": "rooms/MAZE-12/states/1.json",
           "prompt": "rooms/MAZE-12/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-56-state-2",
+          "specification": "rooms/MAZE-12/states/2.json",
+          "prompt": "rooms/MAZE-12/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "MAZE-13",
@@ -3570,10 +3758,31 @@
           "asset_key": "room-54-state-1",
           "specification": "rooms/MAZE-13/states/1.json",
           "prompt": "rooms/MAZE-13/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-54-state-2",
+          "specification": "rooms/MAZE-13/states/2.json",
+          "prompt": "rooms/MAZE-13/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "MAZE-14",
@@ -3587,10 +3796,31 @@
           "asset_key": "room-53-state-1",
           "specification": "rooms/MAZE-14/states/1.json",
           "prompt": "rooms/MAZE-14/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-53-state-2",
+          "specification": "rooms/MAZE-14/states/2.json",
+          "prompt": "rooms/MAZE-14/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "MAZE-15",
@@ -3604,10 +3834,31 @@
           "asset_key": "room-52-state-1",
           "specification": "rooms/MAZE-15/states/1.json",
           "prompt": "rooms/MAZE-15/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-52-state-2",
+          "specification": "rooms/MAZE-15/states/2.json",
+          "prompt": "rooms/MAZE-15/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "MAZE-2",
@@ -3621,10 +3872,31 @@
           "asset_key": "room-69-state-1",
           "specification": "rooms/MAZE-2/states/1.json",
           "prompt": "rooms/MAZE-2/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-69-state-2",
+          "specification": "rooms/MAZE-2/states/2.json",
+          "prompt": "rooms/MAZE-2/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "MAZE-3",
@@ -3638,10 +3910,31 @@
           "asset_key": "room-68-state-1",
           "specification": "rooms/MAZE-3/states/1.json",
           "prompt": "rooms/MAZE-3/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-68-state-2",
+          "specification": "rooms/MAZE-3/states/2.json",
+          "prompt": "rooms/MAZE-3/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "MAZE-4",
@@ -3655,10 +3948,31 @@
           "asset_key": "room-67-state-1",
           "specification": "rooms/MAZE-4/states/1.json",
           "prompt": "rooms/MAZE-4/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-67-state-2",
+          "specification": "rooms/MAZE-4/states/2.json",
+          "prompt": "rooms/MAZE-4/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "MAZE-5",
@@ -3672,6 +3986,13 @@
           "asset_key": "room-167-state-1",
           "specification": "rooms/MAZE-5/states/1.json",
           "prompt": "rooms/MAZE-5/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-167-state-2",
+          "specification": "rooms/MAZE-5/states/2.json",
+          "prompt": "rooms/MAZE-5/prompts/2.md"
         }
       ],
       "diagnostics": [
@@ -3705,10 +4026,31 @@
           "asset_key": "room-64-state-1",
           "specification": "rooms/MAZE-6/states/1.json",
           "prompt": "rooms/MAZE-6/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-64-state-2",
+          "specification": "rooms/MAZE-6/states/2.json",
+          "prompt": "rooms/MAZE-6/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "MAZE-7",
@@ -3722,10 +4064,31 @@
           "asset_key": "room-63-state-1",
           "specification": "rooms/MAZE-7/states/1.json",
           "prompt": "rooms/MAZE-7/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-63-state-2",
+          "specification": "rooms/MAZE-7/states/2.json",
+          "prompt": "rooms/MAZE-7/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "MAZE-8",
@@ -3739,10 +4102,31 @@
           "asset_key": "room-62-state-1",
           "specification": "rooms/MAZE-8/states/1.json",
           "prompt": "rooms/MAZE-8/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-62-state-2",
+          "specification": "rooms/MAZE-8/states/2.json",
+          "prompt": "rooms/MAZE-8/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "MAZE-9",
@@ -3756,10 +4140,31 @@
           "asset_key": "room-60-state-1",
           "specification": "rooms/MAZE-9/states/1.json",
           "prompt": "rooms/MAZE-9/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-60-state-2",
+          "specification": "rooms/MAZE-9/states/2.json",
+          "prompt": "rooms/MAZE-9/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "MINE-1",
@@ -6417,10 +6822,31 @@
           "asset_key": "room-94-state-1",
           "specification": "rooms/STUDIO/states/1.json",
           "prompt": "rooms/STUDIO/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-94-state-2",
+          "specification": "rooms/STUDIO/states/2.json",
+          "prompt": "rooms/STUDIO/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "TIMBER-ROOM",
@@ -6509,6 +6935,13 @@
           "asset_key": "room-102-state-1",
           "specification": "rooms/TROLL-ROOM/states/1.json",
           "prompt": "rooms/TROLL-ROOM/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-102-state-2",
+          "specification": "rooms/TROLL-ROOM/states/2.json",
+          "prompt": "rooms/TROLL-ROOM/prompts/2.md"
         }
       ],
       "diagnostics": [
@@ -7169,5 +7602,5 @@
     "source_aspect": "4:3 landscape",
     "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
   },
-  "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+  "story_sha256": "1cec0d8bc40d0f1fb30046cff6f593b02fb33b5a576f60c3e8facb300cb4b929"
 }

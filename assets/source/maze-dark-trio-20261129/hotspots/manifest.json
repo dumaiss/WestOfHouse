@@ -1,0 +1,58 @@
+{
+  "schema": "woh_hotspot_pilot_index_v1",
+  "image_size": [
+    256,
+    159
+  ],
+  "pilot_manifest": "assets/source/maze-dark-trio-20261129/hotspot-pilot/manifest.json",
+  "scenes": [
+    {
+      "asset_key": "room-52-state-1",
+      "room": 52,
+      "state": 1,
+      "manifest": "scenes/room-52-state-1.json",
+      "binary": "binary/room-52-state-1.wht",
+      "preview": "annotated/room-52-state-1.png"
+    },
+    {
+      "asset_key": "room-52-state-2",
+      "room": 52,
+      "state": 2,
+      "manifest": "scenes/room-52-state-2.json",
+      "binary": "binary/room-52-state-2.wht",
+      "preview": "annotated/room-52-state-2.png"
+    },
+    {
+      "asset_key": "room-53-state-1",
+      "room": 53,
+      "state": 1,
+      "manifest": "scenes/room-53-state-1.json",
+      "binary": "binary/room-53-state-1.wht",
+      "preview": "annotated/room-53-state-1.png"
+    },
+    {
+      "asset_key": "room-53-state-2",
+      "room": 53,
+      "state": 2,
+      "manifest": "scenes/room-53-state-2.json",
+      "binary": "binary/room-53-state-2.wht",
+      "preview": "annotated/room-53-state-2.png"
+    },
+    {
+      "asset_key": "room-61-state-1",
+      "room": 61,
+      "state": 1,
+      "manifest": "scenes/room-61-state-1.json",
+      "binary": "binary/room-61-state-1.wht",
+      "preview": "annotated/room-61-state-1.png"
+    },
+    {
+      "asset_key": "room-61-state-2",
+      "room": 61,
+      "state": 2,
+      "manifest": "scenes/room-61-state-2.json",
+      "binary": "binary/room-61-state-2.wht",
+      "preview": "annotated/room-61-state-2.png"
+    }
+  ]
+}

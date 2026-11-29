@@ -1,0 +1,45 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 68,
+  "state": 2,
+  "room_name": "MAZE-3",
+  "binding": "mapped",
+  "asset_key": "room-68-state-2",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/maze-maze-next-20261129/rgb/room-68-state-2.png",
+    "sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "original_path": "assets/source/maze-maze-next-20261129/originals/room-68-state-2.png",
+    "original_sha256": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [],
+  "unresolved": [],
+  "localization": {
+    "method": "Exact-black state; no visible geometry or click targets.",
+    "observations": "assets/source/maze-maze-next-20261129/hotspots/observations.json",
+    "observations_sha256": "bc99ba384c3c94fab3fbce0f6b4a5f269c6dd8fd17dc8b3d8ce7589191667803"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/maze-3.scene.json",
+    "scene_sha256": "0d42b96e32daf6b629dff4bb080395b1be7d394b39d0124e380bddbabd91163f",
+    "phase1_specification": "assets/source/art-direction/rooms/MAZE-3/states/2.json",
+    "pilot_manifest": "assets/source/maze-maze-next-20261129/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    }
+  },
+  "overlap_policy": "No regions; therefore no overlap."
+}

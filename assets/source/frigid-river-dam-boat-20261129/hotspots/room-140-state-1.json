@@ -1,0 +1,62 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 140,
+  "state": 1,
+  "room_name": "DAM-BASE",
+  "binding": "mapped",
+  "asset_key": "room-140-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/frigid-river-dam-boat-20261129/rgb/room-140-state-1.png",
+    "sha256": "169b47fe287108523b63ecf9f2c8bda8ed037fa793f36e37fcdc2d8e758d59f6",
+    "original_path": "assets/source/frigid-river-dam-boat-20261129/originals/room-140-state-1.png",
+    "original_sha256": "e5c0cca21458d8bcaa687550a829678b440473fc8e2a725ac49864f77a224f06",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [],
+  "unresolved": [
+    {
+      "object_id": "INFLATABLE-BOAT",
+      "status": "uncertain",
+      "detail": "The folded plastic pile is visible near the lower right. It is source-backed room dressing, but the current reviewed hotspot command adapter has no preferred parser noun for INFLATABLE-BOAT; left out of WHT1 pending a menu mapping."
+    },
+    {
+      "object_id": "EXIT-NORTH",
+      "status": "uncertain",
+      "detail": "North/up leads to DAM-ROOM, but the image shows a continuous dam face without a source-established doorway or climb path; no clickable rectangle is assigned."
+    }
+  ],
+  "localization": {
+    "method": "Visual inspection of each final 256x159 RGB preview; rectangles were estimated directly in final-pixel coordinates.",
+    "observations": "assets/source/frigid-river-dam-boat-20261129/hotspots/observations.json",
+    "observations_sha256": "088a2130fc465681b97c4c619c555c24da59ad22d8f7b00f793dd9dca8abe140"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/dam-base.scene.json",
+    "scene_sha256": "f07b73ba770950572d6e55ac7d2a42c81707ba468c1e82e84cf14218c99bf340",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "assets/source/art-direction/rooms/DAM-BASE/states/1.json",
+    "pilot_manifest": "assets/source/frigid-river-dam-boat-20261129/hotspots/pilot/manifest.json"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

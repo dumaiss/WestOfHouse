@@ -1,0 +1,68 @@
+{
+  "schema": "woh_scene_generation_metadata_v1",
+  "asset_key": "room-94-state-1",
+  "room": "STUDIO",
+  "runtime_room": 94,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "original": "assets/source/caves-studio-chasm-20261129/originals/room-94-state-1.png",
+  "original_sha256": "d3f8bc65732f331f3822542d942ab55adcfa17b8ed41b5bdb312b142cac96f64",
+  "original_size": [
+    1448,
+    1086
+  ],
+  "prompt": "assets/source/caves-studio-chasm-20261129/prompts/room-94-state-1.md",
+  "prompt_sha256": "b1b5d6a98f0c475baec6654a0d44d514e8e9c3253372f12105082a0beb65eefd",
+  "method": "image_gen_builtin",
+  "tool": "image_gen.imagegen",
+  "selected_generation_call": 2,
+  "reference_roles": [],
+  "reference_policy": "CAVES world direction text only; no approved CAVES artwork available.",
+  "crop_box": [
+    0,
+    93,
+    1448,
+    992
+  ],
+  "rgb_preview": "assets/review/caves-studio-chasm-20261129/rgb/room-94-state-1.png",
+  "rgb_sha256": "97f18882dcb8efb9bf547ee7226de2a9652e505a6fb6f0a0ba64db25a8a62179",
+  "kimg": "assets/build/caves-studio-chasm-20261129/room-94-state-1.img",
+  "kimg_sha256": "c1417bd5556eab584d6d98eb37345ddf4338b07b44147d9dfd381791b08ed781",
+  "yae_preview": "assets/review/caves-studio-chasm-20261129/yae/room-94-state-1.png",
+  "yae_sha256": "ff0af6644ba6ffe5fab295732cf6c54c71f5ce1abf9f7f749f5490be524ec187",
+  "conversion": {
+    "encoder": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+    "mode": "yae",
+    "size": [
+      256,
+      159
+    ],
+    "resample": "BOX",
+    "yjk_quality": "optimized"
+  },
+  "hotspot_json": "assets/source/caves-studio-chasm-20261129/hotspots/room-94-state-1.json",
+  "hotspot_json_sha256": "3efb0d85221c195728dd65f3aa19d200bc77f657be511f54c7463566445837b9",
+  "wht1": "assets/build/caves-studio-chasm-20261129/room-94-state-1.wht",
+  "wht1_sha256": "16b837496351e9572428478bf97ddb64697cec6700775e3507d5b1b96beaca83",
+  "wht1_bytes": 186,
+  "hotspot_count": 3,
+  "mapping_sha256": "82511297dede3ee7cdee547cb842bd4eb41f8eaf714c0b8515176b7b22c4b54c",
+  "dictionary_sha256": "f57d5b7c43e500b0b55d90f42b432895c370df5b2e7ac702dda38f2ac61ba061",
+  "direction_sha256": "1b1f45028b0f8703ca3c92d297ffcf9cf50b21eabfeb619737790b94b1657045",
+  "story_sha256": "7e949dd546073a122f42b64d46eba279b5974fb055a57549534b72cc09d796c0",
+  "specification": "assets/source/art-direction/rooms/STUDIO/states/1.json",
+  "specification_sha256": "35f03729d2d13171805c6dbdcba2b01df8ee45500a2512db4abd53c4c7cabb29",
+  "phase1_prompt": "assets/source/art-direction/rooms/STUDIO/prompts/1.md",
+  "phase1_prompt_sha256": "a0f5bd9580411fbed47a566a4c244a184f8ec6563f9094f0dbe26c3479fa16ac",
+  "generation_call_history": [
+    {
+      "call": 1,
+      "status": "not_selected",
+      "reason": "Image generated but transfer failed due to a single shell argument exceeding the OS limit."
+    },
+    {
+      "call": 2,
+      "status": "selected"
+    }
+  ]
+}

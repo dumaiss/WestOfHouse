@@ -1,0 +1,1 @@
+Use case: deterministic state render. This state is the room while the story visibility global LIT equals zero. Return one complete pure black image: every pixel RGB (0,0,0), no visible geometry, passages, objects, silhouettes, eyes, light, glow, texture, border or text. This is the shared source presentation “It is pitch black.”, which bypasses all room-specific descriptions.

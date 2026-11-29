@@ -1,0 +1,543 @@
+{
+  "schema": "scene_image_batch_v1",
+  "batch": "maze-corridor-6-8-20261129",
+  "status": "approved",
+  "continuity_group": "MAZE",
+  "selected_rooms": [
+    "MAZE-6",
+    "MAZE-7",
+    "MAZE-8"
+  ],
+  "limits": {
+    "max_rooms": 3,
+    "max_image_generation_calls": 12,
+    "planned_calls": 3
+  },
+  "image_generation_calls_used": 3,
+  "failed_calls": [],
+  "reference_only_calls": [],
+  "references": [
+    {
+      "path": "assets/source/maze-maze-next-20261129/originals/room-68-state-1.png",
+      "sha256": "72ea5fbb69da620ab313888a9d7d01f48bc22da3056d15ceb1430d0719f7aa69",
+      "role": "approved maze material/palette/lighting reference"
+    }
+  ],
+  "artifacts": [
+    {
+      "room": "MAZE-6",
+      "runtime_room": 64,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-64-state-1",
+      "status": "awaiting_user_review",
+      "original": "assets/source/maze-corridor-6-8-20261129/originals/room-64-state-1.png",
+      "prompt": "assets/source/maze-corridor-6-8-20261129/prompts/room-64-state-1.md",
+      "metadata": "assets/source/maze-corridor-6-8-20261129/metadata/room-64-state-1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb": "assets/review/maze-corridor-6-8-20261129/rgb/room-64-state-1.png",
+      "yae": "assets/review/maze-corridor-6-8-20261129/yae/room-64-state-1.png",
+      "kimg": "assets/build/maze-corridor-6-8-20261129/room-64-state-1.img",
+      "hotspot_json": "assets/source/maze-corridor-6-8-20261129/hotspots/room-64-state-1.json",
+      "wht": "assets/build/maze-corridor-6-8-20261129/room-64-state-1.wht",
+      "original_sha256": "49a81da68f1a7f0bcd91acff10e659f2134b0ce934cccc8990d378daa4897e14",
+      "rgb_sha256": "c514476ce94e5e9978dad7ebe682afdeb8010fab8108740909a5b43d2a8fb5cc",
+      "yae_sha256": "45ad7039d3b22319ccc219a8d8cd1eaa212d8b660c9ce9197696a7784cee5063",
+      "hotspot_json_sha256": "77ad1eefc6358fc6052d52a64a3071f850f514229ffb0e4624e7e15f85fb8928",
+      "wht_sha256": "63e942cbcdc4bde77bbb3db93fbde48d4836c07b0cf2f2cc04be20cca20623e7",
+      "prompt_sha256": "ec602a4223549199df493a9b90795bca81f1df357e2c4e9b00fc72930a3d4ab9",
+      "hotspot_count": 0,
+      "metadata_sha256": "12dc0df8873eeba03122578f02bdaadb99fca0d1cdde3498410f6bb7c469c9c7",
+      "generation_call_num": 1,
+      "hotspot_observations": "assets/source/maze-corridor-6-8-20261129/hotspots/observations.json",
+      "hotspot_overlay": "assets/review/maze-corridor-6-8-20261129/hotspots/room-64-state-1.png",
+      "generation_method": "built-in image_gen.imagegen"
+    },
+    {
+      "room": "MAZE-6",
+      "runtime_room": 64,
+      "runtime_state": 2,
+      "symbolic_state": "VISIBILITY-DARK",
+      "asset_key": "room-64-state-2",
+      "status": "awaiting_user_review",
+      "original": "assets/source/maze-corridor-6-8-20261129/originals/room-64-state-2.png",
+      "prompt": "assets/source/maze-corridor-6-8-20261129/prompts/room-64-state-2.md",
+      "metadata": "assets/source/maze-corridor-6-8-20261129/metadata/room-64-state-2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb": "assets/review/maze-corridor-6-8-20261129/rgb/room-64-state-2.png",
+      "yae": "assets/review/maze-corridor-6-8-20261129/yae/room-64-state-2.png",
+      "kimg": "assets/build/maze-corridor-6-8-20261129/room-64-state-2.img",
+      "hotspot_json": "assets/source/maze-corridor-6-8-20261129/hotspots/room-64-state-2.json",
+      "wht": "assets/build/maze-corridor-6-8-20261129/room-64-state-2.wht",
+      "original_sha256": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+      "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "yae_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "hotspot_json_sha256": "164e3763a08313a5ff4e757a610b47d4a01be954b3ac7e6cdca2f9f0ae8667ec",
+      "wht_sha256": "2e3bc6b0008daf0bb1ceefd96473232a660015125c294a6863e7059751af3da9",
+      "prompt_sha256": "8475ec41d8642a87c5114ee4f2a5c8372f948721156fc1f746c79cb3323cddde",
+      "hotspot_count": 0,
+      "metadata_sha256": "19bb243b4e22175c7e052c9f3a37aaf1dd8af6d218ba2b28fec377b7f3eb4ab3",
+      "generation_call_num": null,
+      "hotspot_observations": "assets/source/maze-corridor-6-8-20261129/hotspots/observations.json",
+      "hotspot_overlay": "assets/review/maze-corridor-6-8-20261129/hotspots/room-64-state-2.png",
+      "generation_method": "deterministic local black fill"
+    },
+    {
+      "room": "MAZE-7",
+      "runtime_room": 63,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-63-state-1",
+      "status": "awaiting_user_review",
+      "original": "assets/source/maze-corridor-6-8-20261129/originals/room-63-state-1.png",
+      "prompt": "assets/source/maze-corridor-6-8-20261129/prompts/room-63-state-1.md",
+      "metadata": "assets/source/maze-corridor-6-8-20261129/metadata/room-63-state-1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb": "assets/review/maze-corridor-6-8-20261129/rgb/room-63-state-1.png",
+      "yae": "assets/review/maze-corridor-6-8-20261129/yae/room-63-state-1.png",
+      "kimg": "assets/build/maze-corridor-6-8-20261129/room-63-state-1.img",
+      "hotspot_json": "assets/source/maze-corridor-6-8-20261129/hotspots/room-63-state-1.json",
+      "wht": "assets/build/maze-corridor-6-8-20261129/room-63-state-1.wht",
+      "original_sha256": "f20617f80643e4e9b0d46d6be89f0bad97be782f87f8b04a8e5a2956b8698643",
+      "rgb_sha256": "9d410240afda08502623d2b0b334085b7ee70199d4300ebba35757cbc570edde",
+      "yae_sha256": "3d34c78b64b604c5292d6fe5cbb84ec283259ae019dba72ed8eb24c9e3583e53",
+      "hotspot_json_sha256": "6deaac7b0eba2804cbc1a216f97c04cc7eb334a53c77613d225c01a56f8a4c50",
+      "wht_sha256": "2e79d4856380b028943b75a307b88c408e206848acd49a3dc0f91e12f47fb00f",
+      "prompt_sha256": "4ae1de39c661871e065ae791b8a0f00509c65900528f36503a08725f97105f74",
+      "hotspot_count": 0,
+      "metadata_sha256": "82f25a5b61dc6c2dedb5f8fe72935c81344ec908a9c4f7011ede72c1f5a92c29",
+      "generation_call_num": 2,
+      "hotspot_observations": "assets/source/maze-corridor-6-8-20261129/hotspots/observations.json",
+      "hotspot_overlay": "assets/review/maze-corridor-6-8-20261129/hotspots/room-63-state-1.png",
+      "generation_method": "built-in image_gen.imagegen"
+    },
+    {
+      "room": "MAZE-7",
+      "runtime_room": 63,
+      "runtime_state": 2,
+      "symbolic_state": "VISIBILITY-DARK",
+      "asset_key": "room-63-state-2",
+      "status": "awaiting_user_review",
+      "original": "assets/source/maze-corridor-6-8-20261129/originals/room-63-state-2.png",
+      "prompt": "assets/source/maze-corridor-6-8-20261129/prompts/room-63-state-2.md",
+      "metadata": "assets/source/maze-corridor-6-8-20261129/metadata/room-63-state-2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb": "assets/review/maze-corridor-6-8-20261129/rgb/room-63-state-2.png",
+      "yae": "assets/review/maze-corridor-6-8-20261129/yae/room-63-state-2.png",
+      "kimg": "assets/build/maze-corridor-6-8-20261129/room-63-state-2.img",
+      "hotspot_json": "assets/source/maze-corridor-6-8-20261129/hotspots/room-63-state-2.json",
+      "wht": "assets/build/maze-corridor-6-8-20261129/room-63-state-2.wht",
+      "original_sha256": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+      "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "yae_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "hotspot_json_sha256": "e4dbf8faba8d80e929d61b3c1cc0885a80ad9e3f51cfd31f01e501f62a96ab26",
+      "wht_sha256": "613f1b7d4e6988cf0eb2c723bb7095c85970aced8e6c5549bc50a88ee67d4bbd",
+      "prompt_sha256": "8475ec41d8642a87c5114ee4f2a5c8372f948721156fc1f746c79cb3323cddde",
+      "hotspot_count": 0,
+      "metadata_sha256": "e0f53b05d67faac793f3bdccee5db1c545874f9b017a3561305dc2d03872471e",
+      "generation_call_num": null,
+      "hotspot_observations": "assets/source/maze-corridor-6-8-20261129/hotspots/observations.json",
+      "hotspot_overlay": "assets/review/maze-corridor-6-8-20261129/hotspots/room-63-state-2.png",
+      "generation_method": "deterministic local black fill"
+    },
+    {
+      "room": "MAZE-8",
+      "runtime_room": 62,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-62-state-1",
+      "status": "awaiting_user_review",
+      "original": "assets/source/maze-corridor-6-8-20261129/originals/room-62-state-1.png",
+      "prompt": "assets/source/maze-corridor-6-8-20261129/prompts/room-62-state-1.md",
+      "metadata": "assets/source/maze-corridor-6-8-20261129/metadata/room-62-state-1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb": "assets/review/maze-corridor-6-8-20261129/rgb/room-62-state-1.png",
+      "yae": "assets/review/maze-corridor-6-8-20261129/yae/room-62-state-1.png",
+      "kimg": "assets/build/maze-corridor-6-8-20261129/room-62-state-1.img",
+      "hotspot_json": "assets/source/maze-corridor-6-8-20261129/hotspots/room-62-state-1.json",
+      "wht": "assets/build/maze-corridor-6-8-20261129/room-62-state-1.wht",
+      "original_sha256": "58810e92aaad714bb769c45834a8a1a0973878147a99b290bab53b50c6e4b2e1",
+      "rgb_sha256": "85bf0154bcd3793009ed0c7f111a07597b5d7205a85ce15fb89fc240ff851041",
+      "yae_sha256": "587680da06d43eb84407b5809a0c14b476f0256216512e17061799692544726e",
+      "hotspot_json_sha256": "ee0df868e563a3d601126626cd9d24a2f1febf326a97c54f3402a59b5fbd5ef7",
+      "wht_sha256": "3877ba38af2a5c25ef3f36cd5c761613a834c740fb8f109a1b2c04f6ab4850f2",
+      "prompt_sha256": "d67be1e36fa4976938716146967c384cf60b9425a4387082fb0aa87c63dbd79c",
+      "hotspot_count": 0,
+      "metadata_sha256": "3f6e248de27cf2fd051f0423b91f72fca60feb3e9683963d49a5cf3059abaf05",
+      "generation_call_num": 3,
+      "hotspot_observations": "assets/source/maze-corridor-6-8-20261129/hotspots/observations.json",
+      "hotspot_overlay": "assets/review/maze-corridor-6-8-20261129/hotspots/room-62-state-1.png",
+      "generation_method": "built-in image_gen.imagegen"
+    },
+    {
+      "room": "MAZE-8",
+      "runtime_room": 62,
+      "runtime_state": 2,
+      "symbolic_state": "VISIBILITY-DARK",
+      "asset_key": "room-62-state-2",
+      "status": "awaiting_user_review",
+      "original": "assets/source/maze-corridor-6-8-20261129/originals/room-62-state-2.png",
+      "prompt": "assets/source/maze-corridor-6-8-20261129/prompts/room-62-state-2.md",
+      "metadata": "assets/source/maze-corridor-6-8-20261129/metadata/room-62-state-2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb": "assets/review/maze-corridor-6-8-20261129/rgb/room-62-state-2.png",
+      "yae": "assets/review/maze-corridor-6-8-20261129/yae/room-62-state-2.png",
+      "kimg": "assets/build/maze-corridor-6-8-20261129/room-62-state-2.img",
+      "hotspot_json": "assets/source/maze-corridor-6-8-20261129/hotspots/room-62-state-2.json",
+      "wht": "assets/build/maze-corridor-6-8-20261129/room-62-state-2.wht",
+      "original_sha256": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+      "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "yae_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "hotspot_json_sha256": "54fa5c4878dadd3389dcc5e960a2ea506cfe87e4bf2e9d6520b2f5a8cd96b0ee",
+      "wht_sha256": "9904bc7208cfba662acc57b36c6008c36e8dd7d9ef919791f7a9b47cd5c957c7",
+      "prompt_sha256": "8475ec41d8642a87c5114ee4f2a5c8372f948721156fc1f746c79cb3323cddde",
+      "hotspot_count": 0,
+      "metadata_sha256": "bd2b7e60fc5a291da332cf701245c5dce86fce0898191e4031e035822aaaeef7",
+      "generation_call_num": null,
+      "hotspot_observations": "assets/source/maze-corridor-6-8-20261129/hotspots/observations.json",
+      "hotspot_overlay": "assets/review/maze-corridor-6-8-20261129/hotspots/room-62-state-2.png",
+      "generation_method": "deterministic local black fill"
+    }
+  ],
+  "input_sha256": {
+    "assets/source/art-direction/manifest.json": "b9b2a6ffe67e217c6475da3cb7b426d2b503250b92e7b53e875cb7adb722da9e",
+    "generated-zil/woh-state-ids.json": "c5898999d3c750cbbfea63b46ee079504ed17c5609765ee94bb46628adb1cce1",
+    "generated-room-states/room-states.yaml": "691510dec4fb7ee711d14d2eaa126eeb77fab447f69328776b547850db282deb",
+    "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+    "tools/scene-art/direction.json": "add926486682c881b6ebd5104a3b6f8a8b405c01e9c32f733a0ea1a907b44c62",
+    "tools/scene-art/runtime-room-ids.json": "ccc1ea63e8e28519ce0f05930c838518a087e1ec0c39d37c4ec44840cc1a6fbe"
+  },
+  "story_sha256": "4e42bbfdcff6b0bdd53ff6ca8e7301f29417479de362d809000867036a9785f6",
+  "generation_calls": "assets/source/maze-corridor-6-8-20261129/generation-calls.json",
+  "selected_image_manifest": "assets/source/maze-corridor-6-8-20261129/selected-images.json",
+  "review_paths": {
+    "review": "assets/review/maze-corridor-6-8-20261129/review.md",
+    "originals": "assets/review/maze-corridor-6-8-20261129/contact-sheet-originals.png",
+    "rgb": "assets/review/maze-corridor-6-8-20261129/contact-sheet-rgb.png",
+    "yae": "assets/review/maze-corridor-6-8-20261129/contact-sheet-yae.png",
+    "hotspots": "assets/review/maze-corridor-6-8-20261129/contact-sheet-hotspots.png"
+  },
+  "hotspot_compile": {
+    "codec": "tools/scene-hotspots/codec.py",
+    "codec_sha256": "2afc0289558fcadb9ee6c4a8183a46306caea5dcd266d7f3102b95f09ee9549d",
+    "validated_by_encode_decode": true,
+    "empty_tables_supported": true
+  },
+  "coverage": {
+    "selected_runtime_pairs": 6,
+    "completed_image_pairs": 6,
+    "hotspot_pairs": 6,
+    "empty_tables": 6,
+    "empty_dark_tables": 3,
+    "image_generation_calls_used": 3
+  },
+  "unresolved_questions": [
+    "Compass-direction assignment for visible maze openings has no source-proven camera orientation; directional hotspots are intentionally absent."
+  ],
+  "approval": {
+    "artwork": "approved",
+    "by": "user"
+  },
+  "preflight_manifest": "assets/source/maze-corridor-6-8-20261129/preflight.json",
+  "jobs": [
+    {
+      "room": "MAZE-6",
+      "runtime_room": 64,
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "condition": "LIT != 0",
+          "visual": "lit maze passage as described",
+          "specification": "assets/source/art-direction/rooms/MAZE-6/states/1.json",
+          "specification_sha256": "9a8fad4ae3bfd4b87f33622b07abefd7348f582843e419ac8374b1db24fff087"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "condition": "LIT == 0",
+          "visual": "exact pure black",
+          "specification": "assets/source/art-direction/rooms/MAZE-6/states/2.json",
+          "specification_sha256": "3a4d84ce1507f0491503fe756505b79c2fd9f96fdbf52ff3e1b94f129e17bf54"
+        }
+      ],
+      "canonical_description": [
+        "This is part of a maze of twisty little passages, all alike."
+      ],
+      "source_refs": [
+        {
+          "id": "SRC-ROOM-MAZE-6",
+          "file": "1dungeon.zil",
+          "line_start": 1599,
+          "line_end": 1607,
+          "subject": "MAZE-6"
+        }
+      ],
+      "scene_file": "assets/source/scene-facts/maze-6.scene.json",
+      "scene_sha256": "36dfa92ba5b098d4e979487adb2d32988fd34572aaa46c714cd51645cf2b97d4",
+      "exits": [
+        {
+          "id": "EXIT-DOWN",
+          "directions": [
+            "down"
+          ],
+          "destination": "MAZE-5",
+          "condition": {
+            "op": "true"
+          }
+        },
+        {
+          "id": "EXIT-EAST",
+          "directions": [
+            "east"
+          ],
+          "destination": "MAZE-7",
+          "condition": {
+            "op": "true"
+          }
+        },
+        {
+          "id": "EXIT-WEST",
+          "directions": [
+            "west"
+          ],
+          "destination": "MAZE-6",
+          "condition": {
+            "op": "true"
+          }
+        },
+        {
+          "id": "EXIT-UP",
+          "directions": [
+            "up"
+          ],
+          "destination": "MAZE-9",
+          "condition": {
+            "op": "true"
+          }
+        }
+      ],
+      "visible_objects": [],
+      "invariants": [
+        "shared gray-brown rough stone material",
+        "low human eye-level camera",
+        "dim warm lighting when LIT is nonzero",
+        "no unique navigation clues",
+        "dark state pure black"
+      ],
+      "interpretation": "Source exit directions/destinations do not establish visible sightlines or image-to-compass mapping. Keep openings generic and do not author directional hotspots."
+    },
+    {
+      "room": "MAZE-7",
+      "runtime_room": 63,
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "condition": "LIT != 0",
+          "visual": "lit maze passage as described",
+          "specification": "assets/source/art-direction/rooms/MAZE-7/states/1.json",
+          "specification_sha256": "52b01f990c308b65ce56813e6a22dcc925ad9893a055c70155408d8ab6da8144"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "condition": "LIT == 0",
+          "visual": "exact pure black",
+          "specification": "assets/source/art-direction/rooms/MAZE-7/states/2.json",
+          "specification_sha256": "4beb6a3276682b84721e673963e888976527b8cceb270c78a087b37b7f4fe6c3"
+        }
+      ],
+      "canonical_description": [
+        "This is part of a maze of twisty little passages, all alike."
+      ],
+      "source_refs": [
+        {
+          "id": "SRC-ROOM-MAZE-7",
+          "file": "1dungeon.zil",
+          "line_start": 1609,
+          "line_end": 1618,
+          "subject": "MAZE-7"
+        },
+        {
+          "id": "SRC-ROUTINE-MAZE-DIODES",
+          "file": "1actions.zil",
+          "line_start": 898,
+          "line_end": 905,
+          "subject": "MAZE-DIODES"
+        }
+      ],
+      "scene_file": "assets/source/scene-facts/maze-7.scene.json",
+      "scene_sha256": "116507322028bc93dc03cb0722a1e0d8898fc9632fcf953c39031284837ab220",
+      "exits": [
+        {
+          "id": "EXIT-UP",
+          "directions": [
+            "up"
+          ],
+          "destination": "MAZE-14",
+          "condition": {
+            "op": "true"
+          }
+        },
+        {
+          "id": "EXIT-WEST",
+          "directions": [
+            "west"
+          ],
+          "destination": "MAZE-6",
+          "condition": {
+            "op": "true"
+          }
+        },
+        {
+          "id": "EXIT-DOWN",
+          "directions": [
+            "down"
+          ],
+          "destination": null,
+          "condition": {
+            "op": "source_expression",
+            "expression": "(DOWN PER MAZE-DIODES)"
+          }
+        },
+        {
+          "id": "EXIT-EAST",
+          "directions": [
+            "east"
+          ],
+          "destination": "MAZE-8",
+          "condition": {
+            "op": "true"
+          }
+        },
+        {
+          "id": "EXIT-SOUTH",
+          "directions": [
+            "south"
+          ],
+          "destination": "MAZE-15",
+          "condition": {
+            "op": "true"
+          }
+        }
+      ],
+      "visible_objects": [],
+      "invariants": [
+        "shared gray-brown rough stone material",
+        "low human eye-level camera",
+        "dim warm lighting when LIT is nonzero",
+        "no unique navigation clues",
+        "dark state pure black"
+      ],
+      "interpretation": "Source exit directions/destinations do not establish visible sightlines or image-to-compass mapping. Keep openings generic and do not author directional hotspots."
+    },
+    {
+      "room": "MAZE-8",
+      "runtime_room": 62,
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "condition": "LIT != 0",
+          "visual": "lit maze passage as described",
+          "specification": "assets/source/art-direction/rooms/MAZE-8/states/1.json",
+          "specification_sha256": "f57305c63d17df0eeace890a4c5e02644b9b28d1d982e814dfb7361a1c00c7f1"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "condition": "LIT == 0",
+          "visual": "exact pure black",
+          "specification": "assets/source/art-direction/rooms/MAZE-8/states/2.json",
+          "specification_sha256": "c4006486eab4b9fa945df573a0150a6432796cfd035e184888c24305cd69926a"
+        }
+      ],
+      "canonical_description": [
+        "This is part of a maze of twisty little passages, all alike."
+      ],
+      "source_refs": [
+        {
+          "id": "SRC-ROOM-MAZE-8",
+          "file": "1dungeon.zil",
+          "line_start": 1620,
+          "line_end": 1627,
+          "subject": "MAZE-8"
+        }
+      ],
+      "scene_file": "assets/source/scene-facts/maze-8.scene.json",
+      "scene_sha256": "0c56382f734c6b55ef4271d61690d4f7a3709b8e55b86fd39f37ce46d7cda539",
+      "exits": [
+        {
+          "id": "EXIT-NE",
+          "directions": [
+            "ne"
+          ],
+          "destination": "MAZE-7",
+          "condition": {
+            "op": "true"
+          }
+        },
+        {
+          "id": "EXIT-WEST",
+          "directions": [
+            "west"
+          ],
+          "destination": "MAZE-8",
+          "condition": {
+            "op": "true"
+          }
+        },
+        {
+          "id": "EXIT-SE",
+          "directions": [
+            "se"
+          ],
+          "destination": "DEAD-END-3",
+          "condition": {
+            "op": "true"
+          }
+        }
+      ],
+      "visible_objects": [],
+      "invariants": [
+        "shared gray-brown rough stone material",
+        "low human eye-level camera",
+        "dim warm lighting when LIT is nonzero",
+        "no unique navigation clues",
+        "dark state pure black"
+      ],
+      "interpretation": "Source exit directions/destinations do not establish visible sightlines or image-to-compass mapping. Keep openings generic and do not author directional hotspots."
+    }
+  ]
+}

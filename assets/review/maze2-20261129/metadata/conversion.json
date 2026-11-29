@@ -1,0 +1,51 @@
+{
+  "schema": "woh_scene_conversion_v1",
+  "target": [
+    256,
+    159
+  ],
+  "crop_box": [
+    0,
+    35,
+    1536,
+    989
+  ],
+  "resampling": "Pillow BOX",
+  "mode": "YJK+YAE / KIMG mode 3",
+  "quality": "optimized",
+  "sharpen": false,
+  "encoder": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "records": [
+    {
+      "asset_key": "room-69-state-1",
+      "original_sha256": "55d4b54efdf719a7a5f57b0b4ad2b3bba048863a30456c64f2df531080f34831",
+      "rgb_sha256": "1ba30ddabd0adce91868663994f5456aaf342fd16810b69982834caca069e61f",
+      "yae_sha256": "82717f43cb2d372fdb3fc34afa1aad26f956cbe2dc00943b8450d51670d39216",
+      "kimg_sha256": "da76e87d54a885b8d3b362e574b9ffea52c8239199df8e5ca25aaffb43be7bd4",
+      "kimg_bytes": 40720,
+      "hotspot_json_sha256": "0ce56fabda7025e7f968d52d8093314a9a43d6cc556c0a0c8c6b21c452cbeffa",
+      "wht1_sha256": "8399927c6c947cf941fac55b8a9224783a76facee4ea11a7dda20e36292a5b59",
+      "wht1_bytes": 48,
+      "decoded_pair": [
+        69,
+        1
+      ]
+    },
+    {
+      "asset_key": "room-69-state-2",
+      "original_sha256": "1d220f95381fe38268992550adc58d11d27acf568f04fbfdaa589e55f19a8594",
+      "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "yae_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+      "kimg_bytes": 40720,
+      "hotspot_json_sha256": "b5c6c5a191459835eec7a77ea0777c7711bcefc7657b6400b3d3952ec4e02acd",
+      "wht1_sha256": "20f52a674118b14855c9218d53901e2f13be87e1a8945aa4ea4f60ba6d8aa48b",
+      "wht1_bytes": 48,
+      "decoded_pair": [
+        69,
+        2
+      ]
+    }
+  ]
+}

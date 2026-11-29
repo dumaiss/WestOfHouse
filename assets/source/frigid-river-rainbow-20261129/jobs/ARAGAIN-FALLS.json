@@ -1,0 +1,185 @@
+{
+  "schema": "woh_illustration_job_v1",
+  "batch": "frigid-river-rainbow-20261129",
+  "room": "ARAGAIN-FALLS",
+  "runtime_room": 29,
+  "status": "approved",
+  "mode": "generate-and-review",
+  "inputs": {
+    "runtime_mapping": "generated-zil/woh-state-ids.json",
+    "runtime_mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "room_specification": "assets/source/art-direction/rooms/ARAGAIN-FALLS/room.json",
+    "room_specification_sha256": "b24aa4726b0a458dde3aa9ddf7416f3c55e52ab4643bd342c4b8e0e9584c4587",
+    "scene_facts": "assets/source/scene-facts/aragain-falls.scene.json",
+    "scene_facts_sha256": "9016ef28f06a3e42d35f817d9dbc87ab14ae4bc931d985dda4ba5ff647af4055",
+    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d",
+    "zil_source_hashes": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "direction_sha256": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a"
+  },
+  "visibility_review": {
+    "status": "passed",
+    "evidence": [
+      "Mapped runtime state IDs agree with state specifications, mapping, room-state registry and diagnostics.",
+      "Room carries ONBIT; shared LIT? immediately treats ONBIT rooms as lit.",
+      "No selected runtime pair is deployed in resources."
+    ],
+    "blocking_questions": []
+  },
+  "continuity_groups": [
+    "FRIGID-RIVER"
+  ],
+  "references": [
+    {
+      "path": "assets/source/frigid-river-north-20261128/originals/room-25-state-1.png",
+      "sha256": "763917e44c71bee1e148d9678a0c0d9542cbe07ce381497867651dffe8a01333",
+      "role": "approved river canyon / waterfall palette and distant watercourse"
+    },
+    {
+      "path": "assets/source/frigid-river-north-20261128/originals/room-27-state-1.png",
+      "sha256": "828dfe29d65c17ee907418e5d0264e4b5d080b7d8bd4ee273741dd647209c2c5",
+      "role": "approved pale cliff material, rocky ledges and dark teal river"
+    }
+  ],
+  "anchor_state": 1,
+  "states": [
+    {
+      "runtime_state": 1,
+      "symbolic_state": "LOOK-A38F64AE6DA2",
+      "asset_key": "room-29-state-1",
+      "specification": "assets/source/art-direction/rooms/ARAGAIN-FALLS/states/1.json",
+      "specification_sha256": "ed51234465c9367438716ddb4adb86a50ec64aefe3a79a3f85c55a86e582317e",
+      "phase1_prompt": "assets/source/art-direction/rooms/ARAGAIN-FALLS/prompts/1.md",
+      "phase1_prompt_sha256": "567171776b00050ab65e0c96ab0530153faecac9e0c56299f22cb9a589cf95dd",
+      "operation": "independent_anchor",
+      "edit_target": null,
+      "changed_features": [],
+      "invariants": {
+        "canonical_text": [
+          "You are at the top of Aragain Falls, an enormous waterfall with a\ndrop of about 450 feet. The only path here is on the north end."
+        ],
+        "artistic": {
+          "continuity": [
+            "FRIGID-RIVER"
+          ],
+          "camera": "From a secure viewpoint at the waterfall brink, look obliquely down across the westward span.",
+          "composition": "Show the upper lip in the lower foreground and a deep 450-foot fall dropping through the middle distance; keep the northern path visible at the north end without adding a second path. The two rainbow variants occupy the same span above the falls.",
+          "lighting_palette": "Cool clear daylight through spray; pale cliff planes against deep teal water.",
+          "assumptions": [
+            "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+          ]
+        }
+      },
+      "crop_box": [
+        0,
+        1,
+        1589,
+        988
+      ],
+      "original": "originals/room-29-state-1.png",
+      "generation_prompt": [
+        "prompts/room-29-state-1-call-1.md"
+      ],
+      "generation_metadata": "metadata/room-29-state-1.json",
+      "rgb_preview": "../../review/frigid-river-rainbow-20261129/rgb/room-29-state-1.png",
+      "yae_preview": "../../review/frigid-river-rainbow-20261129/yae/room-29-state-1.png",
+      "kimg": "../../review/frigid-river-rainbow-20261129/kimg/room-29-state-1.img",
+      "hotspot_observations": "hotspots/observations.json",
+      "hotspot_json": "hotspots/room-29-state-1.json",
+      "hotspot_binary": "../../review/frigid-river-rainbow-20261129/hotspots/binary/room-29-state-1.wht",
+      "output_hashes": {
+        "original_sha256": "0476f4b93fd64c8083f5923a68594d7d9028a5ca9f6565a93c3d92b6d20b964b",
+        "rgb_sha256": "7d0682ceb1ad28f7e3f62a2d936e66b82c7257b3cd463bd973de3b6e9c9b7929",
+        "kimg_sha256": "15a612482f90fe43e523e25e4d073e98205dee86afad9de367163503f99b7566",
+        "yae_preview_sha256": "556c039f35506f5e2e259cdf80db1e7df2f7b6540dd81f9448b77effe6c5f5c4",
+        "hotspot_json_sha256": "3288540d2567a9f7168813d1a4807693487d0300d8d99cbe3f0a73482acd17ca",
+        "hotspot_binary_sha256": "51752a735651561c1591d4cdc6d26169062b32a41fc26a0d95d38f6c92136444",
+        "hotspot_overlay_sha256": "9e4ee67dc4949445d15f5bd4b7b8fe799f53c99edcf9735d21e052c5b3cdd641",
+        "generation_metadata_sha256": "f8bdf2b6bf34bc08c0e105deccd56ffc6817e03c39dd94d2675508ef1311f6e7",
+        "final_call_index": 3
+      },
+      "status": "approved"
+    },
+    {
+      "runtime_state": 2,
+      "symbolic_state": "LOOK-DD7E93BD2458",
+      "asset_key": "room-29-state-2",
+      "specification": "assets/source/art-direction/rooms/ARAGAIN-FALLS/states/2.json",
+      "specification_sha256": "bf9a6c2bc9267aabb304f2d450f99b6da2d47fbd9b38d98366e944c4eb573008",
+      "phase1_prompt": "assets/source/art-direction/rooms/ARAGAIN-FALLS/prompts/2.md",
+      "phase1_prompt_sha256": "73dac869197d38bf010dda0d1c44353cfb376a7a500cd03587c7a9bcbaf790ab",
+      "operation": "state_edit",
+      "edit_target": "originals/room-29-state-1.png",
+      "changed_features": [
+        "Rainbow changes from ordinary translucent arc to a solid continuous span."
+      ],
+      "invariants": {
+        "canonical_text": [
+          "You are at the top of Aragain Falls, an enormous waterfall with a\ndrop of about 450 feet. The only path here is on the north end."
+        ],
+        "artistic": {
+          "continuity": [
+            "FRIGID-RIVER"
+          ],
+          "camera": "From a secure viewpoint at the waterfall brink, look obliquely down across the westward span.",
+          "composition": "Show the upper lip in the lower foreground and a deep 450-foot fall dropping through the middle distance; keep the northern path visible at the north end without adding a second path. The two rainbow variants occupy the same span above the falls.",
+          "lighting_palette": "Cool clear daylight through spray; pale cliff planes against deep teal water.",
+          "assumptions": [
+            "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+          ]
+        }
+      },
+      "crop_box": [
+        0,
+        1,
+        1589,
+        988
+      ],
+      "original": "originals/room-29-state-2.png",
+      "generation_prompt": [
+        "prompts/room-29-state-2-call-1.md",
+        "prompts/room-29-state-2-call-2.md",
+        "prompts/room-29-state-2-call-3.md"
+      ],
+      "generation_metadata": "metadata/room-29-state-2.json",
+      "rgb_preview": "../../review/frigid-river-rainbow-20261129/rgb/room-29-state-2.png",
+      "yae_preview": "../../review/frigid-river-rainbow-20261129/yae/room-29-state-2.png",
+      "kimg": "../../review/frigid-river-rainbow-20261129/kimg/room-29-state-2.img",
+      "hotspot_observations": "hotspots/observations.json",
+      "hotspot_json": "hotspots/room-29-state-2.json",
+      "hotspot_binary": "../../review/frigid-river-rainbow-20261129/hotspots/binary/room-29-state-2.wht",
+      "output_hashes": {
+        "original_sha256": "ce70c20d79cf168ca1a5587d38f6e86687e400a6839f2e12be525cd7d70b383b",
+        "rgb_sha256": "9ca85eaa412a4d8cfe445a36814aa44af03c8eed4ae5bcc4092399f1a00e1261",
+        "kimg_sha256": "0a47017c47bf1e4cb0b013adc75102d666b07c954ecdb13cef854af85ea34ba2",
+        "yae_preview_sha256": "ddace2c4b0c60552195844f67c32dbf78350694e1337ea114b1c85f8529183ca",
+        "hotspot_json_sha256": "d30443124a3de6a3377e10dde8641325e38bf136c3f67167ae1a0acceb2e7bb4",
+        "hotspot_binary_sha256": "f86f2e50788b3a0cdec050d3dd47e37ad921d85513201b2822dae4447d68e5b7",
+        "hotspot_overlay_sha256": "7fbe49051a9f424ddfca30c9f197828739cf1f460045259cb4cfd01770d88c2a",
+        "generation_metadata_sha256": "83123642cdc8ace53884f373c7c0d20a51a5a4229f6445ab96f19422c081039e",
+        "final_call_index": 6
+      },
+      "status": "approved"
+    }
+  ],
+  "limits": {
+    "maximum_calls_per_image": 3,
+    "calls_used": 3,
+    "call_limit_note": "State 2 required two focused revisions to make the solid/translucent difference legible at final size; all calls remained within the user-authorized 12-call batch cap."
+  },
+  "approval": {
+    "artwork": "approved",
+    "by": "user"
+  },
+  "blocked_reasons": []
+}

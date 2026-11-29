@@ -1,0 +1,122 @@
+{
+  "schema": "woh_illustration_job_v1",
+  "batch": "mountains-20261129",
+  "room": "MOUNTAINS",
+  "runtime_room": 239,
+  "status": "approved",
+  "mode": "generate-and-review",
+  "inputs": {
+    "runtime_mapping": "generated-zil/woh-state-ids.json",
+    "runtime_mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "room_specification": "assets/source/art-direction/rooms/MOUNTAINS/room.json",
+    "room_specification_sha256": "e9952505cc918269dd8973355e218306d1519c6254eb0a812b832fee66bd382c",
+    "state_specification": "assets/source/art-direction/rooms/MOUNTAINS/states/1.json",
+    "state_specification_sha256": "c56a3bb72bda70285128f03af0534e1fb0a5cbdc183121b75e6e9c0ab8fea7fc",
+    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d",
+    "zil_source_hashes": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "direction_sha256": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a"
+  },
+  "visibility_review": {
+    "status": "passed",
+    "evidence": [
+      "MOUNTAINS carries ONBIT.",
+      "Shared DESCRIBE-ROOM checks LIT; LIT? returns true directly for ONBIT rooms.",
+      "Runtime mapping, state registry and art direction all map INITIAL to runtime state 1."
+    ],
+    "blocking_questions": []
+  },
+  "continuity_groups": [
+    "FOREST"
+  ],
+  "references": [
+    {
+      "role": "Approved FOREST palette and material reference (textual inspection only)",
+      "path": "assets/source/forest-outskirts-20261128/originals/room-78-state-1.png",
+      "sha256": "61a3dc765f378b9089240a32fd326631d5250f64f241a7f498bb3a7ced096ab4"
+    }
+  ],
+  "anchor_state": 1,
+  "states": [
+    {
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-239-state-1",
+      "specification": "assets/source/art-direction/rooms/MOUNTAINS/states/1.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/MOUNTAINS/prompts/1.md",
+      "operation": "independent_anchor_with_targeted_edit",
+      "edit_target": "assets/source/mountains-20261129/originals/room-239-state-1.png",
+      "changed_features": [
+        "Removed invented foreground trail/path in call 2."
+      ],
+      "invariants": {
+        "canonical_text": [
+          "The forest thins out, revealing impassable mountains."
+        ],
+        "artistic": {
+          "continuity": [
+            "FOREST"
+          ],
+          "camera": "View from the thinning forest toward the mountain barrier.",
+          "composition": "Use foreground tree masses opening onto severe impassable mountains; preserve their scale without depicting a pass.",
+          "lighting_palette": "Clear distant daylight, muted greens and blue-gray stone.",
+          "assumptions": [
+            "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+          ]
+        }
+      },
+      "original": "originals/room-239-state-1.png",
+      "generation_prompt": [
+        "prompts/room-239-state-1-call-1.md",
+        "prompts/room-239-state-1-call-2.md"
+      ],
+      "generation_metadata": "metadata/room-239-state-1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_preview": "../../review/mountains-20261129/rgb/room-239-state-1.png",
+      "yae_preview": "../../review/mountains-20261129/yae/room-239-state-1.png",
+      "kimg": "../../review/mountains-20261129/kimg/room-239-state-1.img",
+      "hotspot_observations": "hotspots/observations.json",
+      "hotspot_json": "hotspots/room-239-state-1.json",
+      "hotspot_binary": "../../review/mountains-20261129/hotspots/binary/room-239-state-1.wht",
+      "output_hashes": {
+        "original_sha256": "22298d07e3b71429b2a0f69f3e7ddf2a9b98a848c62756780372cf79e92b6500",
+        "prompt_call_1_sha256": "ee74cd0083270202549e7b2d051037db2495576040d86da9c2aa90c16d0ea46e",
+        "prompt_call_2_sha256": "cf77dbb3f3f85e6dff73c5a511705b83e15c73859c3ae443ac230ba9f128ea40",
+        "rgb_sha256": "f722ee5d4a5d982bd903a101726e58189518dc8ac533197f84dc138ebd3d4e2f",
+        "kimg_sha256": "d68b7a838dfdd4bf45be67a3fd5a64afd2bbe910f7310b55f2c6c8cc4ca1a9ca",
+        "yae_preview_sha256": "a4806b0c15baa9febf0306a06c9e14bc411cab6d843c03d7ba8499ef62dec97c",
+        "hotspot_json_sha256": "4ee3531a3c3d9fa154fc2749b7993aa898ccdf94ae3a6144d6ef4892080dc6df",
+        "hotspot_binary_sha256": "4e4b17c27d60fc4c9b4b80fb380600668b3418d9a52600f0d780ef9dcf3db534",
+        "hotspot_overlay_sha256": "567c2f1262d1df5b5c88be2e154f34377a14613f9795f04cef80272d42814c81",
+        "hotspot_contact_sheet_sha256": "7e202035e4b7d18c63241aa9cd084059e5ae1886220d4695c2f9dcb576788a98"
+      },
+      "status": "approved"
+    }
+  ],
+  "limits": {
+    "maximum_rooms": 3,
+    "maximum_image_calls": 12,
+    "maximum_calls_per_image": 2,
+    "calls_used": 2
+  },
+  "approval": {
+    "artwork": "approved",
+    "by": "user"
+  },
+  "blocked_reasons": []
+}

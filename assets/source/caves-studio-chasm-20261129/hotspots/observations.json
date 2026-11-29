@@ -1,0 +1,170 @@
+{
+  "schema": "woh_visual_observations_v1",
+  "scenes": {
+    "room-94-state-1": {
+      "method": "Visual inspection of the final 256x159 RGB preview; rectangles localized directly in final-pixel coordinates.",
+      "image_sha256": "97f18882dcb8efb9bf547ee7226de2a9652e505a6fb6f0a0ba64db25a8a62179",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "OWNERS-MANUAL",
+          "label": "Paper",
+          "rect": [
+            27,
+            51,
+            20,
+            25
+          ],
+          "confidence": "medium",
+          "background": false,
+          "rationale": "Small paper attached to the west wall; localized in the final RGB crop."
+        },
+        {
+          "id": "h2",
+          "object_id": "EXIT-SOUTH",
+          "label": "South",
+          "rect": [
+            85,
+            40,
+            43,
+            97
+          ],
+          "confidence": "high",
+          "background": false,
+          "rationale": "The open paint-covered door at the south end leads to Gallery."
+        },
+        {
+          "id": "h3",
+          "object_id": "CHIMNEY",
+          "label": "Chimney",
+          "rect": [
+            166,
+            0,
+            62,
+            115
+          ],
+          "confidence": "medium",
+          "background": false,
+          "rationale": "The narrow vertical chimney above the fireplace is distinct in the final crop; the source describes this route as leading up and says it appears climbable."
+        }
+      ],
+      "unresolved": []
+    },
+    "room-94-state-2": {
+      "method": "Visual inspection of the final 256x159 RGB preview; rectangles localized directly in final-pixel coordinates.",
+      "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "hotspots": [],
+      "unresolved": []
+    },
+    "room-71-state-1": {
+      "method": "Visual inspection of the final 256x159 RGB preview; rectangles localized directly in final-pixel coordinates.",
+      "image_sha256": "3f124e405a4a16286ae755ee373c2ae0390bbb1aca7e6af2ee1d2fca768c445d",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-NORTH",
+          "label": "North",
+          "rect": [
+            126,
+            0,
+            61,
+            53
+          ],
+          "confidence": "medium",
+          "background": false,
+          "rationale": "The narrow passage visible at the back of the final crop is the source-listed north route."
+        },
+        {
+          "id": "h2",
+          "object_id": "EXIT-EAST",
+          "label": "East",
+          "rect": [
+            190,
+            39,
+            66,
+            61
+          ],
+          "confidence": "medium",
+          "background": false,
+          "rationale": "The solid path continues out of the right side of the final crop, matching the source-listed east route; no bridge or chasm bottom is shown."
+        }
+      ],
+      "unresolved": []
+    },
+    "room-71-state-2": {
+      "method": "Visual inspection of the final 256x159 RGB preview; rectangles localized directly in final-pixel coordinates.",
+      "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "hotspots": [],
+      "unresolved": []
+    },
+    "room-102-state-1": {
+      "method": "Visual inspection of the final 256x159 RGB preview; rectangles localized directly in final-pixel coordinates.",
+      "image_sha256": "1380b5053468e79dcb913ca0ea38ce02a3c1b3387fb766576fd4f6f95a44ea78",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-WEST",
+          "label": "West",
+          "rect": [
+            0,
+            45,
+            53,
+            89
+          ],
+          "confidence": "medium",
+          "background": false,
+          "rationale": "The forbidding hole on the left side of the final crop is the source-listed west exit; the troll can block it and the parser resolves the command."
+        },
+        {
+          "id": "h2",
+          "object_id": "TROLL",
+          "label": "Troll",
+          "rect": [
+            61,
+            26,
+            126,
+            119
+          ],
+          "confidence": "high",
+          "background": false,
+          "rationale": "The source-described troll is centered in the room and brandishes a bloody axe."
+        },
+        {
+          "id": "h3",
+          "object_id": "EXIT-EAST",
+          "label": "East",
+          "rect": [
+            204,
+            49,
+            52,
+            72
+          ],
+          "confidence": "medium",
+          "background": false,
+          "rationale": "The passage on the right side of the final crop is the source-listed east exit; the troll blocks it until the parser state permits passage."
+        },
+        {
+          "id": "h4",
+          "object_id": "EXIT-SOUTH",
+          "label": "South",
+          "rect": [
+            83,
+            129,
+            92,
+            30
+          ],
+          "confidence": "medium",
+          "background": false,
+          "rationale": "The foreground passage continues south to the Cellar."
+        }
+      ],
+      "unresolved": []
+    },
+    "room-102-state-2": {
+      "method": "Visual inspection of the final 256x159 RGB preview; rectangles localized directly in final-pixel coordinates.",
+      "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "hotspots": [],
+      "unresolved": []
+    }
+  }
+}

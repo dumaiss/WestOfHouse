@@ -1,0 +1,57 @@
+{
+  "schema": "woh_scene_image_generation_metadata_v1",
+  "batch": "maze-twisty-passages-20261129",
+  "room": "MAZE-10",
+  "runtime_room": 59,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "asset_key": "room-59-state-1",
+  "operation": "generate_then_precise_edit",
+  "selected_original": "assets/source/maze-twisty-passages-20261129/originals/room-59-state-1.png",
+  "selected_original_sha256": "08d92ad5056ae0ad6f6b3e52dcbaf2103bad7d838ca36ff609e11cc5437de7a8",
+  "source_size": [
+    1590,
+    989
+  ],
+  "phase1_specification": "assets/source/art-direction/rooms/MAZE-10/states/1.json",
+  "phase1_specification_sha256": "8061439ffb13515f9bb240e5740a2cbc40dd62bb41490967457a13da7c3ec2db",
+  "exact_prompt": "assets/source/maze-twisty-passages-20261129/prompts/room-59-state-1.md",
+  "exact_prompt_sha256": "818a841e62ac20760b3337f8b782784879cb2d6c9a54069645ece4979cffa800",
+  "crop_box": [
+    0,
+    1,
+    1590,
+    988
+  ],
+  "rgb_preview_sha256": "401053b22c4fed6262d7092a4a8d019a2e9e1a0bf2e1ad4f134f5c3271312936",
+  "yae_preview_sha256": "89efbc8d1a49500256d47f2935c249a95852723c6acf781f4155f8a80cbd635a",
+  "kimg_sha256": "eb26055a20b5be4f6a4a9c850ece5656728c7532c7fcd7e0bb806d45d7fa52f6",
+  "tool": "image_gen.imagegen",
+  "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-d4ac0676-fcfa-4532-b4bc-712f6b1e97ca.png",
+  "generation_call_count": 2,
+  "generation_history": [
+    {
+      "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-8cf3226c-8f36-4071-90d6-f652daaef736.png",
+      "prompt": "assets/source/maze-twisty-passages-20261129/prompts/room-59-state-1-v1.md",
+      "prompt_sha256": "1073458557f5e58ed662df52645304e75109edfcd411471a32c87d16452e8fa8",
+      "selected": false,
+      "reason": "Introduced an unsupported skeleton; replaced by targeted edit."
+    },
+    {
+      "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-d4ac0676-fcfa-4532-b4bc-712f6b1e97ca.png",
+      "prompt": "assets/source/maze-twisty-passages-20261129/prompts/room-59-state-1-v2.md",
+      "prompt_sha256": "818a841e62ac20760b3337f8b782784879cb2d6c9a54069645ece4979cffa800",
+      "selected": true,
+      "reference": "assets/source/maze-twisty-passages-20261129/revisions/room-59-state-1-v1-rejected.png",
+      "reference_sha256": "dc61958d0a6ffb6e1239f20fce104b208a2eff22bff920bcdf4b9cbc91567f2c"
+    }
+  ],
+  "reference_assets": [
+    {
+      "path": "assets/source/maze-dark-trio-20261129/originals/room-53-state-1.png",
+      "role": "approved MAZE-14 shared material and camera",
+      "sha256": "69ba97f666decc1f4f244b0251d22ae1ebe129327dfd6df3e43a27e49d5883ca"
+    }
+  ],
+  "review_status": "awaiting_user_review"
+}

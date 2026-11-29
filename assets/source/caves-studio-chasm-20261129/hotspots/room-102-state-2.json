@@ -1,0 +1,45 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 102,
+  "state": 2,
+  "room_name": "TROLL-ROOM",
+  "binding": "mapped",
+  "asset_key": "room-102-state-2",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/caves-studio-chasm-20261129/rgb/room-102-state-2.png",
+    "sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "original_path": "assets/source/caves-studio-chasm-20261129/originals/room-102-state-2.png",
+    "original_sha256": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [],
+  "unresolved": [],
+  "localization": {
+    "method": "Visual inspection of the final 256x159 RGB preview; rectangles localized directly in final-pixel coordinates.",
+    "observations": "assets/source/caves-studio-chasm-20261129/hotspots/observations.json",
+    "observations_sha256": "f1e319594a7b06b9a31be7299bd20ac0f08accf9e33571786cb78390b6bfce28"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/troll-room.scene.json",
+    "scene_sha256": "dbbfd91385a7b7e3e1f201c6276d2bfef8969befb043c5de35c2ac7aa63bbf78",
+    "phase1_specification": "assets/source/art-direction/rooms/TROLL-ROOM/states/2.json",
+    "pilot_manifest": "assets/source/caves-studio-chasm-20261129/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e"
+    }
+  },
+  "overlap_policy": "Smallest hotspot wins; authored order resolves equal-area overlaps."
+}

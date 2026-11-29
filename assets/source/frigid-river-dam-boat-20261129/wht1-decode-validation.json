@@ -1,0 +1,73 @@
+{
+  "schema": "woh_wht1_decode_validation_v1",
+  "checks": [
+    {
+      "asset_key": "room-140-state-1",
+      "room": 140,
+      "state": 1,
+      "hotspots": 0,
+      "wht_bytes": 48,
+      "wht_sha256": "22621d5f9ad3cd324b44a62f6ba533f3ba7418801bb13d76d2786e5bb6bf37b5",
+      "image_sha256": "169b47fe287108523b63ecf9f2c8bda8ed037fa793f36e37fcdc2d8e758d59f6",
+      "decode_identity": "pass"
+    },
+    {
+      "asset_key": "room-36-state-1",
+      "room": 36,
+      "state": 1,
+      "hotspots": 2,
+      "wht_bytes": 112,
+      "wht_sha256": "e19a1c9c25a85eef6fc538bdf6c3ae63c49ea8bacda114117ce4a1f1eb57bd52",
+      "image_sha256": "ccbea8f528902aff19959e08fbc5d50bb2f466847960d2c37a7be41320ae34fa",
+      "decode_identity": "pass"
+    },
+    {
+      "asset_key": "room-31-state-1",
+      "room": 31,
+      "state": 1,
+      "hotspots": 1,
+      "wht_bytes": 81,
+      "wht_sha256": "322bc5a6c58621d88c6a75836d4b6e3bcd02456f7c19939c0434cc5bb2c7f0e0",
+      "image_sha256": "4a83535370c93947209e5f858407a3e0dce57121d8441f058d21917a525c235a",
+      "decode_identity": "pass"
+    }
+  ],
+  "hotspot_generator_validation": {
+    "schema": "woh_hotspot_validation_v1",
+    "scenes": 3,
+    "hotspots": 3,
+    "errors": [],
+    "warnings": [
+      {
+        "asset_key": "room-140-state-1",
+        "kind": "missing_expected_object",
+        "object_id": "INFLATABLE-BOAT",
+        "detail": "Source room dressing not localized. Recorded explicitly as unresolved."
+      },
+      {
+        "asset_key": "room-140-state-1",
+        "kind": "uncertain",
+        "object_id": "INFLATABLE-BOAT",
+        "detail": "The folded plastic pile is visible near the lower right. It is source-backed room dressing, but the current reviewed hotspot command adapter has no preferred parser noun for INFLATABLE-BOAT; left out of WHT1 pending a menu mapping."
+      },
+      {
+        "asset_key": "room-140-state-1",
+        "kind": "uncertain",
+        "object_id": "EXIT-NORTH",
+        "detail": "North/up leads to DAM-ROOM, but the image shows a continuous dam face without a source-established doorway or climb path; no clickable rectangle is assigned."
+      },
+      {
+        "asset_key": "room-36-state-1",
+        "kind": "visual_uncertainty",
+        "object_id": "EXIT-DOWN",
+        "detail": "The source maps DOWN to RIVER-2. The foreground water is the clear continuing river path; no shoreline opening is invented."
+      },
+      {
+        "asset_key": "room-31-state-1",
+        "kind": "visual_uncertainty",
+        "object_id": "EXIT-EAST",
+        "detail": "The large landing visible beside the right bank is the source-established east-shore landing; the room art direction places the camera near this landing."
+      }
+    ]
+  }
+}

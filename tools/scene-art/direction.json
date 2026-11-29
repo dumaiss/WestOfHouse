@@ -1173,7 +1173,7 @@
         "MAZE"
       ],
       "camera": "Low human eye level within a cramped twisting passage.",
-      "composition": "Repeat the shared maze proportions and material treatment without unique decorative navigation clues. Preserve only source-established exits and, where described, the skeleton.",
+      "composition": "Repeat the shared maze proportions and material treatment without unique decorative navigation clues. Depict only plain stone passage forms supported by the room description and exit data; do not add a skeleton or other room-specific prop.",
       "lighting_palette": "Dim gray-brown stone; broad readable edges with deep corners.",
       "assumptions": [
         "Shared passage finish and camera are artistic; all-alike descriptions must stay visually confusable."
@@ -1206,7 +1206,7 @@
         "MAZE"
       ],
       "camera": "Low human eye level within a cramped twisting passage.",
-      "composition": "Repeat the shared maze proportions and material treatment without unique decorative navigation clues. Preserve only source-established exits and, where described, the skeleton.",
+      "composition": "Repeat the shared maze proportions and material treatment without unique decorative navigation clues. Depict only plain stone passage forms supported by the room description and exit data; do not add a skeleton or other room-specific prop.",
       "lighting_palette": "Dim gray-brown stone; broad readable edges with deep corners.",
       "assumptions": [
         "Shared passage finish and camera are artistic; all-alike descriptions must stay visually confusable."
@@ -1729,6 +1729,236 @@
           "SLIDE",
           "STAIRS"
         ]
+      }
+    },
+    "STUDIO": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: no visible room geometry, objects, door, chimney, light source, eyes, silhouettes or highlights. The shared source description says it is pitch black; the room-specific description is not visible.",
+        "omit_source_dressing": [
+          "OWNERS-MANUAL",
+          "CHIMNEY",
+          "PSEUDO-DOOR",
+          "PSEUDO-PAINT"
+        ]
+      }
+    },
+    "EAST-OF-CHASM": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: no visible room geometry, passages, objects, light source, eyes, silhouettes or highlights. The shared source description says it is pitch black; the room-specific description is not visible.",
+        "omit_source_dressing": [
+          "PSEUDO-CHASM"
+        ]
+      }
+    },
+    "TROLL-ROOM": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: no visible room geometry, passages, objects, light source, eyes, silhouettes or highlights. The shared source description says it is pitch black; the room-specific description is not visible.",
+        "omit_source_dressing": [
+          "TROLL",
+          "AXE"
+        ]
+      }
+    },
+    "MAZE-1": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: no visible room geometry, passages, objects, light source, eyes, silhouettes or highlights. The shared source description says it is pitch black; the room-specific description is not visible.",
+        "omit_source_dressing": []
+      }
+    },
+    "MAZE-4": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: no visible room geometry, passages, objects, light source, eyes, silhouettes or highlights. The shared source description says it is pitch black; the room-specific description is not visible.",
+        "omit_source_dressing": []
+      }
+    },
+    "DEAD-END-1": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: no visible room geometry, passages, objects, light source, eyes, silhouettes or highlights. The shared source description says it is pitch black; the room-specific description is not visible.",
+        "omit_source_dressing": []
+      }
+    },
+    "MAZE-3": {
+      "VISIBILITY-DARK": {
+        "visual_treatment": "The shared darkness gate hides the room completely. Render every pixel as pure black; show no stone, skeleton, object silhouette, highlight or visible geometry.",
+        "omit_source_dressing": []
+      },
+      "INITIAL": {
+        "visual_treatment": "Depict the complete room presentation described above.",
+        "omit_source_dressing": []
+      }
+    },
+    "MAZE-5": {
+      "VISIBILITY-DARK": {
+        "visual_treatment": "The shared darkness gate hides the room completely. Render every pixel as pure black; show no stone, skeleton, object silhouette, highlight or visible geometry.",
+        "omit_source_dressing": []
+      },
+      "INITIAL": {
+        "visual_treatment": "Depict the complete room presentation described above.",
+        "omit_source_dressing": []
+      }
+    },
+    "DEAD-END-2": {
+      "VISIBILITY-DARK": {
+        "visual_treatment": "The shared darkness gate hides the room completely. Render every pixel as pure black; show no stone, skeleton, object silhouette, highlight or visible geometry.",
+        "omit_source_dressing": []
+      },
+      "INITIAL": {
+        "visual_treatment": "Depict the complete room presentation described above.",
+        "omit_source_dressing": []
+      }
+    },
+    "MAZE-6": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
+      }
+    },
+    "MAZE-7": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
+      }
+    },
+    "MAZE-8": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
+      }
+    },
+    "DEAD-END-3": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
+      }
+    },
+    "MAZE-14": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
+      }
+    },
+    "MAZE-15": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
+      }
+    },
+    "MAZE-9": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
+      }
+    },
+    "MAZE-10": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
+      }
+    },
+    "MAZE-11": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
+      }
+    },
+    "MAZE-13": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
+      }
+    },
+    "MAZE-12": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
+      }
+    },
+    "DEAD-END-4": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
+      }
+    },
+    "MAZE-2": {
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
       }
     }
   }

@@ -1,0 +1,97 @@
+{
+  "schema": "woh_scene_image_batch_v1",
+  "batch": "forest-outskirts-20261128",
+  "mode": "generate-and-review",
+  "packaging_authorized": false,
+  "limits": {
+    "maximum_rooms": 3,
+    "maximum_image_calls": 12,
+    "calls_used": 3
+  },
+  "queue": "tools/scene-images/automation/queue.json",
+  "queue_input_hashes": {
+    "assets/source/art-direction/manifest.json": "dd628d763139e78a8ca1d644cd54982cb956f2f88b7e5f331821fcc7271bc472",
+    "generated-zil/woh-state-ids.json": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "generated-room-states/room-states.yaml": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+    "tools/scene-art/direction.json": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a",
+    "tools/scene-art/runtime-room-ids.json": "69464b2115c78a0e1e759fc8979485a5c61a0a9b4d7ca171dbda1a4f45fcf6d8"
+  },
+  "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d",
+  "story_source_hashes": {
+    "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+    "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+    "vendor/infocom-zork1/gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e"
+  },
+  "input_hashes": {
+    "assets/source/art-direction/manifest.json": "dd628d763139e78a8ca1d644cd54982cb956f2f88b7e5f331821fcc7271bc472",
+    "generated-zil/woh-state-ids.json": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "generated-room-states/room-states.yaml": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "generated-room-states/room-states.report.json": "68f59f3cd69d97a8c5d43e4e7d989691c7bc33b3cfab05818656115966225d95",
+    "tools/scene-art/runtime-room-ids.json": "69464b2115c78a0e1e759fc8979485a5c61a0a9b4d7ca171dbda1a4f45fcf6d8",
+    "tools/scene-art/direction.json": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a",
+    "assets/source/art-direction/world/continuity.json": "10e778384d35355230bfca9559d5df976db2cef41954bbb9a1a8587f602a6d63",
+    "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+    "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+    "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+    "vendor/infocom-zork1/gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e"
+  },
+  "selected_rooms": [
+    "FOREST-1",
+    "FOREST-2",
+    "FOREST-3"
+  ],
+  "selected_pairs": [
+    {
+      "room": "FOREST-1",
+      "runtime_room": 78,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-78-state-1",
+      "status": "approved",
+      "source_sha256": "61a3dc765f378b9089240a32fd326631d5250f64f241a7f498bb3a7ced096ab4",
+      "rgb_sha256": "b6beda2052aaafc6162a51c2c1001961ecd0f06b98c504b095a55f32bcdedfff",
+      "yae_kimg_sha256": "85b8ab8a3ae1cc3e2d221203663b84f32265f31be208543f272a1bd842d0ef48",
+      "hotspot_sha256": "661e85d136d58670c1b366429c8b15decc6f864bbd58fe0ca065ae3b78e286cd"
+    },
+    {
+      "room": "FOREST-2",
+      "runtime_room": 77,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-77-state-1",
+      "status": "approved",
+      "source_sha256": "0e2f52500f5c2b3a5a2dfb01ddb57757b61923848069807fc1fb94bb8ae8dd04",
+      "rgb_sha256": "c76927186db5678d185c66f745c3a50127022aa9716f27b834a0066a63182073",
+      "yae_kimg_sha256": "c743e171ee400bdcdc4c2a73ef7c932cb631eefef5095f70913a4133fd927d41",
+      "hotspot_sha256": "02d65073185d29a055f8fe9b7f0aa2cb7767de2cdd23ca17d12ce9783cea0f27"
+    },
+    {
+      "room": "FOREST-3",
+      "runtime_room": 76,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-76-state-1",
+      "status": "approved",
+      "source_sha256": "73af568a911896150f8e8b54740b2ad36d5e7af6092451d804cb608b9808fce2",
+      "rgb_sha256": "1cf0f56e2d630217934dc576c4d808ea78d028e71ba50cc7e4154349d42deae5",
+      "yae_kimg_sha256": "857dd892cfd0a5227f68172bba55ed5200c21f7efb4f8b1b5d0256b87254d16e",
+      "hotspot_sha256": "c6df48c9efcc9d631f59d45b7e326ea7cc88d25f8be67f837977ac2bfa301d2e"
+    }
+  ],
+  "jobs": [
+    "assets/source/forest-outskirts-20261128/jobs/FOREST-1.json",
+    "assets/source/forest-outskirts-20261128/jobs/FOREST-2.json",
+    "assets/source/forest-outskirts-20261128/jobs/FOREST-3.json"
+  ],
+  "briefs": [
+    "assets/source/forest-outskirts-20261128/briefs/FOREST-1.md",
+    "assets/source/forest-outskirts-20261128/briefs/FOREST-2.md",
+    "assets/source/forest-outskirts-20261128/briefs/FOREST-3.md"
+  ],
+  "reference_policy": "Text-only direction and continuity references. No approved image exists in the FOREST group; FRIGID-RIVER art is not used as an image reference because it establishes different geology and palette.",
+  "status": "approved",
+  "decisions": [],
+  "approved_by": "user",
+  "approval_note": "User approved all three scenes before starting the next batch."
+}

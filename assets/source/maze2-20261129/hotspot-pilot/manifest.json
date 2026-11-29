@@ -1,0 +1,71 @@
+{
+  "schema": "woh_phase2_pilot_v1",
+  "target": [
+    256,
+    159
+  ],
+  "records": [
+    {
+      "room": "MAZE-2",
+      "runtime_room": 69,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-69-state-1",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/MAZE-2/states/1.json",
+      "phase1_prompt": "../prompts/room-69-state-1.md",
+      "request": "../prompts/room-69-state-1.md",
+      "reference_assets": [
+        "assets/source/maze-continuation-20261129/originals/room-54-state-1.png"
+      ],
+      "operation": "image_gen",
+      "status": "generated",
+      "original": "../originals/room-69-state-1.png",
+      "metadata": "../metadata/room-69-state-1.json",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "rgb_preview": "../previews/rgb/room-69-state-1.png",
+      "yjk_preview": "../previews/yae/room-69-state-1.png",
+      "kimg": "../build/room-69-state-1.img",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ]
+    },
+    {
+      "room": "MAZE-2",
+      "runtime_room": 69,
+      "runtime_state": 2,
+      "symbolic_state": "VISIBILITY-DARK",
+      "asset_key": "room-69-state-2",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/MAZE-2/states/2.json",
+      "phase1_prompt": "../prompts/room-69-state-2.md",
+      "request": "../prompts/room-69-state-2.md",
+      "reference_assets": [
+        "../originals/room-69-state-1.png"
+      ],
+      "operation": "deterministic-black",
+      "status": "generated",
+      "original": "../originals/room-69-state-2.png",
+      "metadata": "../metadata/room-69-state-2.json",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "rgb_preview": "../previews/rgb/room-69-state-2.png",
+      "yjk_preview": "../previews/yae/room-69-state-2.png",
+      "kimg": "../build/room-69-state-2.img",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "woh_image_generation_metadata_v1",
+  "batch": "mountains-20261129",
+  "asset_key": "room-239-state-1",
+  "tool": "built-in imagegen",
+  "call_count": 2,
+  "selected_call_index": 2,
+  "calls": [
+    {
+      "call_index": 1,
+      "operation": "generate",
+      "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-17ed1e89-2ecc-4505-9787-b93ffe31948f.png",
+      "output_sha256": "fea7b15e1fd0bbf1e18bbc3994f8982b7ea53f74670a86b6163537a7ca48f0ad",
+      "prompt_path": "assets/source/mountains-20261129/prompts/room-239-state-1-call-1.md",
+      "prompt_sha256": "ee74cd0083270202549e7b2d051037db2495576040d86da9c2aa90c16d0ea46e",
+      "reference_images": [],
+      "selected": false,
+      "review": "Rejected for a prominent invented foreground trail; preserved as provenance outside the selected originals."
+    },
+    {
+      "call_index": 2,
+      "operation": "precise-object-edit",
+      "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-825f318e-019b-4183-924b-c7284aa932c4.png",
+      "output_sha256": "22298d07e3b71429b2a0f69f3e7ddf2a9b98a848c62756780372cf79e92b6500",
+      "prompt_path": "assets/source/mountains-20261129/prompts/room-239-state-1-call-2.md",
+      "prompt_sha256": "cf77dbb3f3f85e6dff73c5a511705b83e15c73859c3ae443ac230ba9f128ea40",
+      "reference_images": [
+        "call 1 generated image; hash above"
+      ],
+      "selected": true,
+      "review": "Removed the path while retaining forest floor, mountain barrier, framing and palette."
+    }
+  ],
+  "original_path": "assets/source/mountains-20261129/originals/room-239-state-1.png",
+  "original_sha256": "22298d07e3b71429b2a0f69f3e7ddf2a9b98a848c62756780372cf79e92b6500",
+  "dimensions": [
+    1448,
+    1086
+  ],
+  "mode": "RGB",
+  "model_metadata": "Not exposed by tool result.",
+  "reference_hashes": {
+    "assets/source/forest-outskirts-20261128/originals/room-78-state-1.png": "61a3dc765f378b9089240a32fd326631d5250f64f241a7f498bb3a7ced096ab4"
+  },
+  "reference_policy": "Approved FOREST art consulted visually for material and palette continuity only; no reference image attached to generation."
+}

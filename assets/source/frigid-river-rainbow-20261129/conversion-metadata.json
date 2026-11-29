@@ -1,0 +1,70 @@
+{
+  "encoder": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "mode": "yae",
+  "size": "256x159",
+  "resample": "box",
+  "yjk_quality": "optimized",
+  "pairs": [
+    {
+      "asset_key": "room-136-state-1",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_path": "assets/review/frigid-river-rainbow-20261129/rgb/room-136-state-1.png",
+      "rgb_sha256": "2bd2402b47a0862719b8d4bbe5c030a486b0d93e3fc21e11b574eb97ae03e860",
+      "kimg_path": "assets/review/frigid-river-rainbow-20261129/kimg/room-136-state-1.img",
+      "kimg_sha256": "bdebbbc85c90b2555bea61bdffa52cfa67c948d7cf60a92a1f3f45921d0e13ca",
+      "yae_preview_path": "assets/review/frigid-river-rainbow-20261129/yae/room-136-state-1.png",
+      "yae_preview_sha256": "cbbd5fb1cfe4a8cfacf6fb84aaa738e7d6d7c168ae923b1f3d6d5f6bf41c74fd"
+    },
+    {
+      "asset_key": "room-28-state-1",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_path": "assets/review/frigid-river-rainbow-20261129/rgb/room-28-state-1.png",
+      "rgb_sha256": "33fd7ecf0c7fe3db0f932f6543702fa44c713c589920f4c622e80d62f0d6d20a",
+      "kimg_path": "assets/review/frigid-river-rainbow-20261129/kimg/room-28-state-1.img",
+      "kimg_sha256": "3c0c5fc07eeed2de9dbc16208bb65f3c24ad081ab5e5e3d2f03578e4368694c6",
+      "yae_preview_path": "assets/review/frigid-river-rainbow-20261129/yae/room-28-state-1.png",
+      "yae_preview_sha256": "aa429c1cec8502f2407b7b99d02f5a3d8078114dd70dfb9a7ec8adc3c8ea6e0e"
+    },
+    {
+      "asset_key": "room-29-state-1",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        988
+      ],
+      "rgb_path": "assets/review/frigid-river-rainbow-20261129/rgb/room-29-state-1.png",
+      "rgb_sha256": "7d0682ceb1ad28f7e3f62a2d936e66b82c7257b3cd463bd973de3b6e9c9b7929",
+      "kimg_path": "assets/review/frigid-river-rainbow-20261129/kimg/room-29-state-1.img",
+      "kimg_sha256": "15a612482f90fe43e523e25e4d073e98205dee86afad9de367163503f99b7566",
+      "yae_preview_path": "assets/review/frigid-river-rainbow-20261129/yae/room-29-state-1.png",
+      "yae_preview_sha256": "556c039f35506f5e2e259cdf80db1e7df2f7b6540dd81f9448b77effe6c5f5c4"
+    },
+    {
+      "asset_key": "room-29-state-2",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        988
+      ],
+      "rgb_path": "assets/review/frigid-river-rainbow-20261129/rgb/room-29-state-2.png",
+      "rgb_sha256": "9ca85eaa412a4d8cfe445a36814aa44af03c8eed4ae5bcc4092399f1a00e1261",
+      "kimg_path": "assets/review/frigid-river-rainbow-20261129/kimg/room-29-state-2.img",
+      "kimg_sha256": "0a47017c47bf1e4cb0b013adc75102d666b07c954ecdb13cef854af85ea34ba2",
+      "yae_preview_path": "assets/review/frigid-river-rainbow-20261129/yae/room-29-state-2.png",
+      "yae_preview_sha256": "ddace2c4b0c60552195844f67c32dbf78350694e1337ea114b1c85f8529183ca"
+    }
+  ]
+}

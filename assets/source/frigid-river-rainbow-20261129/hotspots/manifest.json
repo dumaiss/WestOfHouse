@@ -1,0 +1,42 @@
+{
+  "schema": "woh_hotspot_pilot_index_v1",
+  "image_size": [
+    256,
+    159
+  ],
+  "pilot_manifest": "assets/source/frigid-river-rainbow-20261129/hotspots/pilot/manifest.json",
+  "scenes": [
+    {
+      "asset_key": "room-136-state-1",
+      "room": 136,
+      "state": 1,
+      "manifest": "scenes/room-136-state-1.json",
+      "binary": "binary/room-136-state-1.wht",
+      "preview": "annotated/room-136-state-1.png"
+    },
+    {
+      "asset_key": "room-28-state-1",
+      "room": 28,
+      "state": 1,
+      "manifest": "scenes/room-28-state-1.json",
+      "binary": "binary/room-28-state-1.wht",
+      "preview": "annotated/room-28-state-1.png"
+    },
+    {
+      "asset_key": "room-29-state-1",
+      "room": 29,
+      "state": 1,
+      "manifest": "scenes/room-29-state-1.json",
+      "binary": "binary/room-29-state-1.wht",
+      "preview": "annotated/room-29-state-1.png"
+    },
+    {
+      "asset_key": "room-29-state-2",
+      "room": 29,
+      "state": 2,
+      "manifest": "scenes/room-29-state-2.json",
+      "binary": "binary/room-29-state-2.wht",
+      "preview": "annotated/room-29-state-2.png"
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "schema": "scene_art_room_bindings_v1",
-  "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d",
-  "compiled_data_sha256": "4e4648ab3ae40f31c1805e16f5e5f45f25a08986c8a2a0d90a35a3bfda551159",
-  "method": "One-based .OBJECT declaration order from matching instrumented ZILf ZAP; derived with existing tools/state-reporting/bindings.py.",
+  "story_sha256": "1cec0d8bc40d0f1fb30046cff6f593b02fb33b5a576f60c3e8facb300cb4b929",
+  "compiled_data_sha256": "91e9810a4e0320e083f32ef0541fce292d7d96da01d5b64452066fd58778fbac",
+  "method": "One-based .OBJECT declaration order from matching current-source instrumented ZILf ZAP; derived with tools/state-reporting/bindings.py.",
   "rooms": {
     "ARAGAIN-FALLS": 29,
     "ATLANTIS-ROOM": 187,

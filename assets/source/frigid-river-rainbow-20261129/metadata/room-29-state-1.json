@@ -1,0 +1,47 @@
+{
+  "schema": "woh_image_generation_metadata_v1",
+  "batch": "frigid-river-rainbow-20261129",
+  "asset_key": "room-29-state-1",
+  "tool": "built-in imagegen",
+  "selected_original_path": "assets/source/frigid-river-rainbow-20261129/originals/room-29-state-1.png",
+  "selected_original_sha256": "0476f4b93fd64c8083f5923a68594d7d9028a5ca9f6565a93c3d92b6d20b964b",
+  "selected_dimensions": [
+    1589,
+    990
+  ],
+  "mode": "RGB",
+  "calls": [
+    {
+      "call_index": 3,
+      "operation": "generate",
+      "tool": "built-in imagegen",
+      "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-21d8b6d6-9683-4445-a932-fc348e06166f.png",
+      "output_sha256": "0476f4b93fd64c8083f5923a68594d7d9028a5ca9f6565a93c3d92b6d20b964b",
+      "dimensions": [
+        1589,
+        990
+      ],
+      "mode": "RGB",
+      "prompt_path": "assets/source/frigid-river-rainbow-20261129/prompts/room-29-state-1-call-1.md",
+      "prompt_sha256": "c747310468b562891fa7576df0d27922e8f71eb6879f52f7a6bb48d47cccce30",
+      "selected": true,
+      "review": "Translucent rainbow anchor accepted as state 1.",
+      "seed": null,
+      "model_metadata": "Not exposed by tool result.",
+      "tool_reference_images": []
+    }
+  ],
+  "continuity_references": [
+    {
+      "path": "assets/source/frigid-river-north-20261128/originals/room-25-state-1.png",
+      "sha256": "763917e44c71bee1e148d9678a0c0d9542cbe07ce381497867651dffe8a01333",
+      "role": "approved river canyon / waterfall palette and distant watercourse"
+    },
+    {
+      "path": "assets/source/frigid-river-north-20261128/originals/room-27-state-1.png",
+      "sha256": "828dfe29d65c17ee907418e5d0264e4b5d080b7d8bd4ee273741dd647209c2c5",
+      "role": "approved pale cliff material, rocky ledges and dark teal river"
+    }
+  ],
+  "reference_policy": "New anchors use approved CANYON-VIEW and CANYON-BOTTOM as textual geology/material guides only; no reference images were attached. Rainbow state 2 edit targets the selected state 1 image."
+}

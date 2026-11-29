@@ -1,0 +1,47 @@
+{
+  "schema": "woh_selected_scene_images_v1",
+  "batch": "frigid-river-north-20261128",
+  "records": [
+    {
+      "asset_key": "room-25-state-1",
+      "room": "Canyon View",
+      "room_id": 25,
+      "state": 1,
+      "original": "assets/source/frigid-river-north-20261128/originals/room-25-state-1.png",
+      "prompt": "assets/source/frigid-river-north-20261128/prompts/room-25-state-1.md",
+      "metadata": "assets/source/frigid-river-north-20261128/metadata/room-25-state-1.json",
+      "rgb_preview": "assets/review/frigid-river-north-20261128/rgb/room-25-state-1.png",
+      "yae_preview": "assets/review/frigid-river-north-20261128/yae/room-25-state-1.png",
+      "hotspot_json": "assets/source/frigid-river-north-20261128/hotspots/room-25-state-1.json",
+      "hotspot_binary": "assets/review/frigid-river-north-20261128/hotspots/binary/room-25-state-1.wht"
+    },
+    {
+      "asset_key": "room-26-state-1",
+      "room": "Rocky Ledge",
+      "room_id": 26,
+      "state": 1,
+      "original": "assets/source/frigid-river-north-20261128/originals/room-26-state-1.png",
+      "prompt": "assets/source/frigid-river-north-20261128/prompts/room-26-state-1.md",
+      "metadata": "assets/source/frigid-river-north-20261128/metadata/room-26-state-1.json",
+      "rgb_preview": "assets/review/frigid-river-north-20261128/rgb/room-26-state-1.png",
+      "yae_preview": "assets/review/frigid-river-north-20261128/yae/room-26-state-1.png",
+      "hotspot_json": "assets/source/frigid-river-north-20261128/hotspots/room-26-state-1.json",
+      "hotspot_binary": "assets/review/frigid-river-north-20261128/hotspots/binary/room-26-state-1.wht"
+    },
+    {
+      "asset_key": "room-27-state-1",
+      "room": "Canyon Bottom",
+      "room_id": 27,
+      "state": 1,
+      "original": "assets/source/frigid-river-north-20261128/originals/room-27-state-1.png",
+      "prompt": "assets/source/frigid-river-north-20261128/prompts/room-27-state-1.md",
+      "metadata": "assets/source/frigid-river-north-20261128/metadata/room-27-state-1.json",
+      "rgb_preview": "assets/review/frigid-river-north-20261128/rgb/room-27-state-1.png",
+      "yae_preview": "assets/review/frigid-river-north-20261128/yae/room-27-state-1.png",
+      "hotspot_json": "assets/source/frigid-river-north-20261128/hotspots/room-27-state-1.json",
+      "hotspot_binary": "assets/review/frigid-river-north-20261128/hotspots/binary/room-27-state-1.wht"
+    }
+  ],
+  "approval_status": "approved",
+  "packaging_authorized": false
+}

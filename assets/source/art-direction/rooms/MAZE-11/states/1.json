@@ -6,19 +6,11 @@
   "runtime_room": 58,
   "runtime_state": 1,
   "symbolic_state": "INITIAL",
-  "condition": true,
-  "extracted_states": [
-    {
-      "id": "INITIAL",
-      "condition": {
-        "op": "true"
-      },
-      "source_refs": [
-        "SRC-ROOM-MAZE-11"
-      ],
-      "method": "equivalent_static_predicate_and_matching_presentation_text"
-    }
-  ],
+  "condition": {
+    "ref": "LIT",
+    "ne": 0
+  },
+  "extracted_states": [],
   "description_ids": [
     "LDESC"
   ],
@@ -47,13 +39,11 @@
     ]
   },
   "state_artistic": {
-    "visual_treatment": "Depict the complete room presentation described above.",
+    "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
     "omit_source_dressing": []
   },
   "invariants": {
-    "canonical_text": [
-      "This is part of a maze of twisty little passages, all alike."
-    ],
+    "canonical_text": [],
     "artistic": {
       "continuity": [
         "MAZE"
@@ -66,7 +56,9 @@
       ]
     }
   },
-  "changes": [],
+  "changes": [
+    "This is part of a maze of twisty little passages, all alike."
+  ],
   "reference": null,
   "asset_key": "room-58-state-1",
   "target": {
@@ -78,7 +70,7 @@
     "source_aspect": "4:3 landscape",
     "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
   },
-  "prompt": "Create one complete static illustration of Maze.\n\nViewpoint: Low human eye level within a cramped twisting passage.\n\nThe scene establishes these features: This is part of a maze of twisty little passages, all alike.\n\nComposition: Repeat the shared maze proportions and material treatment without unique decorative navigation clues. Preserve only source-established exits and, where described, the skeleton.\n\nAppearance of this illustration: Depict the complete room presentation described above.\n\nLighting and color: Dim gray-brown stone; broad readable edges with deep corners.\n\nShared world design: Consistent tight gray-brown passage treatment. Do not add marks, numbers, different colored doors or other navigation clues. Each room retains its own asset even if prompts are similar.\n\nStyle: Painterly adventure-game illustration recalling fine late-1980s and early-1990s computer artwork; natural proportions, restrained brushwork, readable silhouettes and broad tonal masses. Aim for roughly 256 visually significant colors, broad related color regions, controlled shading and clear dark/light separation. No exact RGB-count requirement, photographic color noise, excessive gradients or microtextures.\n\nKeep this room camera, underlying architecture, terrain layout, light direction and palette consistent across its variants. Depict the complete scene, including the appearance stated above.\n\nLandscape source composition near 4:3. Final scene is 256 by 159 pixels. Allow safe center cropping to 256:159, keeping essential subjects inside the central 82.8 percent of source height and away from the side boundaries. Use clear silhouettes and broad readable shapes at that final size.\n\nExclude game UI, borders, captions, labels, readable lettering, photographic detail, pixel grids and enlarged pixels. Do not add characters, significant props, openings or events beyond the established scene. Do not depict an action in progress or a before/after collage.\n",
+  "prompt": "Create one complete static illustration of Maze.\n\nViewpoint: Low human eye level within a cramped twisting passage.\n\nThe scene establishes these features: This is part of a maze of twisty little passages, all alike.\n\nComposition: Repeat the shared maze proportions and material treatment without unique decorative navigation clues. Preserve only source-established exits and, where described, the skeleton.\n\nAppearance of this illustration: Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.\n\nLighting and color: Dim gray-brown stone; broad readable edges with deep corners.\n\nShared world design: Consistent tight gray-brown passage treatment. Do not add marks, numbers, different colored doors or other navigation clues. Each room retains its own asset even if prompts are similar.\n\nStyle: Painterly adventure-game illustration recalling fine late-1980s and early-1990s computer artwork; natural proportions, restrained brushwork, readable silhouettes and broad tonal masses. Aim for roughly 256 visually significant colors, broad related color regions, controlled shading and clear dark/light separation. No exact RGB-count requirement, photographic color noise, excessive gradients or microtextures.\n\nKeep this room camera, underlying architecture, terrain layout, light direction and palette consistent across its variants. Depict the complete scene, including the appearance stated above.\n\nLandscape source composition near 4:3. Final scene is 256 by 159 pixels. Allow safe center cropping to 256:159, keeping essential subjects inside the central 82.8 percent of source height and away from the side boundaries. Use clear silhouettes and broad readable shapes at that final size.\n\nExclude game UI, borders, captions, labels, readable lettering, photographic detail, pixel grids and enlarged pixels. Do not add characters, significant props, openings or events beyond the established scene. Do not depict an action in progress or a before/after collage.\n",
   "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
   "provenance": {
     "scene_file": "assets/source/scene-facts/maze-11.scene.json",
@@ -89,10 +81,16 @@
       "expression": "<ROOM MAZE-11 (IN ROOMS) (LDESC \"This is part of a maze of twisty little passages, all alike.\") (DESC \"Maze\") (NE TO GRATING-ROOM) (DOWN TO MAZE-10) (NW TO MAZE-13) (SW TO MAZE-12) (FLAGS RLANDBIT MAZEBIT)>"
     },
     "mapping_file": "generated-zil/woh-state-ids.json",
-    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "mapping_sha256": "9c42b2a24999631b6100c1ed3c99e0af47a9570f513125d6a6bc6f677f2a5531",
     "dictionary_file": "generated-room-states/room-states.yaml",
-    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
-    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+    "dictionary_sha256": "96d68c45154b7ca64cae50853d64dd6b7447a7550a35bd2edecddc156637c09f",
+    "story_sha256": "fc7a5c948b6ff677ebc2b747f8dd2dfb38616da72f608831a3bd3c8be52c03df"
   },
-  "unresolved": []
+  "unresolved": [
+    {
+      "kind": "legacy_state_relationship_unresolved",
+      "state": "INITIAL",
+      "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+    }
+  ]
 }

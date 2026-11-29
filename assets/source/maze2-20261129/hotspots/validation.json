@@ -1,0 +1,20 @@
+{
+  "schema": "woh_hotspot_validation_v1",
+  "scenes": 2,
+  "hotspots": 0,
+  "errors": [],
+  "warnings": [
+    {
+      "asset_key": "room-69-state-1",
+      "kind": "uncertain",
+      "object_id": "EXIT-SOUTH",
+      "detail": "Source defines exit south to MAZE-1, but its camera-facing location is not established; no directional hotspot is assigned."
+    },
+    {
+      "asset_key": "room-69-state-1",
+      "kind": "uncertain",
+      "object_id": "EXIT-EAST",
+      "detail": "Source defines exit east to MAZE-3, but its camera-facing location is not established; no directional hotspot is assigned."
+    }
+  ]
+}

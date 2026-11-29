@@ -1,0 +1,95 @@
+{
+  "schema": "woh_illustration_job_v1",
+  "batch": "frigid-river-dam-boat-20261129",
+  "room": "RIVER-1",
+  "runtime_room": 36,
+  "status": "awaiting_user_review",
+  "mode": "generate-and-review",
+  "inputs": {
+    "runtime_mapping": "generated-zil/woh-state-ids.json",
+    "runtime_mapping_sha256": "c5898999d3c750cbbfea63b46ee079504ed17c5609765ee94bb46628adb1cce1",
+    "room_specification": "assets/source/art-direction/rooms/RIVER-1/room.json",
+    "room_specification_sha256": "2095d8d247d91b69381879f788da1a2fcc291203f6c7185706a938fe9442453a",
+    "story_sha256": "4e42bbfdcff6b0bdd53ff6ca8e7301f29417479de362d809000867036a9785f6",
+    "zil_source_hashes": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "vendor/infocom-zork1/gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397"
+    },
+    "direction_sha256": "add926486682c881b6ebd5104a3b6f8a8b405c01e9c32f733a0ea1a907b44c62",
+    "scene_facts": "assets/source/scene-facts/river-1.scene.json",
+    "scene_facts_sha256": "e854058ea871ae73410952aa077d82f5071a0c63f0c1de047f4807801f507d39"
+  },
+  "visibility_review": {
+    "status": "pass",
+    "evidence": [
+      "ONBIT is set for this room; source LIT? returns true for rooms with ONBIT.",
+      "No hidden/dark presentation variant applies while ONBIT remains set."
+    ],
+    "blocking_questions": []
+  },
+  "continuity_groups": [
+    "FRIGID-RIVER"
+  ],
+  "references": [
+    {
+      "path": "assets/source/frigid-river-north-20261128/originals/room-27-state-1.png",
+      "sha256": "828dfe29d65c17ee907418e5d0264e4b5d080b7d8bd4ee273741dd647209c2c5",
+      "role": "approved White Cliffs material, Frigid River palette, daylight and painterly treatment"
+    }
+  ],
+  "anchor_state": "INITIAL",
+  "states": [
+    {
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-36-state-1",
+      "specification": "assets/source/art-direction/rooms/RIVER-1/states/1.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/RIVER-1/prompts/1.md",
+      "operation": "generate",
+      "edit_target": null,
+      "changed_features": [],
+      "invariants": [
+        "same Frigid River water, cliff material, daylight palette and painterly continuity as approved references",
+        "only source-backed exits and room features",
+        "no text, labels, map clues, characters or invented significant props"
+      ],
+      "original": "assets/source/frigid-river-dam-boat-20261129/originals/room-36-state-1.png",
+      "generation_prompt": "assets/source/frigid-river-dam-boat-20261129/prompts/room-36-state-1.md",
+      "generation_metadata": "assets/source/frigid-river-dam-boat-20261129/metadata/room-36-state-1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_preview": "assets/review/frigid-river-dam-boat-20261129/rgb/room-36-state-1.png",
+      "yae_preview": "assets/review/frigid-river-dam-boat-20261129/yae/room-36-state-1.png",
+      "kimg": "assets/build/frigid-river-dam-boat-20261129/room-36-state-1.img",
+      "hotspot_observations": "assets/source/frigid-river-dam-boat-20261129/hotspots/observations.json",
+      "hotspot_json": "assets/source/frigid-river-dam-boat-20261129/hotspots/room-36-state-1.json",
+      "hotspot_binary": "assets/build/frigid-river-dam-boat-20261129/room-36-state-1.wht",
+      "output_hashes": {
+        "original_sha256": "b08c8c2bab7a5955a7350ceca9b3978c410f10bd5caf5e181041564d14efecd0",
+        "prompt_sha256": "aa3840edcd3a114e2e3d05091b14ba54709d94b6e4b675901446738d20cd9fb9",
+        "rgb_sha256": "ccbea8f528902aff19959e08fbc5d50bb2f466847960d2c37a7be41320ae34fa",
+        "yae_sha256": "5ff85229845c548d4a4d228c29a11839f557453d51d26c38680341a0a3290fd6",
+        "kimg_sha256": "cf1a9f76626b67fcc565746ccd8e5ec08304fa47bd1aec94f284f73d3b82d8a6",
+        "hotspot_json_sha256": "c74e2449c4698aee019cf2f48617ee41a2a3f7d61ad75d9d94bdc2afff1658b3",
+        "wht_sha256": "e19a1c9c25a85eef6fc538bdf6c3ae63c49ea8bacda114117ce4a1f1eb57bd52",
+        "metadata_sha256": "e8a22705cfda88f491df6703db0820eff92872752e112c46d2c1e1609621dfe0"
+      },
+      "status": "awaiting_user_review",
+      "generation_call_count": 2
+    }
+  ],
+  "limits": {
+    "maximum_calls_per_image": 2,
+    "calls_used": 2
+  },
+  "approval": {
+    "artwork": "pending",
+    "packaging_authorized": false
+  },
+  "blocked_reasons": []
+}

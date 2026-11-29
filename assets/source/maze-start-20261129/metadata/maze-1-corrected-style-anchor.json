@@ -1,0 +1,16 @@
+{
+  "schema": "scene_image_reference_metadata_v1",
+  "image": "assets/source/maze-start-20261129/references/maze-1-corrected-style-anchor.png",
+  "sha256": "4334b946a9b9f1d617769ba2bc208cd9c6a13fc4aab91b3e7cc8be2f6fdf2994",
+  "tool": "built-in image_gen.imagegen",
+  "image_generation_call": 4,
+  "operation": "precise-object-edit",
+  "prompt": "assets/source/maze-start-20261129/prompts/calls/04.md",
+  "prompt_sha256": "12989ee234cfefb920ee4e187488b0cb2afa1fa66e160f24a18c409d23c83d5f",
+  "edit_target": "call 3 generated MAZE-1 candidate, skeleton-bearing; candidate was not persisted, so its source file hash is unavailable",
+  "selected_as_runtime_pair": false,
+  "used_as_reference_for": [
+    5,
+    6
+  ]
+}

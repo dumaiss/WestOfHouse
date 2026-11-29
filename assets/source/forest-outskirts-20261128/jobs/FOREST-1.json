@@ -1,0 +1,135 @@
+{
+  "schema": "woh_illustration_job_v1",
+  "batch": "forest-outskirts-20261128",
+  "room": "FOREST-1",
+  "runtime_room": 78,
+  "continuity_groups": [
+    "FOREST"
+  ],
+  "status": "approved",
+  "mode": "generate-and-review",
+  "inputs": {
+    "runtime_mapping": "generated-zil/woh-state-ids.json",
+    "runtime_mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "room_specification": "assets/source/art-direction/rooms/FOREST-1/room.json",
+    "room_specification_sha256": "c4688a797bc53cc9d5ada8239c1ec6a6a871cf0275377270ca07ad5b8cfebecb",
+    "state_specification_sha256": "3cbf1c380c38d49fd026a3490b714abc4d46425537cca023c205b690705aaf39",
+    "scene_facts": "assets/source/scene-facts/forest-1.scene.json",
+    "scene_facts_sha256": "909fc457c2715342915dcedb5ae9b55ea99f8c5186fc5901cfa569d8fb61a1cf",
+    "room_states_registry": "generated-room-states/room-states.yaml",
+    "room_states_registry_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "room_states_diagnostics": "generated-room-states/room-states.report.json",
+    "room_states_diagnostics_sha256": "68f59f3cd69d97a8c5d43e4e7d989691c7bc33b3cfab05818656115966225d95",
+    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d",
+    "zil_source_hashes": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "vendor/infocom-zork1/gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e"
+    },
+    "direction_sha256": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a",
+    "continuity_sha256": "10e778384d35355230bfca9559d5df976db2cef41954bbb9a1a8587f602a6d63"
+  },
+  "visibility_review": {
+    "status": "passed",
+    "evidence": [
+      "Positive runtime mapping, room/state spec and room-state registry agree on this room\u2019s existing state 1 INITIAL; diagnostics show resolved, no contradictions, observation issues, gaps or uncertainty.",
+      "ONBIT is present; shared DESCRIBE-ROOM uses LIT and LIT? returns true for an ONBIT room."
+    ],
+    "blocking_questions": []
+  },
+  "references": [
+    {
+      "role": "world painterly style and technical limits",
+      "path": "tools/scene-art/direction.json",
+      "sha256": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a"
+    },
+    {
+      "role": "FOREST geography and material continuity",
+      "path": "assets/source/art-direction/world/continuity.json",
+      "sha256": "10e778384d35355230bfca9559d5df976db2cef41954bbb9a1a8587f602a6d63"
+    },
+    {
+      "role": "resource selection; selected runtime pairs not deployed",
+      "path": "assets/manifests/resources.json",
+      "sha256": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071"
+    },
+    {
+      "role": "positive runtime state and invariants",
+      "path": "assets/source/art-direction/rooms/FOREST-1/states/1.json",
+      "sha256": "3cbf1c380c38d49fd026a3490b714abc4d46425537cca023c205b690705aaf39"
+    },
+    {
+      "role": "canonical descriptions, exits and object vocabulary",
+      "path": "assets/source/scene-facts/forest-1.scene.json",
+      "sha256": "909fc457c2715342915dcedb5ae9b55ea99f8c5186fc5901cfa569d8fb61a1cf"
+    }
+  ],
+  "anchor_state": 1,
+  "states": [
+    {
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-78-state-1",
+      "specification": "assets/source/art-direction/rooms/FOREST-1/states/1.json",
+      "specification_sha256": "3cbf1c380c38d49fd026a3490b714abc4d46425537cca023c205b690705aaf39",
+      "phase1_prompt": "assets/source/art-direction/rooms/FOREST-1/prompts/1.md",
+      "phase1_prompt_sha256": "2c5be8e0c8c5e3796afd1e2ac19d188512b7089ddfb983a934e68fe77b076a9f",
+      "operation": "independent_anchor",
+      "edit_target": null,
+      "changed_features": [],
+      "invariants": {
+        "canonical_text": [
+          "This is a forest, with trees in all directions. To the east,\nthere appears to be sunlight."
+        ],
+        "artistic": {
+          "continuity": [
+            "FOREST"
+          ],
+          "camera": "Stand among the trees looking toward the source's eastern brightness.",
+          "composition": "Let trunks create depth while the eastward sunlight remains the guiding visual opening, without inventing a new path.",
+          "lighting_palette": "Filtered green daylight with a restrained brighter east.",
+          "assumptions": [
+            "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+          ]
+        }
+      },
+      "original": "originals/room-78-state-1.png",
+      "generation_prompt": "assets/source/forest-outskirts-20261128/prompts/room-78-state-1.md",
+      "generation_metadata": "metadata/room-78-state-1.json",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        987
+      ],
+      "rgb_preview": "../../review/forest-outskirts-20261128/rgb/room-78-state-1.png",
+      "yae_preview": "../../review/forest-outskirts-20261128/yae/room-78-state-1.png",
+      "kimg": "../../review/forest-outskirts-20261128/kimg/room-78-state-1.img",
+      "hotspot_observations": "assets/source/forest-outskirts-20261128/hotspots/observations.json",
+      "hotspot_json": "assets/source/forest-outskirts-20261128/hotspots/room-78-state-1.json",
+      "hotspot_binary": "assets/review/forest-outskirts-20261128/hotspots/binary/room-78-state-1.wht",
+      "output_hashes": {
+        "original_sha256": "61a3dc765f378b9089240a32fd326631d5250f64f241a7f498bb3a7ced096ab4",
+        "generation_prompt_sha256": "0af5c591ca59e10f5f93eee0d934f7c8de39f42c12b66786eb8a1e9789c749e1",
+        "rgb_sha256": "b6beda2052aaafc6162a51c2c1001961ecd0f06b98c504b095a55f32bcdedfff",
+        "kimg_sha256": "85b8ab8a3ae1cc3e2d221203663b84f32265f31be208543f272a1bd842d0ef48",
+        "yae_preview_sha256": "8534062f6fa37dbd311ce5e0a85e7e1bfa1158d0eeb48a670c9d0a36343aafb6",
+        "hotspot_json_sha256": "661e85d136d58670c1b366429c8b15decc6f864bbd58fe0ca065ae3b78e286cd",
+        "hotspot_binary_sha256": "d8e9dae9ddb11d2273821a2c0651da7a7c514d8031fbe2b4b718d3cf037c98af",
+        "hotspot_preview_sha256": "5a6f9c36847ed390e6e0d85ee1f3ed32653c569d7e5a8e7ef0a7bea2447063dc"
+      },
+      "status": "approved"
+    }
+  ],
+  "limits": {
+    "maximum_calls_per_image": 2,
+    "calls_used": 1
+  },
+  "approval": {
+    "artwork": "approved",
+    "by": "user",
+    "note": "User approved all three scenes before starting the next batch.",
+    "packaging_authorized": false
+  },
+  "blocked_reasons": []
+}

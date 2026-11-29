@@ -1,5 +1,10 @@
 # Phase 1 scene art
 
+For image generation beyond the completed White House area, see the
+[automation prompt pack](../scene-images/automation/README.md). It includes a
+remaining-state inventory, visibility preflight, generation/editing prompts,
+hotspot instructions and a separate integration stage.
+
 Transforms existing `scene_facts_v1` extractions into `scene_art_v1` art
 specifications and standalone English image prompts. It produces no images
 and changes no ZIL, VM, renderer or original scene facts.

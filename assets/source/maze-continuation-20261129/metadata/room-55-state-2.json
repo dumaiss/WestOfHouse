@@ -1,0 +1,20 @@
+{
+  "schema": "woh_generation_metadata_v1",
+  "batch": "maze-continuation-20261129",
+  "room": "DEAD-END-4",
+  "runtime_room": 55,
+  "runtime_state": 2,
+  "symbolic_state": "VISIBILITY-DARK",
+  "asset_key": "room-55-state-2",
+  "operation": "deterministic-black",
+  "selected": true,
+  "original_path": "assets/source/maze-continuation-20261129/originals/room-55-state-2.png",
+  "original_sha256": "1d220f95381fe38268992550adc58d11d27acf568f04fbfdaa589e55f19a8594",
+  "dimensions": [
+    1536,
+    1024
+  ],
+  "prompt_path": "assets/source/maze-continuation-20261129/prompts/room-55-state-2.md",
+  "prompt_sha256": "e2f0828d40642361b74d1e9ae6adaba771dd27da243cabd6016b1c7b85164b45",
+  "reference": null
+}

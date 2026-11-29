@@ -1,0 +1,355 @@
+{
+  "schema": "woh_scene_image_batch_v1",
+  "batch": "maze-continuation-20261129",
+  "status": "approved",
+  "continuity_group": "MAZE",
+  "selected_rooms": [
+    "MAZE-13",
+    "MAZE-12",
+    "DEAD-END-4"
+  ],
+  "limits": {
+    "maximum_rooms": 3,
+    "maximum_image_generation_calls": 12,
+    "image_generation_calls_used": 4
+  },
+  "selection_basis": "Next three eligible rooms in the saved White House traversal walk: MAZE-13, MAZE-12, DEAD-END-4.",
+  "completed_user_decision": "VISIBILITY-DARK state 2 is pure black, per user approval.",
+  "runtime_binding": {
+    "compiled_story": "/tmp/woh-maze-followup/ZORK1.Z3",
+    "story_sha256": "9d821a3b535115b4b8c84ddcd9f971be987a84245e821a5d0fe27e3aaabf9e12",
+    "runtime_rooms": {
+      "MAZE-13": 54,
+      "MAZE-12": 56,
+      "DEAD-END-4": 55
+    }
+  },
+  "input_hashes": {
+    "assets/source/art-direction/manifest.json": "e9dd100bd7ae8830fe711890d5cbf008c272e610b130fa35f70363355af4cc5f",
+    "generated-zil/woh-state-ids.json": "1826e174cd280e6cd8533f4f27428dca1e4c270113986f4e9f9a1cc0dadbcb95",
+    "generated-room-states/room-states.yaml": "4403df879797ebcd3f6204d84c42cdd9487c9fa7ad3c31e19bd288712b190e6c",
+    "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+    "tools/scene-art/direction.json": "9cd69583f14bd0229c7b5dd5cdf69733ea754d9d11aa72f9b2eeca3d0bc19380",
+    "tools/scene-art/runtime-room-ids.json": "7098eafe2b8ec5d55bd99f76358ec8c6492a4bf116c6bab3894cf38fc507d4b0"
+  },
+  "rooms": [
+    {
+      "room": "MAZE-13",
+      "runtime_room": 54,
+      "state": 1,
+      "symbolic_state": "INITIAL",
+      "prompt": "assets/source/maze-continuation-20261129/prompts/room-54-state-1.md",
+      "prompt_sha256": "502af5811c2b1fc0b40af0fbdc97910dabf608acc1238906126c8352d1ef1a61",
+      "room_spec": "assets/source/art-direction/rooms/MAZE-13/room.json",
+      "room_spec_sha256": "8b247e60b78c12e4b1dc97e423d8d11ab5fdd072ce3788c01bb12d2cbb0e70f0",
+      "reference": {
+        "path": "assets/source/maze-dark-trio-20261129/originals/room-53-state-1.png",
+        "sha256": "69ba97f666decc1f4f244b0251d22ae1ebe129327dfd6df3e43a27e49d5883ca",
+        "role": "approved MAZE-14 reference for maze masonry, camera, palette and painterly style"
+      }
+    },
+    {
+      "room": "MAZE-12",
+      "runtime_room": 56,
+      "state": 1,
+      "symbolic_state": "INITIAL",
+      "prompt": "assets/source/maze-continuation-20261129/prompts/room-56-state-1.md",
+      "prompt_sha256": "502af5811c2b1fc0b40af0fbdc97910dabf608acc1238906126c8352d1ef1a61",
+      "room_spec": "assets/source/art-direction/rooms/MAZE-12/room.json",
+      "room_spec_sha256": "4b33adff552c8b2c0e29993e450502508e8a3ef0fff9cc0a9fc0677d1165596c",
+      "reference": {
+        "path": "assets/source/maze-dark-trio-20261129/originals/room-53-state-1.png",
+        "sha256": "69ba97f666decc1f4f244b0251d22ae1ebe129327dfd6df3e43a27e49d5883ca",
+        "role": "approved MAZE-14 reference for maze masonry, camera, palette and painterly style"
+      }
+    },
+    {
+      "room": "DEAD-END-4",
+      "runtime_room": 55,
+      "state": 1,
+      "symbolic_state": "INITIAL",
+      "prompt": "assets/source/maze-continuation-20261129/prompts/room-55-state-1.md",
+      "prompt_sha256": "3feb1dcc1b84f0c5cc3f651f7c5e3295325049cb442994e968ff9dd00787bacb",
+      "room_spec": "assets/source/art-direction/rooms/DEAD-END-4/room.json",
+      "room_spec_sha256": "f6e75c07cf5f6f089e04309f0a593319d82f5bb8a4c2a520b73bb734e1876b67",
+      "reference": {
+        "path": "assets/source/maze-dark-trio-20261129/originals/room-53-state-1.png",
+        "sha256": "69ba97f666decc1f4f244b0251d22ae1ebe129327dfd6df3e43a27e49d5883ca",
+        "role": "approved MAZE-14 reference for maze masonry, camera, palette and painterly style"
+      }
+    }
+  ],
+  "packaging_authorized": false,
+  "unresolved_questions": [
+    "Lit maze exit directions remain visually unlocalized because source facts do not determine their camera-facing positions."
+  ],
+  "selected_generation_calls": 3,
+  "discarded_generation_calls": 1,
+  "pairs": [
+    {
+      "room": "MAZE-13",
+      "runtime_room": 54,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-54-state-1",
+      "status": "approved",
+      "original": "assets/source/maze-continuation-20261129/originals/room-54-state-1.png",
+      "original_sha256": "1e80590c081435fb4d9ebcf4b8881c82d3747a4a87b88cc389244d8ba00a0866",
+      "exact_prompt": "assets/source/maze-continuation-20261129/prompts/room-54-state-1.md",
+      "prompt_sha256": "5e0df390c3aa91e728c3dbd1902dc180f7364849743e5c09b6bc85899043e4e7",
+      "metadata": "assets/source/maze-continuation-20261129/metadata/room-54-state-1.json",
+      "metadata_sha256": "9cb0ac458a863f10b95ebd327f0d957a5a9218f8f44ae98f0c3c7982842239e7",
+      "rgb_preview": "assets/source/maze-continuation-20261129/previews/rgb/room-54-state-1.png",
+      "rgb_sha256": "241c836239e34f0e0e4b31cc87007e472327bff3eb7830e7b2931059f0b67840",
+      "yae_preview": "assets/source/maze-continuation-20261129/previews/yae/room-54-state-1.png",
+      "yae_sha256": "83a309c29be0320bdb8aae5ab7e088ea449dd0e855d8ad39edf887ce065e8b53",
+      "kimg": "assets/source/maze-continuation-20261129/build/room-54-state-1.img",
+      "kimg_sha256": "5dc9441e9ba6be993d350ad564cd3db5cbaa665d8d30692664e50c0338c354ca",
+      "hotspot_json": "assets/source/maze-continuation-20261129/hotspots/scenes/room-54-state-1.json",
+      "wht1": "assets/source/maze-continuation-20261129/hotspots/binary/room-54-state-1.wht",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ],
+      "hotspots": 0,
+      "unresolved_exit_count": 4,
+      "yae_preview_sha256": "83a309c29be0320bdb8aae5ab7e088ea449dd0e855d8ad39edf887ce065e8b53",
+      "kimg_bytes": 40720,
+      "hotspot_json_sha256": "090606e31c53162846959ad9b1c5810b602fea4a31d56fade10091aed3b42986",
+      "wht1_sha256": "e0023d6eed6c92626464070c9df0450494b85171686a98645701ea7ac7d4f7af",
+      "wht1_bytes": 48,
+      "decoded_pair": [
+        54,
+        1
+      ],
+      "hotspot_contact_sheet": "assets/review/maze-continuation-20261129/hotspot-contact-sheet.png"
+    },
+    {
+      "room": "MAZE-13",
+      "runtime_room": 54,
+      "runtime_state": 2,
+      "symbolic_state": "VISIBILITY-DARK",
+      "asset_key": "room-54-state-2",
+      "status": "approved",
+      "original": "assets/source/maze-continuation-20261129/originals/room-54-state-2.png",
+      "original_sha256": "1d220f95381fe38268992550adc58d11d27acf568f04fbfdaa589e55f19a8594",
+      "exact_prompt": "assets/source/maze-continuation-20261129/prompts/room-54-state-2.md",
+      "prompt_sha256": "e2f0828d40642361b74d1e9ae6adaba771dd27da243cabd6016b1c7b85164b45",
+      "metadata": "assets/source/maze-continuation-20261129/metadata/room-54-state-2.json",
+      "metadata_sha256": "273b32f75794606bc3b8bc61c782210f73391a6e0043ce683893999058d7c14e",
+      "rgb_preview": "assets/source/maze-continuation-20261129/previews/rgb/room-54-state-2.png",
+      "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "yae_preview": "assets/source/maze-continuation-20261129/previews/yae/room-54-state-2.png",
+      "yae_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "kimg": "assets/source/maze-continuation-20261129/build/room-54-state-2.img",
+      "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+      "hotspot_json": "assets/source/maze-continuation-20261129/hotspots/scenes/room-54-state-2.json",
+      "wht1": "assets/source/maze-continuation-20261129/hotspots/binary/room-54-state-2.wht",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ],
+      "hotspots": 0,
+      "unresolved_exit_count": 0,
+      "yae_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "kimg_bytes": 40720,
+      "hotspot_json_sha256": "7a043a6a8e471dceaaba90b07c4a72c4fa3bd911a852ef253ac0263eb118825a",
+      "wht1_sha256": "403ce63572e44462b4d7717cff19cea9a741babb493991ebf23504a4dcb24343",
+      "wht1_bytes": 48,
+      "decoded_pair": [
+        54,
+        2
+      ],
+      "hotspot_contact_sheet": "assets/review/maze-continuation-20261129/hotspot-contact-sheet.png"
+    },
+    {
+      "room": "MAZE-12",
+      "runtime_room": 56,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-56-state-1",
+      "status": "approved",
+      "original": "assets/source/maze-continuation-20261129/originals/room-56-state-1.png",
+      "original_sha256": "d22a60c3ca008d651b5cd0ac1753939a723e1a7679845eb045efb55196a9aed2",
+      "exact_prompt": "assets/source/maze-continuation-20261129/prompts/room-56-state-1.md",
+      "prompt_sha256": "beca369d2bebd62d2dd29b6f2bab4962c9056469a71f078213227228ddd30cda",
+      "metadata": "assets/source/maze-continuation-20261129/metadata/room-56-state-1.json",
+      "metadata_sha256": "b0c3948cd035b0439a17393b27c7d89ab55ae51a782cd1fc45a66dfa88801e62",
+      "rgb_preview": "assets/source/maze-continuation-20261129/previews/rgb/room-56-state-1.png",
+      "rgb_sha256": "8110f96cf3368656e018eeefa42983b60c6bdd81d50ba12d94d9d4c9e5e1fd07",
+      "yae_preview": "assets/source/maze-continuation-20261129/previews/yae/room-56-state-1.png",
+      "yae_sha256": "798738f8909277d77a48f38bb5fb10d3afd2b4817069847a8b9185a2a33ec62e",
+      "kimg": "assets/source/maze-continuation-20261129/build/room-56-state-1.img",
+      "kimg_sha256": "a8a4b05966e25eb2f1c29ce048671113642ede99cfe226e22d1564eb8c2c1e73",
+      "hotspot_json": "assets/source/maze-continuation-20261129/hotspots/scenes/room-56-state-1.json",
+      "wht1": "assets/source/maze-continuation-20261129/hotspots/binary/room-56-state-1.wht",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ],
+      "hotspots": 0,
+      "unresolved_exit_count": 4,
+      "yae_preview_sha256": "798738f8909277d77a48f38bb5fb10d3afd2b4817069847a8b9185a2a33ec62e",
+      "kimg_bytes": 40720,
+      "hotspot_json_sha256": "00d1f963fe6fcd0d30f08247d1c9433eea36e40fc3f13fe829ca6c973d5dcd12",
+      "wht1_sha256": "c21cae3c84709314eb7a0b5e5773d41ccfe09752bf72697a2c284b610cc3eb24",
+      "wht1_bytes": 48,
+      "decoded_pair": [
+        56,
+        1
+      ],
+      "hotspot_contact_sheet": "assets/review/maze-continuation-20261129/hotspot-contact-sheet.png"
+    },
+    {
+      "room": "MAZE-12",
+      "runtime_room": 56,
+      "runtime_state": 2,
+      "symbolic_state": "VISIBILITY-DARK",
+      "asset_key": "room-56-state-2",
+      "status": "approved",
+      "original": "assets/source/maze-continuation-20261129/originals/room-56-state-2.png",
+      "original_sha256": "1d220f95381fe38268992550adc58d11d27acf568f04fbfdaa589e55f19a8594",
+      "exact_prompt": "assets/source/maze-continuation-20261129/prompts/room-56-state-2.md",
+      "prompt_sha256": "e2f0828d40642361b74d1e9ae6adaba771dd27da243cabd6016b1c7b85164b45",
+      "metadata": "assets/source/maze-continuation-20261129/metadata/room-56-state-2.json",
+      "metadata_sha256": "c6b1267e683a274abaaeec1991a373f28cfaa63e0f9fb6af22a3e98e0e467c6f",
+      "rgb_preview": "assets/source/maze-continuation-20261129/previews/rgb/room-56-state-2.png",
+      "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "yae_preview": "assets/source/maze-continuation-20261129/previews/yae/room-56-state-2.png",
+      "yae_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "kimg": "assets/source/maze-continuation-20261129/build/room-56-state-2.img",
+      "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+      "hotspot_json": "assets/source/maze-continuation-20261129/hotspots/scenes/room-56-state-2.json",
+      "wht1": "assets/source/maze-continuation-20261129/hotspots/binary/room-56-state-2.wht",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ],
+      "hotspots": 0,
+      "unresolved_exit_count": 0,
+      "yae_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "kimg_bytes": 40720,
+      "hotspot_json_sha256": "e32f26f17fce26423dd0a0494fae794af91c316bdc3deceb3ef7cf716af3433c",
+      "wht1_sha256": "b5ac8e69c3aa79be00221f7d140ff27920b2b619af56ee5ff2275e6161b5faf5",
+      "wht1_bytes": 48,
+      "decoded_pair": [
+        56,
+        2
+      ],
+      "hotspot_contact_sheet": "assets/review/maze-continuation-20261129/hotspot-contact-sheet.png"
+    },
+    {
+      "room": "DEAD-END-4",
+      "runtime_room": 55,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-55-state-1",
+      "status": "approved",
+      "original": "assets/source/maze-continuation-20261129/originals/room-55-state-1.png",
+      "original_sha256": "52fef9fbf460fad8e062d22f7d889d997081d89f859d11dd6047c7130c2772e8",
+      "exact_prompt": "assets/source/maze-continuation-20261129/prompts/room-55-state-1.md",
+      "prompt_sha256": "412212717f4e4cde169195ccead82154160382a93081e1a6f750f76275135db2",
+      "metadata": "assets/source/maze-continuation-20261129/metadata/room-55-state-1.json",
+      "metadata_sha256": "fd3b9d358e6b5e00f177fca085e4abaf0ba11cadc0bb54b3971287188b146f66",
+      "rgb_preview": "assets/source/maze-continuation-20261129/previews/rgb/room-55-state-1.png",
+      "rgb_sha256": "c9ba4665e2ad32735a61931e8a804449eae4b23a479d03bff873ca574cf6f641",
+      "yae_preview": "assets/source/maze-continuation-20261129/previews/yae/room-55-state-1.png",
+      "yae_sha256": "cc6cdd565d6c305cd9ea2a096148326dda574cf4d128e45b101c64f4eb1633c1",
+      "kimg": "assets/source/maze-continuation-20261129/build/room-55-state-1.img",
+      "kimg_sha256": "763256007b985e161ee8f1fa72bf90170ac36213a132344d3fce6a54b23612bc",
+      "hotspot_json": "assets/source/maze-continuation-20261129/hotspots/scenes/room-55-state-1.json",
+      "wht1": "assets/source/maze-continuation-20261129/hotspots/binary/room-55-state-1.wht",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ],
+      "hotspots": 0,
+      "unresolved_exit_count": 1,
+      "yae_preview_sha256": "cc6cdd565d6c305cd9ea2a096148326dda574cf4d128e45b101c64f4eb1633c1",
+      "kimg_bytes": 40720,
+      "hotspot_json_sha256": "af24a9478fa1926c1549267ebfc91ba6d454b2c21f83a2f5a22a5f3f702c72dd",
+      "wht1_sha256": "0848ffd91197faeb94d48b5fefd739e0828051741b7269d9a112e69bde17cf85",
+      "wht1_bytes": 48,
+      "decoded_pair": [
+        55,
+        1
+      ],
+      "hotspot_contact_sheet": "assets/review/maze-continuation-20261129/hotspot-contact-sheet.png"
+    },
+    {
+      "room": "DEAD-END-4",
+      "runtime_room": 55,
+      "runtime_state": 2,
+      "symbolic_state": "VISIBILITY-DARK",
+      "asset_key": "room-55-state-2",
+      "status": "approved",
+      "original": "assets/source/maze-continuation-20261129/originals/room-55-state-2.png",
+      "original_sha256": "1d220f95381fe38268992550adc58d11d27acf568f04fbfdaa589e55f19a8594",
+      "exact_prompt": "assets/source/maze-continuation-20261129/prompts/room-55-state-2.md",
+      "prompt_sha256": "e2f0828d40642361b74d1e9ae6adaba771dd27da243cabd6016b1c7b85164b45",
+      "metadata": "assets/source/maze-continuation-20261129/metadata/room-55-state-2.json",
+      "metadata_sha256": "417ae653b4ab6a05b352d8eb4a4e6231559600169162cca00f84a05fa1fe123c",
+      "rgb_preview": "assets/source/maze-continuation-20261129/previews/rgb/room-55-state-2.png",
+      "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "yae_preview": "assets/source/maze-continuation-20261129/previews/yae/room-55-state-2.png",
+      "yae_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "kimg": "assets/source/maze-continuation-20261129/build/room-55-state-2.img",
+      "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+      "hotspot_json": "assets/source/maze-continuation-20261129/hotspots/scenes/room-55-state-2.json",
+      "wht1": "assets/source/maze-continuation-20261129/hotspots/binary/room-55-state-2.wht",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ],
+      "hotspots": 0,
+      "unresolved_exit_count": 0,
+      "yae_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "kimg_bytes": 40720,
+      "hotspot_json_sha256": "c18f4b7e4f3f25e9e9385b36af59a9fdfbfeb514573003a5d5ad8cad0aecbde0",
+      "wht1_sha256": "750edf5a306608ba527c062f54cd365153ace83af92245c29ce841ab94488b33",
+      "wht1_bytes": 48,
+      "decoded_pair": [
+        55,
+        2
+      ],
+      "hotspot_contact_sheet": "assets/review/maze-continuation-20261129/hotspot-contact-sheet.png"
+    }
+  ],
+  "review_paths": [
+    "assets/review/maze-continuation-20261129/review.md",
+    "assets/review/maze-continuation-20261129/contact-sheet-originals.png",
+    "assets/review/maze-continuation-20261129/contact-sheet-rgb.png",
+    "assets/review/maze-continuation-20261129/contact-sheet-yae.png",
+    "assets/review/maze-continuation-20261129/hotspot-contact-sheet.png",
+    "assets/review/maze-continuation-20261129/metadata/conversion.json"
+  ],
+  "validation": {
+    "scene_art": "passed for 110 rooms and 159 state pairs",
+    "previews": "6 RGB and 6 YJK+YAE at 256x159; YAE optimized KIMG decoded",
+    "darkness": "3 state-2 previews and decoded KIMG payloads are black",
+    "hotspots": "6 JSON tables; 0 hotspots; source exit directions unresolved for lit states only",
+    "wht1": "6 binaries decoded; room/state identity and empty tables confirmed"
+  },
+  "reference": {
+    "path": "assets/source/maze-dark-trio-20261129/originals/room-53-state-1.png",
+    "sha256": "69ba97f666decc1f4f244b0251d22ae1ebe129327dfd6df3e43a27e49d5883ca",
+    "role": "approved shared maze masonry, camera, palette and painterly style reference"
+  },
+  "user_approval": {
+    "artwork": "approved",
+    "by": "user",
+    "packaging_authorized": false
+  }
+}

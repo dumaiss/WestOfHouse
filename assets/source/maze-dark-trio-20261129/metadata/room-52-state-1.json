@@ -1,0 +1,23 @@
+{
+  "room": "MAZE-15",
+  "runtime_room": 52,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-4218cbec-76e3-4fd8-bc65-0912e8fc6644.png",
+  "original_path": "assets/source/maze-dark-trio-20261129/originals/room-52-state-1.png",
+  "dimensions": [
+    1448,
+    1086
+  ],
+  "reference": {
+    "path": "assets/source/maze-corridor-6-8-20261129/originals/room-64-state-1.png",
+    "role": "approved MAZE continuity reference",
+    "sha256": "49a81da68f1a7f0bcd91acff10e659f2134b0ce934cccc8990d378daa4897e14"
+  },
+  "generation_calls": 1,
+  "tool": "built-in image_gen.imagegen",
+  "generation_prompt_file": "assets/source/maze-dark-trio-20261129/prompts/room-52-state-1.md",
+  "generation_prompt_sha256": "dea79456f51dcffaa1dfd0555635beefc629888ea23315016ae953f89bb130d9",
+  "original_sha256": "a53befec131a0a4106df4ae680092230b198e23ced91cf4fac5f11a12dc11c29",
+  "model_and_seed": "Not exposed by built-in image_gen."
+}

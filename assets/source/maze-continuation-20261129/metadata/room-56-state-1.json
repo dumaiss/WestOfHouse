@@ -1,0 +1,31 @@
+{
+  "schema": "woh_generation_metadata_v1",
+  "batch": "maze-continuation-20261129",
+  "room": "MAZE-12",
+  "runtime_room": 56,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "asset_key": "room-56-state-1",
+  "operation": "image_gen",
+  "selected": true,
+  "original_path": "assets/source/maze-continuation-20261129/originals/room-56-state-1.png",
+  "original_sha256": "d22a60c3ca008d651b5cd0ac1753939a723e1a7679845eb045efb55196a9aed2",
+  "dimensions": [
+    1448,
+    1086
+  ],
+  "prompt_path": "assets/source/maze-continuation-20261129/prompts/room-56-state-1.md",
+  "prompt_sha256": "beca369d2bebd62d2dd29b6f2bab4962c9056469a71f078213227228ddd30cda",
+  "reference": {
+    "path": "assets/source/maze-dark-trio-20261129/originals/room-53-state-1.png",
+    "sha256": "69ba97f666decc1f4f244b0251d22ae1ebe129327dfd6df3e43a27e49d5883ca",
+    "role": "approved maze architecture/material/style reference"
+  },
+  "tool": {
+    "name": "built-in image_gen",
+    "call_id": "exec-b34b4885-1c53-42ac-96a1-5962f0d71835.png",
+    "output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-b34b4885-1c53-42ac-96a1-5962f0d71835.png",
+    "transparent_background": false,
+    "reference_mode": "local approved reference image"
+  }
+}

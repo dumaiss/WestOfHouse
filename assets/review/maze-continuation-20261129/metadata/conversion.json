@@ -1,0 +1,100 @@
+{
+  "schema": "woh_scene_conversion_v1",
+  "target": [
+    256,
+    159
+  ],
+  "source_crop": "center crop from 1536x1024 input; box [0,35,1536,989]",
+  "resampling": "Pillow BOX",
+  "mode": "YJK+YAE (KIMG mode 3)",
+  "quality": "optimized",
+  "sharpen": false,
+  "encoder_path": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "records": [
+    {
+      "asset_key": "room-54-state-1",
+      "rgb_sha256": "241c836239e34f0e0e4b31cc87007e472327bff3eb7830e7b2931059f0b67840",
+      "yae_preview_sha256": "83a309c29be0320bdb8aae5ab7e088ea449dd0e855d8ad39edf887ce065e8b53",
+      "kimg_sha256": "5dc9441e9ba6be993d350ad564cd3db5cbaa665d8d30692664e50c0338c354ca",
+      "kimg_bytes": 40720,
+      "hotspot_json_sha256": "090606e31c53162846959ad9b1c5810b602fea4a31d56fade10091aed3b42986",
+      "wht1_sha256": "e0023d6eed6c92626464070c9df0450494b85171686a98645701ea7ac7d4f7af",
+      "wht1_bytes": 48,
+      "decoded_pair": [
+        54,
+        1
+      ]
+    },
+    {
+      "asset_key": "room-54-state-2",
+      "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "yae_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+      "kimg_bytes": 40720,
+      "hotspot_json_sha256": "7a043a6a8e471dceaaba90b07c4a72c4fa3bd911a852ef253ac0263eb118825a",
+      "wht1_sha256": "403ce63572e44462b4d7717cff19cea9a741babb493991ebf23504a4dcb24343",
+      "wht1_bytes": 48,
+      "decoded_pair": [
+        54,
+        2
+      ]
+    },
+    {
+      "asset_key": "room-56-state-1",
+      "rgb_sha256": "8110f96cf3368656e018eeefa42983b60c6bdd81d50ba12d94d9d4c9e5e1fd07",
+      "yae_preview_sha256": "798738f8909277d77a48f38bb5fb10d3afd2b4817069847a8b9185a2a33ec62e",
+      "kimg_sha256": "a8a4b05966e25eb2f1c29ce048671113642ede99cfe226e22d1564eb8c2c1e73",
+      "kimg_bytes": 40720,
+      "hotspot_json_sha256": "00d1f963fe6fcd0d30f08247d1c9433eea36e40fc3f13fe829ca6c973d5dcd12",
+      "wht1_sha256": "c21cae3c84709314eb7a0b5e5773d41ccfe09752bf72697a2c284b610cc3eb24",
+      "wht1_bytes": 48,
+      "decoded_pair": [
+        56,
+        1
+      ]
+    },
+    {
+      "asset_key": "room-56-state-2",
+      "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "yae_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+      "kimg_bytes": 40720,
+      "hotspot_json_sha256": "e32f26f17fce26423dd0a0494fae794af91c316bdc3deceb3ef7cf716af3433c",
+      "wht1_sha256": "b5ac8e69c3aa79be00221f7d140ff27920b2b619af56ee5ff2275e6161b5faf5",
+      "wht1_bytes": 48,
+      "decoded_pair": [
+        56,
+        2
+      ]
+    },
+    {
+      "asset_key": "room-55-state-1",
+      "rgb_sha256": "c9ba4665e2ad32735a61931e8a804449eae4b23a479d03bff873ca574cf6f641",
+      "yae_preview_sha256": "cc6cdd565d6c305cd9ea2a096148326dda574cf4d128e45b101c64f4eb1633c1",
+      "kimg_sha256": "763256007b985e161ee8f1fa72bf90170ac36213a132344d3fce6a54b23612bc",
+      "kimg_bytes": 40720,
+      "hotspot_json_sha256": "af24a9478fa1926c1549267ebfc91ba6d454b2c21f83a2f5a22a5f3f702c72dd",
+      "wht1_sha256": "0848ffd91197faeb94d48b5fefd739e0828051741b7269d9a112e69bde17cf85",
+      "wht1_bytes": 48,
+      "decoded_pair": [
+        55,
+        1
+      ]
+    },
+    {
+      "asset_key": "room-55-state-2",
+      "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "yae_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+      "kimg_bytes": 40720,
+      "hotspot_json_sha256": "c18f4b7e4f3f25e9e9385b36af59a9fdfbfeb514573003a5d5ad8cad0aecbde0",
+      "wht1_sha256": "750edf5a306608ba527c062f54cd365153ace83af92245c29ce841ab94488b33",
+      "wht1_bytes": 48,
+      "decoded_pair": [
+        55,
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "scene_image_generation_calls_v1",
+  "batch": "maze-maze-next-20261129",
+  "total_calls": 3,
+  "maximum_calls": 12,
+  "calls": [
+    {
+      "call": 1,
+      "room": "MAZE-3",
+      "status": "selected",
+      "tool": "built-in image_gen.imagegen",
+      "mode": "generate",
+      "prompt": "assets/source/maze-maze-next-20261129/prompts/calls-68.md",
+      "prompt_sha256": "2126dfa9f14673a2233f607bbcbce22b111680a06791c10f8487bfb4a26c96ba",
+      "selected_original": "assets/source/maze-maze-next-20261129/originals/room-68-state-1.png",
+      "selected_original_sha256": "72ea5fbb69da620ab313888a9d7d01f48bc22da3056d15ceb1430d0719f7aa69",
+      "references": [
+        {
+          "path": "assets/source/maze-start-20261129/references/maze-1-corrected-style-anchor.png",
+          "sha256": "4334b946a9b9f1d617769ba2bc208cd9c6a13fc4aab91b3e7cc8be2f6fdf2994",
+          "role": "shared maze stone, palette and painterly light only"
+        }
+      ]
+    },
+    {
+      "call": 2,
+      "room": "MAZE-5",
+      "status": "selected",
+      "tool": "built-in image_gen.imagegen",
+      "mode": "generate",
+      "prompt": "assets/source/maze-maze-next-20261129/prompts/calls-167.md",
+      "prompt_sha256": "b591ee121ee783ec87cba52b9742f567ce739d1068a58e0316db93868755f0a4",
+      "selected_original": "assets/source/maze-maze-next-20261129/originals/room-167-state-1.png",
+      "selected_original_sha256": "eccbe7b909842cfbf3c4e59ab2dfcd7fbe3e68fc426ccc51fba673a5a2ab2510",
+      "references": [
+        {
+          "path": "assets/source/maze-start-20261129/references/maze-1-corrected-style-anchor.png",
+          "sha256": "4334b946a9b9f1d617769ba2bc208cd9c6a13fc4aab91b3e7cc8be2f6fdf2994",
+          "role": "shared maze stone, palette and painterly light only"
+        }
+      ]
+    },
+    {
+      "call": 3,
+      "room": "DEAD-END-2",
+      "status": "selected",
+      "tool": "built-in image_gen.imagegen",
+      "mode": "generate",
+      "prompt": "assets/source/maze-maze-next-20261129/prompts/calls-65.md",
+      "prompt_sha256": "a04923399a9804f4d712aaf9b323e2547656820721dcd19cfe9ea12ad2c7d07e",
+      "selected_original": "assets/source/maze-maze-next-20261129/originals/room-65-state-1.png",
+      "selected_original_sha256": "349c366f728434c3fd113bee19b40ce8d76e2bcc63cc65e0f9ff76fbf7d26624",
+      "references": [
+        {
+          "path": "assets/source/maze-start-20261129/references/maze-1-corrected-style-anchor.png",
+          "sha256": "4334b946a9b9f1d617769ba2bc208cd9c6a13fc4aab91b3e7cc8be2f6fdf2994",
+          "role": "shared maze stone, palette and painterly light only"
+        }
+      ]
+    }
+  ]
+}

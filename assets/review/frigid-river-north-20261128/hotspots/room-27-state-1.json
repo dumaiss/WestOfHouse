@@ -1,0 +1,209 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 27,
+  "state": 1,
+  "room_name": "Canyon Bottom",
+  "binding": "mapped",
+  "asset_key": "room-27-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/frigid-river-north-20261128/rgb/room-27-state-1.png",
+    "sha256": "16a50b7ae54cd5a99166f1a16114deb171331db6346b81657de26d9dec33b6b5",
+    "original_path": "assets/source/frigid-river-north-20261128/originals/room-27-state-1.png",
+    "original_sha256": "828dfe29d65c17ee907418e5d0264e4b5d080b7d8bd4ee273741dd647209c2c5",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "CLIMBABLE-CLIFF",
+      "label": "Cliff wall",
+      "rect": [
+        203,
+        26,
+        53,
+        99
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "A near-vertical pale canyon wall fills this area; canonical room facts say the walls may be climbable.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine cliff",
+          "source_refs": [
+            "SRC-OBJECT-CLIMBABLE-CLIFF"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "label": "Climb",
+          "command": "climb cliff",
+          "source_refs": [
+            "SRC-OBJECT-CLIMBABLE-CLIFF"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 134,
+            "expression": "<SYNTAX CLIMB OBJECT (FIND CLIMBBIT) (ON-GROUND IN-ROOM) = V-CLIMB-FOO>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/1",
+        "source_refs": [
+          "SRC-OBJECT-CLIMBABLE-CLIFF"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-UP",
+      "label": "Climb up",
+      "rect": [
+        176,
+        101,
+        79,
+        58
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "The rocky slope at the right edge leads upward; source maps UP to Rocky Ledge.",
+      "actions": [
+        {
+          "label": "Go up",
+          "command": "up",
+          "source_refs": [
+            "SRC-ROOM-CANYON-BOTTOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction established by source room exit."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-CANYON-BOTTOM"
+        ]
+      }
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-NORTH",
+      "label": "North path",
+      "rect": [
+        126,
+        82,
+        62,
+        47
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The narrow north path runs from the foreground toward the center-right middle distance; rectangle follows the visible path.",
+      "actions": [
+        {
+          "label": "Go north",
+          "command": "north",
+          "source_refs": [
+            "SRC-ROOM-CANYON-BOTTOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction established by source room exit."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-CANYON-BOTTOM"
+        ]
+      }
+    },
+    {
+      "id": "h4",
+      "object_id": "RIVER",
+      "label": "Runoff",
+      "rect": [
+        0,
+        126,
+        142,
+        33
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The small blue runoff channel crosses the bottom of the final crop.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine river",
+          "source_refs": [
+            "SRC-OBJECT-RIVER"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/2",
+        "source_refs": [
+          "SRC-OBJECT-RIVER"
+        ]
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "GLOBAL-WATER",
+      "status": "not_visible",
+      "detail": "The scenery shows the runoff channel represented by RIVER; no separate water object or target is distinguishable."
+    }
+  ],
+  "localization": {
+    "method": "Direct inspection of exact final 256x159 RGB crops; coordinates estimated from native-size pixels. Canyon Bottom uses the user-authorized runtime INITIAL binding.",
+    "observations": "assets/source/frigid-river-north-20261128/hotspots/observations.json",
+    "observations_sha256": "8ddebbb6b8c72ae8705020ffd8cc86cf5fb45bb93d8809f6c9de321d85add2ad"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/canyon-bottom.scene.json",
+    "scene_sha256": "56353fb591aef407d415b2a65a6752160bda3a2ccf9f184a241ff6e0cf5d0eb8",
+    "zil_source_sha256": {
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740"
+    },
+    "phase1_specification": "assets/source/art-direction/rooms/CANYON-BOTTOM/states/1.json",
+    "pilot_manifest": "assets/source/frigid-river-north-20261128/manifest.json"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

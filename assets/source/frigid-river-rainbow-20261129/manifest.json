@@ -1,0 +1,67 @@
+{
+  "schema": "woh_image_batch_v1",
+  "batch": "frigid-river-rainbow-20261129",
+  "status": "approved",
+  "selected_rooms": [
+    "END-OF-RAINBOW",
+    "ON-RAINBOW",
+    "ARAGAIN-FALLS"
+  ],
+  "selected_pairs": [
+    "room-29-state-1",
+    "room-29-state-2",
+    "room-136-state-1",
+    "room-28-state-1"
+  ],
+  "continuity_group": "FRIGID-RIVER",
+  "maximum_rooms": 3,
+  "maximum_image_calls": 12,
+  "calls_used": 6,
+  "call_limit_note": "One pair used three calls after the first two edits failed visual-distinction review; total calls remain within the user-authorized cap.",
+  "input_sha256": {
+    "assets/source/art-direction/manifest.json": "dd628d763139e78a8ca1d644cd54982cb956f2f88b7e5f331821fcc7271bc472",
+    "generated-zil/woh-state-ids.json": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "generated-room-states/room-states.yaml": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+    "tools/scene-art/direction.json": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a",
+    "tools/scene-art/runtime-room-ids.json": "69464b2115c78a0e1e759fc8979485a5c61a0a9b4d7ca171dbda1a4f45fcf6d8"
+  },
+  "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d",
+  "references": [
+    {
+      "path": "assets/source/frigid-river-north-20261128/originals/room-25-state-1.png",
+      "sha256": "763917e44c71bee1e148d9678a0c0d9542cbe07ce381497867651dffe8a01333",
+      "role": "approved river canyon / waterfall palette and distant watercourse"
+    },
+    {
+      "path": "assets/source/frigid-river-north-20261128/originals/room-27-state-1.png",
+      "sha256": "828dfe29d65c17ee907418e5d0264e4b5d080b7d8bd4ee273741dd647209c2c5",
+      "role": "approved pale cliff material, rocky ledges and dark teal river"
+    }
+  ],
+  "jobs": [
+    "jobs/END-OF-RAINBOW.json",
+    "jobs/ON-RAINBOW.json",
+    "jobs/ARAGAIN-FALLS.json"
+  ],
+  "review_directory": "assets/review/frigid-river-rainbow-20261129",
+  "approval": {
+    "artwork": "approved",
+    "by": "user",
+    "packaging_authorized": false
+  },
+  "review_paths": {
+    "notes": "assets/review/frigid-river-rainbow-20261129/review.md",
+    "originals": "assets/review/frigid-river-rainbow-20261129/contact-sheet-originals.png",
+    "rgb": "assets/review/frigid-river-rainbow-20261129/contact-sheet-rgb.png",
+    "yae": "assets/review/frigid-river-rainbow-20261129/contact-sheet-yae.png",
+    "hotspots": "assets/review/frigid-river-rainbow-20261129/hotspots/contact-sheet.png",
+    "hotspot_validation": "assets/source/frigid-river-rainbow-20261129/hotspots/validation.json"
+  },
+  "build_staging": {
+    "path": "assets/build/frigid-river-rainbow-20261129",
+    "packaged": false,
+    "kimg_count": 4,
+    "wht1_count": 4
+  }
+}

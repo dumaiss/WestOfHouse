@@ -2,11 +2,16 @@
 
 Current packaging and app integration: [assets/README.md](../../assets/README.md).
 This tool retains the independent Phase 2B review/compiler workflow.
+For new room batches, use the
+[automation prompt pack](../scene-images/automation/README.md). The original
+pilot's unbound Attic is historical; the current runtime has Attic states 1
+(lit) and 2 (pitch black). Always read the current mapping for a new batch.
 
 1. Read the selected Phase 2 manifest and the relevant Phase 1 room/state
    specification. Use the selected original and final RGB preview, including
    revisions. Never choose an older candidate merely because its filename is
-   shorter. Do not invent a state for the unbound Attic.
+   shorter. Never assign a positive state to an old unbound concept without
+   verifying the current authoritative binding.
 2. Inspect the **actual final 256×159 preview** with a vision-capable model.
    An enlarged nearest-neighbor diagnostic is useful. The high-resolution
    source may help identify objects, but rectangle estimates must refer to the
@@ -33,7 +38,8 @@ This tool retains the independent Phase 2B review/compiler workflow.
    misses the target. Regenerate after editing observations. The observations
    are the source of truth, so manual edits to generated manifests will be
    rejected as drift.
-7. Run the tests and parser checker. Keep the JSON, binaries, diagnostic sheet
+7. Run tests and the parser checker when requested. Always perform the required
+   artifact format, hash, bounds and source checks. Keep JSON, binaries, diagnostic sheet
    and warnings together for human review. Verify that source artwork hashes
    remain unchanged. Do not pack a KRES or install tables into WOH at this stage.
 

@@ -1,0 +1,41 @@
+{
+  "schema": "woh_image_generation_metadata_v1",
+  "batch": "forest-trails-20261128",
+  "asset_key": "room-75-state-1",
+  "call_index": 5,
+  "tool": "built-in imagegen",
+  "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-04a995c1-64af-4d14-a8aa-119b41efd9f8.png",
+  "original_path": "assets/source/forest-trails-20261128/originals/room-75-state-1.png",
+  "original_sha256": "4cef315d7c58ebd3407c467d9fa078c532919ffb051bdc1d50c15595680402eb",
+  "prompt_path": "assets/source/forest-trails-20261128/prompts/room-75-state-1.md",
+  "prompt_sha256": "c16f5dde494e703b58f1d67222fc8691febff9b1e00d4cc0114601da50d6dc49",
+  "tool_reference_images": [],
+  "reference_policy": "Approved FOREST art was consulted as textual palette/material continuity only; no image file was attached.",
+  "reference_hashes": {
+    "assets/source/forest-outskirts-20261128/originals/room-78-state-1.png": "61a3dc765f378b9089240a32fd326631d5250f64f241a7f498bb3a7ced096ab4"
+  },
+  "dimensions": [
+    1591,
+    988
+  ],
+  "mode": "RGB",
+  "seed": null,
+  "model_metadata": "Not exposed by tool result.",
+  "crop_box": [
+    0,
+    0,
+    1590,
+    988
+  ],
+  "rgb_preview": "assets/review/forest-trails-20261128/rgb/room-75-state-1.png",
+  "rgb_sha256": "2aac7fb2ea6e721e71398013cef072029de3e0ac0503dcef52a60c46a7a71292",
+  "kimg": "assets/review/forest-trails-20261128/kimg/room-75-state-1.img",
+  "kimg_sha256": "732f1994939922ba9060367f71905bbaca1b77b918bee8275f4ce8785a214c7c",
+  "yae_preview": "assets/review/forest-trails-20261128/yae/room-75-state-1.png",
+  "yae_preview_sha256": "d07fd6b94c7eceb19e35556de3df2768b430654f576e5fc034928a33ead48d10",
+  "encoder_path": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "encoder_mode": "yae",
+  "encoder_quality": "optimized",
+  "resampling": "Pillow BOX to 256x159 after crop"
+}

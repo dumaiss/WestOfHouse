@@ -1,0 +1,168 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 143,
+  "state": 2,
+  "room_name": "GRATING-CLEARING",
+  "binding": "mapped",
+  "asset_key": "room-143-state-2",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/forest-trails-20261128/rgb/room-143-state-2.png",
+    "sha256": "b5ea24e19d0c5b09bf85e4531d537282579f7a249c64c362cacfb23e66871c4c",
+    "original_path": "assets/source/forest-trails-20261128/originals/room-143-state-2.png",
+    "original_sha256": "347c5b6d1730d6f51d85bc95ef1b67becbc22fe3a55ccfb89944196b1d632a10",
+    "crop_box": [
+      0,
+      0,
+      1591,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-SOUTH",
+      "label": "South path",
+      "rect": [
+        92,
+        26,
+        78,
+        50
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The Phase 1 camera looks directly toward the canonical southbound trail; the central receding path is the visible south exit.",
+      "actions": [
+        {
+          "label": "Go south",
+          "command": "south",
+          "source_refs": [
+            "SRC-ROOM-GRATING-CLEARING"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/4",
+        "source_refs": [
+          "SRC-ROOM-GRATING-CLEARING"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "LEAVES",
+      "label": "Leaves",
+      "rect": [
+        47,
+        84,
+        195,
+        65
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Leaf clusters cover the former grate location; this broad target captures the depicted pile without claiming a visible grate.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine leaves",
+          "source_refs": [
+            "SRC-OBJECT-LEAVES"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "label": "Look",
+          "command": "look under leaves",
+          "source_refs": [
+            "SRC-OBJECT-LEAVES"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 297,
+            "expression": "<SYNTAX LOOK = V-LOOK>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "label": "Take",
+          "command": "take leaves",
+          "source_refs": [
+            "SRC-OBJECT-LEAVES"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 469,
+            "expression": "<SYNTAX TAKE OBJECT (FIND TAKEBIT) (ON-GROUND IN-ROOM MANY) = V-TAKE PRE-TAKE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-LEAVES"
+        ]
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "GRATE",
+      "status": "concealed",
+      "detail": "This state has leaf-covered ground and no visible grating or descent."
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "status": "uncertain",
+      "detail": "The image establishes a forest clearing but does not visually distinguish the east and west destinations."
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "status": "uncertain",
+      "detail": "The image establishes a forest clearing but does not visually distinguish the east and west destinations."
+    },
+    {
+      "object_id": "WHITE-HOUSE",
+      "status": "not_visible",
+      "detail": "The white house is not visible from this forest clearing."
+    }
+  ],
+  "localization": {
+    "method": "Vision inspection of each final 256x159 RGB preview and YJK+YAE contact sheet. Rectangles estimated directly in final RGB pixels. Directional exits are localized only where the Phase 1 camera and visible passage support the mapping. No keyword/template localization.",
+    "observations": "assets/source/forest-trails-20261128/hotspots/observations.json",
+    "observations_sha256": "02c4216b1bb1ce9bb4de2930af9b2ac50d61f8ecba3b646242d5f33ff5b15e4d"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/grating-clearing.scene.json",
+    "scene_sha256": "456a795ae593d57e968907b18f88df65b067e50b815095850da95963bfffc686",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "assets/source/art-direction/rooms/GRATING-CLEARING/states/2.json",
+    "pilot_manifest": "assets/source/forest-trails-20261128/hotspots/pilot/manifest.json"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

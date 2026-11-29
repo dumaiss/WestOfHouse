@@ -1,0 +1,195 @@
+{
+  "schema": "woh_phase2_pilot_v1",
+  "target": [
+    256,
+    159
+  ],
+  "records": [
+    {
+      "room": "MAZE-15",
+      "runtime_room": 52,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-52-state-1",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/MAZE-15/states/1.json",
+      "phase1_prompt": "prompts/room-52-state-1.md",
+      "request": "prompts/room-52-state-1.md",
+      "reference_assets": [
+        "room-64-state-1"
+      ],
+      "operation": "generate",
+      "status": "generated",
+      "original": "originals/room-52-state-1.png",
+      "metadata": "metadata/room-52-state-1.json",
+      "source_size": [
+        1448,
+        1086
+      ],
+      "rgb_preview": "previews/rgb/room-52-state-1.png",
+      "yjk_preview": "previews/yae/room-52-state-1.png",
+      "kimg": "build/room-52-state-1.img",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    },
+    {
+      "room": "MAZE-15",
+      "runtime_room": 52,
+      "runtime_state": 2,
+      "symbolic_state": "VISIBILITY-DARK",
+      "asset_key": "room-52-state-2",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/MAZE-15/states/2.json",
+      "phase1_prompt": "prompts/room-52-state-2.md",
+      "request": "prompts/room-52-state-2.md",
+      "reference_assets": [
+        "room-52-state-1"
+      ],
+      "operation": "deterministic-black",
+      "status": "generated",
+      "original": "originals/room-52-state-2.png",
+      "metadata": "metadata/room-52-state-2.json",
+      "source_size": [
+        1440,
+        900
+      ],
+      "rgb_preview": "previews/rgb/room-52-state-2.png",
+      "yjk_preview": "previews/yae/room-52-state-2.png",
+      "kimg": "build/room-52-state-2.img",
+      "crop_box": [
+        0,
+        3,
+        1440,
+        897
+      ]
+    },
+    {
+      "room": "MAZE-14",
+      "runtime_room": 53,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-53-state-1",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/MAZE-14/states/1.json",
+      "phase1_prompt": "prompts/room-53-state-1.md",
+      "request": "prompts/room-53-state-1.md",
+      "reference_assets": [
+        "room-64-state-1"
+      ],
+      "operation": "generate",
+      "status": "generated",
+      "original": "originals/room-53-state-1.png",
+      "metadata": "metadata/room-53-state-1.json",
+      "source_size": [
+        1448,
+        1086
+      ],
+      "rgb_preview": "previews/rgb/room-53-state-1.png",
+      "yjk_preview": "previews/yae/room-53-state-1.png",
+      "kimg": "build/room-53-state-1.img",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    },
+    {
+      "room": "MAZE-14",
+      "runtime_room": 53,
+      "runtime_state": 2,
+      "symbolic_state": "VISIBILITY-DARK",
+      "asset_key": "room-53-state-2",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/MAZE-14/states/2.json",
+      "phase1_prompt": "prompts/room-53-state-2.md",
+      "request": "prompts/room-53-state-2.md",
+      "reference_assets": [
+        "room-53-state-1"
+      ],
+      "operation": "deterministic-black",
+      "status": "generated",
+      "original": "originals/room-53-state-2.png",
+      "metadata": "metadata/room-53-state-2.json",
+      "source_size": [
+        1440,
+        900
+      ],
+      "rgb_preview": "previews/rgb/room-53-state-2.png",
+      "yjk_preview": "previews/yae/room-53-state-2.png",
+      "kimg": "build/room-53-state-2.img",
+      "crop_box": [
+        0,
+        3,
+        1440,
+        897
+      ]
+    },
+    {
+      "room": "DEAD-END-3",
+      "runtime_room": 61,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-61-state-2",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/DEAD-END-3/states/1.json",
+      "phase1_prompt": "prompts/room-61-state-1.md",
+      "request": "prompts/room-61-state-1.md",
+      "reference_assets": [
+        "room-64-state-1"
+      ],
+      "operation": "generate",
+      "status": "generated",
+      "original": "originals/room-61-state-1.png",
+      "metadata": "metadata/room-61-state-1.json",
+      "source_size": [
+        1448,
+        1086
+      ],
+      "rgb_preview": "previews/rgb/room-61-state-1.png",
+      "yjk_preview": "previews/yae/room-61-state-1.png",
+      "kimg": "build/room-61-state-1.img",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    },
+    {
+      "room": "DEAD-END-3",
+      "runtime_room": 61,
+      "runtime_state": 2,
+      "symbolic_state": "VISIBILITY-DARK",
+      "asset_key": "room-61-state-2",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/DEAD-END-3/states/2.json",
+      "phase1_prompt": "../prompts/room-61-state-2.md",
+      "request": "../prompts/room-61-state-2.md",
+      "reference_assets": [
+        "room-61-state-1"
+      ],
+      "operation": "deterministic-black",
+      "status": "generated",
+      "original": "originals/room-61-state-2.png",
+      "metadata": "metadata/room-61-state-2.json",
+      "source_size": [
+        1440,
+        900
+      ],
+      "rgb_preview": "previews/rgb/room-61-state-2.png",
+      "yjk_preview": "previews/yae/room-61-state-2.png",
+      "kimg": "build/room-61-state-2.img",
+      "crop_box": [
+        0,
+        0,
+        1440,
+        894
+      ]
+    }
+  ]
+}

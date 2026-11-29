@@ -1,0 +1,20 @@
+{
+  "asset_key": "room-148-state-1",
+  "tool": "built-in image_gen",
+  "use_case": "illustration-story",
+  "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-28f04cf9-244d-45db-a134-9cbf7985ff2f.png",
+  "copied_to": "assets/source/caves-gallery-20261129/originals/room-148-state-1.png",
+  "output_dimensions": [
+    1590,
+    989
+  ],
+  "output_sha256": "ab939d58910e07cbf9a84d88b216a864f77c1e8cecbad9e2abe80b8d4f9c3254",
+  "reference": [],
+  "reference_policy": "Text-only CAVES continuity; no approved CAVES artwork available.",
+  "call_count": 1,
+  "revision": 0,
+  "selection": "selected original",
+  "exact_prompt_path": "assets/source/caves-gallery-20261129/prompts/room-148-state-1.md",
+  "exact_prompt_sha256": "e658ae1820c4c4ff8c945c53b12b7dbcf3498fe4e3b1294cc03c1a3b0271e000",
+  "tool_metadata": "ImageGen provenance embedded in generated PNG (C2PA)."
+}

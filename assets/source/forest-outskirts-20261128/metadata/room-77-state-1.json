@@ -1,0 +1,39 @@
+{
+  "schema": "woh_image_generation_metadata_v1",
+  "asset_key": "room-77-state-1",
+  "batch": "forest-outskirts-20261128",
+  "tool": "image_gen.imagegen",
+  "call_index": 2,
+  "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-ab648144-f1ce-4ad1-bb0a-caa13746db1c.png",
+  "selected_original": "assets/source/forest-outskirts-20261128/originals/room-77-state-1.png",
+  "prompt": "assets/source/forest-outskirts-20261128/prompts/room-77-state-1.md",
+  "prompt_sha256": "9f54a2c72f438cdbf315eb7d880d0e37b7483904ab5837f77d68d21aba888c94",
+  "reference_roles": [
+    "tools/scene-art/direction.json (text only)",
+    "assets/source/art-direction/world/continuity.json (text only)"
+  ],
+  "reference_images": [],
+  "tool_model_seed_metadata": "not exposed by image-generation tool",
+  "width": 1591,
+  "height": 989,
+  "mode": "RGB",
+  "original_sha256": "0e2f52500f5c2b3a5a2dfb01ddb57757b61923848069807fc1fb94bb8ae8dd04",
+  "review_notes": "Dim but legible canopy; large trunks and filtered light continue FOREST materials; visible ground passages remain scene-specific.",
+  "crop_box": [
+    0,
+    0,
+    1591,
+    988
+  ],
+  "rgb_preview": "assets/review/forest-outskirts-20261128/rgb/room-77-state-1.png",
+  "rgb_sha256": "c76927186db5678d185c66f745c3a50127022aa9716f27b834a0066a63182073",
+  "yae_kimg": "assets/review/forest-outskirts-20261128/kimg/room-77-state-1.img",
+  "yae_kimg_sha256": "c743e171ee400bdcdc4c2a73ef7c932cb631eefef5095f70913a4133fd927d41",
+  "yae_preview": "assets/review/forest-outskirts-20261128/yae/room-77-state-1.png",
+  "yae_preview_sha256": "fe42e94b84aaf596bd2e24ea450e451bfb21f445451a3536afce4bb460ce1b0b",
+  "encoder_path": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "encoder_mode": "yae",
+  "yjk_quality": "optimized",
+  "resampling": "center crop then Pillow BOX to 256x159; SDK encoder was given already sized input"
+}

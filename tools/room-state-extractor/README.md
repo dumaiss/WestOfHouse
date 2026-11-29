@@ -68,10 +68,11 @@ prevents deterministic selection; the report lists its blocking reasons.
 
 ## House-room extraction
 
-Attic and Living Room are now ready. Attic and Cellar also include the shared
-`LIT == 0` darkness presentation; their existing lit identity remains state 1
-and darkness is state 2. This is explicitly reviewed house-area coverage, not
-a claim that visibility has been modeled for every underground room. Shared object handlers are traversed with
+Attic and Living Room are now ready. Attic, Cellar, Studio, East of Chasm and
+Troll Room also include the shared `LIT == 0` darkness presentation; each
+existing lit identity remains state 1 and darkness is state 2. This is
+explicitly reviewed coverage, not a claim that visibility has been modeled for
+every underground room. Shared object handlers are traversed with
 ordered, statically provable room guards, so rope actions restricted to the
 Dome Room do not create Attic states. A validated full-room LOOK partition
 absorbs supported action replies affecting the same described fixtures. This

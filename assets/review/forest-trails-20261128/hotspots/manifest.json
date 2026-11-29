@@ -1,0 +1,50 @@
+{
+  "schema": "woh_hotspot_pilot_index_v1",
+  "image_size": [
+    256,
+    159
+  ],
+  "pilot_manifest": "assets/source/forest-trails-20261128/hotspots/pilot/manifest.json",
+  "scenes": [
+    {
+      "asset_key": "room-143-state-1",
+      "room": 143,
+      "state": 1,
+      "manifest": "scenes/room-143-state-1.json",
+      "binary": "binary/room-143-state-1.wht",
+      "preview": "annotated/room-143-state-1.png"
+    },
+    {
+      "asset_key": "room-143-state-2",
+      "room": 143,
+      "state": 2,
+      "manifest": "scenes/room-143-state-2.json",
+      "binary": "binary/room-143-state-2.wht",
+      "preview": "annotated/room-143-state-2.png"
+    },
+    {
+      "asset_key": "room-143-state-3",
+      "room": 143,
+      "state": 3,
+      "manifest": "scenes/room-143-state-3.json",
+      "binary": "binary/room-143-state-3.wht",
+      "preview": "annotated/room-143-state-3.png"
+    },
+    {
+      "asset_key": "room-74-state-1",
+      "room": 74,
+      "state": 1,
+      "manifest": "scenes/room-74-state-1.json",
+      "binary": "binary/room-74-state-1.wht",
+      "preview": "annotated/room-74-state-1.png"
+    },
+    {
+      "asset_key": "room-75-state-1",
+      "room": 75,
+      "state": 1,
+      "manifest": "scenes/room-75-state-1.json",
+      "binary": "binary/room-75-state-1.wht",
+      "preview": "annotated/room-75-state-1.png"
+    }
+  ]
+}

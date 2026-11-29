@@ -1,0 +1,34 @@
+{
+  "schema": "woh_hotspot_pilot_index_v1",
+  "image_size": [
+    256,
+    159
+  ],
+  "pilot_manifest": "assets/source/frigid-river-dam-boat-20261129/hotspots/pilot/manifest.json",
+  "scenes": [
+    {
+      "asset_key": "room-140-state-1",
+      "room": 140,
+      "state": 1,
+      "manifest": "scenes/room-140-state-1.json",
+      "binary": "binary/room-140-state-1.wht",
+      "preview": "annotated/room-140-state-1.png"
+    },
+    {
+      "asset_key": "room-36-state-1",
+      "room": 36,
+      "state": 1,
+      "manifest": "scenes/room-36-state-1.json",
+      "binary": "binary/room-36-state-1.wht",
+      "preview": "annotated/room-36-state-1.png"
+    },
+    {
+      "asset_key": "room-31-state-1",
+      "room": 31,
+      "state": 1,
+      "manifest": "scenes/room-31-state-1.json",
+      "binary": "binary/room-31-state-1.wht",
+      "preview": "annotated/room-31-state-1.png"
+    }
+  ]
+}

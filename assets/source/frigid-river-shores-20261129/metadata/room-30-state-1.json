@@ -1,0 +1,25 @@
+{
+  "asset_key": "room-30-state-1",
+  "tool": "built-in image_gen",
+  "use_case": "illustration-story",
+  "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-069b7fe2-91b8-474d-9ef0-4070105a4f2c.png",
+  "copied_to": "assets/source/frigid-river-shores-20261129/originals/room-30-state-1.png",
+  "output_dimensions": [
+    1589,
+    990
+  ],
+  "output_sha256": "8cdd6d889ad644dc8f7c31030803bd4d56bef6bcd76c68a3f30a51211445ff00",
+  "reference": [
+    {
+      "path": "assets/source/frigid-river-rainbow-20261129/originals/room-29-state-1.png",
+      "role": "approved geology and palette reference",
+      "sha256": "0476f4b93fd64c8083f5923a68594d7d9028a5ca9f6565a93c3d92b6d20b964b"
+    }
+  ],
+  "call_count": 1,
+  "revision": 0,
+  "selection": "selected original",
+  "exact_prompt_path": "assets/source/frigid-river-shores-20261129/prompts/room-30-state-1.md",
+  "exact_prompt_sha256": "b980d67f9e5f78014cea6a030507fc5afd6ece774226bc15a871afa08f143624",
+  "tool_metadata": "ImageGen provenance is embedded in the generated PNG (C2PA); file path, reference role/hash, dimensions and selected output SHA-256 are recorded here."
+}

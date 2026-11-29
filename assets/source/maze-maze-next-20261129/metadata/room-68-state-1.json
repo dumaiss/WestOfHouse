@@ -1,0 +1,52 @@
+{
+  "schema": "scene_image_generation_metadata_v1",
+  "batch": "maze-maze-next-20261129",
+  "room": "MAZE-3",
+  "runtime_room": 68,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "asset_key": "room-68-state-1",
+  "tool": "built-in image_gen.imagegen",
+  "mode": "generate",
+  "prompt": "assets/source/maze-maze-next-20261129/prompts/room-68-state-1.md",
+  "prompt_sha256": "2126dfa9f14673a2233f607bbcbce22b111680a06791c10f8487bfb4a26c96ba",
+  "crop_box": [
+    0,
+    93,
+    1448,
+    992
+  ],
+  "source_dimensions": [
+    1448,
+    1086
+  ],
+  "selected_original_sha256": "72ea5fbb69da620ab313888a9d7d01f48bc22da3056d15ceb1430d0719f7aa69",
+  "rgb_sha256": "4bfe3dc5a143936d39efc0605695c4c689b404a12df1ca98b2b54e656535d2fa",
+  "yae_sha256": "2763a9806c37ce40fc399f16acdf70b977bf4cd2288f03deb881a5db14dff231",
+  "kimg": "assets/build/maze-maze-next-20261129/room-68-state-1.img",
+  "kimg_sha256": "897390f0d7106d7d7ac3098eaa0db21a690318b5836c585f9fd8d23a9a69bff8",
+  "encoder": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "encoder_settings": {
+    "mode": "yae",
+    "size": [
+      256,
+      159
+    ],
+    "resample": "box",
+    "yjk_quality": "optimized"
+  },
+  "references": [
+    {
+      "path": "assets/source/maze-start-20261129/references/maze-1-corrected-style-anchor.png",
+      "sha256": "4334b946a9b9f1d617769ba2bc208cd9c6a13fc4aab91b3e7cc8be2f6fdf2994",
+      "role": "shared maze stone, palette and painterly light only"
+    }
+  ],
+  "hotspot_json": "assets/source/maze-maze-next-20261129/hotspots/room-68-state-1.json",
+  "hotspot_json_sha256": "5d7a058307906bf19e28f381f8c2e55291658ac5711a4d2b245c9c6e42bd4b44",
+  "wht": "assets/build/maze-maze-next-20261129/room-68-state-1.wht",
+  "wht_sha256": "d2df82e50ab30330f3ed4421b08abf7be06ea5524c21037675bbde039a664f8b",
+  "image_generation_call": 1,
+  "original_method": "built-in image_gen.imagegen"
+}

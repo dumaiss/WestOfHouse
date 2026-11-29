@@ -1,0 +1,62 @@
+{
+  "schema": "woh_batch_input_hash_check_v1",
+  "batch": "forest-outskirts-20261128",
+  "all_match": true,
+  "inputs": {
+    "assets/source/art-direction/manifest.json": {
+      "expected": "dd628d763139e78a8ca1d644cd54982cb956f2f88b7e5f331821fcc7271bc472",
+      "actual": "dd628d763139e78a8ca1d644cd54982cb956f2f88b7e5f331821fcc7271bc472",
+      "match": true
+    },
+    "generated-zil/woh-state-ids.json": {
+      "expected": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+      "actual": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+      "match": true
+    },
+    "generated-room-states/room-states.yaml": {
+      "expected": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+      "actual": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+      "match": true
+    },
+    "generated-room-states/room-states.report.json": {
+      "expected": "68f59f3cd69d97a8c5d43e4e7d989691c7bc33b3cfab05818656115966225d95",
+      "actual": "68f59f3cd69d97a8c5d43e4e7d989691c7bc33b3cfab05818656115966225d95",
+      "match": true
+    },
+    "tools/scene-art/runtime-room-ids.json": {
+      "expected": "69464b2115c78a0e1e759fc8979485a5c61a0a9b4d7ca171dbda1a4f45fcf6d8",
+      "actual": "69464b2115c78a0e1e759fc8979485a5c61a0a9b4d7ca171dbda1a4f45fcf6d8",
+      "match": true
+    },
+    "tools/scene-art/direction.json": {
+      "expected": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a",
+      "actual": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a",
+      "match": true
+    },
+    "assets/source/art-direction/world/continuity.json": {
+      "expected": "10e778384d35355230bfca9559d5df976db2cef41954bbb9a1a8587f602a6d63",
+      "actual": "10e778384d35355230bfca9559d5df976db2cef41954bbb9a1a8587f602a6d63",
+      "match": true
+    },
+    "assets/manifests/resources.json": {
+      "expected": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+      "actual": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+      "match": true
+    },
+    "vendor/infocom-zork1/1dungeon.zil": {
+      "expected": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "actual": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "match": true
+    },
+    "vendor/infocom-zork1/1actions.zil": {
+      "expected": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "actual": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "match": true
+    },
+    "vendor/infocom-zork1/gverbs.zil": {
+      "expected": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "actual": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "match": true
+    }
+  }
+}

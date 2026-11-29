@@ -74,11 +74,27 @@ def actions_for(candidate, scene, state, source):
         preferred = {'WHITE-HOUSE':'house','BOARDED-WINDOW':'window','FRONT-DOOR':'door',
                      'KITCHEN-WINDOW':'window','KITCHEN-TABLE':'table','ATTIC-TABLE':'table',
                      'MAILBOX':'mailbox','STAIRS':'stairs','CHIMNEY':'chimney','FOREST':'forest',
-                     'KNIFE':'knife','ROPE':'rope'}
+                     'KNIFE':'knife','ROPE':'rope','LEAVES':'leaves','GRATE':'grating','TREE':'tree',
+                     'MOUNTAIN-RANGE':'mountain','RAINBOW':'rainbow'}
         noun = preferred.get(name)
         if noun is None or noun.upper() not in candidate['synonyms']:
             raise ValueError('No reviewed parser noun for '+name)
         pairs = [('Examine','examine '+noun)]
+        if name == 'MOUNTAIN-RANGE' and 'CLIMBBIT' in candidate['source_flags']:
+            pairs += [('Climb up','climb up mountain')]
+        if name == 'RAINBOW':
+            if scene['id']=='ON-RAINBOW':
+                pairs = [('Look','look under rainbow'),('Go east','east'),('Go west','west')]
+            elif scene['id']=='ARAGAIN-FALLS' and state==2:
+                pairs = [('Look','look under rainbow'),('Go up','up'),('Go west','west')]
+            else:
+                pairs += [('Look','look under rainbow')]
+        if name == 'LEAVES' and scene['id']=='GRATING-CLEARING' and state==2:
+            pairs += [('Look','look under leaves')]
+        elif name == 'GRATE' and scene['id']=='GRATING-CLEARING' and state==3:
+            pairs += [('Close','close grating')]
+        elif name == 'TREE' and scene['id']=='PATH' and 'CLIMBBIT' in candidate['source_flags']:
+            pairs += [('Climb','climb tree')]
         if name == 'KITCHEN-WINDOW':
             if state not in (1,2):
                 raise ValueError('Window menu requires an existing reviewed state')

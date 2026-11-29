@@ -70,19 +70,23 @@
    >)
   (<EQUAL? ,HERE ,DEAD-END-1>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,DEAD-END-2>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,DEAD-END-3>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,DEAD-END-4>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,DEAD-END-5>
    <COND
@@ -101,7 +105,8 @@
    >)
   (<EQUAL? ,HERE ,EAST-OF-CHASM>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,EAST-OF-HOUSE>
    <COND
@@ -198,63 +203,78 @@
    >)
   (<EQUAL? ,HERE ,MAZE-1>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,MAZE-10>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,MAZE-11>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,MAZE-12>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,MAZE-13>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,MAZE-14>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,MAZE-15>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,MAZE-2>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,MAZE-3>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,MAZE-4>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,MAZE-5>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,MAZE-6>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,MAZE-7>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,MAZE-8>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,MAZE-9>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,MINE-1>
    <COND
@@ -399,7 +419,8 @@
    >)
   (<EQUAL? ,HERE ,STUDIO>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,TIMBER-ROOM>
    <COND
@@ -420,7 +441,8 @@
    >)
   (<EQUAL? ,HERE ,TROLL-ROOM>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,TWISTING-PASSAGE>
    <COND

@@ -1,0 +1,53 @@
+{
+  "schema": "woh_scene_hotspot_pilot_v1",
+  "records": [
+    {
+      "asset_key": "room-78-state-1",
+      "room": "FOREST-1",
+      "runtime_room": 78,
+      "runtime_state": 1,
+      "binding": "mapped",
+      "original": "/home/kitamura/Documents/WestOfHouse/assets/source/forest-outskirts-20261128/originals/room-78-state-1.png",
+      "rgb_preview": "/home/kitamura/Documents/WestOfHouse/assets/review/forest-outskirts-20261128/rgb/room-78-state-1.png",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        987
+      ],
+      "phase1_specification": "assets/source/art-direction/rooms/FOREST-1/states/1.json"
+    },
+    {
+      "asset_key": "room-77-state-1",
+      "room": "FOREST-2",
+      "runtime_room": 77,
+      "runtime_state": 1,
+      "binding": "mapped",
+      "original": "/home/kitamura/Documents/WestOfHouse/assets/source/forest-outskirts-20261128/originals/room-77-state-1.png",
+      "rgb_preview": "/home/kitamura/Documents/WestOfHouse/assets/review/forest-outskirts-20261128/rgb/room-77-state-1.png",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "phase1_specification": "assets/source/art-direction/rooms/FOREST-2/states/1.json"
+    },
+    {
+      "asset_key": "room-76-state-1",
+      "room": "FOREST-3",
+      "runtime_room": 76,
+      "runtime_state": 1,
+      "binding": "mapped",
+      "original": "/home/kitamura/Documents/WestOfHouse/assets/source/forest-outskirts-20261128/originals/room-76-state-1.png",
+      "rgb_preview": "/home/kitamura/Documents/WestOfHouse/assets/review/forest-outskirts-20261128/rgb/room-76-state-1.png",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "phase1_specification": "assets/source/art-direction/rooms/FOREST-3/states/1.json"
+    }
+  ]
+}

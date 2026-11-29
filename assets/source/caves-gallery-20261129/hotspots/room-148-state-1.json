@@ -1,0 +1,162 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 148,
+  "state": 1,
+  "room_name": "GALLERY",
+  "binding": "mapped",
+  "asset_key": "room-148-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/caves-gallery-20261129/rgb/room-148-state-1.png",
+    "sha256": "75163ce95d1f141fe40e73a6fe02f2a9f82b99a81c4a1df09cb442f7f6a5048a",
+    "original_path": "assets/source/caves-gallery-20261129/originals/room-148-state-1.png",
+    "original_sha256": "ab939d58910e07cbf9a84d88b216a864f77c1e8cecbad9e2abe80b8d4f9c3254",
+    "crop_box": [
+      0,
+      0,
+      1590,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-WEST",
+      "label": "Go west",
+      "rect": [
+        0,
+        34,
+        31,
+        82
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "The left-side passage mouth is assigned to the west exit as an artistic compass mapping; the source confirms a west exit but gives no screen coordinates.",
+      "actions": [
+        {
+          "label": "Go west",
+          "command": "west",
+          "source_refs": [
+            "SRC-ROOM-GALLERY"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction established by source room exit."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-GALLERY"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "PAINTING",
+      "label": "Painting",
+      "rect": [
+        77,
+        36,
+        68,
+        49
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The sole remaining framed painting hangs on the far wall. Its painted landscape is contained within the canvas.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine painting",
+          "source_refs": [
+            "SRC-OBJECT-PAINTING"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "label": "Take",
+          "command": "take painting",
+          "source_refs": [
+            "SRC-OBJECT-PAINTING"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 469,
+            "expression": "<SYNTAX TAKE OBJECT (FIND TAKEBIT) (ON-GROUND IN-ROOM MANY) = V-TAKE PRE-TAKE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-PAINTING"
+        ]
+      }
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-NORTH",
+      "label": "Go north",
+      "rect": [
+        155,
+        37,
+        41,
+        62
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "The right-side passage mouth is assigned to the north exit as an artistic compass mapping; the source confirms a north exit but gives no screen coordinates.",
+      "actions": [
+        {
+          "label": "Go north",
+          "command": "north",
+          "source_refs": [
+            "SRC-ROOM-GALLERY"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction established by source room exit."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-GALLERY"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Visual inspection of final 256x159 RGB preview; rectangles estimated directly in final-pixel coordinates.",
+    "observations": "assets/source/caves-gallery-20261129/hotspots/observations.json"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/gallery.scene.json",
+    "scene_sha256": "19e77d66209e88a92844bcc884044020bc509bbabb48971dfbd995b1dcf23e9d",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    },
+    "runtime_mapping_file": "generated-zil/woh-state-ids.json",
+    "runtime_mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "runtime_state": "INITIAL",
+    "direction_file": "tools/scene-art/direction.json",
+    "direction_sha256": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a"
+  }
+}

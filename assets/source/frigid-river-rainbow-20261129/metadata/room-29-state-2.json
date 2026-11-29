@@ -1,0 +1,95 @@
+{
+  "schema": "woh_image_generation_metadata_v1",
+  "batch": "frigid-river-rainbow-20261129",
+  "asset_key": "room-29-state-2",
+  "tool": "built-in imagegen",
+  "selected_original_path": "assets/source/frigid-river-rainbow-20261129/originals/room-29-state-2.png",
+  "selected_original_sha256": "ce70c20d79cf168ca1a5587d38f6e86687e400a6839f2e12be525cd7d70b383b",
+  "selected_dimensions": [
+    1589,
+    990
+  ],
+  "mode": "RGB",
+  "calls": [
+    {
+      "call_index": 4,
+      "operation": "precise-object-edit",
+      "tool": "built-in imagegen",
+      "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-5746c585-9881-431c-a465-5539d411d095.png",
+      "output_sha256": "3ac4423980b635b2a094bf43f8f1cf26719437da7f1b442ce2ee8f5f9442dbc8",
+      "dimensions": [
+        1589,
+        990
+      ],
+      "mode": "RGB",
+      "prompt_path": "assets/source/frigid-river-rainbow-20261129/prompts/room-29-state-2-call-1.md",
+      "prompt_sha256": "5c768181f237265d9fe9498824c13ec8b39779ebd8ff0be2613349e8a358850a",
+      "selected": false,
+      "review": "First edit kept rainbow too thin at final size; not selected.",
+      "seed": null,
+      "model_metadata": "Not exposed by tool result.",
+      "tool_reference_images": [
+        {
+          "path": "assets/source/frigid-river-rainbow-20261129/originals/room-29-state-1.png",
+          "sha256": "0476f4b93fd64c8083f5923a68594d7d9028a5ca9f6565a93c3d92b6d20b964b"
+        }
+      ]
+    },
+    {
+      "call_index": 5,
+      "operation": "precise-object-edit",
+      "tool": "built-in imagegen",
+      "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-7aca4ab6-5a2d-455c-98fc-1483f4c79439.png",
+      "output_sha256": "a04c4ac2f3422f5785ea0461ad9aefb9bef5c6165082b4a46220097c623c9955",
+      "dimensions": [
+        1589,
+        990
+      ],
+      "mode": "RGB",
+      "prompt_path": "assets/source/frigid-river-rainbow-20261129/prompts/room-29-state-2-call-2.md",
+      "prompt_sha256": "0b832f33189cf288fccd41298e65d51ef4f580e7338d66bc1a2cc1930faa92db",
+      "selected": false,
+      "review": "Revision still insufficiently distinct at final size; not selected.",
+      "seed": null,
+      "model_metadata": "Not exposed by tool result.",
+      "tool_reference_images": [
+        {
+          "path": "call-4 output",
+          "sha256": "3ac4423980b635b2a094bf43f8f1cf26719437da7f1b442ce2ee8f5f9442dbc8"
+        }
+      ]
+    },
+    {
+      "call_index": 6,
+      "operation": "precise-object-edit",
+      "tool": "built-in imagegen",
+      "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-49d4fbbb-a902-4f67-90f7-baf035d3b0bd.png",
+      "output_sha256": "ce70c20d79cf168ca1a5587d38f6e86687e400a6839f2e12be525cd7d70b383b",
+      "dimensions": [
+        1589,
+        990
+      ],
+      "mode": "RGB",
+      "prompt_path": "assets/source/frigid-river-rainbow-20261129/prompts/room-29-state-2-call-3.md",
+      "prompt_sha256": "0b832f33189cf288fccd41298e65d51ef4f580e7338d66bc1a2cc1930faa92db",
+      "selected": true,
+      "review": "Selected revision derives directly from the accepted state-1 anchor and makes the rainbow visibly solid.",
+      "seed": null,
+      "model_metadata": "Not exposed by tool result.",
+      "tool_reference_images": [
+        {
+          "path": "assets/source/frigid-river-rainbow-20261129/originals/room-29-state-1.png",
+          "sha256": "0476f4b93fd64c8083f5923a68594d7d9028a5ca9f6565a93c3d92b6d20b964b"
+        }
+      ]
+    }
+  ],
+  "continuity_references": [
+    {
+      "role": "Nearest accepted state; identical camera/geology/palette",
+      "path": "assets/source/frigid-river-rainbow-20261129/originals/room-29-state-1.png",
+      "sha256": "0476f4b93fd64c8083f5923a68594d7d9028a5ca9f6565a93c3d92b6d20b964b"
+    }
+  ],
+  "reference_policy": "New anchors use approved CANYON-VIEW and CANYON-BOTTOM as textual geology/material guides only; no reference images were attached. Rainbow state 2 edit targets the selected state 1 image."
+}

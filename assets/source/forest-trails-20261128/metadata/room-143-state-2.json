@@ -1,0 +1,41 @@
+{
+  "schema": "woh_image_generation_metadata_v1",
+  "batch": "forest-trails-20261128",
+  "asset_key": "room-143-state-2",
+  "call_index": 2,
+  "tool": "built-in imagegen",
+  "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-c9997376-a8a4-40ea-a857-f897416dc479.png",
+  "original_path": "assets/source/forest-trails-20261128/originals/room-143-state-2.png",
+  "original_sha256": "347c5b6d1730d6f51d85bc95ef1b67becbc22fe3a55ccfb89944196b1d632a10",
+  "prompt_path": "assets/source/forest-trails-20261128/prompts/room-143-state-2.md",
+  "prompt_sha256": "bd0f58bec6c59b48ddc8cd7b66911fb0091fb8d4be9e4c534de194a5052de5e8",
+  "reference_image": {
+    "role": "edit target; approved within this batch as closest state variant",
+    "path": "assets/source/forest-trails-20261128/originals/room-143-state-1.png",
+    "sha256": "a5799e431c821fec482dce94211c3a8485e93e15e38a177314956e4d8cb27ab7"
+  },
+  "dimensions": [
+    1591,
+    989
+  ],
+  "mode": "RGB",
+  "seed": null,
+  "model_metadata": "Not exposed by tool result.",
+  "crop_box": [
+    0,
+    0,
+    1591,
+    988
+  ],
+  "rgb_preview": "assets/review/forest-trails-20261128/rgb/room-143-state-2.png",
+  "rgb_sha256": "b5ea24e19d0c5b09bf85e4531d537282579f7a249c64c362cacfb23e66871c4c",
+  "kimg": "assets/review/forest-trails-20261128/kimg/room-143-state-2.img",
+  "kimg_sha256": "1c4b4879371bf7dbf63f7822000ab081c0c087c4f48fa07fb493a1b62046788d",
+  "yae_preview": "assets/review/forest-trails-20261128/yae/room-143-state-2.png",
+  "yae_preview_sha256": "1a28d832b76752108ff2275fbd75eb5ebd44595ced428e8f280aab0dcf6884da",
+  "encoder_path": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "encoder_mode": "yae",
+  "encoder_quality": "optimized",
+  "resampling": "Pillow BOX to 256x159 after crop"
+}

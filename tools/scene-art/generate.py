@@ -212,11 +212,14 @@ def generate(args):
                               'dictionary_file':label(args.dictionary),'dictionary_sha256':sha(args.dictionary),
                               'story_sha256':bindings['story_sha256']},
                 'unresolved':copy.deepcopy(document['unresolved'])}
-            if not item['extracted_states']:
+            shared_darkness = (item['symbolic_state'] == 'VISIBILITY-DARK'
+                and item['condition'] == {'ref': 'LIT', 'eq': 0}
+                and (item.get('runtime_source') or {}).get('description') == 'It is pitch black.')
+            if not item['extracted_states'] and not shared_darkness:
                 issue={'kind':'legacy_state_relationship_unresolved','state':item['symbolic_state'],
                        'detail':'Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.'}
                 state['unresolved'].append(issue); records[name]['diagnostics'].append(issue)
-            if len(resolved)>1 and not changed:
+            if len(resolved)>1 and not changed and not shared_darkness:
                 state['unresolved'].append({'kind':'no_visible_text_delta','detail':'Keep the separate runtime state and asset; predicate difference may be audible or otherwise nonvisual.'})
             write(args.output/'rooms'/name/'states'/f'{number}.json',state)
             prompt_path=args.output/'rooms'/name/'prompts'/f'{number}.md'

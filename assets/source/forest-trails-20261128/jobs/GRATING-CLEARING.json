@@ -1,0 +1,257 @@
+{
+  "schema": "woh_illustration_job_v1",
+  "batch": "forest-trails-20261128",
+  "room": "GRATING-CLEARING",
+  "runtime_room": 143,
+  "continuity_groups": [
+    "FOREST"
+  ],
+  "status": "approved",
+  "mode": "generate-and-review",
+  "inputs": {
+    "runtime_mapping": "generated-zil/woh-state-ids.json",
+    "runtime_mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "room_specification": "assets/source/art-direction/rooms/GRATING-CLEARING/room.json",
+    "room_specification_sha256": "3e481b8f9faeca9a166b3924837570719a6a9ae0cce7e4596ad8aad5b79af044",
+    "scene_facts": "assets/source/scene-facts/grating-clearing.scene.json",
+    "scene_facts_sha256": "456a795ae593d57e968907b18f88df65b067e50b815095850da95963bfffc686",
+    "room_states_registry": "generated-room-states/room-states.yaml",
+    "room_states_registry_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "room_states_diagnostics": "generated-room-states/room-states.report.json",
+    "room_states_diagnostics_sha256": "68f59f3cd69d97a8c5d43e4e7d989691c7bc33b3cfab05818656115966225d95",
+    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d",
+    "pinned_input_hashes": {
+      "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+      "assets/source/art-direction/manifest.json": "dd628d763139e78a8ca1d644cd54982cb956f2f88b7e5f331821fcc7271bc472",
+      "assets/source/art-direction/rooms/CLEARING/prompts/1.md": "2d88868394848f4dd14baa9fe4cdf059a0b5eac78f5d4a1cca332f4bd4a1852d",
+      "assets/source/art-direction/rooms/CLEARING/room.json": "29b37e78528b63994e33cb5ef10289ef9e35ab754425f1f5dbff23a92306a4cc",
+      "assets/source/art-direction/rooms/CLEARING/states/1.json": "717ac9be8c760cc883cc7f7c1f565ac1124f9ba493f05e8c3911601e4331040e",
+      "assets/source/art-direction/rooms/GRATING-CLEARING/prompts/1.md": "6f4af2b9c7980ef8c2479328b30d8289dac0d1d32b8ec3f376113ee09af68b0a",
+      "assets/source/art-direction/rooms/GRATING-CLEARING/prompts/2.md": "6680456e67cdd41ef90edc4ea0456aec346d4a8ce5e99022d1a94b8b401cccaf",
+      "assets/source/art-direction/rooms/GRATING-CLEARING/prompts/3.md": "cac59541bb4dd6006444385fe391af5ee4f71c9ed01289d588c39eee790c3aae",
+      "assets/source/art-direction/rooms/GRATING-CLEARING/room.json": "3e481b8f9faeca9a166b3924837570719a6a9ae0cce7e4596ad8aad5b79af044",
+      "assets/source/art-direction/rooms/GRATING-CLEARING/states/1.json": "177066f04a36346e17bbfe9b558262c41a2a16bdb62fd2d59e4de5fe74705764",
+      "assets/source/art-direction/rooms/GRATING-CLEARING/states/2.json": "e47621502697e99a22dad705cad5aed05e0f4a58b85e5e7f133519226a7a5adc",
+      "assets/source/art-direction/rooms/GRATING-CLEARING/states/3.json": "b63e227522d97fbb9e5b50f672b9a10300ed65ed30768a732f0a796d8b27744b",
+      "assets/source/art-direction/rooms/PATH/prompts/1.md": "9a6d36e186095ee7e898c5053059bb024692d24877d505cd3f21b060474dc811",
+      "assets/source/art-direction/rooms/PATH/room.json": "6dddcfffed2daf5f00edbb557568228eb0e2fb663c6e53da2d31bf2703c67ce2",
+      "assets/source/art-direction/rooms/PATH/states/1.json": "e69c1430efb3416b506666354e21dcb2bf7d0be17411ba12e0015f330f0865f8",
+      "assets/source/art-direction/world/continuity.json": "10e778384d35355230bfca9559d5df976db2cef41954bbb9a1a8587f602a6d63",
+      "assets/source/scene-facts/clearing.scene.json": "e4a72780bd3713ab6d8e07710e7c3c96b959a0fb09d1469ad9f3e228315a1882",
+      "assets/source/scene-facts/grating-clearing.scene.json": "456a795ae593d57e968907b18f88df65b067e50b815095850da95963bfffc686",
+      "assets/source/scene-facts/path.scene.json": "716f5cdf3171a24be8320f25efe9019036d0378a875273dddf838a4617e3efa4",
+      "generated-room-states/room-states.report.json": "68f59f3cd69d97a8c5d43e4e7d989691c7bc33b3cfab05818656115966225d95",
+      "generated-room-states/room-states.yaml": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+      "generated-zil/woh-state-ids.json": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+      "tools/scene-art/direction.json": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a",
+      "tools/scene-art/runtime-room-ids.json": "69464b2115c78a0e1e759fc8979485a5c61a0a9b4d7ca171dbda1a4f45fcf6d8",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e"
+    },
+    "direction_sha256": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a",
+    "continuity_sha256": "10e778384d35355230bfca9559d5df976db2cef41954bbb9a1a8587f602a6d63"
+  },
+  "visibility_review": {
+    "status": "passed",
+    "evidence": [
+      "State mapping and specs agree with generated room-state registry and diagnostics.",
+      "All selected rooms are ONBIT; shared DESCRIBE-ROOM uses LIT and LIT? is true for ONBIT rooms.",
+      "No selected runtime pair is deployed in assets/manifests/resources.json."
+    ],
+    "blocking_questions": []
+  },
+  "references": [
+    {
+      "role": "Approved FOREST palette/brushwork/material reference only",
+      "path": "assets/source/forest-outskirts-20261128/originals/room-78-state-1.png",
+      "sha256": "61a3dc765f378b9089240a32fd326631d5250f64f241a7f498bb3a7ced096ab4"
+    },
+    {
+      "role": "Approved FOREST environment reference only; do not reuse the fallen log",
+      "path": "assets/source/forest-outskirts-20261128/originals/room-76-state-1.png",
+      "sha256": "73af568a911896150f8e8b54740b2ad36d5e7af6092451d804cb608b9808fce2"
+    }
+  ],
+  "anchor_state": 1,
+  "states": [
+    {
+      "runtime_state": 1,
+      "symbolic_state": "LOOK-2DA88419F9BF",
+      "asset_key": "room-143-state-1",
+      "specification": "assets/source/art-direction/rooms/GRATING-CLEARING/states/1.json",
+      "specification_sha256": "177066f04a36346e17bbfe9b558262c41a2a16bdb62fd2d59e4de5fe74705764",
+      "phase1_prompt": "assets/source/art-direction/rooms/GRATING-CLEARING/prompts/1.md",
+      "phase1_prompt_sha256": "6f4af2b9c7980ef8c2479328b30d8289dac0d1d32b8ec3f376113ee09af68b0a",
+      "operation": "independent_anchor",
+      "edit_target": null,
+      "changed_features": [
+        "There is a grating securely fastened into the ground."
+      ],
+      "invariants": {
+        "canonical_text": [
+          "You are in a clearing, with a forest surrounding you on all sides. A\npath leads south."
+        ],
+        "artistic": {
+          "continuity": [
+            "FOREST"
+          ],
+          "camera": "Stand just within the clearing and look toward its floor and southward trail.",
+          "composition": "Keep the forest ring and grating site fixed; use canonical leaf-cover and grating conditions to determine the visible ground.",
+          "lighting_palette": "Soft canopy daylight and broad leaf tones.",
+          "assumptions": [
+            "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+          ]
+        }
+      },
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "original": "originals/room-143-state-1.png",
+      "generation_prompt": "assets/source/forest-trails-20261128/prompts/room-143-state-1.md",
+      "generation_metadata": "metadata/room-143-state-1.json",
+      "rgb_preview": "../../review/forest-trails-20261128/rgb/room-143-state-1.png",
+      "yae_preview": "../../review/forest-trails-20261128/yae/room-143-state-1.png",
+      "kimg": "../../review/forest-trails-20261128/kimg/room-143-state-1.img",
+      "hotspot_observations": "assets/source/forest-trails-20261128/hotspots/observations.json",
+      "hotspot_json": "assets/source/forest-trails-20261128/hotspots/room-143-state-1.json",
+      "hotspot_binary": "assets/review/forest-trails-20261128/hotspots/binary/room-143-state-1.wht",
+      "output_hashes": {
+        "rgb_sha256": "147c8af02cb93b31b308e4358fd4259065d28b1dad225671f183a4604df05cb1",
+        "kimg_sha256": "fd5fcaf12dade30c41706977964759824ab5558fb1a50624d1ea966442baa93b",
+        "yae_preview_sha256": "77f9dfdf7a5f5de11e89260f5e02470f371d09887fe57c82c0f56aa232caa62a",
+        "original_sha256": "a5799e431c821fec482dce94211c3a8485e93e15e38a177314956e4d8cb27ab7",
+        "generation_prompt_sha256": "1ec3025b809960099c51642856cd3df19789c7464ee929744a8cb4a2242a57ed",
+        "hotspot_json_sha256": "25e016d9678c79de9287b9e67bf46489508d9e50fec68b6648589352b8f8a7ee",
+        "hotspot_binary_sha256": "3b2cd810ba59dbc6cc64693f8a3baab8ffa3cb598f93a4b3b23c74e3f29654e7",
+        "hotspot_preview_sha256": "4fd6a85bc8669a2307832692ef150e2786f4835300074b2d59d17ae7735b8e6a"
+      },
+      "status": "approved"
+    },
+    {
+      "runtime_state": 2,
+      "symbolic_state": "LOOK-7292436AE4FD",
+      "asset_key": "room-143-state-2",
+      "specification": "assets/source/art-direction/rooms/GRATING-CLEARING/states/2.json",
+      "specification_sha256": "e47621502697e99a22dad705cad5aed05e0f4a58b85e5e7f133519226a7a5adc",
+      "phase1_prompt": "assets/source/art-direction/rooms/GRATING-CLEARING/prompts/2.md",
+      "phase1_prompt_sha256": "6680456e67cdd41ef90edc4ea0456aec346d4a8ce5e99022d1a94b8b401cccaf",
+      "operation": "state_edit",
+      "edit_target": "room-143-state-1",
+      "changed_features": [],
+      "invariants": {
+        "canonical_text": [
+          "You are in a clearing, with a forest surrounding you on all sides. A\npath leads south."
+        ],
+        "artistic": {
+          "continuity": [
+            "FOREST"
+          ],
+          "camera": "Stand just within the clearing and look toward its floor and southward trail.",
+          "composition": "Keep the forest ring and grating site fixed; use canonical leaf-cover and grating conditions to determine the visible ground.",
+          "lighting_palette": "Soft canopy daylight and broad leaf tones.",
+          "assumptions": [
+            "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+          ]
+        }
+      },
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "original": "originals/room-143-state-2.png",
+      "generation_prompt": "assets/source/forest-trails-20261128/prompts/room-143-state-2.md",
+      "generation_metadata": "metadata/room-143-state-2.json",
+      "rgb_preview": "../../review/forest-trails-20261128/rgb/room-143-state-2.png",
+      "yae_preview": "../../review/forest-trails-20261128/yae/room-143-state-2.png",
+      "kimg": "../../review/forest-trails-20261128/kimg/room-143-state-2.img",
+      "hotspot_observations": "assets/source/forest-trails-20261128/hotspots/observations.json",
+      "hotspot_json": "assets/source/forest-trails-20261128/hotspots/room-143-state-2.json",
+      "hotspot_binary": "assets/review/forest-trails-20261128/hotspots/binary/room-143-state-2.wht",
+      "output_hashes": {
+        "rgb_sha256": "b5ea24e19d0c5b09bf85e4531d537282579f7a249c64c362cacfb23e66871c4c",
+        "kimg_sha256": "1c4b4879371bf7dbf63f7822000ab081c0c087c4f48fa07fb493a1b62046788d",
+        "yae_preview_sha256": "1a28d832b76752108ff2275fbd75eb5ebd44595ced428e8f280aab0dcf6884da",
+        "original_sha256": "347c5b6d1730d6f51d85bc95ef1b67becbc22fe3a55ccfb89944196b1d632a10",
+        "generation_prompt_sha256": "bd0f58bec6c59b48ddc8cd7b66911fb0091fb8d4be9e4c534de194a5052de5e8",
+        "hotspot_json_sha256": "4713cab8a4ade2536d0505363b654ff9121b8c8ebae1df293c1f796731a71bb9",
+        "hotspot_binary_sha256": "bbdfa30b3edb7b2e00038ba0e00571096dc8d9cb7272f6a4328ea73568ffdd09",
+        "hotspot_preview_sha256": "ef53126156e4340122814e5f3ae310d118cfdf902a04807ee1e15077f0e3957b"
+      },
+      "status": "approved"
+    },
+    {
+      "runtime_state": 3,
+      "symbolic_state": "LOOK-AF0D9108EB57",
+      "asset_key": "room-143-state-3",
+      "specification": "assets/source/art-direction/rooms/GRATING-CLEARING/states/3.json",
+      "specification_sha256": "b63e227522d97fbb9e5b50f672b9a10300ed65ed30768a732f0a796d8b27744b",
+      "phase1_prompt": "assets/source/art-direction/rooms/GRATING-CLEARING/prompts/3.md",
+      "phase1_prompt_sha256": "cac59541bb4dd6006444385fe391af5ee4f71c9ed01289d588c39eee790c3aae",
+      "operation": "state_edit",
+      "edit_target": "room-143-state-1",
+      "changed_features": [
+        "There is an open grating, descending into darkness."
+      ],
+      "invariants": {
+        "canonical_text": [
+          "You are in a clearing, with a forest surrounding you on all sides. A\npath leads south."
+        ],
+        "artistic": {
+          "continuity": [
+            "FOREST"
+          ],
+          "camera": "Stand just within the clearing and look toward its floor and southward trail.",
+          "composition": "Keep the forest ring and grating site fixed; use canonical leaf-cover and grating conditions to determine the visible ground.",
+          "lighting_palette": "Soft canopy daylight and broad leaf tones.",
+          "assumptions": [
+            "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+          ]
+        }
+      },
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "original": "originals/room-143-state-3.png",
+      "generation_prompt": "assets/source/forest-trails-20261128/prompts/room-143-state-3.md",
+      "generation_metadata": "metadata/room-143-state-3.json",
+      "rgb_preview": "../../review/forest-trails-20261128/rgb/room-143-state-3.png",
+      "yae_preview": "../../review/forest-trails-20261128/yae/room-143-state-3.png",
+      "kimg": "../../review/forest-trails-20261128/kimg/room-143-state-3.img",
+      "hotspot_observations": "assets/source/forest-trails-20261128/hotspots/observations.json",
+      "hotspot_json": "assets/source/forest-trails-20261128/hotspots/room-143-state-3.json",
+      "hotspot_binary": "assets/review/forest-trails-20261128/hotspots/binary/room-143-state-3.wht",
+      "output_hashes": {
+        "original_sha256": "c47866027706a909f3af0e407bd228479e63919555422b6ad102faac0f2cdcae",
+        "generation_prompt_sha256": "553156a8152cfb53c65f6aba958806b78537fa699e040f0809b2b14324300330",
+        "call_index": 3,
+        "rgb_sha256": "b62164f6567484faf36b8c436cd0797e11d24122ce16507f159bfb3c3a4ba77e",
+        "kimg_sha256": "4ad1480e7f665feef438060f99ebfb4bd9eeb46592e49daf06edd18a53d637b4",
+        "yae_preview_sha256": "2a24d0b90a7abb094a9c39a65e68ec9677ee313c770153b118de4d651483b7c5",
+        "hotspot_json_sha256": "d29a9d32d17fcac4ef967c0da62b0f5d6c9225b7b8b1eed9de917bfb706d45f4",
+        "hotspot_binary_sha256": "ac9a1013fcb3f3023868f75204492af4b1e811823abdc7ac997d84e3ef88f14a",
+        "hotspot_preview_sha256": "da592f4b69007e338a952063a71a7c944778e9c26c6ee54d4ecca4b9b5cd5e66"
+      },
+      "status": "approved"
+    }
+  ],
+  "limits": {
+    "maximum_calls_per_image": 2,
+    "calls_used": 3
+  },
+  "approval": {
+    "artwork": "approved",
+    "by": "user",
+    "note": "User approved this batch before continuing.",
+    "packaging_authorized": false
+  },
+  "blocked_reasons": []
+}

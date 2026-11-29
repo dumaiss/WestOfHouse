@@ -1,0 +1,200 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 75,
+  "state": 1,
+  "room_name": "PATH",
+  "binding": "mapped",
+  "asset_key": "room-75-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/forest-trails-20261128/rgb/room-75-state-1.png",
+    "sha256": "2aac7fb2ea6e721e71398013cef072029de3e0ac0503dcef52a60c46a7a71292",
+    "original_path": "assets/source/forest-trails-20261128/originals/room-75-state-1.png",
+    "original_sha256": "4cef315d7c58ebd3407c467d9fa078c532919ffb051bdc1d50c15595680402eb",
+    "crop_box": [
+      0,
+      0,
+      1590,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "FOREST",
+      "label": "Forest",
+      "rect": [
+        0,
+        0,
+        62,
+        149
+      ],
+      "confidence": "high",
+      "background": true,
+      "basis": "The left-side trunks and layered canopy are visibly forest, separate from the large foreground tree.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine forest",
+          "source_refs": [
+            "SRC-OBJECT-FOREST"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/3",
+        "source_refs": [
+          "SRC-OBJECT-FOREST"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-UP",
+      "label": "Up tree",
+      "rect": [
+        61,
+        0,
+        88,
+        53
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The clearly visible low boughs belong to the source-identified climbable tree and connect to the up-a-tree destination.",
+      "actions": [
+        {
+          "label": "Go up",
+          "command": "up",
+          "source_refs": [
+            "SRC-ROOM-PATH"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-PATH"
+        ]
+      }
+    },
+    {
+      "id": "h3",
+      "object_id": "TREE",
+      "label": "Tree",
+      "rect": [
+        148,
+        0,
+        108,
+        159
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The dominant standing trunk and its low branches are the particularly large tree named in the room description.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine tree",
+          "source_refs": [
+            "SRC-OBJECT-TREE"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "label": "Climb",
+          "command": "climb tree",
+          "source_refs": [
+            "SRC-OBJECT-TREE"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 130,
+            "expression": "<SYNTAX CLIMB UP OBJECT (FIND RMUNGBIT) = V-CLIMB-UP>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-TREE"
+        ]
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-NORTH",
+      "status": "uncertain",
+      "detail": "The path continues into the distance, but its north end cannot be distinguished from south in the view."
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "status": "uncertain",
+      "detail": "The path continues into the distance, but its south end cannot be distinguished from north in the view."
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "status": "uncertain",
+      "detail": "No separate east passage is identifiable in the image."
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "status": "uncertain",
+      "detail": "No separate west passage is identifiable in the image."
+    },
+    {
+      "object_id": "SONGBIRD",
+      "status": "not_visible",
+      "detail": "The nearby songbird is a source sound, not a visible bird in this illustration."
+    },
+    {
+      "object_id": "WHITE-HOUSE",
+      "status": "not_visible",
+      "detail": "The white house is not visible from this forest path."
+    }
+  ],
+  "localization": {
+    "method": "Vision inspection of each final 256x159 RGB preview and YJK+YAE contact sheet. Rectangles estimated directly in final RGB pixels. Directional exits are localized only where the Phase 1 camera and visible passage support the mapping. No keyword/template localization.",
+    "observations": "assets/source/forest-trails-20261128/hotspots/observations.json",
+    "observations_sha256": "02c4216b1bb1ce9bb4de2930af9b2ac50d61f8ecba3b646242d5f33ff5b15e4d"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/path.scene.json",
+    "scene_sha256": "716f5cdf3171a24be8320f25efe9019036d0378a875273dddf838a4617e3efa4",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "assets/source/art-direction/rooms/PATH/states/1.json",
+    "pilot_manifest": "assets/source/forest-trails-20261128/hotspots/pilot/manifest.json"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

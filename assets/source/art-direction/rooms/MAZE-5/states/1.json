@@ -6,7 +6,10 @@
   "runtime_room": 167,
   "runtime_state": 1,
   "symbolic_state": "INITIAL",
-  "condition": true,
+  "condition": {
+    "ref": "LIT",
+    "ne": 0
+  },
   "extracted_states": [],
   "description_ids": [
     "LDESC"
@@ -46,9 +49,7 @@
     "omit_source_dressing": []
   },
   "invariants": {
-    "canonical_text": [
-      "This is part of a maze of twisty little passages, all alike.\nA skeleton, probably the remains of a luckless adventurer, lies here."
-    ],
+    "canonical_text": [],
     "artistic": {
       "continuity": [
         "MAZE"
@@ -61,7 +62,9 @@
       ]
     }
   },
-  "changes": [],
+  "changes": [
+    "This is part of a maze of twisty little passages, all alike.\nA skeleton, probably the remains of a luckless adventurer, lies here."
+  ],
   "reference": null,
   "asset_key": "room-167-state-1",
   "target": {
@@ -84,10 +87,10 @@
       "expression": "<ROOM MAZE-5 (IN ROOMS) (LDESC \"This is part of a maze of twisty little passages, all alike.\\nA skeleton, probably the remains of a luckless adventurer, lies here.\") (DESC \"Maze\") (EAST TO DEAD-END-2) (NORTH TO MAZE-3) (SW TO MAZE-6) (FLAGS RLANDBIT MAZEBIT)>"
     },
     "mapping_file": "generated-zil/woh-state-ids.json",
-    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "mapping_sha256": "f1c27981dcbe474bc3c02ca2b418a11ce4e0037df16241be30ae114477d80d99",
     "dictionary_file": "generated-room-states/room-states.yaml",
-    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
-    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+    "dictionary_sha256": "eff355c31fb44c49b9bcdd6ac4eacbe9222f257629c5ade3b092bc348bb3c0af",
+    "story_sha256": "bc75824a76fab3426e1ee124b882b376b0acabfb961a659f9500eb261f33172f"
   },
   "unresolved": [
     {

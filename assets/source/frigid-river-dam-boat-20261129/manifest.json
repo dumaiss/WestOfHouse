@@ -1,0 +1,229 @@
+{
+  "schema": "scene_image_batch_v1",
+  "batch": "frigid-river-dam-boat-20261129",
+  "status": "awaiting_user_review",
+  "continuity_group": "FRIGID-RIVER",
+  "selected_rooms": [
+    "DAM-BASE",
+    "RIVER-1",
+    "RIVER-5"
+  ],
+  "limits": {
+    "max_rooms": 3,
+    "max_image_generation_calls": 12,
+    "planned_calls": 4
+  },
+  "image_generation_calls_used": 4,
+  "failed_calls": [],
+  "reference_only_calls": [],
+  "input_hashes": {
+    "assets/source/art-direction/manifest.json": "b9b2a6ffe67e217c6475da3cb7b426d2b503250b92e7b53e875cb7adb722da9e",
+    "generated-zil/woh-state-ids.json": "c5898999d3c750cbbfea63b46ee079504ed17c5609765ee94bb46628adb1cce1",
+    "generated-room-states/room-states.yaml": "691510dec4fb7ee711d14d2eaa126eeb77fab447f69328776b547850db282deb",
+    "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+    "tools/scene-art/direction.json": "add926486682c881b6ebd5104a3b6f8a8b405c01e9c32f733a0ea1a907b44c62",
+    "tools/scene-art/runtime-room-ids.json": "ccc1ea63e8e28519ce0f05930c838518a087e1ec0c39d37c4ec44840cc1a6fbe",
+    "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+    "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+    "vendor/infocom-zork1/gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+    "assets/source/art-direction/rooms/DAM-BASE/room.json": "e91e7f77e12afcfe63fb259d2c324c7e747234262bea66791feeee4d5eda7643"
+  },
+  "story_sha256": "4e42bbfdcff6b0bdd53ff6ca8e7301f29417479de362d809000867036a9785f6",
+  "references": [
+    {
+      "path": "assets/source/frigid-river-north-20261128/originals/room-27-state-1.png",
+      "sha256": "828dfe29d65c17ee907418e5d0264e4b5d080b7d8bd4ee273741dd647209c2c5",
+      "role": "approved White Cliffs material, Frigid River palette, daylight and painterly treatment"
+    }
+  ],
+  "blocked_jobs": [
+    "DEAD-END-3",
+    "MAZE-14",
+    "MAZE-15"
+  ],
+  "artifacts": [
+    {
+      "room": "DAM-BASE",
+      "runtime_room": 140,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-140-state-1",
+      "status": "awaiting_user_review",
+      "original": "assets/source/frigid-river-dam-boat-20261129/originals/room-140-state-1.png",
+      "prompt": "assets/source/frigid-river-dam-boat-20261129/prompts/room-140-state-1.md",
+      "metadata": "assets/source/frigid-river-dam-boat-20261129/metadata/room-140-state-1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb": "assets/review/frigid-river-dam-boat-20261129/rgb/room-140-state-1.png",
+      "yae": "assets/review/frigid-river-dam-boat-20261129/yae/room-140-state-1.png",
+      "kimg": "assets/build/frigid-river-dam-boat-20261129/room-140-state-1.img",
+      "hotspot_json": "assets/source/frigid-river-dam-boat-20261129/hotspots/room-140-state-1.json",
+      "wht": "assets/build/frigid-river-dam-boat-20261129/room-140-state-1.wht",
+      "original_sha256": "e5c0cca21458d8bcaa687550a829678b440473fc8e2a725ac49864f77a224f06",
+      "prompt_sha256": "1055d127b74b952ff194c395599bf03895e1168302c80ae92cb3beb30a1ceeb6",
+      "metadata_sha256": "cffe7aa0df95488f7228630f6d2593ecd910939ea5f8385b5e37d720021192af",
+      "rgb_sha256": "169b47fe287108523b63ecf9f2c8bda8ed037fa793f36e37fcdc2d8e758d59f6",
+      "yae_sha256": "a088f0398edec232e90651511595d2a3f80c8ad2e9ce69433c0b9c183e030632",
+      "kimg_sha256": "751fd5dd8ad05620477078d4d603c3aba2c7dfd3d4081b085fda1e2fd239dccc",
+      "hotspot_json_sha256": "62bb5b48a72fc4912b9812f8a2d7b62b5922dd3213756ad6897fe31311eff665",
+      "wht_sha256": "22621d5f9ad3cd324b44a62f6ba533f3ba7418801bb13d76d2786e5bb6bf37b5",
+      "hotspot_count": 0,
+      "hotspot_observations": "assets/source/frigid-river-dam-boat-20261129/hotspots/observations.json",
+      "generation_call_num": 1,
+      "generation_method": "built-in image_gen.imagegen"
+    },
+    {
+      "room": "RIVER-1",
+      "runtime_room": 36,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-36-state-1",
+      "status": "awaiting_user_review",
+      "original": "assets/source/frigid-river-dam-boat-20261129/originals/room-36-state-1.png",
+      "prompt": "assets/source/frigid-river-dam-boat-20261129/prompts/room-36-state-1.md",
+      "metadata": "assets/source/frigid-river-dam-boat-20261129/metadata/room-36-state-1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb": "assets/review/frigid-river-dam-boat-20261129/rgb/room-36-state-1.png",
+      "yae": "assets/review/frigid-river-dam-boat-20261129/yae/room-36-state-1.png",
+      "kimg": "assets/build/frigid-river-dam-boat-20261129/room-36-state-1.img",
+      "hotspot_json": "assets/source/frigid-river-dam-boat-20261129/hotspots/room-36-state-1.json",
+      "wht": "assets/build/frigid-river-dam-boat-20261129/room-36-state-1.wht",
+      "original_sha256": "b08c8c2bab7a5955a7350ceca9b3978c410f10bd5caf5e181041564d14efecd0",
+      "prompt_sha256": "aa3840edcd3a114e2e3d05091b14ba54709d94b6e4b675901446738d20cd9fb9",
+      "metadata_sha256": "e8a22705cfda88f491df6703db0820eff92872752e112c46d2c1e1609621dfe0",
+      "rgb_sha256": "ccbea8f528902aff19959e08fbc5d50bb2f466847960d2c37a7be41320ae34fa",
+      "yae_sha256": "5ff85229845c548d4a4d228c29a11839f557453d51d26c38680341a0a3290fd6",
+      "kimg_sha256": "cf1a9f76626b67fcc565746ccd8e5ec08304fa47bd1aec94f284f73d3b82d8a6",
+      "hotspot_json_sha256": "c74e2449c4698aee019cf2f48617ee41a2a3f7d61ad75d9d94bdc2afff1658b3",
+      "wht_sha256": "e19a1c9c25a85eef6fc538bdf6c3ae63c49ea8bacda114117ce4a1f1eb57bd52",
+      "hotspot_count": 2,
+      "hotspot_observations": "assets/source/frigid-river-dam-boat-20261129/hotspots/observations.json",
+      "generation_call_num": 2,
+      "generation_method": "built-in image_gen.imagegen"
+    },
+    {
+      "room": "RIVER-5",
+      "runtime_room": 31,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-31-state-1",
+      "status": "awaiting_user_review",
+      "original": "assets/source/frigid-river-dam-boat-20261129/originals/room-31-state-1.png",
+      "prompt": "assets/source/frigid-river-dam-boat-20261129/prompts/room-31-state-1.md",
+      "metadata": "assets/source/frigid-river-dam-boat-20261129/metadata/room-31-state-1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb": "assets/review/frigid-river-dam-boat-20261129/rgb/room-31-state-1.png",
+      "yae": "assets/review/frigid-river-dam-boat-20261129/yae/room-31-state-1.png",
+      "kimg": "assets/build/frigid-river-dam-boat-20261129/room-31-state-1.img",
+      "hotspot_json": "assets/source/frigid-river-dam-boat-20261129/hotspots/room-31-state-1.json",
+      "wht": "assets/build/frigid-river-dam-boat-20261129/room-31-state-1.wht",
+      "original_sha256": "6f6c6b47e12d8fb15d3d272212f7d4773d6edf71f56d085aaa4d401f79801536",
+      "prompt_sha256": "7e16887e816e9e959a8519151448300732b905b2e2ec0bec9d4c062ec8f428f7",
+      "metadata_sha256": "e88b5109ba3c8370d3f067bfe6eaba4e35d9f6f887b0bd178a9a949afc3dad2b",
+      "rgb_sha256": "4a83535370c93947209e5f858407a3e0dce57121d8441f058d21917a525c235a",
+      "yae_sha256": "b15e4a4ef74b0075c71cf7b34a9ef9afc7dc97678c180f357281a58917741321",
+      "kimg_sha256": "7c39f2f2c951dff1be03e8a7970be14b2cab55ad61610554a97275bd5c1988f7",
+      "hotspot_json_sha256": "5f034767212846f3eaf27b4841b8a7df387c70ccb0648efd6c37b9a5e24aeb81",
+      "wht_sha256": "322bc5a6c58621d88c6a75836d4b6e3bcd02456f7c19939c0434cc5bb2c7f0e0",
+      "hotspot_count": 1,
+      "hotspot_observations": "assets/source/frigid-river-dam-boat-20261129/hotspots/observations.json",
+      "generation_call_num": 1,
+      "generation_method": "built-in image_gen.imagegen"
+    }
+  ],
+  "approval": {
+    "artwork": "partial",
+    "packaging_authorized": false
+  },
+  "validation": {
+    "status": "validated_with_warnings",
+    "hotspot_json_errors": 0,
+    "hotspot_warnings": 5,
+    "wht1_decode_checks": "passed",
+    "pairs_selected": 3,
+    "pairs_complete": 3
+  },
+  "review_paths": {
+    "originals": "assets/source/frigid-river-dam-boat-20261129/originals",
+    "rgb_contact_sheet": "assets/review/frigid-river-dam-boat-20261129/contact-sheet-rgb.png",
+    "yae_contact_sheet": "assets/review/frigid-river-dam-boat-20261129/contact-sheet-yae.png",
+    "hotspots_contact_sheet": "assets/review/frigid-river-dam-boat-20261129/contact-sheet-hotspots.png"
+  },
+  "room_input_hashes": {
+    "DAM-BASE": {
+      "room_specification": {
+        "path": "assets/source/art-direction/rooms/DAM-BASE/room.json",
+        "sha256": "e91e7f77e12afcfe63fb259d2c324c7e747234262bea66791feeee4d5eda7643"
+      },
+      "state_specification": {
+        "path": "assets/source/art-direction/rooms/DAM-BASE/states/1.json",
+        "sha256": "2774578ead6c8bc89b5a9a242f615e2def0fea40ba76ba61567587113e8a2b51"
+      },
+      "phase1_prompt": {
+        "path": "assets/source/art-direction/rooms/DAM-BASE/prompts/1.md",
+        "sha256": "4199cac9fad98d4bc6504dbe886e45740db0dbe3e8f3c0d6cea9d002e56fd6c5"
+      },
+      "scene_facts": {
+        "path": "assets/source/scene-facts/dam-base.scene.json",
+        "sha256": "f07b73ba770950572d6e55ac7d2a42c81707ba468c1e82e84cf14218c99bf340"
+      }
+    },
+    "RIVER-1": {
+      "room_specification": {
+        "path": "assets/source/art-direction/rooms/RIVER-1/room.json",
+        "sha256": "2095d8d247d91b69381879f788da1a2fcc291203f6c7185706a938fe9442453a"
+      },
+      "state_specification": {
+        "path": "assets/source/art-direction/rooms/RIVER-1/states/1.json",
+        "sha256": "bc026d7e8262a7a6ee6a2da90cefaf81a9f23bd7d3fe3a4374bda4506c0c3d21"
+      },
+      "phase1_prompt": {
+        "path": "assets/source/art-direction/rooms/RIVER-1/prompts/1.md",
+        "sha256": "f8ed254ec4d98ed917464f11e3dad3ca3b04f86c2c1ff5efa950f6813764c3fe"
+      },
+      "scene_facts": {
+        "path": "assets/source/scene-facts/river-1.scene.json",
+        "sha256": "e854058ea871ae73410952aa077d82f5071a0c63f0c1de047f4807801f507d39"
+      }
+    },
+    "RIVER-5": {
+      "room_specification": {
+        "path": "assets/source/art-direction/rooms/RIVER-5/room.json",
+        "sha256": "63e593e87687a706c844182ce7839a322cc2d9ba16c853347377e72daa7a83f8"
+      },
+      "state_specification": {
+        "path": "assets/source/art-direction/rooms/RIVER-5/states/1.json",
+        "sha256": "017fa834530882873783f2bd5fba132461e8c25e47174ab3cd593f98e6d15f06"
+      },
+      "phase1_prompt": {
+        "path": "assets/source/art-direction/rooms/RIVER-5/prompts/1.md",
+        "sha256": "331d804c9e6a05a6c957cb434456db74a8c36778b746e49366e4c5348c05ee5e"
+      },
+      "scene_facts": {
+        "path": "assets/source/scene-facts/river-5.scene.json",
+        "sha256": "33131c3060450dd99414ec8e7c2faf2629c23b2c89122f6c6c6c4fa9b6a71113"
+      }
+    }
+  },
+  "approved_rooms": [
+    "DAM-BASE"
+  ],
+  "pending_review_rooms": [
+    "RIVER-1",
+    "RIVER-5"
+  ]
+}

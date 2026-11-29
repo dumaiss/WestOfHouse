@@ -1,0 +1,85 @@
+{
+  "schema": "woh_scene_hotspot_pilot_v1",
+  "records": [
+    {
+      "asset_key": "room-143-state-1",
+      "room": "GRATING-CLEARING",
+      "runtime_room": 143,
+      "runtime_state": 1,
+      "binding": "mapped",
+      "original": "/home/kitamura/Documents/WestOfHouse/assets/source/forest-trails-20261128/originals/room-143-state-1.png",
+      "rgb_preview": "/home/kitamura/Documents/WestOfHouse/assets/review/forest-trails-20261128/rgb/room-143-state-1.png",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "phase1_specification": "assets/source/art-direction/rooms/GRATING-CLEARING/states/1.json"
+    },
+    {
+      "asset_key": "room-143-state-2",
+      "room": "GRATING-CLEARING",
+      "runtime_room": 143,
+      "runtime_state": 2,
+      "binding": "mapped",
+      "original": "/home/kitamura/Documents/WestOfHouse/assets/source/forest-trails-20261128/originals/room-143-state-2.png",
+      "rgb_preview": "/home/kitamura/Documents/WestOfHouse/assets/review/forest-trails-20261128/rgb/room-143-state-2.png",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "phase1_specification": "assets/source/art-direction/rooms/GRATING-CLEARING/states/2.json"
+    },
+    {
+      "asset_key": "room-143-state-3",
+      "room": "GRATING-CLEARING",
+      "runtime_room": 143,
+      "runtime_state": 3,
+      "binding": "mapped",
+      "original": "/home/kitamura/Documents/WestOfHouse/assets/source/forest-trails-20261128/originals/room-143-state-3.png",
+      "rgb_preview": "/home/kitamura/Documents/WestOfHouse/assets/review/forest-trails-20261128/rgb/room-143-state-3.png",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "phase1_specification": "assets/source/art-direction/rooms/GRATING-CLEARING/states/3.json"
+    },
+    {
+      "asset_key": "room-74-state-1",
+      "room": "CLEARING",
+      "runtime_room": 74,
+      "runtime_state": 1,
+      "binding": "mapped",
+      "original": "/home/kitamura/Documents/WestOfHouse/assets/source/forest-trails-20261128/originals/room-74-state-1.png",
+      "rgb_preview": "/home/kitamura/Documents/WestOfHouse/assets/review/forest-trails-20261128/rgb/room-74-state-1.png",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "phase1_specification": "assets/source/art-direction/rooms/CLEARING/states/1.json"
+    },
+    {
+      "asset_key": "room-75-state-1",
+      "room": "PATH",
+      "runtime_room": 75,
+      "runtime_state": 1,
+      "binding": "mapped",
+      "original": "/home/kitamura/Documents/WestOfHouse/assets/source/forest-trails-20261128/originals/room-75-state-1.png",
+      "rgb_preview": "/home/kitamura/Documents/WestOfHouse/assets/review/forest-trails-20261128/rgb/room-75-state-1.png",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ],
+      "phase1_specification": "assets/source/art-direction/rooms/PATH/states/1.json"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 30,
+  "state": 1,
+  "room_name": "SHORE",
+  "binding": "mapped",
+  "asset_key": "room-30-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/frigid-river-shores-20261129/rgb/room-30-state-1.png",
+    "sha256": "7dfdadf111225681a9ba23fd8542a3cc79a551016ff8f2a179202bd7776901cf",
+    "original_path": "assets/source/frigid-river-shores-20261129/originals/room-30-state-1.png",
+    "original_sha256": "8cdd6d889ad644dc8f7c31030803bd4d56bef6bcd76c68a3f30a51211445ff00",
+    "crop_box": [
+      0,
+      1,
+      1589,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-SOUTH",
+      "label": "Go south",
+      "rect": [
+        166,
+        45,
+        90,
+        63
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "The visible path turns sharply and disappears around the southward bend; the art direction faces this bend.",
+      "actions": [
+        {
+          "label": "Go south",
+          "command": "south",
+          "source_refs": [
+            "SRC-ROOM-SHORE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction established by source room exit."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-SHORE"
+        ]
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-NORTH",
+      "status": "not_distinguishable",
+      "detail": "A separate northbound route is outside the crop; the visible path is assigned to the explicitly described southern bend."
+    }
+  ],
+  "localization": {
+    "method": "Visual inspection of the final 256x159 RGB preview; rectangles estimated directly in final-pixel coordinates.",
+    "observations": "assets/source/frigid-river-shores-20261129/hotspots/observations.json"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/shore.scene.json",
+    "scene_sha256": "4b51a20ffc06d3ab131f3cae7d97a99a915f518c4c87a2fb24afbe5c1040e1e1",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    },
+    "runtime_mapping_file": "generated-zil/woh-state-ids.json",
+    "runtime_mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "runtime_state": "INITIAL",
+    "direction_file": "tools/scene-art/direction.json",
+    "direction_sha256": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a"
+  }
+}

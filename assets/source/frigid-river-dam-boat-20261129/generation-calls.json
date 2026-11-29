@@ -1,0 +1,80 @@
+{
+  "schema": "scene_image_generation_calls_v1",
+  "calls": [
+    {
+      "call": 1,
+      "room": "DAM-BASE",
+      "asset_key": "room-140-state-1",
+      "tool": "built-in image_gen.imagegen",
+      "mode": "generate",
+      "tool_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-9de15a6a-90fc-45bc-bb53-7b7e05de044e.png",
+      "prompt_path": "assets/source/frigid-river-dam-boat-20261129/prompts/room-140-state-1.md",
+      "prompt_sha256": "1055d127b74b952ff194c395599bf03895e1168302c80ae92cb3beb30a1ceeb6",
+      "status": "selected",
+      "selected_original": "assets/source/frigid-river-dam-boat-20261129/originals/room-140-state-1.png",
+      "selected_original_sha256": "e5c0cca21458d8bcaa687550a829678b440473fc8e2a725ac49864f77a224f06",
+      "references": [
+        {
+          "path": "assets/source/frigid-river-north-20261128/originals/room-27-state-1.png",
+          "sha256": "828dfe29d65c17ee907418e5d0264e4b5d080b7d8bd4ee273741dd647209c2c5",
+          "role": "approved White Cliffs material, Frigid River palette, daylight and painterly treatment"
+        }
+      ]
+    },
+    {
+      "call": 2,
+      "room": "RIVER-1",
+      "asset_key": "room-36-state-1",
+      "tool": "built-in image_gen.imagegen",
+      "mode": "generate",
+      "tool_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-abb776e7-47ae-4766-93d3-055135cdf548.png",
+      "prompt_path": "assets/source/frigid-river-dam-boat-20261129/prompts/room-36-state-1-call1.md",
+      "prompt_sha256": "930103e98bfb85c24910a79978b249d1f5de11aadc53dcf79ef9ffb02fa8d755",
+      "status": "revised_not_selected",
+      "selected_original": "assets/source/frigid-river-dam-boat-20261129/originals/candidates/room-36-state-1-call1.png",
+      "selected_original_sha256": "60a0116e922d47ce1d8da00d316bff16ea7c948885f078c0d534476c20120a6d",
+      "references": [
+        {
+          "path": "assets/source/frigid-river-north-20261128/originals/room-27-state-1.png",
+          "sha256": "828dfe29d65c17ee907418e5d0264e4b5d080b7d8bd4ee273741dd647209c2c5",
+          "role": "approved White Cliffs material, Frigid River palette, daylight and painterly treatment"
+        }
+      ]
+    },
+    {
+      "call": 3,
+      "room": "RIVER-5",
+      "asset_key": "room-31-state-1",
+      "tool": "built-in image_gen.imagegen",
+      "mode": "generate",
+      "tool_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-e14a5282-259f-4fb2-97cc-7fafa2470e6c.png",
+      "prompt_path": "assets/source/frigid-river-dam-boat-20261129/prompts/room-31-state-1.md",
+      "prompt_sha256": "7e16887e816e9e959a8519151448300732b905b2e2ec0bec9d4c062ec8f428f7",
+      "status": "selected",
+      "selected_original": "assets/source/frigid-river-dam-boat-20261129/originals/room-31-state-1.png",
+      "selected_original_sha256": "6f6c6b47e12d8fb15d3d272212f7d4773d6edf71f56d085aaa4d401f79801536",
+      "references": [
+        {
+          "path": "assets/source/frigid-river-north-20261128/originals/room-27-state-1.png",
+          "sha256": "828dfe29d65c17ee907418e5d0264e4b5d080b7d8bd4ee273741dd647209c2c5",
+          "role": "approved White Cliffs material, Frigid River palette, daylight and painterly treatment"
+        }
+      ]
+    },
+    {
+      "call": 4,
+      "room": "RIVER-1",
+      "asset_key": "room-36-state-1",
+      "tool": "built-in image_gen.imagegen",
+      "mode": "precise-object-edit",
+      "tool_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-25db70c4-a730-4d73-9245-bce1d40469df.png",
+      "prompt_path": "assets/source/frigid-river-dam-boat-20261129/prompts/room-36-state-1-call2.md",
+      "prompt_sha256": "aa3840edcd3a114e2e3d05091b14ba54709d94b6e4b675901446738d20cd9fb9",
+      "status": "selected",
+      "selected_original": "assets/source/frigid-river-dam-boat-20261129/originals/room-36-state-1.png",
+      "selected_original_sha256": "b08c8c2bab7a5955a7350ceca9b3978c410f10bd5caf5e181041564d14efecd0",
+      "edit_target": "assets/source/frigid-river-dam-boat-20261129/originals/candidates/room-36-state-1-call1.png",
+      "invariant": "preserve camera, bank rock, pale cliffs, quiet river and dam; move landing from left bank to right bank"
+    }
+  ]
+}
