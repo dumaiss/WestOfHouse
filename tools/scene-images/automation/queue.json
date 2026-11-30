@@ -2,26 +2,26 @@
   "schema": "woh_illustration_queue_v1",
   "purpose": "Planning snapshot; current runtime-ready states still require visibility and canonical preflight before image generation.",
   "input_sha256": {
-    "assets/source/art-direction/manifest.json": "762f25c4e1e8c1798969c49f0c1b2c5221b80eab7fb2bbb73d5cf9139d746102",
-    "generated-zil/woh-state-ids.json": "3093e8da39b0c53389e956b4c37f4954ea1c4f2c014d50dd1310e2b5987e7b76",
-    "generated-room-states/room-states.yaml": "fbd23612b2e0bbd3685439035ca2b2d4168d6e85f9271bff1bef91ae03978ca5",
+    "assets/source/art-direction/manifest.json": "934c70355124e053b755b24e407df645bedff4a8b7ad80a06e9f2a5510088e1f",
+    "generated-zil/woh-state-ids.json": "4f057df23065166358cc76a3bf8980893fae3efe31eacadcbb1feb1cb565016d",
+    "generated-room-states/room-states.yaml": "5f7c8c70be6fda738e32d254e1173880fde3795d3cd7d32defd08e807fe6f0e4",
     "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
-    "tools/scene-art/direction.json": "963da0e076db0822143efd8d5851051a2d2c9187351be8a58d73ee38e94b2901",
-    "tools/scene-art/runtime-room-ids.json": "0d7085a79343a00d62d85f974fa14c1aa164bc1db062716f9096a4dcf98e3d37"
+    "tools/scene-art/direction.json": "aba68ca07ea53818965f73419351fbdcb3ef2b4521ed9acbe65a4d0b4568f121",
+    "tools/scene-art/runtime-room-ids.json": "92734da8c384e9cae55fff93cde9d01f24ce18f72176ddf503cfc3700505bb7e"
   },
-  "story_sha256": "1cec0d8bc40d0f1fb30046cff6f593b02fb33b5a576f60c3e8facb300cb4b929",
+  "story_sha256": "a2d9c861c2ce15dd3520e9997e39b80c05119f3dd6537f9bf28d932919e9b246",
   "summary": {
     "rooms_total": 110,
     "runtime_ready_rooms": 101,
-    "assigned_state_pairs": 160,
+    "assigned_state_pairs": 166,
     "packaged_state_pairs": 20,
-    "rooms_pending": 52,
-    "state_pairs_pending": 74,
+    "rooms_pending": 46,
+    "state_pairs_pending": 62,
     "rooms_blocked_extraction": 9,
-    "rooms_approved": 36,
-    "state_pairs_approved": 61,
-    "rooms_awaiting_user_review": 2,
-    "state_pairs_awaiting_user_review": 2,
+    "rooms_approved": 42,
+    "state_pairs_approved": 79,
+    "rooms_awaiting_user_review": 4,
+    "state_pairs_awaiting_user_review": 4,
     "rooms_blocked_state_mapping": 0,
     "state_pairs_blocked_state_mapping": 0
   },
@@ -1475,8 +1475,8 @@
     {
       "room": "EW-PASSAGE",
       "runtime_room": 41,
-      "status": "needs_preflight",
-      "visibility_review": "required",
+      "status": "approved",
+      "visibility_review": "resolved_dark_state_2",
       "source_flags": [
         "RLANDBIT"
       ],
@@ -1485,24 +1485,35 @@
       ],
       "room_specification": "assets/source/art-direction/rooms/EW-PASSAGE/room.json",
       "room_specification_sha256": "d17f2572d974b5a5802ca0e59c29e1e03e2246c516a55d88d8d97ddb035e5ecf",
-      "anchor_state": null,
+      "anchor_state": 1,
       "states": [
         {
           "runtime_state": 1,
           "symbolic_state": "INITIAL",
           "asset_key": "room-41-state-1",
           "specification": "assets/source/art-direction/rooms/EW-PASSAGE/states/1.json",
-          "specification_sha256": "9f655a2943d92c9f65546c10b83e686e37e1522fd8e012d7d7a8005b2ba4cf28",
+          "specification_sha256": "cbaf8acc0aeb187a615993f18a56dd7d129567d75e4c2cb6add6b9b4962896b5",
           "phase1_prompt": "assets/source/art-direction/rooms/EW-PASSAGE/prompts/1.md",
-          "status": "planned"
+          "phase1_prompt_sha256": "0e02718c72d85732d075f554d9b6e1eb46d3e10b05a98618b27f895f86fee9a5",
+          "status": "approved"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-41-state-2",
+          "specification": "assets/source/art-direction/rooms/EW-PASSAGE/states/2.json",
+          "specification_sha256": "97cbb056d071383c39d70977357bd8adab0be84aaf331e9f9d5c65d205057da4",
+          "phase1_prompt": "assets/source/art-direction/rooms/EW-PASSAGE/prompts/2.md",
+          "phase1_prompt_sha256": "0c117c06ef4fe99afd1a21c9dba89f1f68802225cc04b0062a7645bc688300a9",
+          "status": "approved"
         }
       ]
     },
     {
       "room": "LOUD-ROOM",
       "runtime_room": 138,
-      "status": "needs_preflight",
-      "visibility_review": "required",
+      "status": "approved",
+      "visibility_review": "reviewed_shared_darkness_gate",
       "source_flags": [
         "RLANDBIT"
       ],
@@ -1518,26 +1529,48 @@
           "symbolic_state": "LOOK-1003B53A382F",
           "asset_key": "room-138-state-1",
           "specification": "assets/source/art-direction/rooms/LOUD-ROOM/states/1.json",
-          "specification_sha256": "5a0779005372ee9c8c384fa9ba79eee358a7a339c0b62f7cbae5b9e7cc8070de",
+          "specification_sha256": "8d08c2400d296273419078a63e0327bc2bc426ec2d86ab4f7efd06058dc03b80",
           "phase1_prompt": "assets/source/art-direction/rooms/LOUD-ROOM/prompts/1.md",
-          "status": "planned"
+          "phase1_prompt_sha256": "0340a9c4945a382015d1feb0b6c2e3d8f33a6cb2f4f51116cdd58f4218f7ca73",
+          "status": "approved",
+          "batch": "dam-reservoir-upper-20261129"
         },
         {
           "runtime_state": 2,
           "symbolic_state": "LOOK-DB173A7B909D",
           "asset_key": "room-138-state-2",
           "specification": "assets/source/art-direction/rooms/LOUD-ROOM/states/2.json",
-          "specification_sha256": "d394e743cdae63a84fde887c00ea4548291de9dd07d531bc219153ba58367fd6",
+          "specification_sha256": "96891eaff91213fa56ba52b54e8a4932f5dbc120de491a1fbc56b244e561c65e",
           "phase1_prompt": "assets/source/art-direction/rooms/LOUD-ROOM/prompts/2.md",
-          "status": "planned"
+          "phase1_prompt_sha256": "7a25b9bdedcf4036421827f7fcb0740de10f488f4bbd1fd6f940f37cb38606e5",
+          "status": "approved",
+          "batch": "dam-reservoir-upper-20261129"
+        },
+        {
+          "runtime_state": 3,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-138-state-3",
+          "specification": "assets/source/art-direction/rooms/LOUD-ROOM/states/3.json",
+          "specification_sha256": "969476c059bbde4cde2f541296359cca79e8740117f04e43ba61869f7e17aa40",
+          "phase1_prompt": "assets/source/art-direction/rooms/LOUD-ROOM/prompts/3.md",
+          "phase1_prompt_sha256": "a736366e0de8080deb789c4d47f242f60b96300775a7acbc1f36b5eb95beec96",
+          "status": "approved",
+          "batch": "dam-reservoir-upper-20261129"
         }
-      ]
+      ],
+      "batch": "dam-reservoir-upper-20261129",
+      "batch_manifest": "assets/source/dam-reservoir-upper-20261129/manifest.json",
+      "approval": {
+        "artwork": "pending",
+        "by": null,
+        "batch": "dam-reservoir-upper-20261129"
+      }
     },
     {
       "room": "DAMP-CAVE",
       "runtime_room": 39,
-      "status": "needs_preflight",
-      "visibility_review": "required",
+      "status": "approved",
+      "visibility_review": "resolved_dark_state_2",
       "source_flags": [
         "RLANDBIT"
       ],
@@ -1546,23 +1579,34 @@
       ],
       "room_specification": "assets/source/art-direction/rooms/DAMP-CAVE/room.json",
       "room_specification_sha256": "a9e63bc1e2f6b7245e3abdff02a4ce6a379bc90eb32d97cf1933e8df0276a76b",
-      "anchor_state": null,
+      "anchor_state": 1,
       "states": [
         {
           "runtime_state": 1,
           "symbolic_state": "INITIAL",
           "asset_key": "room-39-state-1",
           "specification": "assets/source/art-direction/rooms/DAMP-CAVE/states/1.json",
-          "specification_sha256": "d51204ca974ee552aaa115ec4a4b6c528aa88351ec0a3d543b57ac3e872aaca6",
+          "specification_sha256": "5c0c5bd1070f42478c3cfcf418ef0ae5264f95175eb07d74f9dd95dab419995e",
           "phase1_prompt": "assets/source/art-direction/rooms/DAMP-CAVE/prompts/1.md",
-          "status": "planned"
+          "phase1_prompt_sha256": "b491004c35b19793399867394f62ce75eb9df1bad11a352dca5c4e31b12b0115",
+          "status": "approved"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-39-state-2",
+          "specification": "assets/source/art-direction/rooms/DAMP-CAVE/states/2.json",
+          "specification_sha256": "449d26e2a4fac2cde2ce148b11d37d7369479d10018ab1f0f94017a2fd89ee3b",
+          "phase1_prompt": "assets/source/art-direction/rooms/DAMP-CAVE/prompts/2.md",
+          "phase1_prompt_sha256": "f05195d30c25859ca0c42daf3b130bab486e610c1a9a53afde089ee01c0971aa",
+          "status": "approved"
         }
       ]
     },
     {
       "room": "WHITE-CLIFFS-NORTH",
       "runtime_room": 33,
-      "status": "needs_preflight",
+      "status": "awaiting_user_review",
       "visibility_review": "required",
       "source_flags": [
         "RLANDBIT",
@@ -1582,14 +1626,14 @@
           "specification": "assets/source/art-direction/rooms/WHITE-CLIFFS-NORTH/states/1.json",
           "specification_sha256": "64430cfd7defec06dfaafa7b37683b090e4620fc3a193a777c90ae502665ae2d",
           "phase1_prompt": "assets/source/art-direction/rooms/WHITE-CLIFFS-NORTH/prompts/1.md",
-          "status": "planned"
+          "status": "awaiting_user_review"
         }
       ]
     },
     {
       "room": "WHITE-CLIFFS-SOUTH",
       "runtime_room": 32,
-      "status": "needs_preflight",
+      "status": "awaiting_user_review",
       "visibility_review": "required",
       "source_flags": [
         "RLANDBIT",
@@ -1609,15 +1653,15 @@
           "specification": "assets/source/art-direction/rooms/WHITE-CLIFFS-SOUTH/states/1.json",
           "specification_sha256": "cd39ef01b815ead5f9418640ebf7484d0744eb20c16ec57b85d00bbe10ed161d",
           "phase1_prompt": "assets/source/art-direction/rooms/WHITE-CLIFFS-SOUTH/prompts/1.md",
-          "status": "planned"
+          "status": "awaiting_user_review"
         }
       ]
     },
     {
       "room": "DEEP-CANYON",
       "runtime_room": 40,
-      "status": "needs_preflight",
-      "visibility_review": "required",
+      "status": "approved",
+      "visibility_review": "reviewed_shared_darkness_gate",
       "source_flags": [
         "RLANDBIT"
       ],
@@ -1633,35 +1677,59 @@
           "symbolic_state": "LOOK-A083A39E7651",
           "asset_key": "room-40-state-1",
           "specification": "assets/source/art-direction/rooms/DEEP-CANYON/states/1.json",
-          "specification_sha256": "48d7c009fb2140c285199e9312ff7131a40eda3bfd541dea4ea297a9f5ab7eab",
+          "specification_sha256": "cb0993c10505e02b883ba04e960179a4c20833d43d5a1a789a5474742a07a2c0",
           "phase1_prompt": "assets/source/art-direction/rooms/DEEP-CANYON/prompts/1.md",
-          "status": "planned"
+          "phase1_prompt_sha256": "0b0fd7753e69501b3517f3b8f24b07d8170a4d1f58dc14b5532ac5f6f8e7b725",
+          "status": "approved",
+          "batch": "dam-reservoir-upper-20261129"
         },
         {
           "runtime_state": 2,
           "symbolic_state": "LOOK-D6A8BC3AD7BE",
           "asset_key": "room-40-state-2",
           "specification": "assets/source/art-direction/rooms/DEEP-CANYON/states/2.json",
-          "specification_sha256": "36ad16ccc4dc14ea90b9684aea5e10a8a9e8dde5c42ee15f4f88dadc7d3a27e9",
+          "specification_sha256": "e5c967939892e156512daa0560aad7cec813ec13810aebd12070de7e647e2b7a",
           "phase1_prompt": "assets/source/art-direction/rooms/DEEP-CANYON/prompts/2.md",
-          "status": "planned"
+          "phase1_prompt_sha256": "2c09a958b02f7fd6950b312875e806552b3b6b7232cff0790da8a814f1a094e2",
+          "status": "approved",
+          "batch": "dam-reservoir-upper-20261129"
         },
         {
           "runtime_state": 3,
           "symbolic_state": "LOOK-F8FCD16BBA92",
           "asset_key": "room-40-state-3",
           "specification": "assets/source/art-direction/rooms/DEEP-CANYON/states/3.json",
-          "specification_sha256": "4c86f92e1740289134cbe16fae542f8b71b40ef7b5101036bde4c302f439740d",
+          "specification_sha256": "82a97bfa56ef3ac63a24b0105c11f9a7332add37f8bf95df29d96e69dc39469f",
           "phase1_prompt": "assets/source/art-direction/rooms/DEEP-CANYON/prompts/3.md",
-          "status": "planned"
+          "phase1_prompt_sha256": "cdd51ff2944b1f113749ac03262702799061458b2856e61fb6e33097f7f1a96d",
+          "status": "approved",
+          "batch": "dam-reservoir-upper-20261129"
+        },
+        {
+          "runtime_state": 4,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-40-state-4",
+          "specification": "assets/source/art-direction/rooms/DEEP-CANYON/states/4.json",
+          "specification_sha256": "f0cec4074e80f42bdd7a9332ebf8b7952d0d6b9a4b0bc0378a355753ae91ee66",
+          "phase1_prompt": "assets/source/art-direction/rooms/DEEP-CANYON/prompts/4.md",
+          "phase1_prompt_sha256": "9986bf170c64c357a129c763b3c1754e910c36cb23940d613ac7d658d1e0d9a2",
+          "status": "approved",
+          "batch": "dam-reservoir-upper-20261129"
         }
-      ]
+      ],
+      "batch": "dam-reservoir-upper-20261129",
+      "batch_manifest": "assets/source/dam-reservoir-upper-20261129/manifest.json",
+      "approval": {
+        "artwork": "pending",
+        "by": null,
+        "batch": "dam-reservoir-upper-20261129"
+      }
     },
     {
       "room": "NS-PASSAGE",
       "runtime_room": 38,
-      "status": "needs_preflight",
-      "visibility_review": "required",
+      "status": "approved",
+      "visibility_review": "resolved_dark_state_2",
       "source_flags": [
         "RLANDBIT"
       ],
@@ -1670,16 +1738,27 @@
       ],
       "room_specification": "assets/source/art-direction/rooms/NS-PASSAGE/room.json",
       "room_specification_sha256": "f6252c90d5ce90f8a16fbb6807db614f3a1a52c5ae67756a83b1cf3c76aefcd2",
-      "anchor_state": null,
+      "anchor_state": 1,
       "states": [
         {
           "runtime_state": 1,
           "symbolic_state": "INITIAL",
           "asset_key": "room-38-state-1",
           "specification": "assets/source/art-direction/rooms/NS-PASSAGE/states/1.json",
-          "specification_sha256": "0fa541ac035545ec9d7e311f32415b0d617a5b4b8d33555b24b73d4c345c66c1",
+          "specification_sha256": "50fd7f390498dbed05416dcac29b873bbb4cd0cef15222d906ddbdd2edc96ea6",
           "phase1_prompt": "assets/source/art-direction/rooms/NS-PASSAGE/prompts/1.md",
-          "status": "planned"
+          "phase1_prompt_sha256": "45b11aac228683aa0b86d3cf43af2713e8c93bbff0fc84b47ba552545373f248",
+          "status": "approved"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-38-state-2",
+          "specification": "assets/source/art-direction/rooms/NS-PASSAGE/states/2.json",
+          "specification_sha256": "d5a0f59b40c53b0b65a7f76e901ba6d9f79a965bfe8609d9222ee5ae3fe9ec53",
+          "phase1_prompt": "assets/source/art-direction/rooms/NS-PASSAGE/prompts/2.md",
+          "phase1_prompt_sha256": "ea4997c18d38a68277c5451b136540c5baa1a110b5280e0e2940660a05bb8306",
+          "status": "approved"
         }
       ]
     },
@@ -1712,8 +1791,8 @@
     {
       "room": "RESERVOIR-SOUTH",
       "runtime_room": 50,
-      "status": "needs_preflight",
-      "visibility_review": "required",
+      "status": "approved",
+      "visibility_review": "reviewed_shared_darkness_gate",
       "source_flags": [
         "RLANDBIT"
       ],
@@ -1729,38 +1808,64 @@
           "symbolic_state": "LOOK-59F1E792382B",
           "asset_key": "room-50-state-1",
           "specification": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/states/1.json",
-          "specification_sha256": "49e4b3e637ea049201a8041c614f099e924f14559eb7eed76aa84f2d874e6d79",
+          "specification_sha256": "062190d610df7f4bdd60bb1be07e6c5ea05ee0a7bc4ae056d22eeb7fdbb58e99",
           "phase1_prompt": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/prompts/1.md",
-          "status": "planned"
+          "phase1_prompt_sha256": "4251764ee29edbab62bc2e3c7525aab7520d545d9cf9a894dca8269da9fd83ff",
+          "status": "approved",
+          "batch": "dam-reservoir-upper-20261129"
         },
         {
           "runtime_state": 2,
           "symbolic_state": "LOOK-7102492C0E61",
           "asset_key": "room-50-state-2",
           "specification": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/states/2.json",
-          "specification_sha256": "a1cfef0f8ab7ae277d0fa8e0877ba6792dc8fac71be5411b7d6e42902331fcdc",
+          "specification_sha256": "e02e913088da9711778c24c3703d60472b45e534dd28e333369a3ca335aa11c0",
           "phase1_prompt": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/prompts/2.md",
-          "status": "planned"
+          "phase1_prompt_sha256": "788349738721301dee2f0b1c7f34b8fb4e02fb5de019ccb9dd9669912d99177d",
+          "status": "approved",
+          "batch": "dam-reservoir-upper-20261129"
         },
         {
           "runtime_state": 3,
           "symbolic_state": "LOOK-AB0139B0FEE6",
           "asset_key": "room-50-state-3",
           "specification": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/states/3.json",
-          "specification_sha256": "6d34e69c8c7fde900094372613b00961f6fa3bdeac64c1f05ef68f3ca4b7baef",
+          "specification_sha256": "6c60090a7f44aea02bf4351aec0df677439fdcd7e3ba0ef1326fd3ecf206ac32",
           "phase1_prompt": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/prompts/3.md",
-          "status": "planned"
+          "phase1_prompt_sha256": "0199b868ce1e4298bf0fe3fe6ceb02f811f45a425a26dd223763b876364e0a64",
+          "status": "approved",
+          "batch": "dam-reservoir-upper-20261129"
         },
         {
           "runtime_state": 4,
           "symbolic_state": "LOOK-EC761344CEB6",
           "asset_key": "room-50-state-4",
           "specification": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/states/4.json",
-          "specification_sha256": "9db34f410da44d00d71a8f23632ad2ee70e21a1f61ffb098f3f4a3e217d96961",
+          "specification_sha256": "08bab20cd7dd046c34f22323e084262f6e37d5c91469386c610143eac83c79c9",
           "phase1_prompt": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/prompts/4.md",
-          "status": "planned"
+          "phase1_prompt_sha256": "0da6e9d78fc36e563e3dc5dd8b70f39624dfac7eb0a84b0fcf32386345709cd7",
+          "status": "approved",
+          "batch": "dam-reservoir-upper-20261129"
+        },
+        {
+          "runtime_state": 5,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-50-state-5",
+          "specification": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/states/5.json",
+          "specification_sha256": "38d3c6eae103e6f2461fc5cc7a2ef8ee893420ec780274b1d3104dfb81d14435",
+          "phase1_prompt": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/prompts/5.md",
+          "phase1_prompt_sha256": "9b12c76d0556140836d151465ee600cc817bb3592478075246644ace50b857bd",
+          "status": "approved",
+          "batch": "dam-reservoir-upper-20261129"
         }
-      ]
+      ],
+      "batch": "dam-reservoir-upper-20261129",
+      "batch_manifest": "assets/source/dam-reservoir-upper-20261129/manifest.json",
+      "approval": {
+        "artwork": "pending",
+        "by": null,
+        "batch": "dam-reservoir-upper-20261129"
+      }
     },
     {
       "room": "STREAM-VIEW",
@@ -1902,14 +2007,15 @@
           "specification": "assets/source/art-direction/rooms/DAM-BASE/states/1.json",
           "specification_sha256": "2774578ead6c8bc89b5a9a242f615e2def0fea40ba76ba61567587113e8a2b51",
           "phase1_prompt": "assets/source/art-direction/rooms/DAM-BASE/prompts/1.md",
-          "status": "awaiting_user_review"
+          "status": "approved"
         }
       ],
       "batch": "frigid-river-dam-boat-20261129",
       "batch_manifest": "assets/source/frigid-river-dam-boat-20261129/manifest.json",
       "approval": {
         "artwork": "approved",
-        "packaging_authorized": false
+        "by": "user",
+        "batch": "frigid-river-dam-boat-20261129"
       }
     },
     {

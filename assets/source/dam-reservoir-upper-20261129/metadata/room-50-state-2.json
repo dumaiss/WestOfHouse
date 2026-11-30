@@ -1,0 +1,21 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "recorded_at_utc": "2026-11-29T23:31:37.064994+00:00",
+  "original_tool_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-f4f26045-5dfb-4ddb-826e-1acca6936a00.png",
+  "model_and_seed": "Not exposed by the built-in tool.",
+  "request": "Use case: precise-object-edit. Image 1 is the selected RESERVOIR-SOUTH state 1 anchor. Create a separate complete scene for state LOOK-7102492C0E61 (runtime room 50, state 2). State text describes a deep and wide lake too deep and wide to cross, with no visible rapid fall underway. Change only the lake level: raise the water slightly so it reaches farther across the same basin and hides most of the newly wet shelf. It remains a deep, un-crossable lake. Keep the exact basin, camera, shoreline contours, rock, east/west shore routes, southwest steep chasm path, southeast canyon path, lighting and palette. Do not invent a dam, bridge, boat, people, extra passage, or visible movement. Return one full illustration, no collage.",
+  "request_sha256": "2938271c0ad68f1513f303476c4dc6b5516536e09c860f1a28ac2ce96fece031",
+  "references": [
+    {
+      "path": "assets/source/dam-reservoir-upper-20261129/originals/room-50-state-1.png",
+      "role": "edit target; fixed basin and paths",
+      "sha256": "1e094d216859eb4a319e8e7a7d70b41215bc08a6bf26b28ccfa8922c9f3ec38a"
+    }
+  ],
+  "source_size": [
+    1448,
+    1086
+  ],
+  "source_sha256": "05cdb215f45aebc7fcb5a15c271839083f21c013e4a4511b24ce3cd841e316c9",
+  "generation_call_num": 7
+}

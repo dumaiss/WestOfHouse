@@ -1,12 +1,12 @@
 {
   "schema": "scene_art_validation_v1",
   "rooms": 110,
-  "states": 160,
-  "prompts": 160,
+  "states": 166,
+  "prompts": 166,
   "runtime_unknown_rooms": 9,
-  "legacy_relationships_unresolved": 82,
+  "legacy_relationships_unresolved": 98,
   "supporting_action_states_excluded": 248,
-  "unique_runtime_pairs": 160,
+  "unique_runtime_pairs": 166,
   "target": [
     256,
     159

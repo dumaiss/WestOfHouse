@@ -53,7 +53,7 @@ def candidates(scene):
 
 def syntax(source, verb):
     # Use the shared ZIL parser, retaining actual syntax source locations.
-    if verb in ('north','south','east','west','southwest','up','down'):
+    if verb in ('north','n','northeast','ne','east','e','southeast','se','south','s','southwest','sw','west','w','northwest','nw','up','down'):
         # Directions are vocabulary tables rather than <SYNTAX> verb forms.
         return {'kind':'room_exit_direction', 'note':'Direction is established by the source room exit, not a new game action.'}
     for form in source.forms:
@@ -69,13 +69,16 @@ def actions_for(candidate, scene, state, source):
     if candidate['kind'] == 'exit':
         direction = candidate['directions'][0]
         command = {'sw':'southwest'}.get(direction,direction)
-        pairs = [('Go SW' if direction == 'sw' else 'Go '+direction,command)]
+        short = {'north':'N','n':'N','northeast':'NE','ne':'NE','east':'E','e':'E',
+                 'south':'S','s':'S','southeast':'SE','se':'SE','southwest':'SW','sw':'SW','west':'W','w':'W',
+                 'up':'UP','down':'DOWN'}
+        pairs = [(short.get(direction, direction.upper()),command)]
     else:
         preferred = {'WHITE-HOUSE':'house','BOARDED-WINDOW':'window','FRONT-DOOR':'door',
                      'KITCHEN-WINDOW':'window','KITCHEN-TABLE':'table','ATTIC-TABLE':'table',
                      'MAILBOX':'mailbox','STAIRS':'stairs','CHIMNEY':'chimney','FOREST':'forest',
                      'KNIFE':'knife','ROPE':'rope','LEAVES':'leaves','GRATE':'grating','TREE':'tree',
-                     'MOUNTAIN-RANGE':'mountain','RAINBOW':'rainbow'}
+                     'MOUNTAIN-RANGE':'mountain','RAINBOW':'rainbow','CRACK':'crack','BAR':'bar','GLOBAL-WATER':'water','PSEUDO-LAKE':'lake'}
         noun = preferred.get(name)
         if noun is None or noun.upper() not in candidate['synonyms']:
             raise ValueError('No reviewed parser noun for '+name)
@@ -105,10 +108,19 @@ def actions_for(candidate, scene, state, source):
         elif name == 'MAILBOX':
             pairs += [('Open','open mailbox'),('Close','close mailbox')]
         elif name == 'STAIRS':
-            direction = 'down' if scene['id']=='ATTIC' else 'up'
-            if not any(e['directions']==[direction] and e['destination'] for e in scene['exits']):
+            stair_exits = [e for e in scene['exits'] if e.get('destination') and e.get('directions')]
+            directions = [e['directions'][0] for e in stair_exits]
+            direction = 'down' if 'down' in directions else ('up' if 'up' in directions else None)
+            if direction is None:
                 raise ValueError('Stair direction not established')
             pairs += [('Go '+direction,direction)]
+            destination = next(e['destination'] for e in stair_exits if e['directions']==[direction])
+            for alias in directions:
+                if alias != direction and next(e['destination'] for e in stair_exits if e['directions']==[alias]) == destination:
+                    pairs.append(('Go '+alias,alias))
+                    break
+        elif name == 'CRACK':
+            pairs += [('Through','climb through crack')]
         elif name == 'CHIMNEY':
             pairs += [('Climb','climb down chimney')]
         elif 'TAKEBIT' in candidate['source_flags']:
@@ -225,7 +237,7 @@ def generate(args):
     write(review_path(args.output,'validation.json'),report)
     if report['errors']:
         raise ValueError('Hotspot validation failed: '+str(report['errors'][:3]))
-    tile=(512,430);sheet=Image.new('RGB',(tile[0]*3,tile[1]*3),'#202328')
+    tile=(512,430);rows=(len(records)+2)//3;sheet=Image.new('RGB',(tile[0]*3,tile[1]*rows),'#202328')
     for i,row in enumerate(records):
         with Image.open(args.output/row['preview']) as image:
             # Annotation pixels stay aligned: downsample the 4x sheet to 2x.

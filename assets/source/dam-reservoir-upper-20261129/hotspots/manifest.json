@@ -1,0 +1,106 @@
+{
+  "schema": "woh_hotspot_pilot_index_v1",
+  "image_size": [
+    256,
+    159
+  ],
+  "pilot_manifest": "assets/source/dam-reservoir-upper-20261129/hotspot-pilot/manifest.json",
+  "scenes": [
+    {
+      "asset_key": "room-138-state-1",
+      "room": 138,
+      "state": 1,
+      "manifest": "scenes/room-138-state-1.json",
+      "binary": "binary/room-138-state-1.wht",
+      "preview": "annotated/room-138-state-1.png"
+    },
+    {
+      "asset_key": "room-138-state-2",
+      "room": 138,
+      "state": 2,
+      "manifest": "scenes/room-138-state-2.json",
+      "binary": "binary/room-138-state-2.wht",
+      "preview": "annotated/room-138-state-2.png"
+    },
+    {
+      "asset_key": "room-138-state-3",
+      "room": 138,
+      "state": 3,
+      "manifest": "scenes/room-138-state-3.json",
+      "binary": "binary/room-138-state-3.wht",
+      "preview": "annotated/room-138-state-3.png"
+    },
+    {
+      "asset_key": "room-40-state-1",
+      "room": 40,
+      "state": 1,
+      "manifest": "scenes/room-40-state-1.json",
+      "binary": "binary/room-40-state-1.wht",
+      "preview": "annotated/room-40-state-1.png"
+    },
+    {
+      "asset_key": "room-40-state-2",
+      "room": 40,
+      "state": 2,
+      "manifest": "scenes/room-40-state-2.json",
+      "binary": "binary/room-40-state-2.wht",
+      "preview": "annotated/room-40-state-2.png"
+    },
+    {
+      "asset_key": "room-40-state-3",
+      "room": 40,
+      "state": 3,
+      "manifest": "scenes/room-40-state-3.json",
+      "binary": "binary/room-40-state-3.wht",
+      "preview": "annotated/room-40-state-3.png"
+    },
+    {
+      "asset_key": "room-40-state-4",
+      "room": 40,
+      "state": 4,
+      "manifest": "scenes/room-40-state-4.json",
+      "binary": "binary/room-40-state-4.wht",
+      "preview": "annotated/room-40-state-4.png"
+    },
+    {
+      "asset_key": "room-50-state-1",
+      "room": 50,
+      "state": 1,
+      "manifest": "scenes/room-50-state-1.json",
+      "binary": "binary/room-50-state-1.wht",
+      "preview": "annotated/room-50-state-1.png"
+    },
+    {
+      "asset_key": "room-50-state-2",
+      "room": 50,
+      "state": 2,
+      "manifest": "scenes/room-50-state-2.json",
+      "binary": "binary/room-50-state-2.wht",
+      "preview": "annotated/room-50-state-2.png"
+    },
+    {
+      "asset_key": "room-50-state-3",
+      "room": 50,
+      "state": 3,
+      "manifest": "scenes/room-50-state-3.json",
+      "binary": "binary/room-50-state-3.wht",
+      "preview": "annotated/room-50-state-3.png"
+    },
+    {
+      "asset_key": "room-50-state-4",
+      "room": 50,
+      "state": 4,
+      "manifest": "scenes/room-50-state-4.json",
+      "binary": "binary/room-50-state-4.wht",
+      "preview": "annotated/room-50-state-4.png"
+    },
+    {
+      "asset_key": "room-50-state-5",
+      "room": 50,
+      "state": 5,
+      "manifest": "scenes/room-50-state-5.json",
+      "binary": "binary/room-50-state-5.wht",
+      "preview": "annotated/room-50-state-5.png"
+    }
+  ]
+}

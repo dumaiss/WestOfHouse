@@ -1,6 +1,6 @@
 # Phase 1 review
 
-Rooms: 110. Runtime states / prompts: 138. Unresolved runtime rooms: 9.
+Rooms: 110. Runtime states / prompts: 166. Unresolved runtime rooms: 9.
 
 ## Validation
 
@@ -45,10 +45,36 @@ Schema and semantic checks: PASS.
 - legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
 - legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
 
+### DAMP-CAVE
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### DEAD-END-1
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### DEAD-END-2
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### DEAD-END-3
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### DEAD-END-4
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### DEEP-CANYON
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### EAST-OF-CHASM
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
 ### EGYPT-ROOM
 - legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
 
 ### END-OF-RAINBOW
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### EW-PASSAGE
 - legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
 
 ### GRATING-CLEARING
@@ -70,6 +96,10 @@ Schema and semantic checks: PASS.
 - legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
 - legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
 
+### LOUD-ROOM
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
 ### LOWER-SHAFT
 - legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
 
@@ -79,7 +109,52 @@ Schema and semantic checks: PASS.
 ### MAINTENANCE-ROOM
 - runtime_unknown: The resolver returns state 0; no positive runtime state or image is assigned.
 
+### MAZE-1
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### MAZE-10
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### MAZE-11
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### MAZE-12
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### MAZE-13
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### MAZE-14
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### MAZE-15
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### MAZE-2
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### MAZE-3
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### MAZE-4
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
 ### MAZE-5
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### MAZE-6
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### MAZE-7
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### MAZE-8
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### MAZE-9
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### NS-PASSAGE
 - legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
 
 ### RESERVOIR-NORTH
@@ -87,6 +162,8 @@ Schema and semantic checks: PASS.
 - legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
 
 ### RESERVOIR-SOUTH
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
 - legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
 - legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
 
@@ -124,6 +201,9 @@ Schema and semantic checks: PASS.
 - runtime_unknown: The resolver returns state 0; no positive runtime state or image is assigned.
 
 ### STREAM-VIEW
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### STUDIO
 - legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
 
 ### TROLL-ROOM

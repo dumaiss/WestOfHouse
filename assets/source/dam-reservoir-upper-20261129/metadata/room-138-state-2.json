@@ -1,0 +1,21 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "recorded_at_utc": "2026-11-29T23:31:37.042144+00:00",
+  "original_tool_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-e8530be2-9a31-4ef2-8127-0f62ce743a67.png",
+  "model_and_seed": "Not exposed by the built-in tool.",
+  "request": "Use case: precise-object-edit. Image 1 is the selected LOUD-ROOM anchor for state 1. Create a separate complete illustration for state LOOK-DB173A7B909D (runtime room 138, state 2). Change only the presentation from eerily quiet to deafening, with an undetermined rushing sound reverberating from all walls. That sound has no established visible source or physical effect: do not draw waves, motion, glow, ripples or any new object. Preserve the exact viewpoint, crop, chamber proportions, stone texture, east-west passages, upward stair, platinum bar position, lighting and palette. The output should look visually like the same complete room at a glance. No text, UI, border or collage.",
+  "request_sha256": "ca562cc27a85fba682d52d47c81e1d53ad5f4467d8c548c3e5e5901670e1d78b",
+  "references": [
+    {
+      "path": "assets/source/dam-reservoir-upper-20261129/originals/room-138-state-1.png",
+      "role": "edit target; same chamber geometry",
+      "sha256": "90f36b21240f7ff483fca528a6c3537e454498733c9024da5dac9a5958907e4e"
+    }
+  ],
+  "source_size": [
+    1448,
+    1086
+  ],
+  "source_sha256": "85d49b6543ecb6aac32dbf37be96ff19c5cedc12123b127a35a30c4129a014a0",
+  "generation_call_num": 2
+}

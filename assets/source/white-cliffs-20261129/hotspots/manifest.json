@@ -1,0 +1,26 @@
+{
+  "schema": "woh_hotspot_pilot_index_v1",
+  "image_size": [
+    256,
+    159
+  ],
+  "pilot_manifest": "assets/source/white-cliffs-20261129/hotspot-pilot/manifest.json",
+  "scenes": [
+    {
+      "asset_key": "room-33-state-1",
+      "room": 33,
+      "state": 1,
+      "manifest": "scenes/room-33-state-1.json",
+      "binary": "binary/room-33-state-1.wht",
+      "preview": "annotated/room-33-state-1.png"
+    },
+    {
+      "asset_key": "room-32-state-1",
+      "room": 32,
+      "state": 1,
+      "manifest": "scenes/room-32-state-1.json",
+      "binary": "binary/room-32-state-1.wht",
+      "preview": "annotated/room-32-state-1.png"
+    }
+  ]
+}

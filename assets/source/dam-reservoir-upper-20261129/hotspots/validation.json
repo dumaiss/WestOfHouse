@@ -1,0 +1,308 @@
+{
+  "schema": "woh_hotspot_validation_v1",
+  "scenes": 12,
+  "hotspots": 42,
+  "errors": [],
+  "warnings": [
+    {
+      "asset_key": "room-138-state-3",
+      "kind": "missing_expected_object",
+      "object_id": "BAR",
+      "detail": "Source room dressing not localized. Recorded explicitly as unresolved."
+    },
+    {
+      "asset_key": "room-138-state-3",
+      "kind": "not_visible",
+      "object_id": "BAR",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "asset_key": "room-138-state-3",
+      "kind": "not_visible",
+      "object_id": "EXIT-EAST",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "asset_key": "room-138-state-3",
+      "kind": "not_visible",
+      "object_id": "EXIT-WEST",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "asset_key": "room-138-state-3",
+      "kind": "not_visible",
+      "object_id": "EXIT-UP",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "asset_key": "room-40-state-1",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-NW",
+      "detail": "The far-left upper mouth and ledge form a separate passage; assigned northwest by the scene route description."
+    },
+    {
+      "asset_key": "room-40-state-1",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-EAST",
+      "detail": "The upper-right mouth is distinct; assigned east by the scene route description."
+    },
+    {
+      "asset_key": "room-40-state-1",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-SW",
+      "detail": "The lower-left ledge passage is distinct from the far-left mouth; assigned southwest by the source routes."
+    },
+    {
+      "asset_key": "room-40-state-2",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-NW",
+      "detail": "The far-left upper mouth and ledge form a separate passage; assigned northwest by the scene route description."
+    },
+    {
+      "asset_key": "room-40-state-2",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-EAST",
+      "detail": "The upper-right mouth is distinct; assigned east by the scene route description."
+    },
+    {
+      "asset_key": "room-40-state-2",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-SW",
+      "detail": "The lower-left ledge passage is distinct from the far-left mouth; assigned southwest by the source routes."
+    },
+    {
+      "asset_key": "room-40-state-3",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-NW",
+      "detail": "The far-left upper mouth and ledge form a separate passage; assigned northwest by the scene route description."
+    },
+    {
+      "asset_key": "room-40-state-3",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-EAST",
+      "detail": "The upper-right mouth is distinct; assigned east by the scene route description."
+    },
+    {
+      "asset_key": "room-40-state-3",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-SW",
+      "detail": "The lower-left ledge passage is distinct from the far-left mouth; assigned southwest by the source routes."
+    },
+    {
+      "asset_key": "room-40-state-4",
+      "kind": "not_visible",
+      "object_id": "EXIT-NW",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "asset_key": "room-40-state-4",
+      "kind": "not_visible",
+      "object_id": "EXIT-EAST",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "asset_key": "room-40-state-4",
+      "kind": "not_visible",
+      "object_id": "EXIT-SW",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "asset_key": "room-40-state-4",
+      "kind": "not_visible",
+      "object_id": "EXIT-DOWN",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "asset_key": "room-50-state-1",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-WEST",
+      "detail": "The left bank path continues west alongside the water; left is a visual orientation choice."
+    },
+    {
+      "asset_key": "room-50-state-1",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-EAST",
+      "detail": "The right bank path continues east alongside the water; right is a visual orientation choice."
+    },
+    {
+      "asset_key": "room-50-state-1",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-SW",
+      "detail": "The steep stone climb on the left edge follows the chasm-side route; southwest is assigned from source route text."
+    },
+    {
+      "asset_key": "room-50-state-1",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-SE",
+      "detail": "The right foreground route bends toward a separate canyon-like opening; southeast follows source route text."
+    },
+    {
+      "asset_key": "room-50-state-1",
+      "kind": "not_visible",
+      "object_id": "EXIT-NORTH",
+      "detail": "The source lake is still too deep to cross in these states; no visible traversable north exit is established."
+    },
+    {
+      "asset_key": "room-50-state-1",
+      "kind": "uncertain",
+      "object_id": "PSEUDO-CHASM",
+      "detail": "The left cliffside route is visible, but a distinct open chasm surface is not clearly separable at 256x159; no separate chasm hotspot was placed."
+    },
+    {
+      "asset_key": "room-50-state-2",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-WEST",
+      "detail": "The left bank path continues west alongside the water; left is a visual orientation choice."
+    },
+    {
+      "asset_key": "room-50-state-2",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-EAST",
+      "detail": "The right bank path continues east alongside the water; right is a visual orientation choice."
+    },
+    {
+      "asset_key": "room-50-state-2",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-SW",
+      "detail": "The steep stone climb on the left edge follows the chasm-side route; southwest is assigned from source route text."
+    },
+    {
+      "asset_key": "room-50-state-2",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-SE",
+      "detail": "The right foreground route bends toward a separate canyon-like opening; southeast follows source route text."
+    },
+    {
+      "asset_key": "room-50-state-2",
+      "kind": "not_visible",
+      "object_id": "EXIT-NORTH",
+      "detail": "The source lake is still too deep to cross in these states; no visible traversable north exit is established."
+    },
+    {
+      "asset_key": "room-50-state-2",
+      "kind": "uncertain",
+      "object_id": "PSEUDO-CHASM",
+      "detail": "The left cliffside route is visible, but a distinct open chasm surface is not clearly separable at 256x159; no separate chasm hotspot was placed."
+    },
+    {
+      "asset_key": "room-50-state-3",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-WEST",
+      "detail": "The left bank path continues west alongside the water; left is a visual orientation choice."
+    },
+    {
+      "asset_key": "room-50-state-3",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-EAST",
+      "detail": "The right bank path continues east alongside the water; right is a visual orientation choice."
+    },
+    {
+      "asset_key": "room-50-state-3",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-SW",
+      "detail": "The steep stone climb on the left edge follows the chasm-side route; southwest is assigned from source route text."
+    },
+    {
+      "asset_key": "room-50-state-3",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-SE",
+      "detail": "The right foreground route bends toward a separate canyon-like opening; southeast follows source route text."
+    },
+    {
+      "asset_key": "room-50-state-3",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-NORTH",
+      "detail": "At LOW-TIDE the source allows crossing north; this region is the far-bank crossing shown through the shallow stream."
+    },
+    {
+      "asset_key": "room-50-state-3",
+      "kind": "uncertain",
+      "object_id": "PSEUDO-CHASM",
+      "detail": "The left cliffside route is visible, but a distinct open chasm surface is not clearly separable at 256x159; no separate chasm hotspot was placed."
+    },
+    {
+      "asset_key": "room-50-state-4",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-WEST",
+      "detail": "The left bank path continues west alongside the water; left is a visual orientation choice."
+    },
+    {
+      "asset_key": "room-50-state-4",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-EAST",
+      "detail": "The right bank path continues east alongside the water; right is a visual orientation choice."
+    },
+    {
+      "asset_key": "room-50-state-4",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-SW",
+      "detail": "The steep stone climb on the left edge follows the chasm-side route; southwest is assigned from source route text."
+    },
+    {
+      "asset_key": "room-50-state-4",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-SE",
+      "detail": "The right foreground route bends toward a separate canyon-like opening; southeast follows source route text."
+    },
+    {
+      "asset_key": "room-50-state-4",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-NORTH",
+      "detail": "At LOW-TIDE the source allows crossing north; this region is the far-bank crossing shown through the shallow stream."
+    },
+    {
+      "asset_key": "room-50-state-4",
+      "kind": "uncertain",
+      "object_id": "PSEUDO-CHASM",
+      "detail": "The left cliffside route is visible, but a distinct open chasm surface is not clearly separable at 256x159; no separate chasm hotspot was placed."
+    },
+    {
+      "asset_key": "room-50-state-5",
+      "kind": "not_visible",
+      "object_id": "GLOBAL-WATER",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "asset_key": "room-50-state-5",
+      "kind": "not_visible",
+      "object_id": "PSEUDO-LAKE",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "asset_key": "room-50-state-5",
+      "kind": "not_visible",
+      "object_id": "PSEUDO-CHASM",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "asset_key": "room-50-state-5",
+      "kind": "not_visible",
+      "object_id": "EXIT-SE",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "asset_key": "room-50-state-5",
+      "kind": "not_visible",
+      "object_id": "EXIT-SW",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "asset_key": "room-50-state-5",
+      "kind": "not_visible",
+      "object_id": "EXIT-EAST",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "asset_key": "room-50-state-5",
+      "kind": "not_visible",
+      "object_id": "EXIT-WEST",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "asset_key": "room-50-state-5",
+      "kind": "not_visible",
+      "object_id": "EXIT-NORTH",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    }
+  ]
+}

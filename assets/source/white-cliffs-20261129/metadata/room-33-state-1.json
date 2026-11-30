@@ -1,0 +1,62 @@
+{
+  "schema": "woh_scene_image_generation_metadata_v1",
+  "asset_key": "room-33-state-1",
+  "runtime_room": 33,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "tool": "built-in image_gen.imagegen",
+  "tool_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-4e587a3d-124a-4839-8234-3519ff8f4241.png",
+  "selected": true,
+  "crop_box": [
+    0,
+    2,
+    1589,
+    988
+  ],
+  "source_dimensions": [
+    1589,
+    990
+  ],
+  "rgb_dimensions": [
+    256,
+    159
+  ],
+  "generation_prompt": "assets/source/white-cliffs-20261129/prompts/room-33-state-1.md",
+  "generation_prompt_sha256": "1eafb49ee68c244923fe36355f834688fa506334d574c9e1dec1cbbc4f4cb598",
+  "source_specification": "assets/source/art-direction/rooms/WHITE-CLIFFS-NORTH/states/1.json",
+  "source_specification_sha256": "64430cfd7defec06dfaafa7b37683b090e4620fc3a193a777c90ae502665ae2d",
+  "reference_path": "assets/source/frigid-river-shores-20261129/originals/room-30-state-1.png",
+  "reference_sha256": "8cdd6d889ad644dc8f7c31030803bd4d56bef6bcd76c68a3f30a51211445ff00",
+  "reference_role": "approved Frigid River cliff/beach/water palette and materials only",
+  "original_sha256": "3ea7dff60f7eecd7f78358afdd998e4da47b7464872caada6b2697bee5298bfc",
+  "rgb_preview": "assets/review/white-cliffs-20261129/previews/rgb/room-33-state-1.png",
+  "rgb_sha256": "17d0ada9451f3211489467d088333521a26eec326df2cb7d7996a989daf65861",
+  "yjk": "assets/source/white-cliffs-20261129/kimg/room-33-state-1.img",
+  "yjk_sha256": "059ae4fa7eaa271d0f192f6fee3daaf338c572ccdb6fefa7f3f74d6314d1b1fe",
+  "yjk_preview": "assets/review/white-cliffs-20261129/previews/yjk/room-33-state-1.png",
+  "yjk_preview_sha256": "fb9b163ff354e189b653a8f569fa8c4fdd6983384d39dda1c3b25e647167a44a",
+  "yae_img": "assets/source/white-cliffs-20261129/kimg-yae/room-33-state-1.img",
+  "yae_sha256": "3a37209d8aa18364cdeb691eeb19acea49b922339f8d2e998304383a0e51d12a",
+  "yae_preview": "assets/review/white-cliffs-20261129/previews/yae/room-33-state-1.png",
+  "yae_preview_sha256": "f51e9cd499ed118f6833628d7615280bba4a63ac65a433c6ff680b1d516665f8",
+  "encoder": "../ZephyrOS/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "settings": {
+    "target": [
+      256,
+      159
+    ],
+    "crop_box": [
+      0,
+      2,
+      1589,
+      988
+    ],
+    "resample": "box",
+    "yjk_quality": "optimized",
+    "yjk_mode": 2,
+    "yae_mode": 3
+  },
+  "generation_call_num": null,
+  "generation_call_status": "selected"
+}

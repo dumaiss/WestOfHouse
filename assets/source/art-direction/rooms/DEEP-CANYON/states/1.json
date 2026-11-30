@@ -13,25 +13,16 @@
         "eq": false
       },
       {
+        "ref": "LIT",
+        "ne": 0
+      },
+      {
         "ref": "GATES-OPEN",
         "ne": false
       }
     ]
   },
-  "extracted_states": [
-    {
-      "id": "LOOK-STATE-1",
-      "condition": {
-        "op": "source_expression",
-        "expression": "<AND ,GATES-OPEN <NOT ,LOW-TIDE>>"
-      },
-      "source_refs": [
-        "SRC-ROOM-DEEP-CANYON",
-        "SRC-ROUTINE-DEEP-CANYON-F"
-      ],
-      "method": "equivalent_static_predicate_and_matching_presentation_text"
-    }
-  ],
+  "extracted_states": [],
   "description_ids": [
     "M-LOOK-1"
   ],
@@ -74,9 +65,7 @@
     "omit_source_dressing": []
   },
   "invariants": {
-    "canonical_text": [
-      "You are on the south edge of a deep canyon. Passages lead off to the\neast, northwest and southwest. A stairway leads down."
-    ],
+    "canonical_text": [],
     "artistic": {
       "continuity": [
         "DAM-RESERVOIR"
@@ -90,6 +79,7 @@
     }
   },
   "changes": [
+    "You are on the south edge of a deep canyon. Passages lead off to the\neast, northwest and southwest. A stairway leads down.",
     " You can hear a loud roaring sound, like that of rushing water, from\nbelow."
   ],
   "reference": null,
@@ -114,10 +104,16 @@
       "expression": "(<EQUAL? .RARG ,M-LOOK> <TELL \"You are on the south edge of a deep canyon. Passages lead off to the\\neast, northwest and southwest. A stairway leads down.\"> <COND (<AND ,GATES-OPEN <NOT ,LOW-TIDE>> <TELL \" You can hear a loud roaring sound, like that of rushing water, from\\nbelow.\">) (<AND <NOT ,GATES-OPEN> ,LOW-TIDE> <CRLF> <RTRUE>) (T <TELL \" You can hear the sound of flowing water from below.\">)> <CRLF>)"
     },
     "mapping_file": "generated-zil/woh-state-ids.json",
-    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "mapping_sha256": "4f057df23065166358cc76a3bf8980893fae3efe31eacadcbb1feb1cb565016d",
     "dictionary_file": "generated-room-states/room-states.yaml",
-    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
-    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+    "dictionary_sha256": "5f7c8c70be6fda738e32d254e1173880fde3795d3cd7d32defd08e807fe6f0e4",
+    "story_sha256": "a2d9c861c2ce15dd3520e9997e39b80c05119f3dd6537f9bf28d932919e9b246"
   },
-  "unresolved": []
+  "unresolved": [
+    {
+      "kind": "legacy_state_relationship_unresolved",
+      "state": "LOOK-A083A39E7651",
+      "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+    }
+  ]
 }

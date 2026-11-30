@@ -16,9 +16,9 @@
     "rooms_processed": 110,
     "rooms_ready": 101,
     "rooms_not_ready": 9,
-    "single_state_rooms": 60,
-    "multiple_state_rooms": 50,
-    "resolved_states": 171,
+    "single_state_rooms": 57,
+    "multiple_state_rooms": 53,
+    "resolved_states": 177,
     "unresolved_states": 31,
     "ambiguous_states": 2,
     "contradictory_states": 2,
@@ -1345,7 +1345,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -1362,7 +1363,24 @@
             "file": "1dungeon.zil",
             "line": 1976
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -1599,7 +1617,8 @@
         "state_status": {
           "LOOK-A083A39E7651": "resolved",
           "LOOK-D6A8BC3AD7BE": "resolved",
-          "LOOK-F8FCD16BBA92": "resolved"
+          "LOOK-F8FCD16BBA92": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -1621,6 +1640,10 @@
               {
                 "ref": "LOW-TIDE",
                 "eq": false
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
               },
               {
                 "ref": "GATES-OPEN",
@@ -1645,6 +1668,10 @@
                 "eq": false
               },
               {
+                "ref": "LIT",
+                "ne": 0
+              },
+              {
                 "ref": "LOW-TIDE",
                 "ne": false
               }
@@ -1661,34 +1688,56 @@
             "line": 1731
           },
           "condition": {
-            "not": {
-              "any": [
-                {
-                  "all": [
+            "all": [
+              {
+                "ref": "LIT",
+                "ne": 0
+              },
+              {
+                "not": {
+                  "any": [
                     {
-                      "ref": "GATES-OPEN",
-                      "eq": false
+                      "all": [
+                        {
+                          "ref": "GATES-OPEN",
+                          "eq": false
+                        },
+                        {
+                          "ref": "LOW-TIDE",
+                          "ne": false
+                        }
+                      ]
                     },
                     {
-                      "ref": "LOW-TIDE",
-                      "ne": false
-                    }
-                  ]
-                },
-                {
-                  "all": [
-                    {
-                      "ref": "LOW-TIDE",
-                      "eq": false
-                    },
-                    {
-                      "ref": "GATES-OPEN",
-                      "ne": false
+                      "all": [
+                        {
+                          "ref": "LOW-TIDE",
+                          "eq": false
+                        },
+                        {
+                          "ref": "GATES-OPEN",
+                          "ne": false
+                        }
+                      ]
                     }
                   ]
                 }
-              ]
-            }
+              }
+            ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
           },
           "status": "resolved",
           "unsupported_expressions": []
@@ -2002,7 +2051,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -2019,7 +2069,24 @@
             "file": "1dungeon.zil",
             "line": 1938
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -2887,7 +2954,8 @@
         "blocking_reasons": [],
         "state_status": {
           "LOOK-1003B53A382F": "resolved",
-          "LOOK-DB173A7B909D": "resolved"
+          "LOOK-DB173A7B909D": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -2905,22 +2973,30 @@
             "line": 1661
           },
           "condition": {
-            "any": [
+            "all": [
               {
-                "all": [
+                "any": [
                   {
-                    "ref": "GATES-OPEN",
-                    "eq": false
+                    "all": [
+                      {
+                        "ref": "GATES-OPEN",
+                        "eq": false
+                      },
+                      {
+                        "ref": "LOW-TIDE",
+                        "ne": false
+                      }
+                    ]
                   },
                   {
-                    "ref": "LOW-TIDE",
+                    "ref": "LOUD-FLAG",
                     "ne": false
                   }
                 ]
               },
               {
-                "ref": "LOUD-FLAG",
-                "ne": false
+                "ref": "LIT",
+                "ne": 0
               }
             ]
           },
@@ -2935,26 +3011,48 @@
             "line": 1661
           },
           "condition": {
-            "not": {
-              "any": [
-                {
-                  "all": [
+            "all": [
+              {
+                "ref": "LIT",
+                "ne": 0
+              },
+              {
+                "not": {
+                  "any": [
                     {
-                      "ref": "GATES-OPEN",
-                      "eq": false
+                      "all": [
+                        {
+                          "ref": "GATES-OPEN",
+                          "eq": false
+                        },
+                        {
+                          "ref": "LOW-TIDE",
+                          "ne": false
+                        }
+                      ]
                     },
                     {
-                      "ref": "LOW-TIDE",
+                      "ref": "LOUD-FLAG",
                       "ne": false
                     }
                   ]
-                },
-                {
-                  "ref": "LOUD-FLAG",
-                  "ne": false
                 }
-              ]
-            }
+              }
+            ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
           },
           "status": "resolved",
           "unsupported_expressions": []
@@ -4345,7 +4443,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -4362,7 +4461,24 @@
             "file": "1dungeon.zil",
             "line": 1998
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -4638,7 +4754,8 @@
           "LOOK-59F1E792382B": "resolved",
           "LOOK-7102492C0E61": "resolved",
           "LOOK-AB0139B0FEE6": "resolved",
-          "LOOK-EC761344CEB6": "resolved"
+          "LOOK-EC761344CEB6": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -4657,6 +4774,10 @@
           },
           "condition": {
             "all": [
+              {
+                "ref": "LIT",
+                "ne": 0
+              },
               {
                 "ref": "GATES-OPEN",
                 "ne": false
@@ -4688,10 +4809,26 @@
             "line": 1416
           },
           "condition": {
-            "not": {
-              "any": [
-                {
-                  "all": [
+            "all": [
+              {
+                "ref": "LIT",
+                "ne": 0
+              },
+              {
+                "not": {
+                  "any": [
+                    {
+                      "all": [
+                        {
+                          "ref": "GATES-OPEN",
+                          "ne": false
+                        },
+                        {
+                          "ref": "LOW-TIDE",
+                          "ne": false
+                        }
+                      ]
+                    },
                     {
                       "ref": "GATES-OPEN",
                       "ne": false
@@ -4701,17 +4838,9 @@
                       "ne": false
                     }
                   ]
-                },
-                {
-                  "ref": "GATES-OPEN",
-                  "ne": false
-                },
-                {
-                  "ref": "LOW-TIDE",
-                  "ne": false
                 }
-              ]
-            }
+              }
+            ]
           },
           "status": "resolved",
           "unsupported_expressions": []
@@ -4725,6 +4854,10 @@
           },
           "condition": {
             "all": [
+              {
+                "ref": "LIT",
+                "ne": 0
+              },
               {
                 "ref": "LOW-TIDE",
                 "ne": false
@@ -4766,6 +4899,10 @@
           "condition": {
             "all": [
               {
+                "ref": "LIT",
+                "ne": 0
+              },
+              {
                 "ref": "GATES-OPEN",
                 "ne": false
               },
@@ -4774,6 +4911,20 @@
                 "ne": false
               }
             ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
           },
           "status": "resolved",
           "unsupported_expressions": []

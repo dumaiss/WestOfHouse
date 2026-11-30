@@ -1,0 +1,47 @@
+{
+  "schema": "woh_phase2_pilot_v1",
+  "target": [
+    256,
+    159
+  ],
+  "source_aspect": "approximately 4:3",
+  "generation_tool": "built-in image_gen.imagegen",
+  "records": [
+    {
+      "room": "WHITE-CLIFFS-NORTH",
+      "runtime_room": 33,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-33-state-1",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/WHITE-CLIFFS-NORTH/states/1.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/WHITE-CLIFFS-NORTH/prompts/1.md",
+      "original": "../originals/room-33-state-1.png",
+      "rgb_preview": "../../../review/white-cliffs-20261129/previews/rgb/room-33-state-1.png",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ]
+    },
+    {
+      "room": "WHITE-CLIFFS-SOUTH",
+      "runtime_room": 32,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-32-state-1",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/WHITE-CLIFFS-SOUTH/states/1.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/WHITE-CLIFFS-SOUTH/prompts/1.md",
+      "original": "../originals/room-32-state-1.png",
+      "rgb_preview": "../../../review/white-cliffs-20261129/previews/rgb/room-32-state-1.png",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ]
+    }
+  ]
+}

@@ -48,7 +48,7 @@
       "runtime_state": 1,
       "symbolic_state": "INITIAL",
       "asset_key": "room-140-state-1",
-      "status": "awaiting_user_review",
+      "status": "approved",
       "original": "assets/source/frigid-river-dam-boat-20261129/originals/room-140-state-1.png",
       "prompt": "assets/source/frigid-river-dam-boat-20261129/prompts/room-140-state-1.md",
       "metadata": "assets/source/frigid-river-dam-boat-20261129/metadata/room-140-state-1.json",
@@ -74,7 +74,8 @@
       "hotspot_count": 0,
       "hotspot_observations": "assets/source/frigid-river-dam-boat-20261129/hotspots/observations.json",
       "generation_call_num": 1,
-      "generation_method": "built-in image_gen.imagegen"
+      "generation_method": "built-in image_gen.imagegen",
+      "review_decision": "User approved the DAM-BASE artwork."
     },
     {
       "room": "RIVER-1",
@@ -147,7 +148,10 @@
   ],
   "approval": {
     "artwork": "partial",
-    "packaging_authorized": false
+    "packaging_authorized": false,
+    "approved_rooms": [
+      "DAM-BASE"
+    ]
   },
   "validation": {
     "status": "validated_with_warnings",

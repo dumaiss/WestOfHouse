@@ -1,0 +1,227 @@
+{
+  "schema": "woh_phase2_pilot_v1",
+  "target": [
+    256,
+    159
+  ],
+  "source_aspect": "approximately 4:3",
+  "generation_tool": "built-in image_gen.imagegen",
+  "records": [
+    {
+      "room": "LOUD-ROOM",
+      "runtime_room": 138,
+      "runtime_state": 1,
+      "symbolic_state": "LOOK-1003B53A382F",
+      "asset_key": "room-138-state-1",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/LOUD-ROOM/states/1.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/LOUD-ROOM/prompts/1.md",
+      "original": "../originals/room-138-state-1.png",
+      "rgb_preview": "../../../review/dam-reservoir-upper-20261129/previews/rgb/room-138-state-1.png",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    },
+    {
+      "room": "LOUD-ROOM",
+      "runtime_room": 138,
+      "runtime_state": 2,
+      "symbolic_state": "LOOK-DB173A7B909D",
+      "asset_key": "room-138-state-2",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/LOUD-ROOM/states/2.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/LOUD-ROOM/prompts/2.md",
+      "original": "../originals/room-138-state-2.png",
+      "rgb_preview": "../../../review/dam-reservoir-upper-20261129/previews/rgb/room-138-state-2.png",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    },
+    {
+      "room": "LOUD-ROOM",
+      "runtime_room": 138,
+      "runtime_state": 3,
+      "symbolic_state": "VISIBILITY-DARK",
+      "asset_key": "room-138-state-3",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/LOUD-ROOM/states/3.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/LOUD-ROOM/prompts/3.md",
+      "original": "../originals/room-138-state-3.png",
+      "rgb_preview": "../../../review/dam-reservoir-upper-20261129/previews/rgb/room-138-state-3.png",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ]
+    },
+    {
+      "room": "DEEP-CANYON",
+      "runtime_room": 40,
+      "runtime_state": 1,
+      "symbolic_state": "LOOK-A083A39E7651",
+      "asset_key": "room-40-state-1",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/DEEP-CANYON/states/1.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/DEEP-CANYON/prompts/1.md",
+      "original": "../originals/room-40-state-1.png",
+      "rgb_preview": "../../../review/dam-reservoir-upper-20261129/previews/rgb/room-40-state-1.png",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    },
+    {
+      "room": "DEEP-CANYON",
+      "runtime_room": 40,
+      "runtime_state": 2,
+      "symbolic_state": "LOOK-D6A8BC3AD7BE",
+      "asset_key": "room-40-state-2",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/DEEP-CANYON/states/2.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/DEEP-CANYON/prompts/2.md",
+      "original": "../originals/room-40-state-2.png",
+      "rgb_preview": "../../../review/dam-reservoir-upper-20261129/previews/rgb/room-40-state-2.png",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    },
+    {
+      "room": "DEEP-CANYON",
+      "runtime_room": 40,
+      "runtime_state": 3,
+      "symbolic_state": "LOOK-F8FCD16BBA92",
+      "asset_key": "room-40-state-3",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/DEEP-CANYON/states/3.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/DEEP-CANYON/prompts/3.md",
+      "original": "../originals/room-40-state-3.png",
+      "rgb_preview": "../../../review/dam-reservoir-upper-20261129/previews/rgb/room-40-state-3.png",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    },
+    {
+      "room": "DEEP-CANYON",
+      "runtime_room": 40,
+      "runtime_state": 4,
+      "symbolic_state": "VISIBILITY-DARK",
+      "asset_key": "room-40-state-4",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/DEEP-CANYON/states/4.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/DEEP-CANYON/prompts/4.md",
+      "original": "../originals/room-40-state-4.png",
+      "rgb_preview": "../../../review/dam-reservoir-upper-20261129/previews/rgb/room-40-state-4.png",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ]
+    },
+    {
+      "room": "RESERVOIR-SOUTH",
+      "runtime_room": 50,
+      "runtime_state": 1,
+      "symbolic_state": "LOOK-59F1E792382B",
+      "asset_key": "room-50-state-1",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/states/1.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/prompts/1.md",
+      "original": "../originals/room-50-state-1.png",
+      "rgb_preview": "../../../review/dam-reservoir-upper-20261129/previews/rgb/room-50-state-1.png",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    },
+    {
+      "room": "RESERVOIR-SOUTH",
+      "runtime_room": 50,
+      "runtime_state": 2,
+      "symbolic_state": "LOOK-7102492C0E61",
+      "asset_key": "room-50-state-2",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/states/2.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/prompts/2.md",
+      "original": "../originals/room-50-state-2.png",
+      "rgb_preview": "../../../review/dam-reservoir-upper-20261129/previews/rgb/room-50-state-2.png",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    },
+    {
+      "room": "RESERVOIR-SOUTH",
+      "runtime_room": 50,
+      "runtime_state": 3,
+      "symbolic_state": "LOOK-AB0139B0FEE6",
+      "asset_key": "room-50-state-3",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/states/3.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/prompts/3.md",
+      "original": "../originals/room-50-state-3.png",
+      "rgb_preview": "../../../review/dam-reservoir-upper-20261129/previews/rgb/room-50-state-3.png",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    },
+    {
+      "room": "RESERVOIR-SOUTH",
+      "runtime_room": 50,
+      "runtime_state": 4,
+      "symbolic_state": "LOOK-EC761344CEB6",
+      "asset_key": "room-50-state-4",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/states/4.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/prompts/4.md",
+      "original": "../originals/room-50-state-4.png",
+      "rgb_preview": "../../../review/dam-reservoir-upper-20261129/previews/rgb/room-50-state-4.png",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    },
+    {
+      "room": "RESERVOIR-SOUTH",
+      "runtime_room": 50,
+      "runtime_state": 5,
+      "symbolic_state": "VISIBILITY-DARK",
+      "asset_key": "room-50-state-5",
+      "binding": "mapped",
+      "phase1_specification": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/states/5.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/prompts/5.md",
+      "original": "../originals/room-50-state-5.png",
+      "rgb_preview": "../../../review/dam-reservoir-upper-20261129/previews/rgb/room-50-state-5.png",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ]
+    }
+  ]
+}

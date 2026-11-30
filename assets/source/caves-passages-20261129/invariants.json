@@ -1,0 +1,86 @@
+{
+  "batch": "caves-passages-20261129",
+  "continuity_group": "CAVES",
+  "shared_reference": {
+    "path": "assets/source/caves-studio-chasm-20261129/originals/room-71-state-1.png",
+    "sha256": "46f936fc67cfa4966c74ebb5e08a6ef24aecfce08d8ec7048194faed9e883ae5",
+    "role": "geology/material/palette only; no chasm layout is reused"
+  },
+  "rooms": {
+    "EW-PASSAGE": {
+      "canonical": [
+        {
+          "text": "This is a narrow east-west passageway. There is a narrow stairway\nleading down at the north end of the room.",
+          "pointer": "/scene/descriptions/0/text/0",
+          "source_refs": [
+            "SRC-ROOM-EW-PASSAGE"
+          ]
+        }
+      ],
+      "artistic": {
+        "continuity": [
+          "CAVES"
+        ],
+        "camera": "Look along the east-west axis from a slightly offset position.",
+        "composition": "Give the northern descending stair a clear mouth distinct from the continuing corridor; keep the space narrow.",
+        "lighting_palette": "Cool low fill on compressed stone planes.",
+        "assumptions": [
+          "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+        ]
+      },
+      "state": "INITIAL, lit presentation",
+      "uncertainties": [],
+      "darkness": "Previously approved project rule: VISIBILITY-DARK state 2 is a pure black room; add to batch after current runtime mapping refresh."
+    },
+    "DAMP-CAVE": {
+      "canonical": [
+        {
+          "text": "This cave has exits to the west and east, and narrows to a crack toward\nthe south. The earth is particularly damp here.",
+          "pointer": "/scene/descriptions/0/text/0",
+          "source_refs": [
+            "SRC-ROOM-DAMP-CAVE"
+          ]
+        }
+      ],
+      "artistic": {
+        "continuity": [
+          "CAVES"
+        ],
+        "camera": "Eye-level oblique view across the wet cave floor toward the southern crack.",
+        "composition": "Keep east/west openings distinct from the extremely narrow south fissure; emphasize wet earth in broad planes.",
+        "lighting_palette": "Cool damp grays and subdued brown with low fill.",
+        "assumptions": [
+          "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+        ]
+      },
+      "state": "INITIAL, lit presentation",
+      "uncertainties": [],
+      "darkness": "Previously approved project rule: VISIBILITY-DARK state 2 is a pure black room; add to batch after current runtime mapping refresh."
+    },
+    "NS-PASSAGE": {
+      "canonical": [
+        {
+          "text": "This is a high north-south passage, which forks to the northeast.",
+          "pointer": "/scene/descriptions/0/text/0",
+          "source_refs": [
+            "SRC-ROOM-NS-PASSAGE"
+          ]
+        }
+      ],
+      "artistic": {
+        "continuity": [
+          "CAVES"
+        ],
+        "camera": "View along the high north-south passage from its southern approach.",
+        "composition": "Keep the northeast branch spatially separate from the main axis, emphasizing tall headroom.",
+        "lighting_palette": "Cool rock and deep branch shadows.",
+        "assumptions": [
+          "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+        ]
+      },
+      "state": "INITIAL, lit presentation",
+      "uncertainties": [],
+      "darkness": "Previously approved project rule: VISIBILITY-DARK state 2 is a pure black room; add to batch after current runtime mapping refresh."
+    }
+  }
+}

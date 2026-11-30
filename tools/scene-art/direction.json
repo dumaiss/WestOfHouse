@@ -1490,6 +1490,10 @@
       "LOOK-F8FCD16BBA92": {
         "visual_treatment": "Flowing water is heard below. Do not invent a visible stream where the room description establishes only sound.",
         "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "The shared darkness gate hides the room completely. Render every pixel as pure black; show no stone, water, paths, stairs, objects, silhouettes, highlights or visible geometry.",
+        "omit_source_dressing": []
       }
     },
     "DOME-ROOM": {
@@ -1556,6 +1560,10 @@
       "LOOK-DB173A7B909D": {
         "visual_treatment": "The deafening sound does not imply a visible source, motion effect or altered architecture. Retain the same complete scene.",
         "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "The shared darkness gate hides the room completely. Render every pixel as pure black; show no stone, water, paths, stairs, objects, silhouettes, highlights or visible geometry.",
+        "omit_source_dressing": []
       }
     },
     "MIRROR-ROOM-1": {
@@ -1621,6 +1629,10 @@
       },
       "LOOK-EC761344CEB6": {
         "visual_treatment": "The lowered reservoir is a wide stream through the exposed basin.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "The shared darkness gate hides the room completely. Render every pixel as pure black; show no stone, water, paths, stairs, objects, silhouettes, highlights or visible geometry.",
         "omit_source_dressing": []
       }
     },
@@ -1958,6 +1970,36 @@
       },
       "VISIBILITY-DARK": {
         "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
+      }
+    },
+    "EW-PASSAGE": {
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
+      },
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      }
+    },
+    "DAMP-CAVE": {
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
+      },
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      }
+    },
+    "NS-PASSAGE": {
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
+      },
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
         "omit_source_dressing": []
       }
     }

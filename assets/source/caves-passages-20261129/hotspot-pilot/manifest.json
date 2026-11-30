@@ -1,0 +1,101 @@
+{
+  "schema": "woh_scene_art_collection_v1",
+  "records": [
+    {
+      "room": "EW-PASSAGE",
+      "runtime_room": 41,
+      "runtime_state": 1,
+      "binding": "mapped",
+      "asset_key": "room-41-state-1",
+      "phase1_specification": "assets/source/art-direction/rooms/EW-PASSAGE/states/1.json",
+      "original": "../originals/room-41-state-1.png",
+      "rgb_preview": "../../../review/caves-passages-20261129/previews/rgb/room-41-state-1.png",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    },
+    {
+      "room": "EW-PASSAGE",
+      "runtime_room": 41,
+      "runtime_state": 2,
+      "binding": "mapped",
+      "asset_key": "room-41-state-2",
+      "phase1_specification": "assets/source/art-direction/rooms/EW-PASSAGE/states/2.json",
+      "original": "../originals/room-41-state-2.png",
+      "rgb_preview": "../../../review/caves-passages-20261129/previews/rgb/room-41-state-2.png",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    },
+    {
+      "room": "DAMP-CAVE",
+      "runtime_room": 39,
+      "runtime_state": 1,
+      "binding": "mapped",
+      "asset_key": "room-39-state-1",
+      "phase1_specification": "assets/source/art-direction/rooms/DAMP-CAVE/states/1.json",
+      "original": "../originals/room-39-state-1.png",
+      "rgb_preview": "../../../review/caves-passages-20261129/previews/rgb/room-39-state-1.png",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    },
+    {
+      "room": "DAMP-CAVE",
+      "runtime_room": 39,
+      "runtime_state": 2,
+      "binding": "mapped",
+      "asset_key": "room-39-state-2",
+      "phase1_specification": "assets/source/art-direction/rooms/DAMP-CAVE/states/2.json",
+      "original": "../originals/room-39-state-2.png",
+      "rgb_preview": "../../../review/caves-passages-20261129/previews/rgb/room-39-state-2.png",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    },
+    {
+      "room": "NS-PASSAGE",
+      "runtime_room": 38,
+      "runtime_state": 1,
+      "binding": "mapped",
+      "asset_key": "room-38-state-1",
+      "phase1_specification": "assets/source/art-direction/rooms/NS-PASSAGE/states/1.json",
+      "original": "../originals/room-38-state-1.png",
+      "rgb_preview": "../../../review/caves-passages-20261129/previews/rgb/room-38-state-1.png",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    },
+    {
+      "room": "NS-PASSAGE",
+      "runtime_room": 38,
+      "runtime_state": 2,
+      "binding": "mapped",
+      "asset_key": "room-38-state-2",
+      "phase1_specification": "assets/source/art-direction/rooms/NS-PASSAGE/states/2.json",
+      "original": "../originals/room-38-state-2.png",
+      "rgb_preview": "../../../review/caves-passages-20261129/previews/rgb/room-38-state-2.png",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  ]
+}

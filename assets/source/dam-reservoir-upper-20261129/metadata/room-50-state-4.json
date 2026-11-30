@@ -1,0 +1,21 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "recorded_at_utc": "2026-11-29T23:31:37.073900+00:00",
+  "original_tool_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-302e4eb7-0a20-454b-b4bf-dc9ae0bb404c.png",
+  "model_and_seed": "Not exposed by the built-in tool.",
+  "request": "Use case: precise-object-edit. Image 1 is the selected RESERVOIR-SOUTH state 1 anchor and defines the fixed basin, camera, paths, shoreline contours and rock. Create a separate complete scene for state LOOK-EC761344CEB6 (runtime room 50, state 4). Canonical text: with the water lowered, only a wide stream runs through the center of the former lake basin. Change only the water: expose the broad basin floor and show a clearly wide but still stream-like center channel, wider than state 3. Preserve the same paths along the stream east and west, the steep southwest path beside the chasm, and the southeast canyon path. Keep the basin silhouette, camera, light and palette fixed. Do not add concrete dam works, bridge, people, sound waves, labels or a collage.",
+  "request_sha256": "bd6b3537a7aed71102b3be6ac4a0ceea3f1c5c753abb5011dc6f8eb60836b9c5",
+  "references": [
+    {
+      "path": "assets/source/dam-reservoir-upper-20261129/originals/room-50-state-1.png",
+      "role": "edit target; fixed basin and paths",
+      "sha256": "1e094d216859eb4a319e8e7a7d70b41215bc08a6bf26b28ccfa8922c9f3ec38a"
+    }
+  ],
+  "source_size": [
+    1448,
+    1086
+  ],
+  "source_sha256": "ae9c8ee5aa199093a5b938a909c5a7c5a51af86c54875c792d3a79c914e763b6",
+  "generation_call_num": 9
+}

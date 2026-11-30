@@ -189,6 +189,10 @@
         {
           "value": 1,
           "id": "INITIAL"
+        },
+        {
+          "value": 2,
+          "id": "VISIBILITY-DARK"
         }
       ]
     },
@@ -273,6 +277,10 @@
         {
           "value": 3,
           "id": "LOOK-F8FCD16BBA92"
+        },
+        {
+          "value": 4,
+          "id": "VISIBILITY-DARK"
         }
       ]
     },
@@ -369,6 +377,10 @@
         {
           "value": 1,
           "id": "INITIAL"
+        },
+        {
+          "value": 2,
+          "id": "VISIBILITY-DARK"
         }
       ]
     },
@@ -548,6 +560,10 @@
         {
           "value": 2,
           "id": "LOOK-DB173A7B909D"
+        },
+        {
+          "value": 3,
+          "id": "VISIBILITY-DARK"
         }
       ]
     },
@@ -906,6 +922,10 @@
         {
           "value": 1,
           "id": "INITIAL"
+        },
+        {
+          "value": 2,
+          "id": "VISIBILITY-DARK"
         }
       ]
     },
@@ -984,6 +1004,10 @@
         {
           "value": 4,
           "id": "LOOK-EC761344CEB6"
+        },
+        {
+          "value": 5,
+          "id": "VISIBILITY-DARK"
         }
       ]
     },

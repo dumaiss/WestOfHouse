@@ -1,0 +1,22 @@
+{
+  "room": "NS-PASSAGE",
+  "runtime_room": 38,
+  "continuity": "CAVES",
+  "status": "preflight_passed",
+  "states": [
+    {
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-38-state-1",
+      "specification": "assets/source/art-direction/rooms/NS-PASSAGE/states/1.json",
+      "specification_sha256": "0fa541ac035545ec9d7e311f32415b0d617a5b4b8d33555b24b73d4c345c66c1",
+      "prompt_source": "assets/source/art-direction/rooms/NS-PASSAGE/prompts/1.md",
+      "prompt_sha256": "3f4685febee8a32921e3fb4bda0359834caaa914d41381f48a8033c2550aaa0a",
+      "outputs": {
+        "original": "assets/source/caves-passages-20261129/originals/room-38-state-1.png",
+        "prompt": "assets/source/caves-passages-20261129/prompts/room-38-state-1.md",
+        "metadata": "assets/source/caves-passages-20261129/metadata/room-38-state-1.json"
+      }
+    }
+  ]
+}

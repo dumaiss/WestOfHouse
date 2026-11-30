@@ -1,0 +1,43 @@
+{
+  "schema": "woh_image_generation_calls_v1",
+  "batch": "white-cliffs-20261129",
+  "calls_used": 4,
+  "calls": [
+    {
+      "call": 1,
+      "asset_key": "room-33-state-1",
+      "prompt": "assets/source/white-cliffs-20261129/prompts/room-33-state-1.md",
+      "prompt_sha256": "1eafb49ee68c244923fe36355f834688fa506334d574c9e1dec1cbbc4f4cb598",
+      "output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-35347dea-c6e2-4028-b1fd-b68e77b1f88b.png",
+      "status": "rejected",
+      "reason": "North image omitted the distinct west passage required by the canonical scene; retained only as a logged generation output."
+    },
+    {
+      "call": 2,
+      "asset_key": "room-32-state-1",
+      "prompt": "assets/source/white-cliffs-20261129/prompts/room-32-state-1.md",
+      "prompt_sha256": "7bea900d46b9fe6c3629b40267fb632f6ceb678a4a0cdc4ed616680dc1046e9e",
+      "output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-9cdc337b-850d-495e-826d-035122121f62.png",
+      "status": "rejected",
+      "reason": "South image introduced a prominent dark passage opening absent from the South canonical scene."
+    },
+    {
+      "call": 3,
+      "asset_key": "room-33-state-1",
+      "prompt": "assets/source/white-cliffs-20261129/prompts/room-33-state-1.md",
+      "prompt_sha256": "1eafb49ee68c244923fe36355f834688fa506334d574c9e1dec1cbbc4f4cb598",
+      "output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-4e587a3d-124a-4839-8234-3519ff8f4241.png",
+      "output_sha256": "3ea7dff60f7eecd7f78358afdd998e4da47b7464872caada6b2697bee5298bfc",
+      "status": "selected"
+    },
+    {
+      "call": 4,
+      "asset_key": "room-32-state-1",
+      "prompt": "assets/source/white-cliffs-20261129/prompts/room-32-state-1.md",
+      "prompt_sha256": "7bea900d46b9fe6c3629b40267fb632f6ceb678a4a0cdc4ed616680dc1046e9e",
+      "output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-c0549c05-2f51-4573-bde1-600e96895296.png",
+      "output_sha256": "8c59fe98f6051ed9126cc89fc0744c6cd7da9f1712d84417e110c40e4240af18",
+      "status": "selected"
+    }
+  ]
+}

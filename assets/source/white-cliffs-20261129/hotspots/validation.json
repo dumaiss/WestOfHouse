@@ -1,0 +1,14 @@
+{
+  "schema": "woh_hotspot_validation_v1",
+  "scenes": 2,
+  "hotspots": 3,
+  "errors": [],
+  "warnings": [
+    {
+      "asset_key": "room-32-state-1",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-NORTH",
+      "detail": "Narrow beach strip recedes north into the distance; source maps north to WHITE-CLIFFS-NORTH."
+    }
+  ]
+}

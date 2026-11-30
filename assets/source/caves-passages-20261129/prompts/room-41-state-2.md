@@ -1,0 +1,1 @@
+Deterministic state variant (no image-generation call): a complete independent 1448x1086 RGB image whose every pixel is (0, 0, 0), representing the approved VISIBILITY-DARK state. No geometry, silhouette, highlights, light source, eyes, objects, or text.

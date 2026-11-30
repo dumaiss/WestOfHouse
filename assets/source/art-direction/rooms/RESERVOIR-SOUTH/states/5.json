@@ -1,0 +1,83 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "RESERVOIR-SOUTH",
+  "title": "Reservoir South",
+  "runtime_room": 50,
+  "runtime_state": 5,
+  "symbolic_state": "VISIBILITY-DARK",
+  "condition": {
+    "ref": "LIT",
+    "eq": 0
+  },
+  "extracted_states": [],
+  "description_ids": [],
+  "canonical": [],
+  "required_environmental_features": [],
+  "required_visible_objects": [],
+  "artistic": {
+    "continuity": [
+      "DAM-RESERVOIR"
+    ],
+    "camera": "Stand at the southern shore looking north across the long basin.",
+    "composition": "Keep east/west streamside paths, southwest steep chasm route and southeast canyon route distinct; hold basin contours fixed across water levels.",
+    "lighting_palette": "Cool water reflection, gray-brown shoreline and low fill.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "The shared darkness gate hides the room completely. Render every pixel as pure black; show no stone, water, paths, stairs, objects, silhouettes, highlights or visible geometry.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [],
+    "artistic": {
+      "continuity": [
+        "DAM-RESERVOIR"
+      ],
+      "camera": "Stand at the southern shore looking north across the long basin.",
+      "composition": "Keep east/west streamside paths, southwest steep chasm route and southeast canyon route distinct; hold basin contours fixed across water levels.",
+      "lighting_palette": "Cool water reflection, gray-brown shoreline and low fill.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [],
+  "reference": {
+    "room": "RESERVOIR-SOUTH",
+    "runtime_room": 50,
+    "runtime_state": 1,
+    "asset_key": "room-50-state-1",
+    "status": "preferred future Phase 2 reference; no illustration exists yet"
+  },
+  "asset_key": "room-50-state-5",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "prompt": "Create one complete static illustration of Reservoir South.\n\nViewpoint: Stand at the southern shore looking north across the long basin.\n\nThe scene establishes these features: \n\nComposition: Keep east/west streamside paths, southwest steep chasm route and southeast canyon route distinct; hold basin contours fixed across water levels.\n\nAppearance of this illustration: The shared darkness gate hides the room completely. Render every pixel as pure black; show no stone, water, paths, stairs, objects, silhouettes, highlights or visible geometry.\n\nLighting and color: Cool water reflection, gray-brown shoreline and low fill.\n\nShared world design: Massive plain concrete engineering, dark iron fittings, restrained green/red/blue/yellow controls; lock bank contours and dam silhouette across water states.\n\nStyle: Painterly adventure-game illustration recalling fine late-1980s and early-1990s computer artwork; natural proportions, restrained brushwork, readable silhouettes and broad tonal masses. Aim for roughly 256 visually significant colors, broad related color regions, controlled shading and clear dark/light separation. No exact RGB-count requirement, photographic color noise, excessive gradients or microtextures.\n\nKeep this room camera, underlying architecture, terrain layout, light direction and palette consistent across its variants. Depict the complete scene, including the appearance stated above.\n\nLandscape source composition near 4:3. Final scene is 256 by 159 pixels. Allow safe center cropping to 256:159, keeping essential subjects inside the central 82.8 percent of source height and away from the side boundaries. Use clear silhouettes and broad readable shapes at that final size.\n\nExclude game UI, borders, captions, labels, readable lettering, photographic detail, pixel grids and enlarged pixels. Do not add characters, significant props, openings or events beyond the established scene. Do not depict an action in progress or a before/after collage.\n",
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/reservoir-south.scene.json",
+    "scene_sha256": "4b1f22f6b205582217cf50a66d2fe275adcf4d8f052b40657587ad3e05ca59da",
+    "runtime_source": {
+      "file": "gverbs.zil",
+      "line": 1637,
+      "expression": "(<NOT ,LIT> <TELL \"It is pitch black.\"> <COND (<NOT ,SPRAYED?> <TELL \" You are likely to be eaten by a grue.\">)> <CRLF> % <COND (<==? ,ZORK-NUMBER 3> ' <COND (<EQUAL? ,HERE ,DARK-2> <TELL \"The ground continues to slope upwards away from the lake. You can barely\\ndetect a dim light from the east.\" CR>)>) (T ' <NULL-F>)> <RFALSE>)",
+      "description": "It is pitch black."
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "4f057df23065166358cc76a3bf8980893fae3efe31eacadcbb1feb1cb565016d",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "5f7c8c70be6fda738e32d254e1173880fde3795d3cd7d32defd08e807fe6f0e4",
+    "story_sha256": "a2d9c861c2ce15dd3520e9997e39b80c05119f3dd6537f9bf28d932919e9b246"
+  },
+  "unresolved": []
+}

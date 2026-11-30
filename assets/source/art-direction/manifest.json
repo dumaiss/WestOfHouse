@@ -1554,10 +1554,31 @@
           "asset_key": "room-39-state-1",
           "specification": "rooms/DAMP-CAVE/states/1.json",
           "prompt": "rooms/DAMP-CAVE/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-39-state-2",
+          "specification": "rooms/DAMP-CAVE/states/2.json",
+          "prompt": "rooms/DAMP-CAVE/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "DEAD-END-1",
@@ -1754,10 +1775,58 @@
           "asset_key": "room-40-state-3",
           "specification": "rooms/DEEP-CANYON/states/3.json",
           "prompt": "rooms/DEEP-CANYON/prompts/3.md"
+        },
+        {
+          "runtime_state": 4,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-40-state-4",
+          "specification": "rooms/DEEP-CANYON/states/4.json",
+          "prompt": "rooms/DEEP-CANYON/prompts/4.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "LOOK-A083A39E7651",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "LOOK-D6A8BC3AD7BE",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "LOOK-F8FCD16BBA92",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "LOOK-STATE-1",
+          "condition": {
+            "op": "source_expression",
+            "expression": "<AND ,GATES-OPEN <NOT ,LOW-TIDE>>"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        },
+        {
+          "id": "LOOK-STATE-2",
+          "condition": {
+            "op": "source_expression",
+            "expression": "<AND <NOT ,GATES-OPEN> ,LOW-TIDE>"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        },
+        {
+          "id": "LOOK-STATE-3",
+          "condition": {
+            "op": "source_expression",
+            "expression": "<NOT <OR <AND ,GATES-OPEN <NOT ,LOW-TIDE>> <AND <NOT ,GATES-OPEN> ,LOW-TIDE>>>"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "DOME-ROOM",
@@ -2263,10 +2332,31 @@
           "asset_key": "room-41-state-1",
           "specification": "rooms/EW-PASSAGE/states/1.json",
           "prompt": "rooms/EW-PASSAGE/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-41-state-2",
+          "specification": "rooms/EW-PASSAGE/states/2.json",
+          "prompt": "rooms/EW-PASSAGE/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "FOREST-1",
@@ -3194,10 +3284,45 @@
           "asset_key": "room-138-state-2",
           "specification": "rooms/LOUD-ROOM/states/2.json",
           "prompt": "rooms/LOUD-ROOM/prompts/2.md"
+        },
+        {
+          "runtime_state": 3,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-138-state-3",
+          "specification": "rooms/LOUD-ROOM/states/3.json",
+          "prompt": "rooms/LOUD-ROOM/prompts/3.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "LOOK-1003B53A382F",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "LOOK-DB173A7B909D",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "LOOK-STATE-1",
+          "condition": {
+            "op": "source_expression",
+            "expression": "<OR ,LOUD-FLAG <AND <NOT ,GATES-OPEN> ,LOW-TIDE>>"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        },
+        {
+          "id": "LOOK-STATE-2",
+          "condition": {
+            "op": "source_expression",
+            "expression": "<NOT <OR <OR ,LOUD-FLAG <AND <NOT ,GATES-OPEN> ,LOW-TIDE>>>>"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "LOWER-SHAFT",
@@ -4473,10 +4598,31 @@
           "asset_key": "room-38-state-1",
           "specification": "rooms/NS-PASSAGE/states/1.json",
           "prompt": "rooms/NS-PASSAGE/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-38-state-2",
+          "specification": "rooms/NS-PASSAGE/states/2.json",
+          "prompt": "rooms/NS-PASSAGE/prompts/2.md"
         }
       ],
-      "diagnostics": [],
-      "unmapped_extracted_states": []
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
+      "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        }
+      ]
     },
     {
       "room": "ON-RAINBOW",
@@ -4810,6 +4956,13 @@
           "asset_key": "room-50-state-4",
           "specification": "rooms/RESERVOIR-SOUTH/states/4.json",
           "prompt": "rooms/RESERVOIR-SOUTH/prompts/4.md"
+        },
+        {
+          "runtime_state": 5,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-50-state-5",
+          "specification": "rooms/RESERVOIR-SOUTH/states/5.json",
+          "prompt": "rooms/RESERVOIR-SOUTH/prompts/5.md"
         }
       ],
       "diagnostics": [
@@ -4820,11 +4973,29 @@
         },
         {
           "kind": "legacy_state_relationship_unresolved",
+          "state": "LOOK-7102492C0E61",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
           "state": "LOOK-AB0139B0FEE6",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "LOOK-EC761344CEB6",
           "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
         }
       ],
       "unmapped_extracted_states": [
+        {
+          "id": "LOOK-STATE-1",
+          "condition": {
+            "op": "source_expression",
+            "expression": "<AND ,LOW-TIDE ,GATES-OPEN>"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        },
         {
           "id": "LOOK-STATE-2",
           "condition": {
@@ -4838,6 +5009,14 @@
           "condition": {
             "op": "source_expression",
             "expression": ",LOW-TIDE"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        },
+        {
+          "id": "LOOK-STATE-4",
+          "condition": {
+            "op": "source_expression",
+            "expression": "<NOT <OR <AND ,LOW-TIDE ,GATES-OPEN> ,GATES-OPEN ,LOW-TIDE>>"
           },
           "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
         },
@@ -7602,5 +7781,5 @@
     "source_aspect": "4:3 landscape",
     "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
   },
-  "story_sha256": "1cec0d8bc40d0f1fb30046cff6f593b02fb33b5a576f60c3e8facb300cb4b929"
+  "story_sha256": "a2d9c861c2ce15dd3520e9997e39b80c05119f3dd6537f9bf28d932919e9b246"
 }

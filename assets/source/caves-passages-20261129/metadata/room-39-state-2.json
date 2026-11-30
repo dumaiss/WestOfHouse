@@ -1,0 +1,48 @@
+{
+  "schema": "woh_scene_image_metadata_v1",
+  "asset_key": "room-39-state-2",
+  "room": "DAMP-CAVE",
+  "runtime_room": 39,
+  "runtime_state": 2,
+  "symbolic_state": "VISIBILITY-DARK",
+  "operation": "deterministic-black-variant",
+  "tool": "deterministic Pillow RGB fill",
+  "tool_output": null,
+  "original_path": "assets/source/caves-passages-20261129/originals/room-39-state-2.png",
+  "original_sha256": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+  "original_dimensions": [
+    1448,
+    1086
+  ],
+  "exact_prompt_path": "assets/source/caves-passages-20261129/prompts/room-39-state-2.md",
+  "exact_prompt_sha256": "fc7cd1a6f5d1f311baaac7a93f10ca7492a299f73fccf064a010ec37eeaacab2",
+  "phase1_specification": "assets/source/caves-passages-20261129/jobs/DAMP-CAVE-state-2.phase1.json",
+  "phase1_prompt_source": "/tmp/woh-caves-p1/rooms/DAMP-CAVE/prompts/2.md",
+  "phase1_prompt_sha256": "f05195d30c25859ca0c42daf3b130bab486e610c1a9a53afde089ee01c0971aa",
+  "reference_path": null,
+  "reference_sha256": null,
+  "crop_box": [
+    0,
+    93,
+    1448,
+    992
+  ],
+  "rgb_preview_path": "assets/review/caves-passages-20261129/previews/rgb/room-39-state-2.png",
+  "rgb_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+  "rgb_preview_dimensions": [
+    256,
+    159
+  ],
+  "kimg_path": "assets/source/caves-passages-20261129/kimg/room-39-state-2.img",
+  "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+  "yae_preview_path": "assets/review/caves-passages-20261129/previews/yae/room-39-state-2.png",
+  "yae_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+  "encoder": "ZephyrOS tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "encoder_options": {
+    "mode": "yae",
+    "size": "256x159",
+    "resample": "box",
+    "yjk_quality": "optimized"
+  }
+}

@@ -394,11 +394,23 @@ rooms:
   -
     id: "DAMP-CAVE"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "DEAD-END-1"
     status: "ready"
@@ -497,6 +509,11 @@ rooms:
         symbol: "GATES-OPEN"
         value_type: "boolean"
       -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
+      -
         id: "LOW-TIDE"
         kind: "global"
         symbol: "LOW-TIDE"
@@ -510,6 +527,9 @@ rooms:
               ref: "LOW-TIDE"
               eq: false
             -
+              ref: "LIT"
+              ne: 0
+            -
               ref: "GATES-OPEN"
               ne: false
       -
@@ -520,29 +540,42 @@ rooms:
               ref: "GATES-OPEN"
               eq: false
             -
+              ref: "LIT"
+              ne: 0
+            -
               ref: "LOW-TIDE"
               ne: false
       -
         id: "LOOK-F8FCD16BBA92"
         match:
-          not:
-            any:
-              -
-                all:
+          all:
+            -
+              ref: "LIT"
+              ne: 0
+            -
+              not:
+                any:
                   -
-                    ref: "GATES-OPEN"
-                    eq: false
+                    all:
+                      -
+                        ref: "GATES-OPEN"
+                        eq: false
+                      -
+                        ref: "LOW-TIDE"
+                        ne: false
                   -
-                    ref: "LOW-TIDE"
-                    ne: false
-              -
-                all:
-                  -
-                    ref: "LOW-TIDE"
-                    eq: false
-                  -
-                    ref: "GATES-OPEN"
-                    ne: false
+                    all:
+                      -
+                        ref: "LOW-TIDE"
+                        eq: false
+                      -
+                        ref: "GATES-OPEN"
+                        ne: false
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "DOME-ROOM"
     status: "ready"
@@ -667,11 +700,23 @@ rooms:
   -
     id: "EW-PASSAGE"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "FOREST-1"
     status: "ready"
@@ -1043,6 +1088,11 @@ rooms:
         symbol: "GATES-OPEN"
         value_type: "boolean"
       -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
+      -
         id: "LOUD-FLAG"
         kind: "global"
         symbol: "LOUD-FLAG"
@@ -1056,34 +1106,49 @@ rooms:
       -
         id: "LOOK-1003B53A382F"
         match:
-          any:
+          all:
             -
-              all:
+              any:
                 -
-                  ref: "GATES-OPEN"
-                  eq: false
+                  all:
+                    -
+                      ref: "GATES-OPEN"
+                      eq: false
+                    -
+                      ref: "LOW-TIDE"
+                      ne: false
                 -
-                  ref: "LOW-TIDE"
+                  ref: "LOUD-FLAG"
                   ne: false
             -
-              ref: "LOUD-FLAG"
-              ne: false
+              ref: "LIT"
+              ne: 0
       -
         id: "LOOK-DB173A7B909D"
         match:
-          not:
-            any:
-              -
-                all:
+          all:
+            -
+              ref: "LIT"
+              ne: 0
+            -
+              not:
+                any:
                   -
-                    ref: "GATES-OPEN"
-                    eq: false
+                    all:
+                      -
+                        ref: "GATES-OPEN"
+                        eq: false
+                      -
+                        ref: "LOW-TIDE"
+                        ne: false
                   -
-                    ref: "LOW-TIDE"
+                    ref: "LOUD-FLAG"
                     ne: false
-              -
-                ref: "LOUD-FLAG"
-                ne: false
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "LOWER-SHAFT"
     status: "ready"
@@ -1558,11 +1623,23 @@ rooms:
   -
     id: "NS-PASSAGE"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "ON-RAINBOW"
     status: "ready"
@@ -1690,6 +1767,11 @@ rooms:
         symbol: "GATES-OPEN"
         value_type: "boolean"
       -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
+      -
         id: "LOW-TIDE"
         kind: "global"
         symbol: "LOW-TIDE"
@@ -1699,6 +1781,9 @@ rooms:
         id: "LOOK-59F1E792382B"
         match:
           all:
+            -
+              ref: "LIT"
+              ne: 0
             -
               ref: "GATES-OPEN"
               ne: false
@@ -1714,26 +1799,34 @@ rooms:
       -
         id: "LOOK-7102492C0E61"
         match:
-          not:
-            any:
-              -
-                all:
+          all:
+            -
+              ref: "LIT"
+              ne: 0
+            -
+              not:
+                any:
+                  -
+                    all:
+                      -
+                        ref: "GATES-OPEN"
+                        ne: false
+                      -
+                        ref: "LOW-TIDE"
+                        ne: false
                   -
                     ref: "GATES-OPEN"
                     ne: false
                   -
                     ref: "LOW-TIDE"
                     ne: false
-              -
-                ref: "GATES-OPEN"
-                ne: false
-              -
-                ref: "LOW-TIDE"
-                ne: false
       -
         id: "LOOK-AB0139B0FEE6"
         match:
           all:
+            -
+              ref: "LIT"
+              ne: 0
             -
               ref: "LOW-TIDE"
               ne: false
@@ -1756,11 +1849,19 @@ rooms:
         match:
           all:
             -
+              ref: "LIT"
+              ne: 0
+            -
               ref: "GATES-OPEN"
               ne: false
             -
               ref: "LOW-TIDE"
               ne: false
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "RIVER-1"
     status: "ready"
