@@ -1,6 +1,8 @@
 """Check the linked Z80 memory paths with a modeled mapped-page callback.
 
 Executes real memory.asm instructions; does not model OS mapping/IRQ timing.
+The callback models the story's data zone (build/target/user/woh/zones.h):
+one 8 KiB story page shown at the zone's base at a time.
 Run after building the Mk2 application.
 """
 import os
@@ -14,6 +16,8 @@ sys.path.insert(0, str(os_root / 'tests'))
 from z80sim import Z80
 
 image = root / 'build/target/user/woh/woh'
+zone = int(re.search(r'#define ZONE_STORY_BASE\s+(0x[0-9A-Fa-f]+)u',
+                     (image.parent / 'zones.h').read_text()).group(1), 16)
 syms = {m.group(2): int(m.group(1), 16) for m in re.finditer(
     r'^\s*([0-9A-F]{8})\s+(\S+)', image.with_suffix('.map').read_text(), re.M)}
 mem = bytearray(65536)
@@ -24,7 +28,8 @@ for line in image.with_suffix('.ihx').read_text().splitlines():
 z = Z80(bytes(mem), bytes(65536))
 z.latch = 0x10
 z.bank0[:] = mem
-state, validity, result, callback = 0xc800, 0xc900, 0xc901, 0xc902
+# Outside the program's permanent pages and the story zone.
+state, validity, result, callback = 0xe800, 0xe900, 0xe901, 0xe902
 story = bytearray((i * 13 + (i >> 13)) & 255 for i in range(16384))
 z.wr16(state + 8, callback)
 z.wr16(state + 10, validity)
@@ -52,11 +57,11 @@ def access(kind, address, value=0):
             old = z.rd(validity)
             if old != region:
                 if old != 255:
-                    story[old*8192:(old+1)*8192] = z.bank0[0x8000:0xa000]
-                z.bank0[0x8000:0xa000] = story[region*8192:(region+1)*8192]
+                    story[old*8192:(old+1)*8192] = z.bank0[zone:zone + 0x2000]
+                z.bank0[zone:zone + 0x2000] = story[region*8192:(region+1)*8192]
                 z.wr(validity, region)
                 switches += 1
-            pointer = 0x8000 + (at & 0x1e00)
+            pointer = zone + (at & 0x1e00)
             z.d, z.e = pointer >> 8, pointer & 255
             z.sp += 5
             z.pc = ret

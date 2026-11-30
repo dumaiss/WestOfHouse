@@ -1,90 +1,91 @@
-/* Mapping model: each token selects distinct storage at the same aperture.
- * It models callback-visible mapping and restoration, not CPU timings/IRQs. */
+/* Mapping model (tests/host/views.c): the story object's pages shown one at
+ * a time in the data zone through views.  It models callback-visible
+ * mapping and restoration, the bounded view working set and REPLACE inside
+ * the execution scope, not CPU timings/IRQs. */
 #include <assert.h>
 #include <stdint.h>
 #include <stdio.h>
 #include <string.h>
 #include "mapped_story.h"
-static unsigned char pages[4][8192], aperture[8192];
-static unsigned char active = 3;
-static unsigned int maps, frees;
-unsigned char aperture_open(unsigned char token)
-{
-    unsigned char previous = active;
-    assert(token < 4);
-    memcpy(pages[active], aperture, sizeof(aperture));
-    memcpy(aperture, pages[token], sizeof(aperture));
-    active = token;
-    ++maps;
-    return previous;
-}
-void aperture_close(unsigned char previous) { (void)aperture_open(previous); }
-int xfree(unsigned int handle) { assert(handle == 1 || handle == 2); ++frees; return 0; }
+#include "views.h"
 static mapped_story_t *running;
 static zvm_status_t next_status;
 zvm_status_t zvm_run(zvm_t *vm, uint16_t budget)
 {
     unsigned char value;
-    unsigned int before = maps;
+    unsigned int before = host_maps;
     (void)vm;
     if (!budget) return ZVM_YIELDED;
     for (unsigned int i = 0; i < 100; ++i)
         assert(mapped_story_read(running, 8191, &value) == ZVM_OK && value == 0x91);
-    assert(maps == before + 1);
+    assert(host_maps == before + 1 && host_open_views() == 1);
     for (unsigned int i = 0; i < 100; ++i)
         assert(mapped_story_read(running, 8192, &value) == ZVM_OK && value == 0xCC);
-    assert(maps == before + 2);
+    /* A page change inside the scope is one REPLACE: still one view. */
+    assert(host_maps == before + 2 && host_open_views() == 1);
     assert(mapped_story_run(running, vm, 1) == ZVM_FAULT); /* refuse reentry */
     return next_status;
 }
 int main(void)
 {
-    mapped_story_t m = {0};
+    mapped_story_t m;
     kos_reader_t reader = {0};
     unsigned char v;
     unsigned int before;
-    assert((uintptr_t)aperture <= UINT32_MAX);
+    assert((uintptr_t)host_zone <= UINT32_MAX);
+    memset(&m, 0, sizeof(m));
+    memset(m.view_page, MAPPED_STORY_NONE, sizeof(m.view_page));
+    memset(m.page_view, MAPPED_STORY_NONE, sizeof(m.page_view));
     reader.size = 8195;
     m.reader = &reader;
-    m.count = 2;
     m.dynamic_size = 8193;
-    m.handles[0] = 1; m.handles[1] = 2;
-    m.tokens[0] = 1; m.tokens[1] = 2;
-    m.addresses[0] = m.addresses[1] = (unsigned int)(uintptr_t)aperture;
-    m.lengths[0] = 8192; m.lengths[1] = 3;
-    pages[1][8191] = 0x91; pages[2][0] = 0xA2; pages[2][2] = 0xB3;
-    aperture[99] = 0x55;
+    m.count = 2;
+    m.handle = (unsigned int)xalloc(2, KOS_XMEM_FLAG_UNITS);
+    m.current = m.held_slot = MAPPED_STORY_NONE;
+    host_pages[0][8191] = 0x91; host_pages[1][0] = 0xA2; host_pages[1][2] = 0xB3;
+    host_zone[99] = 0x55;
     for (unsigned int i = 0; i < 100; ++i) {
         assert(mapped_story_read(&m, 8191, &v) == ZVM_OK && v == 0x91);
         assert(mapped_story_read(&m, 8192, &v) == ZVM_OK && v == 0xA2);
-        assert(active == 3 && aperture[99] == 0x55);
+        assert(!host_open_views() && host_zone[99] == 0x55);
     }
-    assert(m.remaps == 200 && maps == 400);
+    /* Two views prepared once, then reused: each access opens and closes. */
+    assert(m.remaps == 200 && host_maps == 400 && host_prepares == 2);
     assert(mapped_story_write(&m, 8192, 0xCC) == ZVM_OK);
-    assert(pages[2][0] == 0xCC && active == 3);
-    /* A destination in the caller's aperture must be written after restore. */
-    assert(mapped_story_read(&m, 8194, &aperture[99]) == ZVM_OK);
-    assert(aperture[99] == 0xB3 && pages[2][2] == 0xB3 && active == 3);
-    before = maps;
+    assert(host_pages[1][0] == 0xCC && !host_open_views());
+    /* A destination in the zone's own page is written after the close. */
+    assert(mapped_story_read(&m, 8194, &host_zone[99]) == ZVM_OK);
+    assert(host_zone[99] == 0xB3 && host_pages[1][2] == 0xB3 && !host_open_views());
+    before = host_maps;
     assert(mapped_story_read(&m, 8195, &v) == ZVM_EBOUNDS);
     assert(mapped_story_write(&m, 8193, 0) == ZVM_EREADONLY);
-    m.lengths[1] = 1;
-    assert(mapped_story_read(&m, 8194, &v) == ZVM_EBOUNDS);
-    assert(maps == before);
-    m.lengths[1] = 3;
+    assert(host_maps == before);
     running = &m;
     for (unsigned int k = 0; k < 5; ++k) {
         static const zvm_status_t outcomes[] = {ZVM_YIELDED, ZVM_NEED_INPUT, ZVM_FINISHED, ZVM_FAULT, ZVM_READY};
         next_status = outcomes[k];
-        before = maps;
+        before = host_maps;
         assert(mapped_story_run(&m, 0, 1) == next_status);
-        assert(active == 3 && !m.active && !m.held);
-        assert(maps == before + 3); /* two regions, one caller restore */
-        assert(aperture[99] == 0xB3);
+        assert(!host_open_views() && !m.active && !m.held &&
+               m.held_slot == MAPPED_STORY_NONE);
+        assert(host_maps == before + 3); /* open, replace, the caller's close */
+        assert(host_zone[99] == 0xB3);
     }
-    before = maps;
-    assert(mapped_story_run(&m, 0, 0) == ZVM_YIELDED && maps == before);
+    before = host_maps;
+    assert(mapped_story_run(&m, 0, 0) == ZVM_YIELDED && host_maps == before);
+    /* The working set: more pages than views recycles the oldest, never
+     * the shown one. */
+    reader.size = 8u * 8192u;
+    m.count = 8;
+    m.dynamic_size = 0xFFFFu;
+    host_object_pages = 8;
+    for (unsigned int p = 0; p < 8; ++p) host_pages[p][5] = (unsigned char)(0x40 + p);
+    for (unsigned int r = 0; r < 3; ++r)
+        for (unsigned int p = 0; p < 8; ++p) {
+            assert(mapped_story_read(&m, p * 8192u + 5u, &v) == ZVM_OK && v == 0x40 + p);
+            assert(host_prepared_views() <= MAPPED_STORY_VIEWS);
+        }
     mapped_story_close(&m);
-    assert(frees == 2 && !m.count && !m.valid);
-    puts("mapped story scopes: PASS (alternating regions, boundary, caller mapping, immediate writes, bounds, cleanup)");
+    assert(!host_objects && !host_prepared_views() && !m.count && !m.valid);
+    puts("mapped story scopes: PASS (views, REPLACE in scope, working set, boundary, caller mapping, immediate writes, bounds, cleanup)");
 }

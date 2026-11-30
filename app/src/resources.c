@@ -14,8 +14,8 @@ static kres_resource story, image, music;
 static kres_container music_archive;
 static const char *archive_path;
 static whs_table_t hotspots;
-/* Ordinary resident storage remains visible while SDK far calls change the
- * aperture. The generated bound is the largest declared WHT1 payload. */
+/* Ordinary permanent storage remains visible while overlay calls change
+ * the CODE zone. The generated bound is the largest declared WHT1 payload. */
 static uint8_t hotspot_bytes[WOH_HOTSPOT_BYTES];
 
 /* KRES permits short logical reads. Keep every borrowed buffer resident and
