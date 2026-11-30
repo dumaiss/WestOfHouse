@@ -1,0 +1,208 @@
+{
+  "schema": "woh_scene_image_batch_v1",
+  "batch": "mirror-room-2-20261129",
+  "status": "awaiting_user_review",
+  "mode": "generate-and-review",
+  "limits": {
+    "max_rooms": 3,
+    "max_image_generation_calls": 12,
+    "planned_anchor_calls": 1,
+    "planned_edit_calls": 1
+  },
+  "queue_snapshot_sha256": "d22222e6ea5592c8a2b3a57651f7a91b1325da0f00aa0bc25426c7c0978586a6",
+  "input_hashes": {
+    "assets/source/art-direction/manifest.json": "81bb26383d39452af5431cc28c09761814127af2b20ca57fc63345e03338705c",
+    "generated-zil/woh-state-ids.json": "e6b546fb14124b66bf68df606b9941bb91d41afcd270d63225461cfa9588a613",
+    "generated-room-states/room-states.yaml": "9cb08be8f4f1e34b894009165a281fb386fa1c2a67a5d9606f4272c45dc01023",
+    "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+    "tools/scene-art/direction.json": "6695111255ea4d9e6e967370736828120e0b537191870c9815a3ecb45ded4390",
+    "tools/scene-art/runtime-room-ids.json": "1395f366a85c714dfe98cf39277c8732c17afea4082566d37843269fa7c06bd9",
+    "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+    "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+    "assets/source/art-direction/rooms/MIRROR-ROOM-2/room.json": "1d7ae9e46ee02d7abe32503ec3d9bf6ff99d1592d07255d7dd3e66c79267bc6b",
+    "assets/source/scene-facts/mirror-room-2.scene.json": "3b98f77a709830d5034905ca9b1db31b3644e7fc8f4005ab72e8d7fe1f3e69c2",
+    "assets/source/art-direction/rooms/MIRROR-ROOM-2/states/1.json": "34a3ee3656eabceafc7d76d64aca85b89675179a6b88abb3a44790479063c8a2",
+    "assets/source/art-direction/rooms/MIRROR-ROOM-2/states/2.json": "3f8c991051b3f63436748531c58a9d7bf8960f1ae9b6787d5e11801721645d9e",
+    "assets/source/art-direction/rooms/MIRROR-ROOM-2/prompts/1.md": "69e44293008568f7a4a671332ec351673e9e6a50a5e1b3c65e651a5b2959ceeb",
+    "assets/source/art-direction/rooms/MIRROR-ROOM-2/prompts/2.md": "c0a98193d7a08d7b53b83dda533ba1982bb5ad83890f9cf50c737a436acdd0d1",
+    "tools/scene-images/automation/queue.json": "d22222e6ea5592c8a2b3a57651f7a91b1325da0f00aa0bc25426c7c0978586a6"
+  },
+  "selected_rooms": [
+    "MIRROR-ROOM-2"
+  ],
+  "continuity_group": "MIRRORS",
+  "selection_basis": "Next independent eligible room in saved White House walk after recording mapping blockers for the preceding CAVES rooms. MIRROR-ROOM-2 has ONBIT and two compiled mirror states.",
+  "runtime_room_ids": {
+    "MIRROR-ROOM-2": 152
+  },
+  "preflight": {
+    "canonical": "Large square room, tall ceiling, full south-wall mirror; exits on north, east and west. State 1 mirror destroyed; state 2 intact.",
+    "visibility": "RLANDBIT and ONBIT; shared LIT? is true for ONBIT, so no darkness state is needed.",
+    "mapping": "Queue, runtime binding and compiled state dictionary agree: room 152, states 1 and 2 mapped to the two MIRROR-MUNG presentations.",
+    "state_difference": "Only the south-wall mirror changes between intact and destroyed; preserve identical mirror position, border, room architecture, camera and exits.",
+    "reference_roles": [],
+    "canonical_sources": [
+      "vendor/infocom-zork1/1dungeon.zil",
+      "vendor/infocom-zork1/1actions.zil"
+    ],
+    "ambiguities": []
+  },
+  "anchor_state": 2,
+  "reference_graph": [
+    {
+      "asset_key": "room-152-state-1",
+      "reference_asset_key": "room-152-state-2",
+      "role": "edit intact mirror anchor to show source-defined broken mirror; preserve all other geometry"
+    }
+  ],
+  "image_generation_calls_used": 2,
+  "jobs": [
+    {
+      "room": "MIRROR-ROOM-2",
+      "runtime_room": 152,
+      "status": "awaiting_user_review",
+      "states": [
+        {
+          "asset_key": "room-152-state-1",
+          "runtime_room": 152,
+          "runtime_state": 1,
+          "symbolic_state": "LOOK-09722ADD1423",
+          "status": "awaiting_user_review",
+          "specification": "assets/source/art-direction/rooms/MIRROR-ROOM-2/states/1.json",
+          "specification_sha256": "34a3ee3656eabceafc7d76d64aca85b89675179a6b88abb3a44790479063c8a2",
+          "original": "assets/source/mirror-room-2-20261129/originals/room-152-state-1.png",
+          "original_sha256": "56e61cdbb8fc90a5b7eb917c12f49cde6a189f962b4626c21f614011e3897470",
+          "prompt": "assets/source/mirror-room-2-20261129/prompts/room-152-state-1.md",
+          "prompt_sha256": "2ca4ac30fdbffc24b5dbe51fbeb451949e9d9a8f89a7f8490d6bd2906cd79edb",
+          "metadata": "assets/source/mirror-room-2-20261129/metadata/room-152-state-1.json",
+          "rgb_preview": "assets/review/mirror-room-2-20261129/previews/rgb/room-152-state-1.png",
+          "rgb_sha256": "ac510b56508bbb1052d836f42282934bdec688c4c879e351383000bac3bba9d3",
+          "kimg": "assets/source/mirror-room-2-20261129/kimg/room-152-state-1.img",
+          "kimg_sha256": "2d393daed6e8bec0455ef55c63e4807b8b31843e667f30b031d6fd8144378e97",
+          "yae_preview": "assets/review/mirror-room-2-20261129/previews/yae/room-152-state-1.png",
+          "yae_sha256": "d5063d0135cf71dd1148d64376136d1789127154661cfaefac49fb2ff5e493f4",
+          "hotspot_json": "assets/source/mirror-room-2-20261129/hotspots/json/room-152-state-1.json",
+          "hotspot_json_sha256": "2589b680d66510749f3b14dd0642e7e8998558e4e9d831f8a9dcf313e4cee00f",
+          "wht1": "assets/source/mirror-room-2-20261129/hotspots/binary/room-152-state-1.wht",
+          "wht1_sha256": "87eba7c9dfa029b54ffcb43a0e188665e0ee6f1fdfbfb0f8f2df2180237f2ea7",
+          "annotated": "assets/review/mirror-room-2-20261129/hotspots/room-152-state-1.png",
+          "metadata_sha256": "ece83db96891d45f8bb98e9a5478c5f67fd6c24033293007b74619aedee8f2a8",
+          "crop_box": [
+            0,
+            1,
+            1589,
+            988
+          ]
+        },
+        {
+          "asset_key": "room-152-state-2",
+          "runtime_room": 152,
+          "runtime_state": 2,
+          "symbolic_state": "LOOK-0FB4A68B2D6C",
+          "status": "awaiting_user_review",
+          "specification": "assets/source/art-direction/rooms/MIRROR-ROOM-2/states/2.json",
+          "specification_sha256": "3f8c991051b3f63436748531c58a9d7bf8960f1ae9b6787d5e11801721645d9e",
+          "original": "assets/source/mirror-room-2-20261129/originals/room-152-state-2.png",
+          "original_sha256": "416b4d2e5e92cf12f630d9daa2cbd737830121e5de9f0180631a289d269eaf80",
+          "prompt": "assets/source/mirror-room-2-20261129/prompts/room-152-state-2.md",
+          "prompt_sha256": "5129cfefb97d5eb0c209d891c2c0866d3240530b1c4d7f62d0655e34635dee41",
+          "metadata": "assets/source/mirror-room-2-20261129/metadata/room-152-state-2.json",
+          "rgb_preview": "assets/review/mirror-room-2-20261129/previews/rgb/room-152-state-2.png",
+          "rgb_sha256": "080677730db01234926a2a8dc77cc763721c7d6c03d6b4400de82631a14b2e13",
+          "kimg": "assets/source/mirror-room-2-20261129/kimg/room-152-state-2.img",
+          "kimg_sha256": "35804bac312414af03a2874b39eae92befc56ac6bcdae3240cd4fba0a6a35ce0",
+          "yae_preview": "assets/review/mirror-room-2-20261129/previews/yae/room-152-state-2.png",
+          "yae_sha256": "c924d2ca23babfb5eff8a51b89f9e210d0e3408608c1489168299edf40edbac2",
+          "hotspot_json": "assets/source/mirror-room-2-20261129/hotspots/json/room-152-state-2.json",
+          "hotspot_json_sha256": "5267dcb9f36dcf63ce47dc8546f7214a93756f3d983aa5167e7c030460a687f0",
+          "wht1": "assets/source/mirror-room-2-20261129/hotspots/binary/room-152-state-2.wht",
+          "wht1_sha256": "0bcbb3024f007167517cd0281f1e988b5194b8ed05796d367edaa6d8305e5669",
+          "annotated": "assets/review/mirror-room-2-20261129/hotspots/room-152-state-2.png",
+          "metadata_sha256": "489a6b4fae21e769f3f325606885a525b0105e6112bf81ce1928cd56ff5fa6ac",
+          "crop_box": [
+            0,
+            1,
+            1589,
+            988
+          ]
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "asset_key": "room-152-state-1",
+      "runtime_room": 152,
+      "runtime_state": 1,
+      "symbolic_state": "LOOK-09722ADD1423",
+      "status": "awaiting_user_review",
+      "specification": "assets/source/art-direction/rooms/MIRROR-ROOM-2/states/1.json",
+      "specification_sha256": "34a3ee3656eabceafc7d76d64aca85b89675179a6b88abb3a44790479063c8a2",
+      "original": "assets/source/mirror-room-2-20261129/originals/room-152-state-1.png",
+      "original_sha256": "56e61cdbb8fc90a5b7eb917c12f49cde6a189f962b4626c21f614011e3897470",
+      "prompt": "assets/source/mirror-room-2-20261129/prompts/room-152-state-1.md",
+      "prompt_sha256": "2ca4ac30fdbffc24b5dbe51fbeb451949e9d9a8f89a7f8490d6bd2906cd79edb",
+      "metadata": "assets/source/mirror-room-2-20261129/metadata/room-152-state-1.json",
+      "rgb_preview": "assets/review/mirror-room-2-20261129/previews/rgb/room-152-state-1.png",
+      "rgb_sha256": "ac510b56508bbb1052d836f42282934bdec688c4c879e351383000bac3bba9d3",
+      "kimg": "assets/source/mirror-room-2-20261129/kimg/room-152-state-1.img",
+      "kimg_sha256": "2d393daed6e8bec0455ef55c63e4807b8b31843e667f30b031d6fd8144378e97",
+      "yae_preview": "assets/review/mirror-room-2-20261129/previews/yae/room-152-state-1.png",
+      "yae_sha256": "d5063d0135cf71dd1148d64376136d1789127154661cfaefac49fb2ff5e493f4",
+      "hotspot_json": "assets/source/mirror-room-2-20261129/hotspots/json/room-152-state-1.json",
+      "hotspot_json_sha256": "2589b680d66510749f3b14dd0642e7e8998558e4e9d831f8a9dcf313e4cee00f",
+      "wht1": "assets/source/mirror-room-2-20261129/hotspots/binary/room-152-state-1.wht",
+      "wht1_sha256": "87eba7c9dfa029b54ffcb43a0e188665e0ee6f1fdfbfb0f8f2df2180237f2ea7",
+      "annotated": "assets/review/mirror-room-2-20261129/hotspots/room-152-state-1.png",
+      "metadata_sha256": "ece83db96891d45f8bb98e9a5478c5f67fd6c24033293007b74619aedee8f2a8",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        988
+      ]
+    },
+    {
+      "asset_key": "room-152-state-2",
+      "runtime_room": 152,
+      "runtime_state": 2,
+      "symbolic_state": "LOOK-0FB4A68B2D6C",
+      "status": "awaiting_user_review",
+      "specification": "assets/source/art-direction/rooms/MIRROR-ROOM-2/states/2.json",
+      "specification_sha256": "3f8c991051b3f63436748531c58a9d7bf8960f1ae9b6787d5e11801721645d9e",
+      "original": "assets/source/mirror-room-2-20261129/originals/room-152-state-2.png",
+      "original_sha256": "416b4d2e5e92cf12f630d9daa2cbd737830121e5de9f0180631a289d269eaf80",
+      "prompt": "assets/source/mirror-room-2-20261129/prompts/room-152-state-2.md",
+      "prompt_sha256": "5129cfefb97d5eb0c209d891c2c0866d3240530b1c4d7f62d0655e34635dee41",
+      "metadata": "assets/source/mirror-room-2-20261129/metadata/room-152-state-2.json",
+      "rgb_preview": "assets/review/mirror-room-2-20261129/previews/rgb/room-152-state-2.png",
+      "rgb_sha256": "080677730db01234926a2a8dc77cc763721c7d6c03d6b4400de82631a14b2e13",
+      "kimg": "assets/source/mirror-room-2-20261129/kimg/room-152-state-2.img",
+      "kimg_sha256": "35804bac312414af03a2874b39eae92befc56ac6bcdae3240cd4fba0a6a35ce0",
+      "yae_preview": "assets/review/mirror-room-2-20261129/previews/yae/room-152-state-2.png",
+      "yae_sha256": "c924d2ca23babfb5eff8a51b89f9e210d0e3408608c1489168299edf40edbac2",
+      "hotspot_json": "assets/source/mirror-room-2-20261129/hotspots/json/room-152-state-2.json",
+      "hotspot_json_sha256": "5267dcb9f36dcf63ce47dc8546f7214a93756f3d983aa5167e7c030460a687f0",
+      "wht1": "assets/source/mirror-room-2-20261129/hotspots/binary/room-152-state-2.wht",
+      "wht1_sha256": "0bcbb3024f007167517cd0281f1e988b5194b8ed05796d367edaa6d8305e5669",
+      "annotated": "assets/review/mirror-room-2-20261129/hotspots/room-152-state-2.png",
+      "metadata_sha256": "489a6b4fae21e769f3f325606885a525b0105e6112bf81ce1928cd56ff5fa6ac",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        988
+      ]
+    }
+  ],
+  "review": {
+    "path": "assets/review/mirror-room-2-20261129/review.md",
+    "contact_sheets": [
+      "assets/review/mirror-room-2-20261129/contact-sheet-originals.png",
+      "assets/review/mirror-room-2-20261129/contact-sheet-rgb.png",
+      "assets/review/mirror-room-2-20261129/contact-sheet-yjk-yae.png",
+      "assets/review/mirror-room-2-20261129/contact-sheet-hotspots.png"
+    ],
+    "observations": "assets/source/mirror-room-2-20261129/hotspots/observations.json"
+  }
+}

@@ -91,6 +91,10 @@
         {
           "value": 1,
           "id": "INITIAL"
+        },
+        {
+          "value": 2,
+          "id": "VISIBILITY-DARK"
         }
       ]
     },

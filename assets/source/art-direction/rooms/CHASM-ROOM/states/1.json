@@ -6,19 +6,11 @@
   "runtime_room": 37,
   "runtime_state": 1,
   "symbolic_state": "INITIAL",
-  "condition": true,
-  "extracted_states": [
-    {
-      "id": "INITIAL",
-      "condition": {
-        "op": "true"
-      },
-      "source_refs": [
-        "SRC-ROOM-CHASM-ROOM"
-      ],
-      "method": "equivalent_static_predicate_and_matching_presentation_text"
-    }
-  ],
+  "condition": {
+    "ref": "LIT",
+    "ne": 0
+  },
+  "extracted_states": [],
   "description_ids": [
     "LDESC"
   ],
@@ -47,13 +39,11 @@
     ]
   },
   "state_artistic": {
-    "visual_treatment": "Depict the complete room presentation described above.",
+    "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
     "omit_source_dressing": []
   },
   "invariants": {
-    "canonical_text": [
-      "A chasm runs southwest to northeast and the path follows it. You are\non the south side of the chasm, where a crack opens into a passage."
-    ],
+    "canonical_text": [],
     "artistic": {
       "continuity": [
         "FRIGID-RIVER"
@@ -66,7 +56,9 @@
       ]
     }
   },
-  "changes": [],
+  "changes": [
+    "A chasm runs southwest to northeast and the path follows it. You are\non the south side of the chasm, where a crack opens into a passage."
+  ],
   "reference": null,
   "asset_key": "room-37-state-1",
   "target": {
@@ -78,7 +70,7 @@
     "source_aspect": "4:3 landscape",
     "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
   },
-  "prompt": "Create one complete static illustration of Chasm.\n\nViewpoint: Stand on the south side, looking diagonally along the southwest-to-northeast cleft.\n\nThe scene establishes these features: A chasm runs southwest to northeast and the path follows it. You are on the south side of the chasm, where a crack opens into a passage.\n\nComposition: Let the chasm create the dominant diagonal, with its following path and the crack into a passage remaining distinct.\n\nAppearance of this illustration: Depict the complete room presentation described above.\n\nLighting and color: Muted slate rock with shadow inside the cleft.\n\nShared world design: Pale warm cliffs in large horizontal rock masses, dark teal water, chalk-white foam and restrained blue-gray mist; one consistent gorge and falls silhouette.\n\nStyle: Painterly adventure-game illustration recalling fine late-1980s and early-1990s computer artwork; natural proportions, restrained brushwork, readable silhouettes and broad tonal masses. Aim for roughly 256 visually significant colors, broad related color regions, controlled shading and clear dark/light separation. No exact RGB-count requirement, photographic color noise, excessive gradients or microtextures.\n\nKeep this room camera, underlying architecture, terrain layout, light direction and palette consistent across its variants. Depict the complete scene, including the appearance stated above.\n\nLandscape source composition near 4:3. Final scene is 256 by 159 pixels. Allow safe center cropping to 256:159, keeping essential subjects inside the central 82.8 percent of source height and away from the side boundaries. Use clear silhouettes and broad readable shapes at that final size.\n\nExclude game UI, borders, captions, labels, readable lettering, photographic detail, pixel grids and enlarged pixels. Do not add characters, significant props, openings or events beyond the established scene. Do not depict an action in progress or a before/after collage.\n",
+  "prompt": "Create one complete static illustration of Chasm.\n\nViewpoint: Stand on the south side, looking diagonally along the southwest-to-northeast cleft.\n\nThe scene establishes these features: A chasm runs southwest to northeast and the path follows it. You are on the south side of the chasm, where a crack opens into a passage.\n\nComposition: Let the chasm create the dominant diagonal, with its following path and the crack into a passage remaining distinct.\n\nAppearance of this illustration: Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.\n\nLighting and color: Muted slate rock with shadow inside the cleft.\n\nShared world design: Pale warm cliffs in large horizontal rock masses, dark teal water, chalk-white foam and restrained blue-gray mist; one consistent gorge and falls silhouette.\n\nStyle: Painterly adventure-game illustration recalling fine late-1980s and early-1990s computer artwork; natural proportions, restrained brushwork, readable silhouettes and broad tonal masses. Aim for roughly 256 visually significant colors, broad related color regions, controlled shading and clear dark/light separation. No exact RGB-count requirement, photographic color noise, excessive gradients or microtextures.\n\nKeep this room camera, underlying architecture, terrain layout, light direction and palette consistent across its variants. Depict the complete scene, including the appearance stated above.\n\nLandscape source composition near 4:3. Final scene is 256 by 159 pixels. Allow safe center cropping to 256:159, keeping essential subjects inside the central 82.8 percent of source height and away from the side boundaries. Use clear silhouettes and broad readable shapes at that final size.\n\nExclude game UI, borders, captions, labels, readable lettering, photographic detail, pixel grids and enlarged pixels. Do not add characters, significant props, openings or events beyond the established scene. Do not depict an action in progress or a before/after collage.\n",
   "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
   "provenance": {
     "scene_file": "assets/source/scene-facts/chasm-room.scene.json",
@@ -89,10 +81,16 @@
       "expression": "<ROOM CHASM-ROOM (IN ROOMS) (LDESC \"A chasm runs southwest to northeast and the path follows it. You are\\non the south side of the chasm, where a crack opens into a passage.\") (DESC \"Chasm\") (NE TO RESERVOIR-SOUTH) (SW TO EW-PASSAGE) (UP TO EW-PASSAGE) (SOUTH TO NS-PASSAGE) (DOWN \"Are you out of your mind?\") (FLAGS RLANDBIT) (GLOBAL CRACK STAIRS) (PSEUDO \"CHASM\" CHASM-PSEUDO)>"
     },
     "mapping_file": "generated-zil/woh-state-ids.json",
-    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "mapping_sha256": "e6b546fb14124b66bf68df606b9941bb91d41afcd270d63225461cfa9588a613",
     "dictionary_file": "generated-room-states/room-states.yaml",
-    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
-    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+    "dictionary_sha256": "9cb08be8f4f1e34b894009165a281fb386fa1c2a67a5d9606f4272c45dc01023",
+    "story_sha256": "9458b9c88333f54f3439abb551d5630a209bb8c53b28e1cc579c0c2aabf1f853"
   },
-  "unresolved": []
+  "unresolved": [
+    {
+      "kind": "legacy_state_relationship_unresolved",
+      "state": "INITIAL",
+      "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+    }
+  ]
 }

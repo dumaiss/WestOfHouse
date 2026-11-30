@@ -1,0 +1,37 @@
+{
+  "schema": "woh_image_generation_metadata_v1",
+  "tool": "built-in image_gen",
+  "operation": "anchor",
+  "asset_key": "room-34-state-1",
+  "generated_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-a439ef6b-c558-493b-a307-f502e1846a24.png",
+  "original_sha256": "2d0b200fa73c7d06e8906462bd3cf421589de0d1758bf83b3f09dba979dd2083",
+  "prompt_sha256": "ad1515eee2286da6cdce67fede003a957f02f5806d399480800cf75a2838c247",
+  "prompt": "assets/source/frigid-river-bend-20261129/prompts/room-34-state-1.md",
+  "phase1_prompt": "assets/source/art-direction/rooms/RIVER-3/prompts/1.md",
+  "specification": "assets/source/art-direction/rooms/RIVER-3/states/1.json",
+  "references": [
+    {
+      "room": "WHITE-CLIFFS-NORTH",
+      "path": "assets/source/white-cliffs-20261129/originals/room-33-state-1.png",
+      "sha256": "3ea7dff60f7eecd7f78358afdd998e4da47b7464872caada6b2697bee5298bfc"
+    },
+    {
+      "room": "SHORE",
+      "path": "assets/source/frigid-river-shores-20261129/originals/room-30-state-1.png",
+      "sha256": "8cdd6d889ad644dc8f7c31030803bd4d56bef6bcd76c68a3f30a51211445ff00"
+    }
+  ],
+  "image_size": [
+    1448,
+    1086
+  ],
+  "crop_box": [
+    0,
+    93,
+    1448,
+    992
+  ],
+  "rgb_sha256": "8484001e059d106b2739d9d71c3e952fa55c0b0f7fb92d0ca2f5704ee3cae5df",
+  "yjk_yae_sha256": "16e20684183fcd7b95dc7855ddcc57785b91b3d8919fc5b935669fc5f2cc6013",
+  "generated_at": "2026-11-29"
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "woh_image_generation_calls_v1",
+  "batch": "frigid-river-bend-20261129",
+  "calls_used": 3,
+  "calls": [
+    {
+      "call": 1,
+      "asset_key": "room-35-state-1",
+      "prompt": "assets/source/frigid-river-bend-20261129/prompts/room-35-state-1.md",
+      "prompt_sha256": "9f6365c3d4b0f87aa067a84d6fca80a7358089872d8247047c0272c7a6fcdc43",
+      "status": "selected",
+      "output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-3a018a4d-3643-47d6-bb8e-99bc5852775d.png",
+      "output_sha256": "e2ad26f934caf92df06dd28c051c9b7b7c3a6647a5baa90b8c6cb9f3e464d10f"
+    },
+    {
+      "call": 2,
+      "asset_key": "room-34-state-1",
+      "prompt": "assets/source/frigid-river-bend-20261129/prompts/room-34-state-1.md",
+      "prompt_sha256": "ad1515eee2286da6cdce67fede003a957f02f5806d399480800cf75a2838c247",
+      "status": "selected",
+      "output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-a439ef6b-c558-493b-a307-f502e1846a24.png",
+      "output_sha256": "2d0b200fa73c7d06e8906462bd3cf421589de0d1758bf83b3f09dba979dd2083"
+    },
+    {
+      "call": 3,
+      "asset_key": "room-130-state-1",
+      "prompt": "assets/source/frigid-river-bend-20261129/prompts/room-130-state-1.md",
+      "prompt_sha256": "0868e6ec24c66e0396daf3f6f6f67c1336842c864ab1afecc3e7c65e87c0e945",
+      "status": "selected",
+      "output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-52128de0-c83f-4b82-9bed-53f981846e2a.png",
+      "output_sha256": "6d804b7ad6d3f4ce5ffa0a88ff5d81ae51c5b3cfd2ec727694fb025d0e9571ad"
+    }
+  ]
+}

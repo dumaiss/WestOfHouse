@@ -1,0 +1,7 @@
+Use case: illustration-story
+Asset type: one complete static Zork I room illustration for a 256x159 Yamaha V9958 scene.
+Style: painterly late-1980s/early-1990s adventure-game art, broad readable tonal regions, restrained texture, natural proportions. Landscape composition near 4:3, safe center crop to 256x159. No text, UI, border, collage, photorealism, pixel grid, characters, or invented significant props.
+Primary request: Show the top of Flood Control Dam #3 from a safe standing viewpoint, with the massive plain concrete crest and reservoir visible obliquely. In the same stable composition clearly include the control panel, its large metal bolt, and the small green plastic bubble glowing serenely.
+State appearance: Sluice gates closed; high reservoir spills over the abandoned dam crest.
+Composition and invariants: Keep the dam silhouette and control panel large and legible. Include paths north, south and west and a scramble down as modest continuations of the terrain, without invented doors or signage. Broad concrete gray, muted teal water, dark iron fittings, restrained control colors. Keep central 82.8% of height and 90% width safe for crop.
+Input images: Image 1 is an approved nearby dam-base scene; use it only for concrete/rock material and palette continuity. Image 2 is an approved reservoir-south scene; use it only for water/rock palette and broad geology. Do not copy their compositions or add their objects.

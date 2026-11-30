@@ -1,0 +1,193 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 130,
+  "state": 1,
+  "room_name": "RIVER-4",
+  "binding": "mapped",
+  "asset_key": "room-130-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/frigid-river-bend-20261129/rgb/room-130-state-1.png",
+    "sha256": "3488dab44c3a5e0d96545861c172ffa6a7c7fc8e9ed7ab92900fb230638932ee",
+    "original_path": "assets/source/frigid-river-bend-20261129/originals/room-130-state-1.png",
+    "original_sha256": "6d804b7ad6d3f4ce5ffa0a88ff5d81ae51c5b3cfd2ec727694fb025d0e9571ad",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-DOWN",
+      "label": "Downstream",
+      "rect": [
+        105,
+        119,
+        151,
+        40
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "The foreground river channel continues toward RIVER-5.",
+      "actions": [
+        {
+          "label": "Down",
+          "command": "down",
+          "source_refs": [
+            "SRC-ROOM-RIVER-4"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-RIVER-4"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-EAST",
+      "label": "East beach",
+      "rect": [
+        180,
+        68,
+        76,
+        52
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "Broad sandy east shore is clearly visible on the right side of the final crop.",
+      "actions": [
+        {
+          "label": "East",
+          "command": "east",
+          "source_refs": [
+            "SRC-ROOM-RIVER-4"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/4",
+        "source_refs": [
+          "SRC-ROOM-RIVER-4"
+        ]
+      }
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-WEST",
+      "label": "West beach",
+      "rect": [
+        0,
+        58,
+        51,
+        28
+      ],
+      "confidence": "low",
+      "background": false,
+      "basis": "Small sandy patch below the west cliffs is visible at the left edge; its exact compass placement follows the approved oblique composition.",
+      "actions": [
+        {
+          "label": "West",
+          "command": "west",
+          "source_refs": [
+            "SRC-ROOM-RIVER-4"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-RIVER-4"
+        ]
+      }
+    },
+    {
+      "id": "h4",
+      "object_id": "BUOY",
+      "label": "Red buoy",
+      "rect": [
+        43,
+        79,
+        19,
+        23
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Small red buoy is clearly visible floating near the left-center of the river.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine red buoy",
+          "source_refs": [
+            "SRC-OBJECT-BUOY"
+          ],
+          "parser_source": {
+            "kind": "source_object_verb",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "label": "Take",
+          "command": "take red buoy",
+          "source_refs": [
+            "SRC-OBJECT-BUOY"
+          ],
+          "parser_source": {
+            "kind": "source_object_verb",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/2",
+        "source_refs": [
+          "SRC-OBJECT-BUOY"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Visual inspection of each final 256x159 RGB preview; rectangles are direct final-pixel estimates.",
+    "observations": "assets/source/frigid-river-bend-20261129/hotspots/observations.json",
+    "observations_sha256": "427b606ce51ccda53c41e9e123b8be9e9f9fae043443f281309ad37808f2e23a"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/river-4.scene.json",
+    "scene_sha256": "33dcc10baf6b12cf2264b45482d71a94b9079dd03e5d8ccaa0cdcbf839617838",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "vendor/infocom-zork1/gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    },
+    "phase1_specification": "assets/source/art-direction/rooms/RIVER-4/states/1.json",
+    "pilot_manifest": "assets/source/frigid-river-bend-20261129/manifest.json"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

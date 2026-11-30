@@ -16,9 +16,9 @@
     "rooms_processed": 110,
     "rooms_ready": 101,
     "rooms_not_ready": 9,
-    "single_state_rooms": 57,
-    "multiple_state_rooms": 53,
-    "resolved_states": 177,
+    "single_state_rooms": 56,
+    "multiple_state_rooms": 54,
+    "resolved_states": 178,
     "unresolved_states": 31,
     "ambiguous_states": 2,
     "contradictory_states": 2,
@@ -302,7 +302,8 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -319,7 +320,24 @@
             "file": "1dungeon.zil",
             "line": 2008
           },
-          "condition": true,
+          "condition": {
+            "ref": "LIT",
+            "ne": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }

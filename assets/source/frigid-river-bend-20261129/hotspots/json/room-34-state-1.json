@@ -1,0 +1,125 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 34,
+  "state": 1,
+  "room_name": "RIVER-3",
+  "binding": "mapped",
+  "asset_key": "room-34-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/frigid-river-bend-20261129/rgb/room-34-state-1.png",
+    "sha256": "8484001e059d106b2739d9d71c3e952fa55c0b0f7fb92d0ca2f5704ee3cae5df",
+    "original_path": "assets/source/frigid-river-bend-20261129/originals/room-34-state-1.png",
+    "original_sha256": "2d0b200fa73c7d06e8906462bd3cf421589de0d1758bf83b3f09dba979dd2083",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-DOWN",
+      "label": "Downstream",
+      "rect": [
+        0,
+        93,
+        184,
+        66
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "The visible river channel descends out of the lower-left foreground; source maps DOWN to RIVER-4.",
+      "actions": [
+        {
+          "label": "Down",
+          "command": "down",
+          "source_refs": [
+            "SRC-ROOM-RIVER-3"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-RIVER-3"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-LAND",
+      "label": "West beach",
+      "rect": [
+        181,
+        91,
+        75,
+        62
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "The narrow beach below the cliffs is visible at the right bank; source maps both LAND and WEST to WHITE-CLIFFS-NORTH.",
+      "actions": [
+        {
+          "label": "Land",
+          "command": "land",
+          "source_refs": [
+            "SRC-ROOM-RIVER-3"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "label": "West",
+          "command": "west",
+          "source_refs": [
+            "SRC-ROOM-RIVER-3"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-RIVER-3"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Visual inspection of each final 256x159 RGB preview; rectangles are direct final-pixel estimates.",
+    "observations": "assets/source/frigid-river-bend-20261129/hotspots/observations.json",
+    "observations_sha256": "427b606ce51ccda53c41e9e123b8be9e9f9fae043443f281309ad37808f2e23a"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/river-3.scene.json",
+    "scene_sha256": "8f848c41ce080d008761e74dae9ae0c45cfb920d1aedfa50cbcbd690a65834f8",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "vendor/infocom-zork1/gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    },
+    "phase1_specification": "assets/source/art-direction/rooms/RIVER-3/states/1.json",
+    "pilot_manifest": "assets/source/frigid-river-bend-20261129/manifest.json"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

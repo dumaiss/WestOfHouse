@@ -2002,6 +2002,16 @@
         "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
         "omit_source_dressing": []
       }
+    },
+    "CHASM-ROOM": {
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+        "omit_source_dressing": []
+      },
+      "INITIAL": {
+        "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+        "omit_source_dressing": []
+      }
     }
   }
 }

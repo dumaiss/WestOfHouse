@@ -1,0 +1,181 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 152,
+  "state": 1,
+  "room_name": "MIRROR-ROOM-2",
+  "binding": "mapped",
+  "asset_key": "room-152-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/mirror-room-2-20261129/previews/rgb/room-152-state-1.png",
+    "sha256": "ac510b56508bbb1052d836f42282934bdec688c4c879e351383000bac3bba9d3",
+    "original_path": "assets/source/mirror-room-2-20261129/originals/room-152-state-1.png",
+    "original_sha256": "56e61cdbb8fc90a5b7eb917c12f49cde6a189f962b4626c21f614011e3897470",
+    "crop_box": [
+      0,
+      1,
+      1589,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "MIRROR-2",
+      "label": "Mirror",
+      "rect": [
+        55,
+        36,
+        147,
+        77
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Irregular cracks and reflective fragments occupy the same full-wall frame.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine mirror",
+          "source_refs": [
+            "SRC-OBJECT-MIRROR-2"
+          ],
+          "parser_source": {
+            "kind": "source_object_verb",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-MIRROR-2"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-NORTH",
+      "label": "North",
+      "rect": [
+        111,
+        78,
+        33,
+        37
+      ],
+      "confidence": "low",
+      "background": false,
+      "basis": "The north doorway appears in the central reflection; hotspot follows the source-defined north exit, while keyboard navigation remains available.",
+      "actions": [
+        {
+          "label": "North",
+          "command": "north",
+          "source_refs": [
+            "SRC-ROOM-MIRROR-ROOM-2"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-MIRROR-ROOM-2"
+        ]
+      }
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-WEST",
+      "label": "West",
+      "rect": [
+        8,
+        61,
+        17,
+        57
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "The physical west doorway is visible at the left edge of the crop.",
+      "actions": [
+        {
+          "label": "West",
+          "command": "west",
+          "source_refs": [
+            "SRC-ROOM-MIRROR-ROOM-2"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-MIRROR-ROOM-2"
+        ]
+      }
+    },
+    {
+      "id": "h4",
+      "object_id": "EXIT-EAST",
+      "label": "East",
+      "rect": [
+        231,
+        61,
+        17,
+        57
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "The physical east doorway is visible at the right edge of the crop.",
+      "actions": [
+        {
+          "label": "East",
+          "command": "east",
+          "source_refs": [
+            "SRC-ROOM-MIRROR-ROOM-2"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-MIRROR-ROOM-2"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Visual inspection of each final 256x159 RGB crop; rectangles directly estimated in final-pixel coordinates.",
+    "observations": "assets/source/mirror-room-2-20261129/hotspots/observations.json",
+    "observations_sha256": "b9dfd6005a1aaafcd0961db94e5829a6fc36e84e20738f401c62151ba3089d06"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/mirror-room-2.scene.json",
+    "scene_sha256": "3b98f77a709830d5034905ca9b1db31b3644e7fc8f4005ab72e8d7fe1f3e69c2",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "vendor/infocom-zork1/gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    },
+    "phase1_specification": "assets/source/art-direction/rooms/MIRROR-ROOM-2/states/1.json",
+    "pilot_manifest": "assets/source/mirror-room-2-20261129/manifest.json"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

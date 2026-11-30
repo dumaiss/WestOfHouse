@@ -1,0 +1,61 @@
+{
+  "schema": "woh_scene_image_generation_metadata_v1",
+  "asset_key": "room-37-state-2",
+  "runtime_room": 37,
+  "runtime_state": 2,
+  "symbolic_state": "VISIBILITY-DARK",
+  "tool": "deterministic RGB fill per explicit user-approved pitch-black state",
+  "tool_output": "deterministic all-black RGB image",
+  "selected": true,
+  "generation_call_num": null,
+  "crop_box": [
+    0,
+    0,
+    256,
+    159
+  ],
+  "source_dimensions": [
+    256,
+    159
+  ],
+  "rgb_dimensions": [
+    256,
+    159
+  ],
+  "generation_prompt": "assets/source/chasm-frigid-river-20261129/prompts/room-37-state-2.md",
+  "generation_prompt_sha256": "2099b5fd31c2cc1a4ec841a70657fb87cc7fe36cbdb1e667c8d795144d33950d",
+  "phase1_specification": "assets/source/art-direction/rooms/CHASM-ROOM/states/2.json",
+  "phase1_specification_sha256": "8b6f6372c1fa0c83e772194819f8b8113733edfb0323462cb992abe46c026c78",
+  "phase1_prompt": "assets/source/art-direction/rooms/CHASM-ROOM/prompts/2.md",
+  "phase1_prompt_sha256": "2099b5fd31c2cc1a4ec841a70657fb87cc7fe36cbdb1e667c8d795144d33950d",
+  "reference_roles": [],
+  "original_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+  "rgb_preview": "assets/review/chasm-frigid-river-20261129/previews/rgb/room-37-state-2.png",
+  "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+  "yjk": "assets/source/chasm-frigid-river-20261129/kimg/room-37-state-2.img",
+  "yjk_sha256": "f14cecc788f9baddc8c24701d99d8f5c879cb5e08fc7a07d2285676f4e3c9b52",
+  "yjk_preview": "assets/review/chasm-frigid-river-20261129/previews/yjk/room-37-state-2.png",
+  "yjk_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+  "yae_img": "assets/source/chasm-frigid-river-20261129/kimg-yae/room-37-state-2.img",
+  "yae_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+  "yae_preview": "assets/review/chasm-frigid-river-20261129/previews/yae/room-37-state-2.png",
+  "yae_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+  "encoder": "../ZephyrOS/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "settings": {
+    "target": [
+      256,
+      159
+    ],
+    "crop_box": [
+      0,
+      0,
+      256,
+      159
+    ],
+    "resample": "box",
+    "yjk_quality": "optimized",
+    "yjk_mode": 2,
+    "yae_mode": 3
+  }
+}

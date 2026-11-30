@@ -2,28 +2,29 @@
   "schema": "woh_illustration_queue_v1",
   "purpose": "Planning snapshot; current runtime-ready states still require visibility and canonical preflight before image generation.",
   "input_sha256": {
-    "assets/source/art-direction/manifest.json": "934c70355124e053b755b24e407df645bedff4a8b7ad80a06e9f2a5510088e1f",
-    "generated-zil/woh-state-ids.json": "4f057df23065166358cc76a3bf8980893fae3efe31eacadcbb1feb1cb565016d",
-    "generated-room-states/room-states.yaml": "5f7c8c70be6fda738e32d254e1173880fde3795d3cd7d32defd08e807fe6f0e4",
+    "assets/source/art-direction/manifest.json": "81bb26383d39452af5431cc28c09761814127af2b20ca57fc63345e03338705c",
+    "generated-zil/woh-state-ids.json": "e6b546fb14124b66bf68df606b9941bb91d41afcd270d63225461cfa9588a613",
+    "generated-room-states/room-states.yaml": "9cb08be8f4f1e34b894009165a281fb386fa1c2a67a5d9606f4272c45dc01023",
     "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
-    "tools/scene-art/direction.json": "aba68ca07ea53818965f73419351fbdcb3ef2b4521ed9acbe65a4d0b4568f121",
-    "tools/scene-art/runtime-room-ids.json": "92734da8c384e9cae55fff93cde9d01f24ce18f72176ddf503cfc3700505bb7e"
+    "tools/scene-art/direction.json": "6695111255ea4d9e6e967370736828120e0b537191870c9815a3ecb45ded4390",
+    "tools/scene-art/runtime-room-ids.json": "1395f366a85c714dfe98cf39277c8732c17afea4082566d37843269fa7c06bd9"
   },
-  "story_sha256": "a2d9c861c2ce15dd3520e9997e39b80c05119f3dd6537f9bf28d932919e9b246",
+  "story_sha256": "9458b9c88333f54f3439abb551d5630a209bb8c53b28e1cc579c0c2aabf1f853",
   "summary": {
     "rooms_total": 110,
-    "runtime_ready_rooms": 101,
-    "assigned_state_pairs": 166,
+    "runtime_ready_rooms": 98,
+    "assigned_state_pairs": 176,
     "packaged_state_pairs": 20,
-    "rooms_pending": 46,
-    "state_pairs_pending": 62,
+    "rooms_pending": 34,
+    "state_pairs_pending": 42,
     "rooms_blocked_extraction": 9,
-    "rooms_approved": 42,
-    "state_pairs_approved": 79,
-    "rooms_awaiting_user_review": 4,
-    "state_pairs_awaiting_user_review": 4,
-    "rooms_blocked_state_mapping": 0,
-    "state_pairs_blocked_state_mapping": 0
+    "rooms_approved": 45,
+    "state_pairs_approved": 90,
+    "rooms_awaiting_user_review": 5,
+    "state_pairs_awaiting_user_review": 6,
+    "rooms_blocked_state_mapping": 3,
+    "state_pairs_blocked_state_mapping": 3,
+    "state_pairs_needs_revision": 0
   },
   "jobs": [
     {
@@ -1606,7 +1607,7 @@
     {
       "room": "WHITE-CLIFFS-NORTH",
       "runtime_room": 33,
-      "status": "awaiting_user_review",
+      "status": "approved",
       "visibility_review": "required",
       "source_flags": [
         "RLANDBIT",
@@ -1626,14 +1627,14 @@
           "specification": "assets/source/art-direction/rooms/WHITE-CLIFFS-NORTH/states/1.json",
           "specification_sha256": "64430cfd7defec06dfaafa7b37683b090e4620fc3a193a777c90ae502665ae2d",
           "phase1_prompt": "assets/source/art-direction/rooms/WHITE-CLIFFS-NORTH/prompts/1.md",
-          "status": "awaiting_user_review"
+          "status": "approved"
         }
       ]
     },
     {
       "room": "WHITE-CLIFFS-SOUTH",
       "runtime_room": 32,
-      "status": "awaiting_user_review",
+      "status": "approved",
       "visibility_review": "required",
       "source_flags": [
         "RLANDBIT",
@@ -1653,7 +1654,7 @@
           "specification": "assets/source/art-direction/rooms/WHITE-CLIFFS-SOUTH/states/1.json",
           "specification_sha256": "cd39ef01b815ead5f9418640ebf7484d0744eb20c16ec57b85d00bbe10ed161d",
           "phase1_prompt": "assets/source/art-direction/rooms/WHITE-CLIFFS-SOUTH/prompts/1.md",
-          "status": "awaiting_user_review"
+          "status": "approved"
         }
       ]
     },
@@ -1765,8 +1766,8 @@
     {
       "room": "CHASM-ROOM",
       "runtime_room": 37,
-      "status": "needs_preflight",
-      "visibility_review": "required",
+      "status": "approved",
+      "visibility_review": "resolved_shared_darkness_gate",
       "source_flags": [
         "RLANDBIT"
       ],
@@ -1782,11 +1783,25 @@
           "symbolic_state": "INITIAL",
           "asset_key": "room-37-state-1",
           "specification": "assets/source/art-direction/rooms/CHASM-ROOM/states/1.json",
-          "specification_sha256": "bb14ebe9d8536be4d740d6bc341d06918cecee074dfc8622b41f550a7eb8b41c",
+          "specification_sha256": "0a246454dcaed1f3c3fad10552c874ff52801414a91ac4de52731c80e7ea105e",
           "phase1_prompt": "assets/source/art-direction/rooms/CHASM-ROOM/prompts/1.md",
-          "status": "planned"
+          "status": "approved"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-37-state-2",
+          "specification": "assets/source/art-direction/rooms/CHASM-ROOM/states/2.json",
+          "specification_sha256": "8b6f6372c1fa0c83e772194819f8b8113733edfb0323462cb992abe46c026c78",
+          "phase1_prompt": "assets/source/art-direction/rooms/CHASM-ROOM/prompts/2.md",
+          "status": "approved"
         }
-      ]
+      ],
+      "approval": {
+        "artwork": "approved",
+        "by": "user",
+        "batch": "chasm-frigid-river-20261129"
+      }
     },
     {
       "room": "RESERVOIR-SOUTH",
@@ -1870,8 +1885,8 @@
     {
       "room": "STREAM-VIEW",
       "runtime_room": 49,
-      "status": "needs_preflight",
-      "visibility_review": "required",
+      "status": "awaiting_user_review",
+      "visibility_review": "reviewed_outdoor",
       "source_flags": [
         "RLANDBIT"
       ],
@@ -1889,15 +1904,24 @@
           "specification": "assets/source/art-direction/rooms/STREAM-VIEW/states/1.json",
           "specification_sha256": "220ae8679dc09711b319e02aac65c9549c10220fa30a359c97f561259479a7bf",
           "phase1_prompt": "assets/source/art-direction/rooms/STREAM-VIEW/prompts/1.md",
-          "status": "planned"
+          "status": "awaiting_user_review",
+          "batch": "dam-stream-upper-20261129",
+          "review_note": null
         }
-      ]
+      ],
+      "batch": "dam-stream-upper-20261129",
+      "batch_manifest": "assets/source/dam-stream-upper-20261129/manifest.json",
+      "approval": {
+        "artwork": "pending",
+        "by": null,
+        "batch": "dam-stream-upper-20261129"
+      }
     },
     {
       "room": "DAM-ROOM",
       "runtime_room": 215,
-      "status": "needs_preflight",
-      "visibility_review": "required",
+      "status": "awaiting_user_review",
+      "visibility_review": "resolved_onbit",
       "source_flags": [
         "RLANDBIT",
         "ONBIT"
@@ -1907,7 +1931,7 @@
       ],
       "room_specification": "assets/source/art-direction/rooms/DAM-ROOM/room.json",
       "room_specification_sha256": "0529e8af45ad9b6095087ea9384e9947774811ff493cf20bd9c66860043a4721",
-      "anchor_state": null,
+      "anchor_state": 8,
       "states": [
         {
           "runtime_state": 1,
@@ -1916,7 +1940,9 @@
           "specification": "assets/source/art-direction/rooms/DAM-ROOM/states/1.json",
           "specification_sha256": "8919a50a29299486d5720ea854e1d0dcd71e84aa43751802b183925385e92e18",
           "phase1_prompt": "assets/source/art-direction/rooms/DAM-ROOM/prompts/1.md",
-          "status": "planned"
+          "status": "awaiting_user_review",
+          "batch": "dam-stream-upper-20261129",
+          "review_note": null
         },
         {
           "runtime_state": 2,
@@ -1925,7 +1951,9 @@
           "specification": "assets/source/art-direction/rooms/DAM-ROOM/states/2.json",
           "specification_sha256": "7185b345b5b66b4dffdca11baa3c08a82a6c374cf682066383894e5b748c0c7f",
           "phase1_prompt": "assets/source/art-direction/rooms/DAM-ROOM/prompts/2.md",
-          "status": "planned"
+          "status": "awaiting_user_review",
+          "batch": "dam-stream-upper-20261129",
+          "review_note": null
         },
         {
           "runtime_state": 3,
@@ -1934,7 +1962,9 @@
           "specification": "assets/source/art-direction/rooms/DAM-ROOM/states/3.json",
           "specification_sha256": "e4c8cafbb56470bb9a28f1db246700b232c7c00c02bf0500f1cbce991cb6fbfd",
           "phase1_prompt": "assets/source/art-direction/rooms/DAM-ROOM/prompts/3.md",
-          "status": "planned"
+          "status": "approved",
+          "batch": "dam-stream-upper-20261129",
+          "review_note": "Low-reservoir state still shows crest overflow; awaiting direction on whether overflow should stop."
         },
         {
           "runtime_state": 4,
@@ -1943,7 +1973,9 @@
           "specification": "assets/source/art-direction/rooms/DAM-ROOM/states/4.json",
           "specification_sha256": "d8edcf34bc013df46e3d740ed4bdcb12f28313d995d357a7ad991ae4dd3b6b64",
           "phase1_prompt": "assets/source/art-direction/rooms/DAM-ROOM/prompts/4.md",
-          "status": "planned"
+          "status": "approved",
+          "batch": "dam-stream-upper-20261129",
+          "review_note": "Low-reservoir state still shows crest overflow; awaiting direction on whether overflow should stop."
         },
         {
           "runtime_state": 5,
@@ -1952,7 +1984,9 @@
           "specification": "assets/source/art-direction/rooms/DAM-ROOM/states/5.json",
           "specification_sha256": "dc42216ca364e32723eabebeef3848b66edf31aeea2502b4e24547ab164b2d82",
           "phase1_prompt": "assets/source/art-direction/rooms/DAM-ROOM/prompts/5.md",
-          "status": "planned"
+          "status": "approved",
+          "batch": "dam-stream-upper-20261129",
+          "review_note": "Low-reservoir state still shows crest overflow; awaiting direction on whether overflow should stop."
         },
         {
           "runtime_state": 6,
@@ -1961,7 +1995,9 @@
           "specification": "assets/source/art-direction/rooms/DAM-ROOM/states/6.json",
           "specification_sha256": "263b2a620312482dda3d3a0a6f8f978848c2b877ac0673e2835e1f0318b7435f",
           "phase1_prompt": "assets/source/art-direction/rooms/DAM-ROOM/prompts/6.md",
-          "status": "planned"
+          "status": "awaiting_user_review",
+          "batch": "dam-stream-upper-20261129",
+          "review_note": null
         },
         {
           "runtime_state": 7,
@@ -1970,7 +2006,9 @@
           "specification": "assets/source/art-direction/rooms/DAM-ROOM/states/7.json",
           "specification_sha256": "9f06c5d5d722e1650eda48aa8988cc25fbb3ca8822214201ce7ce3ac78efb4f3",
           "phase1_prompt": "assets/source/art-direction/rooms/DAM-ROOM/prompts/7.md",
-          "status": "planned"
+          "status": "approved",
+          "batch": "dam-stream-upper-20261129",
+          "review_note": "Low-reservoir state still shows crest overflow; awaiting direction on whether overflow should stop."
         },
         {
           "runtime_state": 8,
@@ -1979,9 +2017,18 @@
           "specification": "assets/source/art-direction/rooms/DAM-ROOM/states/8.json",
           "specification_sha256": "d8ff9842334917c01008e5a777381c66e7536bb252740b68e531b2b19b84a17b",
           "phase1_prompt": "assets/source/art-direction/rooms/DAM-ROOM/prompts/8.md",
-          "status": "planned"
+          "status": "awaiting_user_review",
+          "batch": "dam-stream-upper-20261129",
+          "review_note": null
         }
-      ]
+      ],
+      "batch": "dam-stream-upper-20261129",
+      "batch_manifest": "assets/source/dam-stream-upper-20261129/manifest.json",
+      "approval": {
+        "artwork": "pending",
+        "by": null,
+        "batch": "dam-stream-upper-20261129"
+      }
     },
     {
       "room": "DAM-BASE",
@@ -2055,7 +2102,7 @@
     {
       "room": "RIVER-2",
       "runtime_room": 35,
-      "status": "needs_preflight",
+      "status": "approved",
       "visibility_review": "required",
       "source_flags": [
         "NONLANDBIT",
@@ -2075,14 +2122,14 @@
           "specification": "assets/source/art-direction/rooms/RIVER-2/states/1.json",
           "specification_sha256": "5f0f3477fc7d7f536b49b5ae2ff2a77946ba65cc0de6b12e15839a7519562850",
           "phase1_prompt": "assets/source/art-direction/rooms/RIVER-2/prompts/1.md",
-          "status": "planned"
+          "status": "approved"
         }
       ]
     },
     {
       "room": "RIVER-3",
       "runtime_room": 34,
-      "status": "needs_preflight",
+      "status": "approved",
       "visibility_review": "required",
       "source_flags": [
         "NONLANDBIT",
@@ -2102,14 +2149,14 @@
           "specification": "assets/source/art-direction/rooms/RIVER-3/states/1.json",
           "specification_sha256": "40ff69df0c5961d653fd21a1453defd08253589228527fa547cf6fad96762bf7",
           "phase1_prompt": "assets/source/art-direction/rooms/RIVER-3/prompts/1.md",
-          "status": "planned"
+          "status": "approved"
         }
       ]
     },
     {
       "room": "RIVER-4",
       "runtime_room": 130,
-      "status": "needs_preflight",
+      "status": "approved",
       "visibility_review": "required",
       "source_flags": [
         "NONLANDBIT",
@@ -2129,7 +2176,7 @@
           "specification": "assets/source/art-direction/rooms/RIVER-4/states/1.json",
           "specification_sha256": "31e4fcb98895d36377e5908b1a1fd7b5150a19116811a5454c4b89c9d035b554",
           "phase1_prompt": "assets/source/art-direction/rooms/RIVER-4/prompts/1.md",
-          "status": "planned"
+          "status": "approved"
         }
       ]
     },
@@ -2170,7 +2217,7 @@
     {
       "room": "STRANGE-PASSAGE",
       "runtime_room": 51,
-      "status": "needs_preflight",
+      "status": "blocked_state_mapping",
       "visibility_review": "required",
       "source_flags": [
         "RLANDBIT"
@@ -2189,14 +2236,15 @@
           "specification": "assets/source/art-direction/rooms/STRANGE-PASSAGE/states/1.json",
           "specification_sha256": "7b70d2cd7c911071aaab7883f3efd72bc3d4d98ce6e937abd2fbc733297c7abe",
           "phase1_prompt": "assets/source/art-direction/rooms/STRANGE-PASSAGE/prompts/1.md",
-          "status": "planned"
+          "status": "blocked_state_mapping"
         }
-      ]
+      ],
+      "block_reason": "Shared DESCRIBE-ROOM returns before room presentation when LIT is false. This RLANDBIT room has only INITIAL mapped; VISIBILITY-DARK is absent from the current compiled state dictionary and queue. Needs a source-backed state mapping before illustration."
     },
     {
       "room": "TREASURE-ROOM",
       "runtime_room": 190,
-      "status": "needs_preflight",
+      "status": "blocked_state_mapping",
       "visibility_review": "required",
       "source_flags": [
         "RLANDBIT"
@@ -2215,14 +2263,15 @@
           "specification": "assets/source/art-direction/rooms/TREASURE-ROOM/states/1.json",
           "specification_sha256": "687ef5ed0efed30c1087b6b3ff8748882e1aafebb6331e5db1aa7ace7dc05760",
           "phase1_prompt": "assets/source/art-direction/rooms/TREASURE-ROOM/prompts/1.md",
-          "status": "planned"
+          "status": "blocked_state_mapping"
         }
-      ]
+      ],
+      "block_reason": "Shared DESCRIBE-ROOM returns before room presentation when LIT is false. This RLANDBIT room (explicitly CANT-HAVE-ONBIT) has only INITIAL mapped; VISIBILITY-DARK is absent from the current compiled state dictionary and queue. Needs a source-backed state mapping before illustration."
     },
     {
       "room": "NARROW-PASSAGE",
       "runtime_room": 44,
-      "status": "needs_preflight",
+      "status": "blocked_state_mapping",
       "visibility_review": "required",
       "source_flags": [
         "RLANDBIT"
@@ -2241,14 +2290,15 @@
           "specification": "assets/source/art-direction/rooms/NARROW-PASSAGE/states/1.json",
           "specification_sha256": "425c77d251aef217769d90d4610615d3bb21280a1cf6e0236157ec683175bb30",
           "phase1_prompt": "assets/source/art-direction/rooms/NARROW-PASSAGE/prompts/1.md",
-          "status": "planned"
+          "status": "blocked_state_mapping"
         }
-      ]
+      ],
+      "block_reason": "Shared DESCRIBE-ROOM returns before room presentation when LIT is false. This RLANDBIT room has only INITIAL mapped; VISIBILITY-DARK is absent from the current compiled state dictionary and queue. Needs a source-backed state mapping before illustration."
     },
     {
       "room": "MIRROR-ROOM-2",
       "runtime_room": 152,
-      "status": "needs_preflight",
+      "status": "awaiting_user_review",
       "visibility_review": "required",
       "source_flags": [
         "RLANDBIT",
@@ -2268,7 +2318,7 @@
           "specification": "assets/source/art-direction/rooms/MIRROR-ROOM-2/states/1.json",
           "specification_sha256": "34a3ee3656eabceafc7d76d64aca85b89675179a6b88abb3a44790479063c8a2",
           "phase1_prompt": "assets/source/art-direction/rooms/MIRROR-ROOM-2/prompts/1.md",
-          "status": "planned"
+          "status": "awaiting_user_review"
         },
         {
           "runtime_state": 2,
@@ -2277,7 +2327,7 @@
           "specification": "assets/source/art-direction/rooms/MIRROR-ROOM-2/states/2.json",
           "specification_sha256": "3f8c991051b3f63436748531c58a9d7bf8960f1ae9b6787d5e11801721645d9e",
           "phase1_prompt": "assets/source/art-direction/rooms/MIRROR-ROOM-2/prompts/2.md",
-          "status": "planned"
+          "status": "awaiting_user_review"
         }
       ]
     },
@@ -3380,7 +3430,10 @@
       "MAZE-13",
       "MAZE-12",
       "DEAD-END-4",
-      "MAZE-2"
+      "MAZE-2",
+      "WHITE-CLIFFS-NORTH",
+      "WHITE-CLIFFS-SOUTH",
+      "CHASM-ROOM"
     ],
     "queue_job_order": [
       "FOREST-1",
@@ -7442,13 +7495,47 @@
         }
       }
     ],
-    "special_transition_note": "The extracted exit graph omits entering the river by boat. The walk plan includes DAM-BASE \u2192 RIVER-1; obtain, inflate and board the inflatable boat at DAM-BASE. This is route metadata only; canonical scene facts were not changed."
+    "special_transition_note": "The extracted exit graph omits entering the river by boat. The walk plan includes DAM-BASE \u2192 RIVER-1; obtain, inflate and board the inflatable boat at DAM-BASE. This is route metadata only; canonical scene facts were not changed.",
+    "last_batch_selection": {
+      "batch": "dam-stream-upper-20261129",
+      "rooms": [
+        "STREAM-VIEW",
+        "DAM-ROOM"
+      ],
+      "reason": "Next eligible rooms after approved CHASM-ROOM; RESERVOIR-SOUTH already approved."
+    }
   },
-  "unresolved_questions": [],
+  "unresolved_questions": [
+    {
+      "room": "STRANGE-PASSAGE",
+      "kind": "state_mapping",
+      "question": "May these rooms receive a source-backed VISIBILITY-DARK runtime state (and compiled state binding) alongside INITIAL?",
+      "block_reason": "Shared DESCRIBE-ROOM returns before room presentation when LIT is false. This RLANDBIT room has only INITIAL mapped; VISIBILITY-DARK is absent from the current compiled state dictionary and queue. Needs a source-backed state mapping before illustration."
+    },
+    {
+      "room": "TREASURE-ROOM",
+      "kind": "state_mapping",
+      "question": "May these rooms receive a source-backed VISIBILITY-DARK runtime state (and compiled state binding) alongside INITIAL?",
+      "block_reason": "Shared DESCRIBE-ROOM returns before room presentation when LIT is false. This RLANDBIT room (explicitly CANT-HAVE-ONBIT) has only INITIAL mapped; VISIBILITY-DARK is absent from the current compiled state dictionary and queue. Needs a source-backed state mapping before illustration."
+    },
+    {
+      "room": "NARROW-PASSAGE",
+      "kind": "state_mapping",
+      "question": "May these rooms receive a source-backed VISIBILITY-DARK runtime state (and compiled state binding) alongside INITIAL?",
+      "block_reason": "Shared DESCRIBE-ROOM returns before room presentation when LIT is false. This RLANDBIT room has only INITIAL mapped; VISIBILITY-DARK is absent from the current compiled state dictionary and queue. Needs a source-backed state mapping before illustration."
+    }
+  ],
   "resolved_decisions": [
     {
       "room": "DEAD-END-3",
       "decision": "User directed that the lit illustration match the dead-end description. Keep the closed-end picture; retain NORTH TO MAZE-8 as playable source movement, without inventing a visible opening or image hotspot."
     }
-  ]
+  ],
+  "last_batch_selection": {
+    "batch": "mirror-room-2-20261129",
+    "rooms": [
+      "MIRROR-ROOM-2"
+    ],
+    "reason": "Next independent eligible job in saved White House walk after skipping three CAVES jobs blocked on missing VISIBILITY-DARK runtime mappings; MIRROR-ROOM-2 is always lit via ONBIT and has two compiled states."
+  }
 }

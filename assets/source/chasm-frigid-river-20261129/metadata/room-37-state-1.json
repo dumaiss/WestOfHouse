@@ -1,0 +1,67 @@
+{
+  "schema": "woh_scene_image_generation_metadata_v1",
+  "asset_key": "room-37-state-1",
+  "runtime_room": 37,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "tool": "built-in image_gen.imagegen",
+  "tool_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-4e639249-14b8-4eee-bf2d-4952c6840596.png",
+  "selected": true,
+  "generation_call_num": 2,
+  "crop_box": [
+    0,
+    0,
+    1591,
+    988
+  ],
+  "source_dimensions": [
+    1591,
+    989
+  ],
+  "rgb_dimensions": [
+    256,
+    159
+  ],
+  "generation_prompt": "assets/source/chasm-frigid-river-20261129/prompts/room-37-state-1-revision-2.md",
+  "generation_prompt_sha256": "13adba04278b70c3cdea6de0adaac80fe78e155b25fe157960eaed49cc291322",
+  "phase1_specification": "assets/source/art-direction/rooms/CHASM-ROOM/states/1.json",
+  "phase1_specification_sha256": "0a246454dcaed1f3c3fad10552c874ff52801414a91ac4de52731c80e7ea105e",
+  "phase1_prompt": "assets/source/art-direction/rooms/CHASM-ROOM/prompts/1.md",
+  "phase1_prompt_sha256": "d4e201b9d4f58bf8f90c851a72a618e47c7d25b808769c3d9e108827c850c469",
+  "reference_roles": [
+    {
+      "path": "assets/source/frigid-river-north-20261128/originals/room-27-state-1.png",
+      "sha256": "828dfe29d65c17ee907418e5d0264e4b5d080b7d8bd4ee273741dd647209c2c5",
+      "role": "approved canyon rock palette/geology only; water, waterfall and layout explicitly excluded"
+    }
+  ],
+  "original_sha256": "cbeca464b0758151ded7e58b6bb8c874fa53d003b2bc20e2e9830a8540f59286",
+  "rgb_preview": "assets/review/chasm-frigid-river-20261129/previews/rgb/room-37-state-1.png",
+  "rgb_sha256": "19377a8f1cdcf4117a19ec43baebf8c244c4d735c7b1582055f64f1520074b39",
+  "yjk": "assets/source/chasm-frigid-river-20261129/kimg/room-37-state-1.img",
+  "yjk_sha256": "5552724b29d8f435e8e964d551d5b2373e7c1c6b8e5a723ee1a39e71800209b7",
+  "yjk_preview": "assets/review/chasm-frigid-river-20261129/previews/yjk/room-37-state-1.png",
+  "yjk_preview_sha256": "cdb39e72e6b190e574fd02a0149e51cef9626d12ec5ea32429a0b47253d42885",
+  "yae_img": "assets/source/chasm-frigid-river-20261129/kimg-yae/room-37-state-1.img",
+  "yae_sha256": "7364bf7962bb9ef88275d507a6801315eb9c7bda86052cf335b2fcbaa7c133d3",
+  "yae_preview": "assets/review/chasm-frigid-river-20261129/previews/yae/room-37-state-1.png",
+  "yae_preview_sha256": "990a33cef40cdb986c128fa7b1b9ece64f43b52b24a847cc1f629a5f59770168",
+  "encoder": "../ZephyrOS/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "settings": {
+    "target": [
+      256,
+      159
+    ],
+    "crop_box": [
+      0,
+      0,
+      1591,
+      988
+    ],
+    "resample": "box",
+    "yjk_quality": "optimized",
+    "yjk_mode": 2,
+    "yae_mode": 3
+  }
+}

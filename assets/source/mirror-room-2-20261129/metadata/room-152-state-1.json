@@ -1,0 +1,47 @@
+{
+  "schema": "woh_image_generation_metadata_v1",
+  "tool": "built-in image_gen",
+  "operation": "precise-object-edit",
+  "asset_key": "room-152-state-1",
+  "generated_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-63b61ce9-d9c4-4378-8c43-95f5ee9ec94c.png",
+  "original_sha256": "56e61cdbb8fc90a5b7eb917c12f49cde6a189f962b4626c21f614011e3897470",
+  "prompt": "assets/source/mirror-room-2-20261129/prompts/room-152-state-1.md",
+  "prompt_sha256": "2ca4ac30fdbffc24b5dbe51fbeb451949e9d9a8f89a7f8490d6bd2906cd79edb",
+  "phase1_prompt": "assets/source/art-direction/rooms/MIRROR-ROOM-2/prompts/1.md",
+  "phase1_prompt_sha256": "69e44293008568f7a4a671332ec351673e9e6a50a5e1b3c65e651a5b2959ceeb",
+  "specification": "assets/source/art-direction/rooms/MIRROR-ROOM-2/states/1.json",
+  "specification_sha256": "34a3ee3656eabceafc7d76d64aca85b89675179a6b88abb3a44790479063c8a2",
+  "references": [
+    {
+      "asset_key": "room-152-state-2",
+      "path": "assets/source/mirror-room-2-20261129/originals/room-152-state-2.png",
+      "sha256": "416b4d2e5e92cf12f630d9daa2cbd737830121e5de9f0180631a289d269eaf80",
+      "role": "edit target; intact mirror anchor"
+    }
+  ],
+  "image_size": [
+    1589,
+    989
+  ],
+  "crop_box": [
+    0,
+    1,
+    1589,
+    988
+  ],
+  "rgb_preview": "assets/review/mirror-room-2-20261129/previews/rgb/room-152-state-1.png",
+  "rgb_sha256": "ac510b56508bbb1052d836f42282934bdec688c4c879e351383000bac3bba9d3",
+  "kimg": "assets/source/mirror-room-2-20261129/kimg/room-152-state-1.img",
+  "kimg_sha256": "2d393daed6e8bec0455ef55c63e4807b8b31843e667f30b031d6fd8144378e97",
+  "yae_preview": "assets/review/mirror-room-2-20261129/previews/yae/room-152-state-1.png",
+  "yjk_yae_sha256": "d5063d0135cf71dd1148d64376136d1789127154661cfaefac49fb2ff5e493f4",
+  "encoder": {
+    "path": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+    "mode": "yae",
+    "size": "256x159",
+    "resample": "box",
+    "yjk_quality": "optimized",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189"
+  },
+  "generated_at": "2026-11-29"
+}

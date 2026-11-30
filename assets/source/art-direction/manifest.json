@@ -586,10 +586,30 @@
           "asset_key": "room-37-state-1",
           "specification": "rooms/CHASM-ROOM/states/1.json",
           "prompt": "rooms/CHASM-ROOM/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-37-state-2",
+          "specification": "rooms/CHASM-ROOM/states/2.json",
+          "prompt": "rooms/CHASM-ROOM/prompts/2.md"
         }
       ],
-      "diagnostics": [],
+      "diagnostics": [
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        }
+      ],
       "unmapped_extracted_states": [
+        {
+          "id": "INITIAL",
+          "condition": {
+            "op": "true"
+          },
+          "reason": "No authoritative equivalent legacy relationship established; no additional asset assigned."
+        },
         {
           "id": "ACTION-STATE-2",
           "condition": {
@@ -7781,5 +7801,5 @@
     "source_aspect": "4:3 landscape",
     "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
   },
-  "story_sha256": "a2d9c861c2ce15dd3520e9997e39b80c05119f3dd6537f9bf28d932919e9b246"
+  "story_sha256": "9458b9c88333f54f3439abb551d5630a209bb8c53b28e1cc579c0c2aabf1f853"
 }

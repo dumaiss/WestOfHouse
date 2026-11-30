@@ -1,6 +1,6 @@
 # Phase 1 review
 
-Rooms: 110. Runtime states / prompts: 166. Unresolved runtime rooms: 9.
+Rooms: 110. Runtime states / prompts: 167. Unresolved runtime rooms: 9.
 
 ## Validation
 
@@ -28,6 +28,9 @@ Schema and semantic checks: PASS.
 
 ### CELLAR
 - legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+- legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
+
+### CHASM-ROOM
 - legacy_state_relationship_unresolved: Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly.
 
 ### CYCLOPS-ROOM

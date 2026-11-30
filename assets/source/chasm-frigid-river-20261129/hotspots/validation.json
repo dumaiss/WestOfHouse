@@ -1,0 +1,20 @@
+{
+  "schema": "woh_hotspot_validation_v1",
+  "scenes": 2,
+  "hotspots": 6,
+  "errors": [],
+  "warnings": [
+    {
+      "asset_key": "room-37-state-1",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-NE",
+      "detail": "The chasm-following path disappears toward the northeast end; source maps northeast to RESERVOIR-SOUTH."
+    },
+    {
+      "asset_key": "room-37-state-1",
+      "kind": "visual_uncertainty",
+      "object_id": "EXIT-SW",
+      "detail": "The path continues toward the near southwest end along the south rim; source maps southwest to EW-PASSAGE."
+    }
+  ]
+}

@@ -35,7 +35,8 @@
    >)
   (<EQUAL? ,HERE ,CHASM-ROOM>
    <COND
-    (T <SETG WOH-STATE 1>)
+    (<NOT <EQUAL? ,LIT 0>> <SETG WOH-STATE 1>)
+    (<EQUAL? ,LIT 0> <SETG WOH-STATE 2>)
    >)
   (<EQUAL? ,HERE ,CLEARING>
    <COND

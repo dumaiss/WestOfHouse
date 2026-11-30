@@ -1,0 +1,101 @@
+{
+  "schema": "woh_hotspot_visual_observations_v1",
+  "method": "Vision inspection of the final 256x159 RGB crops. Region geometry estimated directly from the images; compass-to-screen assignments follow the source and the chosen camera along the southwest-to-northeast chasm.",
+  "scenes": {
+    "room-37-state-1": {
+      "image_sha256": "19377a8f1cdcf4117a19ec43baebf8c244c4d735c7b1582055f64f1520074b39",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-NE",
+          "label": "NE",
+          "rect": [
+            135,
+            55,
+            24,
+            22
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "The chasm-following path disappears toward the northeast end; source maps northeast to RESERVOIR-SOUTH."
+        },
+        {
+          "id": "h2",
+          "object_id": "EXIT-SW",
+          "label": "SW",
+          "rect": [
+            102,
+            126,
+            42,
+            30
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "The path continues toward the near southwest end along the south rim; source maps southwest to EW-PASSAGE."
+        },
+        {
+          "id": "h3",
+          "object_id": "EXIT-UP",
+          "label": "UP",
+          "rect": [
+            166,
+            47,
+            57,
+            69
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "Visible stone stair ascends from the ledge; source maps up to EW-PASSAGE."
+        },
+        {
+          "id": "h4",
+          "object_id": "EXIT-SOUTH",
+          "label": "S",
+          "rect": [
+            216,
+            78,
+            35,
+            50
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The passage mouth opens through the south-side crack; source maps south to NS-PASSAGE."
+        },
+        {
+          "id": "h5",
+          "object_id": "STAIRS",
+          "label": "Stairs",
+          "rect": [
+            170,
+            50,
+            49,
+            63
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The ascending carved stone stair is clearly visible."
+        },
+        {
+          "id": "h6",
+          "object_id": "CRACK",
+          "label": "Crack",
+          "rect": [
+            220,
+            82,
+            26,
+            43
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The narrow dark passage opening is distinct in the south-side rock crack."
+        }
+      ],
+      "unresolved": []
+    },
+    "room-37-state-2": {
+      "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "hotspots": [],
+      "unresolved": []
+    }
+  }
+}

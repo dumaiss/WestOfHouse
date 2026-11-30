@@ -1,0 +1,3 @@
+Use case: precise-object-edit
+Asset type: derived state of the same Dam Room illustration.
+Image 1 is the selected closed-gates anchor, room-215-state-8. Change only: raise/open the sluice gate plates so the lower outlets are clearly open, show water rushing through these outlets and downstream, and turn the small green bubble light off. Keep reservoir level high. Preserve the same viewpoint, crop, concrete dam silhouette, reservoir outline, control panel, bolt, bubble position, paths, scramble, and lighting. Do not show water pouring over the crest in this open-gates state; keep the crest dry and the strong discharge visibly passing through the open lower outlets. No text, added props, or collage.

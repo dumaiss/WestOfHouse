@@ -1,7 +1,7 @@
 {
   "schema": "woh_scene_image_batch_v1",
   "batch": "white-cliffs-20261129",
-  "status": "awaiting_user_review",
+  "status": "approved",
   "mode": "generate-and-review",
   "limits": {
     "max_rooms": 3,
@@ -61,7 +61,7 @@
       "runtime_state": 1,
       "symbolic_state": "INITIAL",
       "asset_key": "room-33-state-1",
-      "status": "awaiting_user_review",
+      "status": "approved",
       "operation": "anchor",
       "generation_call_num": null,
       "original": "assets/source/white-cliffs-20261129/originals/room-33-state-1.png",
@@ -99,7 +99,8 @@
       "yae_preview": "assets/review/white-cliffs-20261129/previews/yae/room-33-state-1.png",
       "yae_preview_sha256": "f51e9cd499ed118f6833628d7615280bba4a63ac65a433c6ff680b1d516665f8",
       "specification_sha256": "64430cfd7defec06dfaafa7b37683b090e4620fc3a193a777c90ae502665ae2d",
-      "phase1_prompt_sha256": "1eafb49ee68c244923fe36355f834688fa506334d574c9e1dec1cbbc4f4cb598"
+      "phase1_prompt_sha256": "1eafb49ee68c244923fe36355f834688fa506334d574c9e1dec1cbbc4f4cb598",
+      "review_decision": "approved"
     },
     {
       "room": "WHITE-CLIFFS-SOUTH",
@@ -107,7 +108,7 @@
       "runtime_state": 1,
       "symbolic_state": "INITIAL",
       "asset_key": "room-32-state-1",
-      "status": "awaiting_user_review",
+      "status": "approved",
       "operation": "anchor",
       "generation_call_num": null,
       "original": "assets/source/white-cliffs-20261129/originals/room-32-state-1.png",
@@ -145,8 +146,13 @@
       "yae_preview": "assets/review/white-cliffs-20261129/previews/yae/room-32-state-1.png",
       "yae_preview_sha256": "18e3e484fe17f1825e9902ec0454907b8be8316181ffebcb75cfca134bf158f3",
       "specification_sha256": "cd39ef01b815ead5f9418640ebf7484d0744eb20c16ec57b85d00bbe10ed161d",
-      "phase1_prompt_sha256": "7bea900d46b9fe6c3629b40267fb632f6ceb678a4a0cdc4ed616680dc1046e9e"
+      "phase1_prompt_sha256": "7bea900d46b9fe6c3629b40267fb632f6ceb678a4a0cdc4ed616680dc1046e9e",
+      "review_decision": "approved"
     }
   ],
-  "approval": null
+  "approval": {
+    "decision": "approved",
+    "date": "2026-11-29",
+    "source": "user message: approved and next"
+  }
 }

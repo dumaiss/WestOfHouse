@@ -1,0 +1,5 @@
+Use case: illustration-story
+Asset type: one complete static Zork I room illustration for a 256x159 Yamaha V9958 scene.
+Style: painterly late-1980s/early-1990s adventure-game art, broad readable tonal regions, restrained texture, natural proportions. Landscape composition near 4:3, safe center crop to 256x159. No text, UI, border, collage, photorealism, pixel grid, or characters.
+Primary request: Show a gently flowing narrow stream running west to east beside a path that follows its bank. View from the path, looking diagonally along the stream. The stream emerges at its western end from a small dark opening too narrow to enter, then flows calmly east. The path remains clearly walkable and parallel to the water.
+Composition: Keep a modest scale, with water and path both readable at 256x159; use natural rock and sparse vegetation only as restrained setting. Do not turn this into a large reservoir, waterfall, rapids, or underground passage. No dam hardware is in this room. Use the approved reservoir image only for broad wet-rock and water palette continuity, not for its composition or scale.

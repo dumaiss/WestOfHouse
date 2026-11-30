@@ -1,0 +1,42 @@
+{
+  "schema": "woh_image_generation_metadata_v1",
+  "tool": "built-in image_gen",
+  "operation": "anchor",
+  "asset_key": "room-130-state-1",
+  "generated_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-52128de0-c83f-4b82-9bed-53f981846e2a.png",
+  "original_sha256": "6d804b7ad6d3f4ce5ffa0a88ff5d81ae51c5b3cfd2ec727694fb025d0e9571ad",
+  "prompt_sha256": "0868e6ec24c66e0396daf3f6f6f67c1336842c864ab1afecc3e7c65e87c0e945",
+  "prompt": "assets/source/frigid-river-bend-20261129/prompts/room-130-state-1.md",
+  "phase1_prompt": "assets/source/art-direction/rooms/RIVER-4/prompts/1.md",
+  "specification": "assets/source/art-direction/rooms/RIVER-4/states/1.json",
+  "references": [
+    {
+      "room": "WHITE-CLIFFS-SOUTH",
+      "path": "assets/source/white-cliffs-20261129/originals/room-32-state-1.png",
+      "sha256": "8c59fe98f6051ed9126cc89fc0744c6cd7da9f1712d84417e110c40e4240af18"
+    },
+    {
+      "room": "SHORE",
+      "path": "assets/source/frigid-river-shores-20261129/originals/room-30-state-1.png",
+      "sha256": "8cdd6d889ad644dc8f7c31030803bd4d56bef6bcd76c68a3f30a51211445ff00"
+    },
+    {
+      "room": "SANDY-BEACH",
+      "path": "assets/source/frigid-river-shores-20261129/originals/room-120-state-1.png",
+      "sha256": "5ec29c5f01537fa8a7a35bdeff1e289700fd55a01434f8c97420653f95621e2b"
+    }
+  ],
+  "image_size": [
+    1448,
+    1086
+  ],
+  "crop_box": [
+    0,
+    93,
+    1448,
+    992
+  ],
+  "rgb_sha256": "3488dab44c3a5e0d96545861c172ffa6a7c7fc8e9ed7ab92900fb230638932ee",
+  "yjk_yae_sha256": "23d9083df51e873458414318038e54a4cd94c72f1845cc6bc6fb76ea2d25aed2",
+  "generated_at": "2026-11-29"
+}

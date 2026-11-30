@@ -1,0 +1,3 @@
+Use case: precise-object-edit
+Asset type: derived state of the same Dam Room illustration.
+Image 1 is the selected closed-gates high-water anchor, room-215-state-8. Change only: Change only the small green bubble from glowing to unlit. Keep the sluice gates closed, the reservoir high, and water overflowing over the crest. Preserve the exact camera, crop, dam silhouette, reservoir outline, sluice locations, control panel, bolt, bubble position, paths, scramble, materials, lighting direction and overall palette. No text, invented machinery, added props, or collage. Return one complete independent illustration with all changed features readable at the 256x159 crop.

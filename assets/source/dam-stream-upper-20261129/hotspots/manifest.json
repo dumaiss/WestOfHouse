@@ -1,0 +1,81 @@
+{
+  "schema": "woh_hotspot_batch_index_v1",
+  "image_size": [
+    256,
+    159
+  ],
+  "scenes": [
+    {
+      "asset_key": "room-215-state-8",
+      "room": 215,
+      "state": 8,
+      "manifest": "scenes/room-215-state-8.json",
+      "binary": "binary/room-215-state-8.wht",
+      "preview": "annotated/room-215-state-8.png"
+    },
+    {
+      "asset_key": "room-215-state-1",
+      "room": 215,
+      "state": 1,
+      "manifest": "scenes/room-215-state-1.json",
+      "binary": "binary/room-215-state-1.wht",
+      "preview": "annotated/room-215-state-1.png"
+    },
+    {
+      "asset_key": "room-215-state-2",
+      "room": 215,
+      "state": 2,
+      "manifest": "scenes/room-215-state-2.json",
+      "binary": "binary/room-215-state-2.wht",
+      "preview": "annotated/room-215-state-2.png"
+    },
+    {
+      "asset_key": "room-215-state-3",
+      "room": 215,
+      "state": 3,
+      "manifest": "scenes/room-215-state-3.json",
+      "binary": "binary/room-215-state-3.wht",
+      "preview": "annotated/room-215-state-3.png"
+    },
+    {
+      "asset_key": "room-215-state-4",
+      "room": 215,
+      "state": 4,
+      "manifest": "scenes/room-215-state-4.json",
+      "binary": "binary/room-215-state-4.wht",
+      "preview": "annotated/room-215-state-4.png"
+    },
+    {
+      "asset_key": "room-215-state-5",
+      "room": 215,
+      "state": 5,
+      "manifest": "scenes/room-215-state-5.json",
+      "binary": "binary/room-215-state-5.wht",
+      "preview": "annotated/room-215-state-5.png"
+    },
+    {
+      "asset_key": "room-215-state-6",
+      "room": 215,
+      "state": 6,
+      "manifest": "scenes/room-215-state-6.json",
+      "binary": "binary/room-215-state-6.wht",
+      "preview": "annotated/room-215-state-6.png"
+    },
+    {
+      "asset_key": "room-215-state-7",
+      "room": 215,
+      "state": 7,
+      "manifest": "scenes/room-215-state-7.json",
+      "binary": "binary/room-215-state-7.wht",
+      "preview": "annotated/room-215-state-7.png"
+    },
+    {
+      "asset_key": "room-49-state-1",
+      "room": 49,
+      "state": 1,
+      "manifest": "scenes/room-49-state-1.json",
+      "binary": "binary/room-49-state-1.wht",
+      "preview": "annotated/room-49-state-1.png"
+    }
+  ]
+}

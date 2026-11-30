@@ -1,0 +1,18 @@
+{
+  "tool": "built-in image_gen",
+  "operation": "precise-object-edit",
+  "reference_original": "assets/source/dam-stream-upper-20261129/originals/room-215-state-5.png",
+  "reference_sha256": "a22d3024df0b72348cf63a1100d8f518e8d3eae1070aabb97be726edc32a17f7",
+  "output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-985eb719-5014-4f70-9815-a7a3793d1124.png",
+  "output_sha256": "019130279bb277c8e8ac619040e1b196cebe26d967187bb3375c931f25bebd55",
+  "prompt_sha256": "644d35f96a7d21cef8ada4f664c1aa6029e288f54aa8163360e6077e4c633321",
+  "crop_box": [
+    0,
+    0,
+    1591,
+    988
+  ],
+  "source_state_spec": "assets/source/art-direction/rooms/DAM-ROOM/states/5.json",
+  "reason": "User resolved the low-water crest overflow ambiguity: remove visible overflow.",
+  "status": "awaiting_user_review"
+}

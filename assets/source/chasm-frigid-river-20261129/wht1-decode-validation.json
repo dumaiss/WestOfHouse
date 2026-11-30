@@ -1,0 +1,23 @@
+{
+  "schema": "woh_wht1_decode_validation_v1",
+  "results": [
+    {
+      "asset_key": "room-37-state-1",
+      "room": 37,
+      "state": 1,
+      "bytes": 238,
+      "sha256": "36a92bdc0332007651e20800b4346abf513822a6bf88f4e0e7485fc1a7bb5265",
+      "hotspots": 6,
+      "image_sha256": "19377a8f1cdcf4117a19ec43baebf8c244c4d735c7b1582055f64f1520074b39"
+    },
+    {
+      "asset_key": "room-37-state-2",
+      "room": 37,
+      "state": 2,
+      "bytes": 48,
+      "sha256": "1a61facee1fde777361b44c629aeefc1a6c54e58e6654f4954ba1707edf514fb",
+      "hotspots": 0,
+      "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f"
+    }
+  ]
+}

@@ -95,11 +95,23 @@ rooms:
   -
     id: "CHASM-ROOM"
     status: "ready"
-    observe: []
+    observe:
+      -
+        id: "LIT"
+        kind: "global"
+        symbol: "LIT"
+        value_type: "unsigned16"
     states:
       -
         id: "INITIAL"
-        match: true
+        match:
+          ref: "LIT"
+          ne: 0
+      -
+        id: "VISIBILITY-DARK"
+        match:
+          ref: "LIT"
+          eq: 0
   -
     id: "CLEARING"
     status: "ready"

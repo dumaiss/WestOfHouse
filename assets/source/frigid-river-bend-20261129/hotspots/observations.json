@@ -1,0 +1,200 @@
+{
+  "schema": "woh_scene_image_observations_v1",
+  "method": "Visual inspection of each final 256x159 RGB preview; rectangles are direct final-pixel estimates.",
+  "scenes": {
+    "room-35-state-1": {
+      "image_sha256": "c2848ac4d1b53c501396a80fcde4eb94dc71d76b1b682d8443ad03ecaff110c5",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-DOWN",
+          "label": "Downstream",
+          "rect": [
+            74,
+            105,
+            182,
+            54
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "The unobstructed lower channel is the only traversable route; the source maps DOWN to RIVER-3.",
+          "actions": [
+            [
+              "Down",
+              "down"
+            ]
+          ],
+          "pointer": "/scene/exits/2",
+          "refs": [
+            "SRC-ROOM-RIVER-2"
+          ]
+        }
+      ],
+      "unresolved": []
+    },
+    "room-34-state-1": {
+      "image_sha256": "8484001e059d106b2739d9d71c3e952fa55c0b0f7fb92d0ca2f5704ee3cae5df",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-DOWN",
+          "label": "Downstream",
+          "rect": [
+            0,
+            93,
+            184,
+            66
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "The visible river channel descends out of the lower-left foreground; source maps DOWN to RIVER-4.",
+          "actions": [
+            [
+              "Down",
+              "down"
+            ]
+          ],
+          "pointer": "/scene/exits/2",
+          "refs": [
+            "SRC-ROOM-RIVER-3"
+          ]
+        },
+        {
+          "id": "h2",
+          "object_id": "EXIT-LAND",
+          "label": "West beach",
+          "rect": [
+            181,
+            91,
+            75,
+            62
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "The narrow beach below the cliffs is visible at the right bank; source maps both LAND and WEST to WHITE-CLIFFS-NORTH.",
+          "actions": [
+            [
+              "Land",
+              "land"
+            ],
+            [
+              "West",
+              "west"
+            ]
+          ],
+          "pointer": "/scene/exits/3",
+          "refs": [
+            "SRC-ROOM-RIVER-3"
+          ]
+        }
+      ],
+      "unresolved": []
+    },
+    "room-130-state-1": {
+      "image_sha256": "3488dab44c3a5e0d96545861c172ffa6a7c7fc8e9ed7ab92900fb230638932ee",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-DOWN",
+          "label": "Downstream",
+          "rect": [
+            105,
+            119,
+            151,
+            40
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "The foreground river channel continues toward RIVER-5.",
+          "actions": [
+            [
+              "Down",
+              "down"
+            ]
+          ],
+          "pointer": "/scene/exits/2",
+          "refs": [
+            "SRC-ROOM-RIVER-4"
+          ]
+        },
+        {
+          "id": "h2",
+          "object_id": "EXIT-EAST",
+          "label": "East beach",
+          "rect": [
+            180,
+            68,
+            76,
+            52
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Broad sandy east shore is clearly visible on the right side of the final crop.",
+          "actions": [
+            [
+              "East",
+              "east"
+            ]
+          ],
+          "pointer": "/scene/exits/4",
+          "refs": [
+            "SRC-ROOM-RIVER-4"
+          ]
+        },
+        {
+          "id": "h3",
+          "object_id": "EXIT-WEST",
+          "label": "West beach",
+          "rect": [
+            0,
+            58,
+            51,
+            28
+          ],
+          "confidence": "low",
+          "background": false,
+          "basis": "Small sandy patch below the west cliffs is visible at the left edge; its exact compass placement follows the approved oblique composition.",
+          "actions": [
+            [
+              "West",
+              "west"
+            ]
+          ],
+          "pointer": "/scene/exits/3",
+          "refs": [
+            "SRC-ROOM-RIVER-4"
+          ]
+        },
+        {
+          "id": "h4",
+          "object_id": "BUOY",
+          "label": "Red buoy",
+          "rect": [
+            43,
+            79,
+            19,
+            23
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "Small red buoy is clearly visible floating near the left-center of the river.",
+          "actions": [
+            [
+              "Examine",
+              "examine red buoy"
+            ],
+            [
+              "Take",
+              "take red buoy"
+            ]
+          ],
+          "pointer": "/scene/objects/2",
+          "refs": [
+            "SRC-OBJECT-BUOY"
+          ]
+        }
+      ],
+      "unresolved": []
+    }
+  }
+}

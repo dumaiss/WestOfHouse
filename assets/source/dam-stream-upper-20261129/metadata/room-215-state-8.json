@@ -1,0 +1,72 @@
+{
+  "schema": "woh_scene_image_generation_metadata_v1",
+  "asset_key": "room-215-state-8",
+  "runtime_room": 215,
+  "runtime_state": 8,
+  "symbolic_state": "LOOK-F5EB88ED9C82",
+  "tool": "built-in image_gen.imagegen",
+  "tool_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-35188005-63dd-4491-bede-10cae7fa891f.png",
+  "selected": true,
+  "generation_call_num": 3,
+  "crop_box": [
+    0,
+    0,
+    1590,
+    988
+  ],
+  "source_dimensions": [
+    1590,
+    989
+  ],
+  "rgb_dimensions": [
+    256,
+    159
+  ],
+  "generation_prompt": "assets/source/dam-stream-upper-20261129/prompts/room-215-state-8-revision-2.md",
+  "generation_prompt_sha256": "2ef9653abd745b9a0aee56e5ec2fb6ebfb539ccef618b0c2d2d38e54ec8aa400",
+  "phase1_specification": "assets/source/art-direction/rooms/DAM-ROOM/states/8.json",
+  "phase1_specification_sha256": "d8ff9842334917c01008e5a777381c66e7536bb252740b68e531b2b19b84a17b",
+  "phase1_prompt": "assets/source/art-direction/rooms/DAM-ROOM/prompts/8.md",
+  "phase1_prompt_sha256": "899b93765d553c42d9fd8ecf5061e51638b0de2791bee5f5562986946c0292ec",
+  "reference_roles": [
+    {
+      "path": "assets/source/frigid-river-dam-boat-20261129/originals/room-140-state-1.png",
+      "sha256": "e5c0cca21458d8bcaa687550a829678b440473fc8e2a725ac49864f77a224f06",
+      "role": "approved dam-base concrete and rock material/palette only"
+    },
+    {
+      "path": "assets/source/dam-reservoir-upper-20261129/originals/room-50-state-1.png",
+      "sha256": "1e094d216859eb4a319e8e7a7d70b41215bc08a6bf26b28ccfa8922c9f3ec38a",
+      "role": "approved reservoir-south water and wet-rock palette only"
+    }
+  ],
+  "original_sha256": "b3d59d0e3c549464df17e25b72ac011dcbe9f99fe049f42e7e6bbb22eba293c5",
+  "settings": {
+    "target": [
+      256,
+      159
+    ],
+    "crop_box": [
+      0,
+      0,
+      1590,
+      988
+    ],
+    "resample": "BOX",
+    "yjk_quality": "optimized",
+    "yjk_mode": 2,
+    "yae_mode": 3
+  },
+  "rgb_preview": "assets/review/dam-stream-upper-20261129/previews/rgb/room-215-state-8.png",
+  "rgb_sha256": "c76a28a57de071d836e3ed479922bcffe345069ce6715526b454dcfe3d2bdd63",
+  "yjk": "assets/source/dam-stream-upper-20261129/kimg/room-215-state-8.img",
+  "yjk_sha256": "27f7cedcd293c8d5bfae8d82afac4754e154364078b9f675af8233b950a6f0ee",
+  "yjk_preview": "assets/review/dam-stream-upper-20261129/previews/yjk/room-215-state-8.png",
+  "yjk_preview_sha256": "2eaa16b2ef1be9db3d38c6d2b324a8b585f031f8de5c7f3de4073caa42cd5a6a",
+  "yae_img": "assets/source/dam-stream-upper-20261129/kimg-yae/room-215-state-8.img",
+  "yae_img_sha256": "61ac52ced8da3c06045d7a90b4976f351dff27c4dc33ec0050e0bf66b28007ba",
+  "yae_preview": "assets/review/dam-stream-upper-20261129/previews/yae/room-215-state-8.png",
+  "yae_preview_sha256": "8a0b9c9e8ebe0ef05c67245b8a23e13586be0f84304793301dfe4e463e06226b",
+  "encoder": "../ZephyrOS/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189"
+}
