@@ -1,0 +1,553 @@
+{
+  "schema": "woh_scene_batch_v1",
+  "batch": "maze-scenes-followup-20261202",
+  "scope": {
+    "rooms": [
+      "GRATING-ROOM",
+      "CYCLOPS-ROOM",
+      "ROUND-ROOM"
+    ],
+    "max_rooms": 3,
+    "image_generation_call_limit": 12,
+    "image_generation_calls_used": 5,
+    "packaged": false
+  },
+  "status": "approved_art_runtime_binding_pending",
+  "notes": [
+    "State IDs for these blocked room presentations are not authoritative yet; all artifacts remain unbound with null state.",
+    "Cyclops in every depicted state has exactly one centered eye.",
+    "Pure-black visibility states are generated directly as black RGB images and use empty hotspot tables.",
+    "Round Room passage directions remain visually ambiguous and have no directional hotspots. Existing selected originals are copied from the earlier checkpoint; original collections were left untouched.",
+    "Resource-input inventory hash is stale because another agent changed assets/manifests/resources.json; no shared inventory was edited here."
+  ],
+  "queue_input_sha256": {
+    "assets/source/art-direction/manifest.json": "81bb26383d39452af5431cc28c09761814127af2b20ca57fc63345e03338705c",
+    "generated-zil/woh-state-ids.json": "e6b546fb14124b66bf68df606b9941bb91d41afcd270d63225461cfa9588a613",
+    "generated-room-states/room-states.yaml": "9cb08be8f4f1e34b894009165a281fb386fa1c2a67a5d9606f4272c45dc01023",
+    "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+    "tools/scene-art/direction.json": "6695111255ea4d9e6e967370736828120e0b537191870c9815a3ecb45ded4390",
+    "tools/scene-art/runtime-room-ids.json": "1395f366a85c714dfe98cf39277c8732c17afea4082566d37843269fa7c06bd9"
+  },
+  "records": [
+    {
+      "slug": "grating-open",
+      "room": "GRATING-ROOM",
+      "runtime_room": 57,
+      "presentation": "OPEN",
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-57-state-unbound",
+      "origin": "copied-selected",
+      "original": "assets/source/maze-scenes-followup-20261202/originals/grating-open.png",
+      "original_sha256": "83a2e63f73084442ed84c80912196155b1cc072425f11822f28904ac5e94f8d7",
+      "prompt": "assets/source/maze-scenes-followup-20261202/prompts/grating-open.md",
+      "prompt_sha256": "f043ec5eac9f1edbd67aa95182ca2aaccae4305269e6696189c734a1f2a59690",
+      "imagegen_call_id": "exec-6f18d512-4859-4567-b723-9507cedf9379.png",
+      "reference": "assets/source/maze-cyclops-resolutions-20261201/originals/grating-open.png",
+      "reference_sha256": "83a2e63f73084442ed84c80912196155b1cc072425f11822f28904ac5e94f8d7",
+      "reference_role": "continuity / architecture anchor",
+      "source_dimensions": [
+        1448,
+        1086
+      ],
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_preview": "assets/review/maze-scenes-followup-20261202/rgb/grating-open.png",
+      "rgb_sha256": "316a135543c0ece5dd4ccf88138c127f32307d9f08696bfc910aa4240190b792",
+      "kimg": "assets/review/maze-scenes-followup-20261202/yae/grating-open.kimg",
+      "kimg_sha256": "1eb343017159b20f061186b6ea4970558e9c40da8633041340060d36a64ee109",
+      "yae_preview": "assets/review/maze-scenes-followup-20261202/yae/grating-open.png",
+      "yae_preview_sha256": "eff9ecb56bbbe9a3355a984f2c4238d7206df3c8728dbdbb8ac2e8002e6e8213",
+      "status": "approved_unbound_runtime_binding_pending",
+      "conversion_mse_rgb888": 39.319
+    },
+    {
+      "slug": "grating-closed-unlocked",
+      "room": "GRATING-ROOM",
+      "runtime_room": 57,
+      "presentation": "CLOSED-UNLOCKED",
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-57-state-unbound",
+      "origin": "copied-selected",
+      "original": "assets/source/maze-scenes-followup-20261202/originals/grating-closed-unlocked.png",
+      "original_sha256": "58eb51ea947fe1f3d7d43130817ea44961c969c4354259229052f4da7e2489be",
+      "prompt": "assets/source/maze-scenes-followup-20261202/prompts/grating-closed-unlocked.md",
+      "prompt_sha256": "f493a07f1a9701730929feff3caf8393ab29d1c33627b6ca518981961684c48b",
+      "imagegen_call_id": "exec-5a9f4c2f-1050-41a6-91e4-bfb1c900cee7.png",
+      "reference": "assets/source/maze-cyclops-resolutions-20261201/originals/grating-closed-unlocked.png",
+      "reference_sha256": "58eb51ea947fe1f3d7d43130817ea44961c969c4354259229052f4da7e2489be",
+      "reference_role": "continuity / architecture anchor",
+      "source_dimensions": [
+        1448,
+        1086
+      ],
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_preview": "assets/review/maze-scenes-followup-20261202/rgb/grating-closed-unlocked.png",
+      "rgb_sha256": "3a845fceaa1703383c386456cd2554b240a6d92b1e2cd6ded921ad1ff77e3a22",
+      "kimg": "assets/review/maze-scenes-followup-20261202/yae/grating-closed-unlocked.kimg",
+      "kimg_sha256": "80ebd80590eab118294730b7d86acb739fccbcd0b090ec4db56ae7bd3f8eee39",
+      "yae_preview": "assets/review/maze-scenes-followup-20261202/yae/grating-closed-unlocked.png",
+      "yae_preview_sha256": "9320e29cf82dc48b33a6beb94cb08a157d8c227c15c7581c3861a1df069717ca",
+      "status": "approved_unbound_runtime_binding_pending",
+      "conversion_mse_rgb888": 38.219
+    },
+    {
+      "slug": "grating-closed-locked",
+      "room": "GRATING-ROOM",
+      "runtime_room": 57,
+      "presentation": "CLOSED-LOCKED",
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-57-state-unbound",
+      "origin": "copied-selected",
+      "original": "assets/source/maze-scenes-followup-20261202/originals/grating-closed-locked.png",
+      "original_sha256": "2e9e62991f8afe0e65f3d752c49dcfdca3f8a96a7e47c031517fac08a40f69d8",
+      "prompt": "assets/source/maze-scenes-followup-20261202/prompts/grating-closed-locked.md",
+      "prompt_sha256": "65941874b476d1f0e59a2af064cbeb00ea6564b540b76c9f489b23b729a307f1",
+      "imagegen_call_id": "exec-637dad65-befc-4011-9ffa-1643ed48710a.png",
+      "reference": "assets/source/maze-cyclops-resolutions-20261201/originals/grating-closed-locked.png",
+      "reference_sha256": "2e9e62991f8afe0e65f3d752c49dcfdca3f8a96a7e47c031517fac08a40f69d8",
+      "reference_role": "continuity / architecture anchor",
+      "source_dimensions": [
+        1448,
+        1086
+      ],
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_preview": "assets/review/maze-scenes-followup-20261202/rgb/grating-closed-locked.png",
+      "rgb_sha256": "2928090f4d06bc3a2463d4d75d7087e02363596ce7afd82bb84e9b479efaea31",
+      "kimg": "assets/review/maze-scenes-followup-20261202/yae/grating-closed-locked.kimg",
+      "kimg_sha256": "a68e44ef08ec79a5c3cc4219e4f4cb15a6334cd65557cf26364f0e94877188a4",
+      "yae_preview": "assets/review/maze-scenes-followup-20261202/yae/grating-closed-locked.png",
+      "yae_preview_sha256": "60bf91f3eb6ec05afa9b9f5ed2c48af80dcb5c70cc0b71a7f63bb99a69c2cd36",
+      "status": "approved_unbound_runtime_binding_pending",
+      "conversion_mse_rgb888": 38.676
+    },
+    {
+      "slug": "grating-dark",
+      "room": "GRATING-ROOM",
+      "runtime_room": 57,
+      "presentation": "VISIBILITY-DARK",
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-57-state-unbound",
+      "origin": "procedural-black",
+      "original": "assets/source/maze-scenes-followup-20261202/originals/grating-dark.png",
+      "original_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "prompt": null,
+      "prompt_sha256": null,
+      "imagegen_call_id": null,
+      "reference": null,
+      "reference_sha256": null,
+      "reference_role": null,
+      "source_dimensions": [
+        256,
+        159
+      ],
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "rgb_preview": "assets/review/maze-scenes-followup-20261202/rgb/grating-dark.png",
+      "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "kimg": "assets/review/maze-scenes-followup-20261202/yae/grating-dark.kimg",
+      "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+      "yae_preview": "assets/review/maze-scenes-followup-20261202/yae/grating-dark.png",
+      "yae_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "status": "approved_unbound_runtime_binding_pending",
+      "conversion_mse_rgb888": 0.0
+    },
+    {
+      "slug": "cyclops-sleeping",
+      "room": "CYCLOPS-ROOM",
+      "runtime_room": 185,
+      "presentation": "SLEEPING",
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-185-state-unbound",
+      "origin": "imagegen",
+      "original": "assets/source/maze-scenes-followup-20261202/originals/cyclops-sleeping-one-eye.png",
+      "original_sha256": "3308e94f34d06b168c5c9a05fb9f407ed861f7f15d234f323be9321ad14a9353",
+      "prompt": "assets/source/maze-scenes-followup-20261202/prompts/cyclops-sleeping-one-eye.md",
+      "prompt_sha256": "4bbcaddaaffc12d5a65e08c4bddaba88958432948166e8df18c6965167e98eb3",
+      "imagegen_call_id": "exec-0af1a36f-855e-49e9-a66e-9ac5dd73a69f.png",
+      "reference": "assets/source/maze-scenes-followup-20261202/originals/cyclops-blocking-one-eye.png",
+      "reference_sha256": "512404b27d8c8b9d6bd9846d5d0b2d4890db3c37782ab153134c1833a9bf7526",
+      "reference_role": "continuity / architecture anchor",
+      "source_dimensions": [
+        1448,
+        1086
+      ],
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_preview": "assets/review/maze-scenes-followup-20261202/rgb/cyclops-sleeping.png",
+      "rgb_sha256": "e1a06c4fdd159c1e0d2b4b96540cfbdff3753f2be4cd673ae2366d10d87ded18",
+      "kimg": "assets/review/maze-scenes-followup-20261202/yae/cyclops-sleeping.kimg",
+      "kimg_sha256": "9336e1e1cb7b5ccdbea6d9daf39687e1ece5dcd3d2edd17e7c2001e8f1ae46ca",
+      "yae_preview": "assets/review/maze-scenes-followup-20261202/yae/cyclops-sleeping.png",
+      "yae_preview_sha256": "bae7728f0da3cc003f11f9dccb006765e88aab865d4491471f1220c422a69fb2",
+      "status": "approved_unbound_runtime_binding_pending",
+      "conversion_mse_rgb888": 33.152
+    },
+    {
+      "slug": "cyclops-gone-opening",
+      "room": "CYCLOPS-ROOM",
+      "runtime_room": 185,
+      "presentation": "GONE-EAST-OPENING",
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-185-state-unbound",
+      "origin": "copied-selected",
+      "original": "assets/source/maze-scenes-followup-20261202/originals/cyclops-gone-opening.png",
+      "original_sha256": "60673880007c1bbac4418cfe7c5c9f36aac862a5cf48995de786e55f98e8a20b",
+      "prompt": "assets/source/maze-scenes-followup-20261202/prompts/cyclops-gone-opening.md",
+      "prompt_sha256": "24af45690ff17d6fd88aad1a668923f0a9811848c6a5bbc79f758d2c81364fe8",
+      "imagegen_call_id": "exec-e948618d-ca15-4d4d-9e1f-c53cab1d2342.png",
+      "reference": "assets/source/maze-cyclops-resolutions-20261201/originals/cyclops-gone-opening.png",
+      "reference_sha256": "60673880007c1bbac4418cfe7c5c9f36aac862a5cf48995de786e55f98e8a20b",
+      "reference_role": "continuity / architecture anchor",
+      "source_dimensions": [
+        1448,
+        1086
+      ],
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_preview": "assets/review/maze-scenes-followup-20261202/rgb/cyclops-gone-opening.png",
+      "rgb_sha256": "1deaf06c9ddce4f835b184b336a80ce5e60e54504990d4539ee812a66ee60541",
+      "kimg": "assets/review/maze-scenes-followup-20261202/yae/cyclops-gone-opening.kimg",
+      "kimg_sha256": "6406c20369ab30ca181e5327a4b25b393edf931cea9781e61c19c6d347a15e56",
+      "yae_preview": "assets/review/maze-scenes-followup-20261202/yae/cyclops-gone-opening.png",
+      "yae_preview_sha256": "426f106b167a7f559f38760392de4d16efef94d0753b0ff08fa539623c130b73",
+      "status": "approved_unbound_runtime_binding_pending",
+      "conversion_mse_rgb888": 33.643
+    },
+    {
+      "slug": "cyclops-blocking",
+      "room": "CYCLOPS-ROOM",
+      "runtime_room": 185,
+      "presentation": "BLOCKING",
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-185-state-unbound",
+      "origin": "imagegen",
+      "original": "assets/source/maze-scenes-followup-20261202/originals/cyclops-blocking-one-eye.png",
+      "original_sha256": "512404b27d8c8b9d6bd9846d5d0b2d4890db3c37782ab153134c1833a9bf7526",
+      "prompt": "assets/source/maze-scenes-followup-20261202/prompts/cyclops-blocking-one-eye.md",
+      "prompt_sha256": "4c4044532c0bd3f8a9c08881d112a39ece1c0ba4053facca878bea6b82835b53",
+      "imagegen_call_id": "exec-a474079e-9955-47d5-b16b-a4396b8b7a10.png",
+      "reference": "assets/source/maze-scenes-followup-20261202/originals/cyclops-blocking-one-eye.png",
+      "reference_sha256": "512404b27d8c8b9d6bd9846d5d0b2d4890db3c37782ab153134c1833a9bf7526",
+      "reference_role": "continuity / architecture anchor",
+      "source_dimensions": [
+        1448,
+        1086
+      ],
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_preview": "assets/review/maze-scenes-followup-20261202/rgb/cyclops-blocking.png",
+      "rgb_sha256": "84593d9f95d463e25abd341b333db7e491ae7ac67545a95d04c98e51ec26bee7",
+      "kimg": "assets/review/maze-scenes-followup-20261202/yae/cyclops-blocking.kimg",
+      "kimg_sha256": "4fcff79b909366c30030ffd780a0035188dbdbb5c51c759348bc15d204a04270",
+      "yae_preview": "assets/review/maze-scenes-followup-20261202/yae/cyclops-blocking.png",
+      "yae_preview_sha256": "b1d83b0106c076f7d62d75e65e9d7007b4933c18a02a1a5621e8fc239afca0c0",
+      "status": "approved_unbound_runtime_binding_pending",
+      "conversion_mse_rgb888": 33.493
+    },
+    {
+      "slug": "cyclops-hungry",
+      "room": "CYCLOPS-ROOM",
+      "runtime_room": 185,
+      "presentation": "HUNGRY",
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-185-state-unbound",
+      "origin": "imagegen",
+      "original": "assets/source/maze-scenes-followup-20261202/originals/cyclops-hungry-one-eye.png",
+      "original_sha256": "00b44d03b47fd581aaf5229a719f4cfaddf925c4628080361e198efd7642ad07",
+      "prompt": "assets/source/maze-scenes-followup-20261202/prompts/cyclops-hungry-one-eye.md",
+      "prompt_sha256": "5b9bfc3e5ed4ec8502c3239b1a2c14d45075c8c7941e2df2ae8289914c2b96ff",
+      "imagegen_call_id": "exec-e59152e7-239e-421c-949d-0ad127b9acbd.png",
+      "reference": "assets/source/maze-scenes-followup-20261202/originals/cyclops-blocking-one-eye.png",
+      "reference_sha256": "512404b27d8c8b9d6bd9846d5d0b2d4890db3c37782ab153134c1833a9bf7526",
+      "reference_role": "continuity / architecture anchor",
+      "source_dimensions": [
+        1448,
+        1086
+      ],
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_preview": "assets/review/maze-scenes-followup-20261202/rgb/cyclops-hungry.png",
+      "rgb_sha256": "f56bca4451ff9c24f452098d6ead2e09cbbcb0469280c045c6d3157b24e42911",
+      "kimg": "assets/review/maze-scenes-followup-20261202/yae/cyclops-hungry.kimg",
+      "kimg_sha256": "f54bad37e6343f8f2024652a77c343979021c4dc2f8a95dad213d401da4b75c9",
+      "yae_preview": "assets/review/maze-scenes-followup-20261202/yae/cyclops-hungry.png",
+      "yae_preview_sha256": "668ece0de86f429d28b67885b142602a76c50f94bfb431e4ffd1be166b3eacee",
+      "status": "approved_unbound_runtime_binding_pending",
+      "conversion_mse_rgb888": 32.341
+    },
+    {
+      "slug": "cyclops-gasping",
+      "room": "CYCLOPS-ROOM",
+      "runtime_room": 185,
+      "presentation": "GASPING",
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-185-state-unbound",
+      "origin": "imagegen",
+      "original": "assets/source/maze-scenes-followup-20261202/originals/cyclops-gasping-one-eye.png",
+      "original_sha256": "fd872932f2dccce4440e1203b31f82ace572cd060ef5f7983091ff7f37753a8b",
+      "prompt": "assets/source/maze-scenes-followup-20261202/prompts/cyclops-gasping-one-eye.md",
+      "prompt_sha256": "ec314ec50b7b434e4e57eda9402d303a2f2990a3f0bd04071c9899bff68bc40d",
+      "imagegen_call_id": "exec-14d6d2b6-38b8-4289-85da-666688d7d1db.png",
+      "reference": "assets/source/maze-scenes-followup-20261202/originals/cyclops-blocking-one-eye.png",
+      "reference_sha256": "512404b27d8c8b9d6bd9846d5d0b2d4890db3c37782ab153134c1833a9bf7526",
+      "reference_role": "continuity / architecture anchor",
+      "source_dimensions": [
+        1448,
+        1086
+      ],
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_preview": "assets/review/maze-scenes-followup-20261202/rgb/cyclops-gasping.png",
+      "rgb_sha256": "51a8d59b9c62f6775faa09d8a9cb7bed3de3d0a35c14e7168ed33a53bd58e299",
+      "kimg": "assets/review/maze-scenes-followup-20261202/yae/cyclops-gasping.kimg",
+      "kimg_sha256": "b6b4f5e7b0589decbb63e925c34b46b60e885ee677c07c7513c293612bcdde6b",
+      "yae_preview": "assets/review/maze-scenes-followup-20261202/yae/cyclops-gasping.png",
+      "yae_preview_sha256": "b1575dc62a23aa115d63da408c67827a367cb91d74f1ff19677b636f5aa3a6ae",
+      "status": "approved_unbound_runtime_binding_pending",
+      "conversion_mse_rgb888": 33.188
+    },
+    {
+      "slug": "cyclops-dark",
+      "room": "CYCLOPS-ROOM",
+      "runtime_room": 185,
+      "presentation": "VISIBILITY-DARK",
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-185-state-unbound",
+      "origin": "procedural-black",
+      "original": "assets/source/maze-scenes-followup-20261202/originals/cyclops-dark.png",
+      "original_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "prompt": null,
+      "prompt_sha256": null,
+      "imagegen_call_id": null,
+      "reference": null,
+      "reference_sha256": null,
+      "reference_role": null,
+      "source_dimensions": [
+        256,
+        159
+      ],
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "rgb_preview": "assets/review/maze-scenes-followup-20261202/rgb/cyclops-dark.png",
+      "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "kimg": "assets/review/maze-scenes-followup-20261202/yae/cyclops-dark.kimg",
+      "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+      "yae_preview": "assets/review/maze-scenes-followup-20261202/yae/cyclops-dark.png",
+      "yae_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "status": "approved_unbound_runtime_binding_pending",
+      "conversion_mse_rgb888": 0.0
+    },
+    {
+      "slug": "round-room-lit",
+      "room": "ROUND-ROOM",
+      "runtime_room": 107,
+      "presentation": "INITIAL",
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-107-state-unbound",
+      "origin": "imagegen",
+      "original": "assets/source/maze-scenes-followup-20261202/originals/round-room-lit.png",
+      "original_sha256": "ead80a22326d912c6d68c09d4a24d15df76020cc5d4193a5abf172c448cbc75a",
+      "prompt": "assets/source/maze-scenes-followup-20261202/prompts/round-room-lit.md",
+      "prompt_sha256": "d5e015d7fd100047e85577665d7ad7acb7d15ab44e7ae6c5aae88ec60ae16b02",
+      "imagegen_call_id": "exec-925653e8-6571-44e0-a6b9-386ac8c099e0.png",
+      "reference": "assets/source/caves-cyclops-20261129/originals/room-44-state-1.png",
+      "reference_sha256": "ff67681f1ac5cd4a73164d5dab0781fe584b3bd0d7c6b54163a944b7090f680f",
+      "reference_role": "continuity / architecture anchor",
+      "source_dimensions": [
+        1448,
+        1086
+      ],
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_preview": "assets/review/maze-scenes-followup-20261202/rgb/round-room-lit.png",
+      "rgb_sha256": "5c99acc2194bffae81c0374a7da713c5bbe829cc982725f4a25d0cb568048ed3",
+      "kimg": "assets/review/maze-scenes-followup-20261202/yae/round-room-lit.kimg",
+      "kimg_sha256": "9125358c4b7ae31e3ce3ad7d248e866544920cd04b6fe98e8642b377395c9cd2",
+      "yae_preview": "assets/review/maze-scenes-followup-20261202/yae/round-room-lit.png",
+      "yae_preview_sha256": "e2fd896555dbf79f025ddb3a93feb26e2c07a02d615a5bd772a4f3ea1851a1d6",
+      "status": "approved_unbound_runtime_binding_pending",
+      "conversion_mse_rgb888": 35.222
+    },
+    {
+      "slug": "round-room-dark",
+      "room": "ROUND-ROOM",
+      "runtime_room": 107,
+      "presentation": "VISIBILITY-DARK",
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-107-state-unbound",
+      "origin": "procedural-black",
+      "original": "assets/source/maze-scenes-followup-20261202/originals/round-room-dark.png",
+      "original_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "prompt": null,
+      "prompt_sha256": null,
+      "imagegen_call_id": null,
+      "reference": null,
+      "reference_sha256": null,
+      "reference_role": null,
+      "source_dimensions": [
+        256,
+        159
+      ],
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "rgb_preview": "assets/review/maze-scenes-followup-20261202/rgb/round-room-dark.png",
+      "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "kimg": "assets/review/maze-scenes-followup-20261202/yae/round-room-dark.kimg",
+      "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+      "yae_preview": "assets/review/maze-scenes-followup-20261202/yae/round-room-dark.png",
+      "yae_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "status": "approved_unbound_runtime_binding_pending",
+      "conversion_mse_rgb888": 0.0
+    }
+  ],
+  "authoritative_packaged_selection": "assets/source/artwork-completion-20261201/manifest.json",
+  "packaged_bindings": [
+    {
+      "room": "GRATING-ROOM",
+      "runtime_room": 57,
+      "runtime_state": 1,
+      "symbolic_state": "LOOK-48644D1B8C55",
+      "resource": "room-57-state-1.img"
+    },
+    {
+      "room": "GRATING-ROOM",
+      "runtime_room": 57,
+      "runtime_state": 2,
+      "symbolic_state": "LOOK-74E22E4B6FB2",
+      "resource": "room-57-state-2.img"
+    },
+    {
+      "room": "GRATING-ROOM",
+      "runtime_room": 57,
+      "runtime_state": 3,
+      "symbolic_state": "LOOK-C32D4D702045",
+      "resource": "room-57-state-3.img"
+    },
+    {
+      "room": "GRATING-ROOM",
+      "runtime_room": 57,
+      "runtime_state": 4,
+      "symbolic_state": "VISIBILITY-DARK",
+      "resource": "room-57-state-4.img"
+    },
+    {
+      "room": "ROUND-ROOM",
+      "runtime_room": 107,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "resource": "room-107-state-1.img"
+    },
+    {
+      "room": "ROUND-ROOM",
+      "runtime_room": 107,
+      "runtime_state": 2,
+      "symbolic_state": "VISIBILITY-DARK",
+      "resource": "room-107-state-2.img"
+    },
+    {
+      "room": "CYCLOPS-ROOM",
+      "runtime_room": 185,
+      "runtime_state": 1,
+      "symbolic_state": "LOOK-17F32AC71B89",
+      "resource": "room-185-state-1.img"
+    },
+    {
+      "room": "CYCLOPS-ROOM",
+      "runtime_room": 185,
+      "runtime_state": 2,
+      "symbolic_state": "LOOK-A11C7D9CBE1F",
+      "resource": "room-185-state-2.img"
+    },
+    {
+      "room": "CYCLOPS-ROOM",
+      "runtime_room": 185,
+      "runtime_state": 3,
+      "symbolic_state": "LOOK-A26551CDC4AB",
+      "resource": "room-185-state-3.img"
+    },
+    {
+      "room": "CYCLOPS-ROOM",
+      "runtime_room": 185,
+      "runtime_state": 4,
+      "symbolic_state": "LOOK-BE4F24828756",
+      "resource": "room-185-state-4.img"
+    },
+    {
+      "room": "CYCLOPS-ROOM",
+      "runtime_room": 185,
+      "runtime_state": 5,
+      "symbolic_state": "LOOK-D32002B7C603",
+      "resource": "room-185-state-5.img"
+    },
+    {
+      "room": "CYCLOPS-ROOM",
+      "runtime_room": 185,
+      "runtime_state": 6,
+      "symbolic_state": "VISIBILITY-DARK",
+      "resource": "room-185-state-6.img"
+    }
+  ],
+  "runtime_binding_status": "bound_and_packaged"
+}

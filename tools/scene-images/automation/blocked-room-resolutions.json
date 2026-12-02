@@ -1,0 +1,997 @@
+{
+  "schema": "woh_scene_queue_resolutions_v1",
+  "date": "2026-12-01",
+  "status": "all_rooms_implemented_bound_and_packaged",
+  "basis": "All 110 rooms have 205 bound image pairs and a verified SDK package. Sandy Cave restores the concealed initial image and adds a source-gated unearthed scarab view in state 6.",
+  "human_handoff": "tools/scene-images/automation/blocked-room-resolutions.md",
+  "input_sha256": {
+    "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+    "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+    "vendor/infocom-zork1/gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+    "vendor/infocom-zork1/gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+    "tools/room-state-extractor/discovery.py": "74090eb2ef171b8176635ad85af8101fa103c8c74444c1282fd7343f46a266c0",
+    "tools/room-state-extractor/conditions.py": "02427119fab3cd6094fad16151e23758083f924d7c8e70b17c60f2a115d56c8e",
+    "tools/room-state-extractor/validation.py": "afd9484f7437ab497c45647c0835c2b72eebda713649cef03a5fc7634b3fcf4d",
+    "tools/state-reporting/generate_states.py": "3995c4f3be99f23e590b4b5049ba184c0f3f1291314982a816ae04752fffdc19",
+    "generated-room-states/room-states.report.json": "cd2fe99e785408e43bea6c6aaeec547324df60c65f9c0594c892c2939aade698",
+    "generated-room-states/room-states.yaml": "437c353571036867b0e57b1679be1fccc7338c94bec77295c078968fb5f91880",
+    "generated-zil/woh-state-ids.json": "caf4dbf0f6de37419dff312d5189cb64fe52316e724c8138cbc9f80ebc9ea55b",
+    "tools/scene-art/runtime-room-ids.json": "b1408f8404c5cbc3f28fe377de3889155713a99a73c4228ff4a129472a523cba",
+    "tools/scene-art/direction.json": "2efe64ce444023e7e95803df3e6543ba64e68cebb7c1013f8be02125b7f8c868",
+    "assets/source/art-direction/manifest.json": "74d900ceb001fd338a0e6e7258f731f0eea4bf001f24ccf651fff3c9b889fb1a",
+    "assets/manifests/resources.json": "243cc24e2cbc90264050e64fd0cb171ad1dbf1a3acc5e3f0258eef02b7377ccb",
+    "tools/room-state-extractor/reviewed_rooms.py": "b256d0b6aeb7cc1ae380d5749d1a36f8e2fa3c3d77db64ec910d1be6a51b7595"
+  },
+  "shared_rules": [
+    "Story text and handlers establish facts; current compiled mappings establish numeric IDs. Revalidate source hashes before applying a resolution.",
+    "Apply this reviewed image projection only to the listed rooms. Keep omitted object/action evidence as supporting context; do not erase unresolved facts or globally weaken readiness checks.",
+    "Pure black is already the agreed darkness depiction, with empty hotspot tables. Use actual source-computed LIT; do not infer it from lamp inventory or call LIT? inside the read-only resolver.",
+    "Numeric state values below are deliberately absent. Generate authoritative IDs after the room partition passes validation, then regenerate matching story/bindings/specs before any keyed image call.",
+    "Do not retroactively add dark pairs to other completed rooms under this handoff. Preserve existing approved artwork and unrelated state identities.",
+    "No automatic packaging or image calls are performed by reading this file. Follow the current batch scope and call budget."
+  ],
+  "implementation_scope": {
+    "extractor": [
+      "tools/room-state-extractor/conditions.py",
+      "tools/room-state-extractor/discovery.py",
+      "tools/room-state-extractor/validation.py"
+    ],
+    "resolver": [
+      "tools/state-reporting/generate_states.py",
+      "tools/state-reporting/build_story.py"
+    ],
+    "art_bridge": [
+      "tools/scene-art/mapping.py",
+      "tools/scene-art/generate.py",
+      "tools/scene-art/direction.json"
+    ],
+    "authority_outputs": [
+      "generated-room-states/room-states.yaml",
+      "generated-room-states/room-states.report.json",
+      "generated-zil/woh-states.zil",
+      "generated-zil/woh-state-ids.json",
+      "tools/scene-art/runtime-room-ids.json",
+      "assets/source/art-direction/manifest.json"
+    ]
+  },
+  "rooms": [
+    {
+      "room": "UP-A-TREE",
+      "resolution_id": "ROOM-RESOLUTION-UP-A-TREE",
+      "status": "packaged",
+      "priority": 1,
+      "continuity_group": "FOREST",
+      "generation_ready": true,
+      "next_action": "consume_preload_plan",
+      "summary": "Use one inherently lit tree environment; conditional listing of PATH contents is object context.",
+      "proposed_presentations": [
+        "Tree branches about ten feet above the path; nearest higher branch unreachable."
+      ],
+      "observations": [],
+      "implementation_steps": [
+        "Record both TREE-ROOM LOOK branches as the same background presentation. Keep the conditional PATH inventory text as source context, not a recognition condition.",
+        "Retain canonical coarse nest dressing consistent with the portable-object policy; no egg, nest, or dropped-object permutations.",
+        "Emit one INITIAL presentation and regenerate its real runtime binding and Phase 1 prompt."
+      ],
+      "evidence": [
+        {
+          "file": "vendor/infocom-zork1/1dungeon.zil",
+          "line": 1380,
+          "fact": "UP-A-TREE has ONBIT and a DOWN exit to PATH."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 2880,
+          "fact": "LOOK branches differ only by listing PATH contents."
+        }
+      ],
+      "expected_presentation_count": 1,
+      "runtime_room": 88,
+      "runtime_states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "resource": "room-88-state-1.img"
+        }
+      ],
+      "artwork": {
+        "status": "packaged",
+        "selection": "assets/manifests/resources.json",
+        "package": "assets/source/artwork-completion-20261201/manifest.json",
+        "queue_pointer": "/preload",
+        "runtime_bindings": "generated-zil/woh-state-ids.json"
+      }
+    },
+    {
+      "room": "DAM-LOBBY",
+      "resolution_id": "ROOM-RESOLUTION-DAM-LOBBY",
+      "status": "packaged",
+      "priority": 2,
+      "continuity_group": "DAM-RESERVOIR",
+      "generation_ready": true,
+      "next_action": "consume_preload_plan",
+      "summary": "One inherently lit dam-tour waiting room; matchbook action replies do not change the background.",
+      "proposed_presentations": [
+        "Waiting room; north/east Private doorways and south path over the dam."
+      ],
+      "observations": [],
+      "implementation_steps": [
+        "Classify MATCH-FUNCTION candidates as portable-object action context for this room; retain their source evidence outside the room image partition.",
+        "Replace the unresolved INITIAL complement with the source-backed unconditional environment presentation.",
+        "Do not generalize this exclusion to other rooms where lighting really can fail."
+      ],
+      "evidence": [
+        {
+          "file": "vendor/infocom-zork1/1dungeon.zil",
+          "line": 2147,
+          "fact": "Room LDESC and ONBIT establish the fixed, lit lobby."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 2265,
+          "fact": "The extracted contradictory/unresolved candidates come from MATCH-FUNCTION."
+        }
+      ],
+      "expected_presentation_count": 1,
+      "runtime_room": 154,
+      "runtime_states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "resource": "room-154-state-1.img"
+        }
+      ],
+      "artwork": {
+        "status": "packaged",
+        "selection": "assets/manifests/resources.json",
+        "package": "assets/source/artwork-completion-20261201/manifest.json",
+        "queue_pointer": "/preload",
+        "runtime_bindings": "generated-zil/woh-state-ids.json"
+      }
+    },
+    {
+      "room": "SOUTH-TEMPLE",
+      "resolution_id": "ROOM-RESOLUTION-SOUTH-TEMPLE",
+      "status": "packaged",
+      "priority": 3,
+      "continuity_group": "DOME-TEMPLE",
+      "generation_ready": true,
+      "next_action": "consume_preload_plan",
+      "summary": "One inherently lit altar environment; candle and coffin actions do not create room backgrounds.",
+      "proposed_presentations": [
+        "South end of approved North Temple architecture; altar and small dark hole in floor."
+      ],
+      "observations": [],
+      "implementation_steps": [
+        "Classify CANDLES-FCN replies as portable-object context for this ONBIT room; do not make candle flame a room-lighting predicate.",
+        "Retain the coffin-dependent descent restriction in story/hotspot context, not a visible open/closed hole variant.",
+        "Use the approved NORTH-TEMPLE original as the architectural reference."
+      ],
+      "evidence": [
+        {
+          "file": "vendor/infocom-zork1/1dungeon.zil",
+          "line": 2116,
+          "fact": "SOUTH-TEMPLE is ONBIT; fixed altar/hole LDESC."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 2573,
+          "fact": "SOUTH-TEMPLE-FCN updates COFFIN-CURE for the exit restriction."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 2343,
+          "fact": "CANDLES-FCN is the source of the extra object-action candidates."
+        }
+      ],
+      "expected_presentation_count": 1,
+      "runtime_room": 212,
+      "runtime_states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "resource": "room-212-state-1.img"
+        }
+      ],
+      "artwork": {
+        "status": "packaged",
+        "selection": "assets/manifests/resources.json",
+        "package": "assets/source/artwork-completion-20261201/manifest.json",
+        "queue_pointer": "/preload",
+        "runtime_bindings": "generated-zil/woh-state-ids.json"
+      }
+    },
+    {
+      "room": "ROUND-ROOM",
+      "resolution_id": "ROOM-RESOLUTION-ROUND-ROOM",
+      "status": "packaged",
+      "priority": 4,
+      "continuity_group": "CAVES",
+      "generation_ready": true,
+      "next_action": "consume_preload_plan",
+      "summary": "Keep the circular cave environment independent of roaming thief behavior, with actual darkness.",
+      "proposed_presentations": [
+        "Lit circular stone room; several passages blocked by cave-ins.",
+        "Pitch black, empty hotspot table."
+      ],
+      "observations": [
+        "LIT"
+      ],
+      "implementation_steps": [
+        "Classify ROBBER-FUNCTION random/combat/inventory candidates as roaming actor/object context; keep source evidence rather than deleting the diagnostics silently.",
+        "Create INITIAL with LIT != 0 and VISIBILITY-DARK with LIT == 0 using the reviewed shared darkness gate.",
+        "Do not bake the initially invisible, mobile thief into this room anchor."
+      ],
+      "evidence": [
+        {
+          "file": "vendor/infocom-zork1/1dungeon.zil",
+          "line": 1952,
+          "fact": "Constant circular-room LDESC and no ONBIT."
+        },
+        {
+          "file": "vendor/infocom-zork1/1dungeon.zil",
+          "line": 968,
+          "fact": "THIEF starts here with INVISIBLE and is mobile."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 1947,
+          "fact": "ROBBER-FUNCTION contains the unsupported random/action paths."
+        }
+      ],
+      "expected_presentation_count": 2,
+      "runtime_room": 107,
+      "runtime_states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "resource": "room-107-state-1.img"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "resource": "room-107-state-2.img"
+        }
+      ],
+      "artwork": {
+        "status": "packaged",
+        "selection": "assets/manifests/resources.json",
+        "package": "assets/source/artwork-completion-20261201/manifest.json",
+        "queue_pointer": "/preload",
+        "runtime_bindings": "generated-zil/woh-state-ids.json"
+      }
+    },
+    {
+      "room": "GRATING-ROOM",
+      "resolution_id": "ROOM-RESOLUTION-GRATING-ROOM",
+      "status": "packaged",
+      "priority": 5,
+      "continuity_group": "MAZE",
+      "generation_ready": true,
+      "next_action": "consume_preload_plan",
+      "summary": "Use the three ordered LOOK presentations; opening actions and falling leaves are transitions within them.",
+      "proposed_presentations": [
+        "Lit, grating open; sunlight and trees above.",
+        "Lit, grating closed and unlocked.",
+        "Lit, grating closed and locked; skull-and-crossbones lock.",
+        "Pitch black, empty hotspot table."
+      ],
+      "observations": [
+        "LIT",
+        "GRATE.OPENBIT",
+        "GRUNLOCK"
+      ],
+      "implementation_steps": [
+        "Reconcile GRATE-FUNCTION post-action candidates with the complete LOOK fixture partition; leaf relocation adds no background key.",
+        "Use dark first: LIT == 0. Otherwise OPENBIT -> open; not OPENBIT and GRUNLOCK -> closed unlocked; not OPENBIT and not GRUNLOCK -> locked.",
+        "Preserve source light behavior: opening the grating sets GRATING-ROOM.ONBIT; closing clears it. Use the final cached LIT for actual visibility.",
+        "Use approved GRATING-CLEARING and maze originals as continuity references."
+      ],
+      "evidence": [
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 833,
+          "fact": "MAZE-11-FCN gives the three ordered grating descriptions."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 850,
+          "fact": "GRATE-FUNCTION changes the grate, leaves, and room ONBIT."
+        },
+        {
+          "file": "vendor/infocom-zork1/1dungeon.zil",
+          "line": 1665,
+          "fact": "GRATING-ROOM has the southwest maze exit and upward grate exit."
+        }
+      ],
+      "expected_presentation_count": 4,
+      "symbolic_partition_check": "Passed in-memory existing validator during source analysis; recheck after implementation.",
+      "runtime_room": 57,
+      "runtime_states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "LOOK-48644D1B8C55",
+          "resource": "room-57-state-1.img"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "LOOK-74E22E4B6FB2",
+          "resource": "room-57-state-2.img"
+        },
+        {
+          "runtime_state": 3,
+          "symbolic_state": "LOOK-C32D4D702045",
+          "resource": "room-57-state-3.img"
+        },
+        {
+          "runtime_state": 4,
+          "symbolic_state": "VISIBILITY-DARK",
+          "resource": "room-57-state-4.img"
+        }
+      ],
+      "artwork": {
+        "status": "packaged",
+        "selection": "assets/manifests/resources.json",
+        "package": "assets/source/artwork-completion-20261201/manifest.json",
+        "queue_pointer": "/preload",
+        "runtime_bindings": "generated-zil/woh-state-ids.json"
+      }
+    },
+    {
+      "room": "MACHINE-ROOM",
+      "resolution_id": "ROOM-RESOLUTION-MACHINE-ROOM",
+      "status": "packaged",
+      "priority": 6,
+      "continuity_group": "MINE",
+      "generation_ready": true,
+      "next_action": "consume_preload_plan",
+      "summary": "Use open/closed machine lid plus actual darkness; machine contents and brief running lights are action context.",
+      "proposed_presentations": [
+        "Lit machine room with lid closed; exit north.",
+        "Same lit room with lid open.",
+        "Pitch black, empty hotspot table."
+      ],
+      "observations": [
+        "LIT",
+        "MACHINE.OPENBIT"
+      ],
+      "implementation_steps": [
+        "Reconcile MACHINE-F open/close replies with the two complementary LOOK predicates. The duplicate closed candidate is not another image.",
+        "Keep FIRST?/PRINT-CONTENTS and coal/diamond/gunk changes as object text; omit permanent contents from the image.",
+        "Do not create a persistent running state for the brief colored-light display.",
+        "Apply the shared LIT gate; regenerate positive state bindings before illustration."
+      ],
+      "evidence": [
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 2488,
+          "fact": "MACHINE-ROOM-FCN explicitly distinguishes the lid open/closed."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 2502,
+          "fact": "MACHINE-F changes the same OPENBIT and prints dynamic contents."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 2530,
+          "fact": "MSWITCH-FUNCTION display ends within the action; changes contents."
+        }
+      ],
+      "expected_presentation_count": 3,
+      "symbolic_partition_check": "Passed in-memory existing validator during source analysis; recheck after implementation.",
+      "runtime_room": 157,
+      "runtime_states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "LOOK-12B047283F82",
+          "resource": "room-157-state-1.img"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "LOOK-1AFCCD72346D",
+          "resource": "room-157-state-2.img"
+        },
+        {
+          "runtime_state": 3,
+          "symbolic_state": "VISIBILITY-DARK",
+          "resource": "room-157-state-3.img"
+        }
+      ],
+      "artwork": {
+        "status": "packaged",
+        "selection": "assets/manifests/resources.json",
+        "package": "assets/source/artwork-completion-20261201/manifest.json",
+        "queue_pointer": "/preload",
+        "runtime_bindings": "generated-zil/woh-state-ids.json"
+      }
+    },
+    {
+      "room": "SHAFT-ROOM",
+      "resolution_id": "ROOM-RESOLUTION-SHAFT-ROOM",
+      "status": "packaged",
+      "priority": 7,
+      "continuity_group": "MINE",
+      "generation_ready": true,
+      "next_action": "consume_preload_plan",
+      "summary": "Implemented in rebuilt Z3 story and bound to approved artwork: state 1 lit/top, state 2 lit/lowered, state 3 pure black.",
+      "proposed_presentations": [
+        "Upper shaft opening with framework, chain, north/west exits. Basket at upper end (CAGE-TOP true).",
+        "Upper shaft opening with framework, chain, north/west exits. Basket at lower end (CAGE-TOP false).",
+        "Pitch black, empty hotspot table."
+      ],
+      "observations": [
+        "LIT",
+        "CAGE-TOP"
+      ],
+      "implementation_steps": [
+        "Implement the missing shared darkness mapping. Darkness depiction is already resolved; do not ask the user to repeat that decision.",
+        "Model two lit mechanism states using CAGE-TOP true/false. Treat basket contents as object context, without extra keys.",
+        "Record these basket variants as the recommendation from this analysis, not a claim that earlier numeric INITIAL/1 already distinguishes them.",
+        "Plan both shaft rooms together using the same chain/basket design. Derive actual numeric IDs from generated bindings; retain all preexisting unrelated room IDs.",
+        "Use final LIT. LOWER-SHAFT is drafty and extinguishes matches immediately."
+      ],
+      "evidence": [
+        {
+          "file": "vendor/infocom-zork1/1dungeon.zil",
+          "line": 2449,
+          "fact": "Upper shaft opening with framework, chain, north/west exits."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 275,
+          "fact": "BASKET-F moves the basket between endpoints and sets CAGE-TOP."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 2265,
+          "fact": "Matches go out instantly in LOWER-SHAFT and TIMBER-ROOM."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 4167,
+          "fact": "CHAIN-PSEUDO confirms the chain secures a basket within the shaft."
+        }
+      ],
+      "expected_presentation_count": 3,
+      "symbolic_partition_check": "Current extractor validation and compiled real-command fixtures pass; six artwork pairs schema/WHT1 checked.",
+      "previous_question_resolution": "No unresolved story/art decision: use final LIT and persistent CAGE-TOP, with the exact disjoint predicates in the saved candidate dictionary.",
+      "predicate_resolution": {
+        "status": "compiled_and_validated",
+        "dictionary": "assets/source/shaft-endpoints-20261202/metadata/shaft-state-candidate.yaml",
+        "validation_report": "assets/source/shaft-endpoints-20261202/metadata/shaft-state-resolution.json",
+        "states": [
+          {
+            "id": "INITIAL",
+            "match": {
+              "all": [
+                {
+                  "ref": "LIT",
+                  "ne": 0
+                },
+                {
+                  "ref": "CAGE-TOP",
+                  "eq": true
+                }
+              ]
+            }
+          },
+          {
+            "id": "BASKET-LOWERED",
+            "match": {
+              "all": [
+                {
+                  "ref": "LIT",
+                  "ne": 0
+                },
+                {
+                  "ref": "CAGE-TOP",
+                  "eq": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "VISIBILITY-DARK",
+            "match": {
+              "ref": "LIT",
+              "eq": 0
+            }
+          }
+        ],
+        "numeric_ids": [
+          {
+            "value": 1,
+            "id": "INITIAL"
+          },
+          {
+            "value": 2,
+            "id": "BASKET-LOWERED"
+          },
+          {
+            "value": 3,
+            "id": "VISIBILITY-DARK"
+          }
+        ],
+        "story_sha256": "98e7aff0c85780b1d1d9d568b48f93a826a795775b7e8cc001b42929d134661c"
+      },
+      "artwork": {
+        "status": "packaged",
+        "selection": "assets/manifests/resources.json",
+        "package": "assets/source/artwork-completion-20261201/manifest.json",
+        "queue_pointer": "/preload",
+        "runtime_bindings": "generated-zil/woh-state-ids.json"
+      },
+      "runtime_room": 226,
+      "runtime_states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "resource": "room-226-state-1.img"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "BASKET-LOWERED",
+          "resource": "room-226-state-2.img"
+        },
+        {
+          "runtime_state": 3,
+          "symbolic_state": "VISIBILITY-DARK",
+          "resource": "room-226-state-3.img"
+        }
+      ]
+    },
+    {
+      "room": "LOWER-SHAFT",
+      "resolution_id": "ROOM-RESOLUTION-LOWER-SHAFT",
+      "status": "packaged",
+      "priority": 8,
+      "continuity_group": "MINE",
+      "generation_ready": true,
+      "next_action": "consume_preload_plan",
+      "summary": "Implemented in rebuilt Z3 story and bound to approved artwork: state 1 lit/top, state 2 lit/lowered, state 3 pure black.",
+      "proposed_presentations": [
+        "Drafty lower shaft; chain, south passage, narrow east passage. Basket at upper end (CAGE-TOP true).",
+        "Drafty lower shaft; chain, south passage, narrow east passage. Basket at lower end (CAGE-TOP false).",
+        "Pitch black, empty hotspot table."
+      ],
+      "observations": [
+        "LIT",
+        "CAGE-TOP"
+      ],
+      "implementation_steps": [
+        "Implement the missing shared darkness mapping. Darkness depiction is already resolved; do not ask the user to repeat that decision.",
+        "Model two lit mechanism states using CAGE-TOP true/false. Treat basket contents as object context, without extra keys.",
+        "Record these basket variants as the recommendation from this analysis, not a claim that earlier numeric INITIAL/1 already distinguishes them.",
+        "Plan both shaft rooms together using the same chain/basket design. Derive actual numeric IDs from generated bindings; retain all preexisting unrelated room IDs.",
+        "Use final LIT. LOWER-SHAFT is drafty and extinguishes matches immediately."
+      ],
+      "evidence": [
+        {
+          "file": "vendor/infocom-zork1/1dungeon.zil",
+          "line": 2536,
+          "fact": "Drafty lower shaft; chain, south passage, narrow east passage."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 275,
+          "fact": "BASKET-F moves the basket between endpoints and sets CAGE-TOP."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 2265,
+          "fact": "Matches go out instantly in LOWER-SHAFT and TIMBER-ROOM."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 4167,
+          "fact": "CHAIN-PSEUDO confirms the chain secures a basket within the shaft."
+        }
+      ],
+      "expected_presentation_count": 3,
+      "symbolic_partition_check": "Current extractor validation and compiled real-command fixtures pass; six artwork pairs schema/WHT1 checked.",
+      "previous_question_resolution": "No unresolved story/art decision: use final LIT and persistent CAGE-TOP, with the exact disjoint predicates in the saved candidate dictionary.",
+      "predicate_resolution": {
+        "status": "compiled_and_validated",
+        "dictionary": "assets/source/shaft-endpoints-20261202/metadata/shaft-state-candidate.yaml",
+        "validation_report": "assets/source/shaft-endpoints-20261202/metadata/shaft-state-resolution.json",
+        "states": [
+          {
+            "id": "INITIAL",
+            "match": {
+              "all": [
+                {
+                  "ref": "LIT",
+                  "ne": 0
+                },
+                {
+                  "ref": "CAGE-TOP",
+                  "eq": true
+                }
+              ]
+            }
+          },
+          {
+            "id": "BASKET-LOWERED",
+            "match": {
+              "all": [
+                {
+                  "ref": "LIT",
+                  "ne": 0
+                },
+                {
+                  "ref": "CAGE-TOP",
+                  "eq": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "VISIBILITY-DARK",
+            "match": {
+              "ref": "LIT",
+              "eq": 0
+            }
+          }
+        ],
+        "numeric_ids": [
+          {
+            "value": 1,
+            "id": "INITIAL"
+          },
+          {
+            "value": 2,
+            "id": "BASKET-LOWERED"
+          },
+          {
+            "value": 3,
+            "id": "VISIBILITY-DARK"
+          }
+        ],
+        "story_sha256": "98e7aff0c85780b1d1d9d568b48f93a826a795775b7e8cc001b42929d134661c"
+      },
+      "artwork": {
+        "status": "packaged",
+        "selection": "assets/manifests/resources.json",
+        "package": "assets/source/artwork-completion-20261201/manifest.json",
+        "queue_pointer": "/preload",
+        "runtime_bindings": "generated-zil/woh-state-ids.json"
+      },
+      "runtime_room": 228,
+      "runtime_states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "resource": "room-228-state-1.img"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "BASKET-LOWERED",
+          "resource": "room-228-state-2.img"
+        },
+        {
+          "runtime_state": 3,
+          "symbolic_state": "VISIBILITY-DARK",
+          "resource": "room-228-state-3.img"
+        }
+      ]
+    },
+    {
+      "room": "CYCLOPS-ROOM",
+      "resolution_id": "ROOM-RESOLUTION-CYCLOPS-ROOM",
+      "status": "packaged",
+      "priority": 9,
+      "continuity_group": "MAZE",
+      "generation_ready": true,
+      "next_action": "consume_preload_plan",
+      "summary": "Preserve five ordered LOOK descriptions and actual darkness; implement the missing zero predicate.",
+      "proposed_presentations": [
+        "Lit: sleeping Cyclops at foot of stairs.",
+        "Lit: Cyclops gone; cyclops-sized opening in east wall.",
+        "Lit: initial Cyclops blocking stairs, CYCLOWRATH == 0.",
+        "Lit: hungry Cyclops in corner, CYCLOWRATH > 0.",
+        "Lit: gasping after hot peppers, CYCLOWRATH < 0.",
+        "Pitch black, empty hotspot table."
+      ],
+      "observations": [
+        "LIT",
+        "CYCLOPS-FLAG",
+        "MAGIC-FLAG",
+        "CYCLOWRATH"
+      ],
+      "implementation_steps": [
+        "Teach the static condition normalizer the source zero-test spelling <0? ,CYCLOWRATH> as CYCLOWRATH == 0 (and equivalent spellings only when proven).",
+        "Preserve source order: sleeping when CYCLOPS-FLAG and not MAGIC-FLAG; otherwise opening when MAGIC-FLAG; otherwise anger == 0, > 0, or < 0.",
+        "Exclude the spurious empty fallback branch once zero/positive/negative are proven exhaustive. Use the shared darkness gate before all lit variants.",
+        "These poses are retained because LOOK explicitly selects them, rather than multiplying images for every combat tick.",
+        "Keep one architectural anchor; derive the other states by edits. Six outputs may need a single-room batch within the call limit."
+      ],
+      "evidence": [
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 1616,
+          "fact": "CYCLOPS-ROOM-FCN has the five ordered descriptions."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 1513,
+          "fact": "CYCLOWRATH starts at zero; feeding/water drive the documented states."
+        },
+        {
+          "file": "vendor/infocom-zork1/1dungeon.zil",
+          "line": 1728,
+          "fact": "Exits northwest, stairs up, and east conditional on MAGIC-FLAG."
+        }
+      ],
+      "expected_presentation_count": 6,
+      "symbolic_partition_check": "Passed in-memory existing validator during source analysis; recheck after implementation.",
+      "runtime_room": 185,
+      "runtime_states": [
+        {
+          "runtime_state": 3,
+          "symbolic_state": "LOOK-A26551CDC4AB",
+          "resource": "room-185-state-3.img"
+        },
+        {
+          "runtime_state": 1,
+          "symbolic_state": "LOOK-17F32AC71B89",
+          "resource": "room-185-state-1.img"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "LOOK-A11C7D9CBE1F",
+          "resource": "room-185-state-2.img"
+        },
+        {
+          "runtime_state": 4,
+          "symbolic_state": "LOOK-BE4F24828756",
+          "resource": "room-185-state-4.img"
+        },
+        {
+          "runtime_state": 5,
+          "symbolic_state": "LOOK-D32002B7C603",
+          "resource": "room-185-state-5.img"
+        },
+        {
+          "runtime_state": 6,
+          "symbolic_state": "VISIBILITY-DARK",
+          "resource": "room-185-state-6.img"
+        }
+      ],
+      "artwork": {
+        "status": "packaged",
+        "selection": "assets/manifests/resources.json",
+        "package": "assets/source/artwork-completion-20261201/manifest.json",
+        "queue_pointer": "/preload",
+        "runtime_bindings": "generated-zil/woh-state-ids.json"
+      }
+    },
+    {
+      "room": "SANDY-CAVE",
+      "resolution_id": "ROOM-RESOLUTION-SANDY-CAVE",
+      "status": "packaged",
+      "priority": 10,
+      "continuity_group": "FRIGID-RIVER",
+      "generation_ready": true,
+      "next_action": "consume_preload_plan",
+      "summary": "The source-proven digging domain is -1..3. Initial and early dig views conceal the scarab; state 6 shows it unearthed only at counter 3 while visible and still in the room.",
+      "proposed_presentations": [
+        "Lit undug cave: BEACH-DIG == -1; scarab concealed.",
+        "Lit shallow hole: BEACH-DIG == 0; scarab concealed.",
+        "Lit deeper hole: BEACH-DIG == 1; scarab concealed.",
+        "Lit empty deepest hole: BEACH-DIG == 2, or counter 3 without visible scarab in the room.",
+        "Lit unearthed scarab: BEACH-DIG == 3, SCARAB.parent == SANDY-CAVE, INVISIBLE cleared.",
+        "Pitch black: LIT == 0, empty hotspot table."
+      ],
+      "observations": [
+        "LIT",
+        "BEACH-DIG",
+        "SCARAB.parent",
+        "SCARAB.INVISIBLE"
+      ],
+      "implementation_steps": [
+        "Record the invariant from all BEACH-DIG writes: initialize -1, increment on digging, reset to -1 and end in death if the increment exceeds 3. At normal command prompts the value is in [-1,3].",
+        "The current validator/emitter require full scalar-domain coverage. Implement a proper invariant/domain contract across discovery, validation and emission, or leave this job technically blocked; do not simply mark ready, invent a fallback for -32768, or change the story counter.",
+        "Keep unsupported/corrupt out-of-invariant values as unknown state 0. Scope this exception to source-proven invariants, without weakening validation globally.",
+        "User clarified the scarab is unearthed, not the room state undug. Preserve INITIAL state 1 without scarab; VISIBLE-SCARAB state 6 requires counter 3, immediate room parent and INVISIBLE false. Taking the scarab returns to empty deepest state 3.",
+        "Map each runtime pair explicitly. If retaining two distinct authoritative runtime IDs for the same background, record image reuse and create their separate pair metadata/hotspot binaries.",
+        "Fatal collapse is not an additional playable room background. Apply the shared LIT gate."
+      ],
+      "evidence": [
+        {
+          "file": "vendor/infocom-zork1/1dungeon.zil",
+          "line": 2311,
+          "fact": "Sand-filled cave; southwest exit and no ONBIT."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 2851,
+          "fact": "All BEACH-DIG writes and BDIGS progression; counter 3 reveals scarab, next dig resets/kills."
+        }
+      ],
+      "expected_distinct_background_count": 6,
+      "expected_runtime_pair_count": 6,
+      "technical_dependency": "Resolved: domain guard, source-gated scarab observation, compiled state 6, artwork and packaging.",
+      "symbolic_partition_check": "Six states form a complete disjoint partition inside BEACH-DIG -1..3. Outside-domain values select state 0. Actual LIT gates darkness. Parent and INVISIBLE observations prevent the revealed image after pickup or concealment.",
+      "runtime_room": 126,
+      "runtime_states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "resource": "room-126-state-1.img"
+        },
+        {
+          "runtime_state": 4,
+          "symbolic_state": "DIG-SHALLOW",
+          "resource": "room-126-state-4.img"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "DIG-DEEPER",
+          "resource": "room-126-state-2.img"
+        },
+        {
+          "runtime_state": 3,
+          "symbolic_state": "DIG-DEEPEST",
+          "resource": "room-126-state-3.img"
+        },
+        {
+          "runtime_state": 6,
+          "symbolic_state": "VISIBLE-SCARAB",
+          "resource": "room-126-state-6.img"
+        },
+        {
+          "runtime_state": 5,
+          "symbolic_state": "VISIBILITY-DARK",
+          "resource": "room-126-state-5.img"
+        }
+      ],
+      "artwork": {
+        "status": "packaged",
+        "selection": "assets/manifests/resources.json",
+        "package": "assets/source/artwork-completion-20261201/manifest.json",
+        "queue_pointer": "/preload",
+        "runtime_bindings": "generated-zil/woh-state-ids.json",
+        "correction": "assets/source/sandy-scarab-correction-20261201/manifest.json"
+      }
+    },
+    {
+      "room": "MAINTENANCE-ROOM",
+      "resolution_id": "ROOM-RESOLUTION-MAINTENANCE-ROOM",
+      "status": "packaged",
+      "priority": 11,
+      "continuity_group": "DAM-RESERVOIR",
+      "generation_ready": true,
+      "next_action": "consume_preload_plan",
+      "summary": "Dry and visibility presentations plus all narrated rising-water bands are illustrated; plugged-leak view uses generalized retained water by user decision.",
+      "proposed_presentations": [
+        "Lit dry/ransacked maintenance room; buttons blue, yellow, brown, red; doors west/south.",
+        "Lit room with active east-wall leak and rising water; derive source height bands with event timing.",
+        "Lit plugged leak with retained water; generalized retained water selected by the user.",
+        "Pitch black when final LIT == 0."
+      ],
+      "observations": [
+        "LIT",
+        "WATER-LEVEL",
+        "MAINTENANCE-ROOM.ONBIT",
+        "LEAK.INVISIBLE",
+        "MAINTENANCE-ROOM.RMUNGBIT"
+      ],
+      "implementation_steps": [
+        "Implement persistent observations, not PRSO/action identity predicates: red toggles room ONBIT, blue starts the leak, and the scheduled event raises water.",
+        "Use final LIT for darkness; room lights off with a carried light still selects a lit environment.",
+        "Use DROWNINGS source descriptions and verify interrupt ordering: it prints a height, increments WATER-LEVEL, then may kill/mung the room. Derive prompt-state bands from that order; do not hardcode an unverified tick-to-image table.",
+        "A full/munged room becomes inaccessible; do not invent an explorable underwater variant.",
+        "FIX-MAINT-LEAK sets WATER-LEVEL to -1 and disables the event but never drains water or preserves previous depth. Never map -1 to dry based on that value alone.",
+        "Use the generalized retained-water/stopped-leak illustration selected by the user; do not assume the room drains or claim an exact prior height.",
+        "Continue independent rooms while this choice is pending. A dry anchor can be prepared after its positive mapping is verified; do not let unimplemented flood states select that dry image."
+      ],
+      "evidence": [
+        {
+          "file": "vendor/infocom-zork1/1dungeon.zil",
+          "line": 2159,
+          "fact": "Ransacked maintenance room; four buttons and west/south doorways; no ONBIT initially."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 1284,
+          "fact": "DROWNINGS height vocabulary."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 1298,
+          "fact": "Red toggles room ONBIT; blue starts the leak at WATER-LEVEL 1."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 1343,
+          "fact": "I-MAINT-ROOM prints height, increments, then may kill/mung."
+        },
+        {
+          "file": "vendor/infocom-zork1/1actions.zil",
+          "line": 1372,
+          "fact": "FIX-MAINT-LEAK sets -1/stops event; no drain or retained-depth observation."
+        }
+      ],
+      "open_decision": {
+        "id": "MAINTENANCE-PLUGGED-WATER",
+        "question": "After plugging the leak, use a generalized retained-water image, or retain the precise previous height in additional observation history?",
+        "recommendation": "Generalized retained-water image; no assumption that the room drains.",
+        "status": "resolved",
+        "blocks": "Exact plugged/flooded variant mapping only; continue independent rooms.",
+        "resolution": "General retained water after plugging the leak; no exact prior depth is shown or preserved.",
+        "resolved_by": "user",
+        "resolved_in": "conversation response: \u201cGeneral retained water\u201d"
+      },
+      "artwork": {
+        "status": "packaged",
+        "selection": "assets/manifests/resources.json",
+        "package": "assets/source/artwork-completion-20261201/manifest.json",
+        "queue_pointer": "/preload",
+        "runtime_bindings": "generated-zil/woh-state-ids.json"
+      },
+      "runtime_room": 199,
+      "runtime_states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "resource": "room-199-state-1.img"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "LEAK-STOPPED",
+          "resource": "room-199-state-2.img"
+        },
+        {
+          "runtime_state": 4,
+          "symbolic_state": "WATER-ANKLES",
+          "resource": "room-199-state-4.img"
+        },
+        {
+          "runtime_state": 9,
+          "symbolic_state": "WATER-SHIN",
+          "resource": "room-199-state-9.img"
+        },
+        {
+          "runtime_state": 7,
+          "symbolic_state": "WATER-KNEES",
+          "resource": "room-199-state-7.img"
+        },
+        {
+          "runtime_state": 6,
+          "symbolic_state": "WATER-HIPS",
+          "resource": "room-199-state-6.img"
+        },
+        {
+          "runtime_state": 10,
+          "symbolic_state": "WATER-WAIST",
+          "resource": "room-199-state-10.img"
+        },
+        {
+          "runtime_state": 5,
+          "symbolic_state": "WATER-CHEST",
+          "resource": "room-199-state-5.img"
+        },
+        {
+          "runtime_state": 8,
+          "symbolic_state": "WATER-NECK",
+          "resource": "room-199-state-8.img"
+        },
+        {
+          "runtime_state": 3,
+          "symbolic_state": "VISIBILITY-DARK",
+          "resource": "room-199-state-3.img"
+        }
+      ]
+    }
+  ],
+  "packaging": {
+    "status": "packaged",
+    "archive": "app/build/WestOfHouse/WOH.KPR",
+    "archive_sha256": "9d3c67a97876da1dc6dcc79f5846e0d646b240652fbbe27d97ced0d063fed3b5",
+    "verified_payloads": 413,
+    "total_room_state_pairs": 205,
+    "exe": "app/build/WestOfHouse/woh.exe",
+    "exe_sha256": "d403d0b237eb44423a284a5bf94af3760f483b59be47ab44936e35e7a65c9bd7"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 126,
+  "state": 1,
+  "room_name": "SANDY-CAVE",
+  "binding": "mapped",
+  "asset_key": "room-126-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/sandy-scarab-20261201/room-126-state-1-rgb.png",
+    "sha256": "d52b50eaae8ab09006232cd14b9c6f535fe60c7197613c774168e609d8b7c8fd",
+    "original_path": "assets/source/sandy-scarab-20261201/originals/undug-scarab.png",
+    "original_sha256": "8291eb8f69fcee139606d40cbfe2990e82d4597fcfe6fac6731b8c6b9e617c6a",
+    "crop_box": [
+      0,
+      2,
+      1589,
+      988
+    ],
+    "coordinate_reference": "final 256x159 RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-SW",
+      "label": "Southwest exit",
+      "rect": [
+        0,
+        38,
+        52,
+        78
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "The single clear passage mouth is visibly present on the left; the source room has a southwest exit.",
+      "actions": [
+        {
+          "label": "SW",
+          "command": "southwest",
+          "source_refs": [
+            "SRC-ROOM-SANDY-CAVE"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 2316
+          },
+          "authority": "Source room exit; direction command was not run through parser."
+        }
+      ],
+      "provenance": {
+        "pointer": "/exits/1",
+        "source_refs": [
+          "SRC-ROOM-SANDY-CAVE"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "SAND",
+      "label": "Sand",
+      "rect": [
+        72,
+        84,
+        166,
+        72
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "Visible sand floor and state-specific hole occupy this foreground area.",
+      "actions": [
+        {
+          "label": "LOOK",
+          "command": "look at sand",
+          "source_refs": [
+            "SRC-OBJECT-SAND"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 301
+          },
+          "authority": "Source-backed LOOK AT syntax; shovel-dependent digging is omitted from the menu."
+        }
+      ],
+      "provenance": {
+        "pointer": "/objects/SAND",
+        "source_refs": [
+          "SRC-OBJECT-SAND"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Inspect the generated scarab revision at final RGB/YAE size. Preserve approved cave/exit/sand hotspot geometry. The visible scarab is a user artwork override; no unsupported hidden-object actions are added.",
+    "observations": "assets/source/sandy-scarab-20261201/metadata/visual-observations.json",
+    "observations_sha256": "d4fcfa049055d17f1bb6cf38b152a1c5045a4c0950c40687572a44589b78b951"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/sandy-cave.scene.json",
+    "scene_sha256": "d47de6e39d02c469c38bf83891b119de9c3f614bf6d4064c7eaeacae291eb5ed",
+    "phase1_specification": "assets/source/art-direction/rooms/SANDY-CAVE/states/1.json",
+    "pilot_manifest": "assets/source/sandy-scarab-20261201/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    }
+  },
+  "overlap_policy": "Smaller target wins; sand area excludes passage target."
+}

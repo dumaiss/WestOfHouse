@@ -1,0 +1,21 @@
+{
+  "schema": "woh_scene_batch_conversion_v1",
+  "target": [
+    256,
+    159
+  ],
+  "mode": "YJK+YAE",
+  "encoder": "/home/kitamura/Documents/ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "crop_box": [
+    0,
+    93,
+    1448,
+    992
+  ],
+  "kimg_sha256": "5913ad06756cbb992043c4abd47749736bb2dfdf2ab4d87cdf611be790ef799b",
+  "rgb_yae_mse_rgb888": 37.786,
+  "info": "/home/kitamura/Documents/WestOfHouse/assets/review/south-temple-20261202/yae/south-temple-initial.kimg: KIMG v1 mode=yae flags=0 palette=0 256x159 payload=40704",
+  "errors": [],
+  "scope": "Host-decoded preview only; no emulator/hardware test."
+}

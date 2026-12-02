@@ -1,0 +1,180 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 228,
+  "state": 2,
+  "room_name": "LOWER-SHAFT",
+  "binding": "mapped",
+  "asset_key": "room-228-state-2",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/shaft-endpoints-20261202/rgb/lower-shaft-basket-down.png",
+    "sha256": "7c331128a41d867fe640d41bbc8f919abafa4940c61444251053f85a6fa46afd",
+    "original_path": "assets/source/shaft-endpoints-20261202/originals/lower-shaft-basket-down.png",
+    "original_sha256": "553ee83e16b8087fe27c8c423e5aa00956834b5ad73c2dd271c00cf0976a0804",
+    "crop_box": [
+      0,
+      0,
+      1591,
+      988
+    ],
+    "coordinate_reference": "final 256x159 RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-SOUTH",
+      "label": "South passage",
+      "rect": [
+        0,
+        52,
+        58,
+        68
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "Distinct visible room feature or passage in the selected camera view.",
+      "actions": [
+        {
+          "label": "SOUTH",
+          "command": "south",
+          "source_refs": [
+            "SRC-ROOM-LOWER-SHAFT"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 2536
+          },
+          "authority": "Source room description and exit; hotspot target localization follows the selected camera."
+        }
+      ],
+      "provenance": {
+        "pointer": "/exits",
+        "source_refs": [
+          "SRC-ROOM-LOWER-SHAFT"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-EAST",
+      "label": "Narrow east passage",
+      "rect": [
+        203,
+        43,
+        39,
+        74
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "Distinct visible room feature or passage in the selected camera view.",
+      "actions": [
+        {
+          "label": "EAST",
+          "command": "east",
+          "source_refs": [
+            "SRC-ROOM-LOWER-SHAFT"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 2536
+          },
+          "authority": "Source room description and exit; hotspot target localization follows the selected camera."
+        }
+      ],
+      "provenance": {
+        "pointer": "/exits",
+        "source_refs": [
+          "SRC-ROOM-LOWER-SHAFT"
+        ]
+      }
+    },
+    {
+      "id": "h3",
+      "object_id": "SHAFT",
+      "label": "Shaft above",
+      "rect": [
+        103,
+        0,
+        52,
+        50
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "Distinct visible room feature or passage in the selected camera view.",
+      "actions": [
+        {
+          "label": "LOOK UP",
+          "command": "look up",
+          "source_refs": [
+            "SRC-ROOM-LOWER-SHAFT"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 2536
+          },
+          "authority": "Source room description and exit; hotspot target localization follows the selected camera."
+        }
+      ],
+      "provenance": {
+        "pointer": "/objects/SHAFT",
+        "source_refs": [
+          "SRC-ROOM-LOWER-SHAFT"
+        ]
+      }
+    },
+    {
+      "id": "h4",
+      "object_id": "RAISED-BASKET",
+      "label": "Basket",
+      "rect": [
+        122,
+        0,
+        16,
+        35
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "Distinct visible room feature or passage in the selected camera view.",
+      "actions": [
+        {
+          "label": "LOOK AT ",
+          "command": "look at basket",
+          "source_refs": [
+            "SRC-ROOM-LOWER-SHAFT"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 2536
+          },
+          "authority": "Source room description and exit; hotspot target localization follows the selected camera."
+        }
+      ],
+      "provenance": {
+        "pointer": "/objects/RAISED-BASKET",
+        "source_refs": [
+          "SRC-ROOM-LOWER-SHAFT"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Visual inspection of final 256x159 crops. Directions follow source destination and the established authored camera layout. Basket positions follow CAGE-TOP and the source-reviewed resolution handoff.",
+    "observations": "assets/source/shaft-endpoints-20261202/metadata/visual-observations.json",
+    "observations_sha256": "f4a5204b69ca31f6855f5f7e415be339456835fad3e096ac8e982a48c4b5cfcb"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/lower-shaft.scene.json",
+    "scene_sha256": "e3a4cba00c5017e40cffebe3f20ae48f8a1222cc16dc9d12c6a2ad3637ddec30",
+    "phase1_specification": "assets/source/art-direction/rooms/LOWER-SHAFT/states/2.json",
+    "pilot_manifest": "assets/source/shaft-endpoints-20261202/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7"
+    }
+  },
+  "overlap_policy": "Smallest rectangle wins."
+}

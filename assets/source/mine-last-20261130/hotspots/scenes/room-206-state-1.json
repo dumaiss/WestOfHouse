@@ -1,0 +1,97 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 206,
+  "state": 1,
+  "room_name": "TIMBER-ROOM",
+  "binding": "mapped",
+  "asset_key": "room-206-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/mine-last-20261130/previews/rgb/room-206-state-1.png",
+    "sha256": "7e2764fbbe438c0434e5300e42ada3cb6a9509a828daed8c62eb3d2051647cde",
+    "original_path": "assets/source/mine-last-20261130/originals/room-206-state-1.png",
+    "original_sha256": "79bc27e3e166d066bb277c1c5b704e4509028ba52dce710ed5e208fa866cb539",
+    "crop_box": [
+      0,
+      1,
+      1590,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "TIMBERS",
+      "label": "Timbers",
+      "rect": [
+        22,
+        88,
+        217,
+        56
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The source-listed pile is visibly identifiable in the exact final crop.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine timbers",
+          "source_refs": [
+            "SRC-OBJECT-TIMBERS"
+          ],
+          "parser_source": {
+            "kind": "source_object_synonyms",
+            "note": "Source-backed ordinary command; parser result was not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        },
+        {
+          "label": "Take",
+          "command": "take timbers",
+          "source_refs": [
+            "SRC-OBJECT-TIMBERS"
+          ],
+          "parser_source": {
+            "kind": "TAKEBIT object",
+            "note": "Source-backed ordinary command; parser result was not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-TIMBERS"
+        ]
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-EAST",
+      "status": "unseen",
+      "detail": "The source east exit to LADDER-BOTTOM lies behind the camera or is concealed by the dead-end framing."
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "status": "unseen",
+      "detail": "The source west exit to LOWER-SHAFT lies behind the camera or is concealed by the dead-end framing."
+    }
+  ],
+  "localization": {
+    "method": "Vision inspection of the exact final 256x159 RGB previews; rectangles estimated directly in preview pixels.",
+    "observations": "assets/source/mine-last-20261130/hotspots/observations.json",
+    "observations_sha256": "4893bcd49653d638bcfbafc1047a402caede0d6a7e15a8cb32f1c93b4fd25eab"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/timber-room.scene.json",
+    "scene_sha256": "44989d30da1f0ff2819715df888ee287490f2e9c2d9c08aa3d143702b473f081",
+    "phase1_specification": "assets/source/art-direction/rooms/TIMBER-ROOM/states/1.json",
+    "phase1_specification_sha256": "88826b42c613eba31792713955de9af6a4484ac70f846d43d3def3f8eb738b87"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

@@ -1,0 +1,119 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 24,
+  "state": 1,
+  "room_name": "MINE-ENTRANCE",
+  "binding": "mapped",
+  "asset_key": "room-24-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/mine-entrance-set-20261130/previews/rgb/room-24-state-1.png",
+    "sha256": "d6d0f1b1596605bb3301529362e67c86ac7fd0bc5fbe518a0c42e18f8ee089d3",
+    "original_path": "assets/source/mine-entrance-set-20261130/originals/room-24-state-1.png",
+    "original_sha256": "0863731c9f204e5793ee7cc7962351080626bc43602ed40865e5c5c4c6ad9d21",
+    "crop_box": [
+      0,
+      1,
+      1590,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-WEST",
+      "label": "West",
+      "rect": [
+        17,
+        27,
+        90,
+        106
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The west passage is visible in the final crop and matches the source exit to SQUEEKY-ROOM.",
+      "actions": [
+        {
+          "label": "West",
+          "command": "west",
+          "source_refs": [
+            "SRC-ROOM-MINE-ENTRANCE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-MINE-ENTRANCE"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-SOUTH",
+      "label": "South",
+      "rect": [
+        198,
+        23,
+        58,
+        111
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The south passage is visible in the final crop and matches the source exit to SLIDE-ROOM.",
+      "actions": [
+        {
+          "label": "South",
+          "command": "south",
+          "source_refs": [
+            "SRC-ROOM-MINE-ENTRANCE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-MINE-ENTRANCE"
+        ]
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-IN",
+      "status": "unseen",
+      "detail": "Source exit in to SQUEEKY-ROOM has no separate visible region in this camera view."
+    },
+    {
+      "object_id": "EXIT-IN",
+      "status": "coincident",
+      "detail": "The source also names an IN route to the same SQUEEKY-ROOM destination as the visible west shaft; no separate physical opening is established."
+    }
+  ],
+  "localization": {
+    "method": "Vision inspection of exact final 256x159 RGB previews; hotspot rectangles estimated directly in preview pixels.",
+    "observations": "assets/source/mine-entrance-set-20261130/hotspots/observations.json",
+    "observations_sha256": "b7a3e3b277f705552ebc54f2e59aab1ccf1c76e6fd4a1207dd7c3888e86a03be"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/mine-entrance.scene.json",
+    "scene_sha256": "595c7d1e1190e5335914b95e2c06357bc6c26af17559a2d1497ec51565b2bdf5",
+    "phase1_specification": "assets/source/art-direction/rooms/MINE-ENTRANCE/states/1.json",
+    "phase1_specification_sha256": "17be5716f148a941f367a12e4bb07d0dbcc1915bbfa007aef7ed2ff54c8efdb1"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

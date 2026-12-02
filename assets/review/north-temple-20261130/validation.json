@@ -1,0 +1,17 @@
+{
+  "scenes": 1,
+  "runtime_pairs": 1,
+  "hotspots": 4,
+  "schema_validation": "passed",
+  "wht1_roundtrip": "passed",
+  "bounds_checked": true,
+  "image_dimensions": [
+    256,
+    159
+  ],
+  "wht1_bytes": 226,
+  "errors": [],
+  "warnings": [
+    "No live parser interaction was performed."
+  ]
+}

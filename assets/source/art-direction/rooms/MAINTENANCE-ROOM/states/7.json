@@ -1,0 +1,123 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "MAINTENANCE-ROOM",
+  "title": "Maintenance Room",
+  "runtime_room": 199,
+  "runtime_state": 7,
+  "symbolic_state": "WATER-KNEES",
+  "condition": {
+    "all": [
+      {
+        "ref": "WATER-LEVEL",
+        "ge": 5
+      },
+      {
+        "ref": "WATER-LEVEL",
+        "le": 6
+      },
+      {
+        "ref": "LIT",
+        "ne": 0
+      }
+    ]
+  },
+  "extracted_states": [],
+  "description_ids": [
+    "LDESC"
+  ],
+  "canonical": [
+    {
+      "text": "This is what appears to have been the maintenance room for Flood\nControl Dam #3. Apparently, this room has been ransacked recently, for\nmost of the valuable equipment is gone. On the wall in front of you is a\ngroup of buttons colored blue, yellow, brown, and red. There are doorways to\nthe west and south.",
+      "pointer": "/scene/descriptions/0/text/0",
+      "source_refs": [
+        "SRC-ROOM-MAINTENANCE-ROOM"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "This is what appears to have been the maintenance room for Flood\nControl Dam #3. Apparently, this room has been ransacked recently, for\nmost of the valuable equipment is gone. On the wall in front of you is a\ngroup of buttons colored blue, yellow, brown, and red. There are doorways to\nthe west and south."
+  ],
+  "required_visible_objects": [
+    "TOOL-CHEST",
+    "YELLOW-BUTTON",
+    "BROWN-BUTTON",
+    "RED-BUTTON",
+    "BLUE-BUTTON",
+    "SCREWDRIVER",
+    "TUBE",
+    "WRENCH"
+  ],
+  "artistic": {
+    "continuity": [
+      "DAM-RESERVOIR"
+    ],
+    "camera": "View the front control wall from just inside the room.",
+    "composition": "Use the blue, yellow, brown and red button bank as readable color blocks; retain west/south doors and the disordered stripped-workroom character.",
+    "lighting_palette": "Dim utilitarian gray with sparse saturated control colors.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Use the approved active-leak water-knees image. Maintain the exact room camera, controls and doors.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [],
+    "artistic": {
+      "continuity": [
+        "DAM-RESERVOIR"
+      ],
+      "camera": "View the front control wall from just inside the room.",
+      "composition": "Use the blue, yellow, brown and red button bank as readable color blocks; retain west/south doors and the disordered stripped-workroom character.",
+      "lighting_palette": "Dim utilitarian gray with sparse saturated control colors.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [
+    "This is what appears to have been the maintenance room for Flood\nControl Dam #3. Apparently, this room has been ransacked recently, for\nmost of the valuable equipment is gone. On the wall in front of you is a\ngroup of buttons colored blue, yellow, brown, and red. There are doorways to\nthe west and south."
+  ],
+  "reference": {
+    "room": "MAINTENANCE-ROOM",
+    "runtime_room": 199,
+    "runtime_state": 1,
+    "asset_key": "room-199-state-1",
+    "status": "preferred future Phase 2 reference; no illustration exists yet"
+  },
+  "asset_key": "room-199-state-7",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "prompt": "Create one complete static illustration of Maintenance Room.\n\nViewpoint: View the front control wall from just inside the room.\n\nThe scene establishes these features: This is what appears to have been the maintenance room for Flood Control Dam #3. Apparently, this room has been ransacked recently, for most of the valuable equipment is gone. On the wall in front of you is a group of buttons colored blue, yellow, brown, and red. There are doorways to the west and south.\n\nComposition: Use the blue, yellow, brown and red button bank as readable color blocks; retain west/south doors and the disordered stripped-workroom character.\n\nAppearance of this illustration: Use the approved active-leak water-knees image. Maintain the exact room camera, controls and doors.\n\nCanonical room dressing: group of tool chests; yellow button; brown button; red button; blue button; screwdriver; There is an object which looks like a tube of toothpaste here; wrench. Preserve this coarse room presentation unless the state description above specifies a different appearance.\n\nLighting and color: Dim utilitarian gray with sparse saturated control colors.\n\nShared world design: Massive plain concrete engineering, dark iron fittings, restrained green/red/blue/yellow controls; lock bank contours and dam silhouette across water states.\n\nStyle: Painterly adventure-game illustration recalling fine late-1980s and early-1990s computer artwork; natural proportions, restrained brushwork, readable silhouettes and broad tonal masses. Aim for roughly 256 visually significant colors, broad related color regions, controlled shading and clear dark/light separation. No exact RGB-count requirement, photographic color noise, excessive gradients or microtextures.\n\nKeep this room camera, underlying architecture, terrain layout, light direction and palette consistent across its variants. Depict the complete scene, including the appearance stated above.\n\nLandscape source composition near 4:3. Final scene is 256 by 159 pixels. Allow safe center cropping to 256:159, keeping essential subjects inside the central 82.8 percent of source height and away from the side boundaries. Use clear silhouettes and broad readable shapes at that final size.\n\nExclude game UI, borders, captions, labels, readable lettering, photographic detail, pixel grids and enlarged pixels. Do not add characters, significant props, openings or events beyond the established scene. Do not depict an action in progress or a before/after collage.\n",
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/maintenance-room.scene.json",
+    "scene_sha256": "c0e439f150475fafc253ff341aa4736b335b5fd638ca9eefa4ab7b1638b8344d",
+    "runtime_source": {
+      "file": "1dungeon.zil",
+      "line": 2159,
+      "expression": "<ROOM MAINTENANCE-ROOM (IN ROOMS) (LDESC \"This is what appears to have been the maintenance room for Flood\\nControl Dam #3. Apparently, this room has been ransacked recently, for\\nmost of the valuable equipment is gone. On the wall in front of you is a\\ngroup of buttons colored blue, yellow, brown, and red. There are doorways to\\nthe west and south.\") (DESC \"Maintenance Room\") (SOUTH TO DAM-LOBBY) (WEST TO DAM-LOBBY) (FLAGS RLANDBIT)>"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "2cd5efd0112a1c501f99cc1745e85912651fa6b76122708fa17dc257a915e067",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "abe57142e5edb695086dbaedcf8212c66c52684b254577ed799fc738666d98f1",
+    "story_sha256": "c12c048b5b2a140003c9c2a7bf99b94968a7ef26508c807edd444eea9ba796df"
+  },
+  "unresolved": [
+    {
+      "kind": "legacy_state_relationship_unresolved",
+      "state": "WATER-KNEES",
+      "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+    }
+  ]
+}

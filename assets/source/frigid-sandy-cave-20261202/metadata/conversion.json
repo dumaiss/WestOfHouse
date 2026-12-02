@@ -1,0 +1,81 @@
+{
+  "schema": "woh_scene_batch_conversion_v1",
+  "target": [
+    256,
+    159
+  ],
+  "mode": "YJK+YAE",
+  "kimg_mode_number": 3,
+  "resampling": "Pillow BOX crop and resize",
+  "encoder": "/home/kitamura/Documents/ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "scope": "Host-decoded preview only; no emulator/hardware check.",
+  "records": [
+    {
+      "slug": "undug",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "kimg_sha256": "ffb6dee4dee75ff1b68556d3acb75fc55b78ed6a60751bfa8f6b35ee524ce2ae",
+      "yae_preview_sha256": "76304ca5c08d9ffc5f845629014774447df7d27e38dd648b4d453127b7647492",
+      "rgb888_mse": 33.526,
+      "info": "/home/kitamura/Documents/WestOfHouse/assets/review/frigid-sandy-cave-20261202/yae/undug.kimg: KIMG v1 mode=yae flags=0 palette=0 256x159 payload=40704"
+    },
+    {
+      "slug": "shallow-hole",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "kimg_sha256": "7977341a4131f11bd421ac5a23280a984c46013312b345e512daff1036d464dd",
+      "yae_preview_sha256": "1c15a331a527dfdb26cdfac29d388476895d415e5faf8937a9f18c69a6258b8d",
+      "rgb888_mse": 32.377,
+      "info": "/home/kitamura/Documents/WestOfHouse/assets/review/frigid-sandy-cave-20261202/yae/shallow-hole.kimg: KIMG v1 mode=yae flags=0 palette=0 256x159 payload=40704"
+    },
+    {
+      "slug": "deeper-hole",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "kimg_sha256": "a606fa643fdc10ff4c808123beb512be7c66642fe58b567a9ef274a733e67ba5",
+      "yae_preview_sha256": "8c27f265fcc5cac4d842a1c5ec60203b9885599d7c1330488c9c857350b0285c",
+      "rgb888_mse": 36.159,
+      "info": "/home/kitamura/Documents/WestOfHouse/assets/review/frigid-sandy-cave-20261202/yae/deeper-hole.kimg: KIMG v1 mode=yae flags=0 palette=0 256x159 payload=40704"
+    },
+    {
+      "slug": "deepest-hole",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "kimg_sha256": "bc5cc1a4d391ef21acae0eb6e6a22d9d69776c31e3b4c7a0c9d48dcffda26536",
+      "yae_preview_sha256": "34d2c245d68f835d573e223ff9fea396cb9d4d152ad1da40aab51f2647b8b251",
+      "rgb888_mse": 43.426,
+      "info": "/home/kitamura/Documents/WestOfHouse/assets/review/frigid-sandy-cave-20261202/yae/deepest-hole.kimg: KIMG v1 mode=yae flags=0 palette=0 256x159 payload=40704"
+    },
+    {
+      "slug": "visibility-dark",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+      "yae_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "rgb888_mse": 0.0,
+      "info": "/home/kitamura/Documents/WestOfHouse/assets/review/frigid-sandy-cave-20261202/yae/visibility-dark.kimg: KIMG v1 mode=yae flags=0 palette=0 256x159 payload=40704"
+    }
+  ],
+  "errors": []
+}

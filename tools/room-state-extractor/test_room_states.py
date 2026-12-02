@@ -285,26 +285,23 @@ class CorpusTests(unittest.TestCase):
 
     def test_sandy_cave_acceptance_and_asset_mapping(self):
         dictionary, report, mapping = build(self.source, ['SANDY-CAVE'], ROOT / 'assets/source/scene-facts')
-        import yaml
-        expected = yaml.safe_load((Path(__file__).parent / 'fixtures/sandy-cave.yaml').read_text())
-        self.assertEqual(expected, dictionary)
         room = dictionary['rooms'][0]
-        self.assertEqual({'BEACH-DIG', 'SCARAB.INVISIBLE'}, {o['id'] for o in room['observe']})
-        states = {s['id']: s for s in room['states']}
-        for n in range(3):
-            self.assertEqual({'ref': 'BEACH-DIG', 'eq': n}, states[f'BEACH-DIG-STATE-{n}']['match'])
-        self.assertEqual({'ref': 'BEACH-DIG', 'eq': -1}, states['INITIAL']['match'])
-        post = next(s for s in room['states'] if s['id'].startswith('POST-'))
-        self.assertTrue(evaluate(post['match'], {'BEACH-DIG': 3, 'SCARAB.INVISIBLE': False}))
-        self.assertFalse(evaluate(post['match'], {'BEACH-DIG': 4, 'SCARAB.INVISIBLE': False}))
-        aliases = mapping['rooms'][0]['mappings']
-        self.assertEqual('ACTION-STATE-2', next(m['asset_state'] for m in aliases if m['state'] == post['id']))
-        self.assertTrue(any(i['kind'] == 'changed_meaning' for i in mapping['rooms'][0]['issues']))
-        self.assertIsNotNone(report['rooms'][0]['validation']['coverage_gap'])
+        self.assertEqual('ready', room['status'])
+        self.assertIn('source_proof', room['recognition_domain'])
+        expected = {-1: 'INITIAL', 0: 'DIG-SHALLOW', 1: 'DIG-DEEPER',
+                    2: 'DIG-DEEPEST', 3: 'DIG-DEEPEST'}
+        for count, state in expected.items():
+            values = {'BEACH-DIG': count, 'LIT': 1, 'SCARAB.parent': 'SANDY-CAVE', 'SCARAB.INVISIBLE': True}
+            self.assertTrue(evaluate(room['recognition_domain']['condition'], values))
+            self.assertEqual([state], [s['id'] for s in room['states'] if evaluate(s['match'], values)])
+        for count in (-32768, -2, 4, 32767):
+            self.assertFalse(evaluate(room['recognition_domain']['condition'], {'BEACH-DIG': count}))
+        self.assertIsNone(report['rooms'][0]['validation']['coverage_gap'])
+        self.assertTrue(report['rooms'][0]['validation']['ready'])
 
     def test_real_single_state_and_conditional_description(self):
-        dictionary, report, _ = build(self.source, ['DEAD-END-1', 'DAM-ROOM'], ROOT / 'assets/source/scene-facts')
-        single = next(r for r in dictionary['rooms'] if r['id'] == 'DEAD-END-1')
+        dictionary, report, _ = build(self.source, ['ATLANTIS-ROOM', 'DAM-ROOM'], ROOT / 'assets/source/scene-facts')
+        single = next(r for r in dictionary['rooms'] if r['id'] == 'ATLANTIS-ROOM')
         self.assertEqual([], single['observe'])
         self.assertEqual('ready', single['status'])
         dam = next(r for r in report['rooms'] if r['room'] == 'DAM-ROOM')
@@ -329,8 +326,8 @@ class CorpusTests(unittest.TestCase):
             self.assertEqual([observation], [o['id'] for o in rooms[name]['observe']])
             self.assertEqual([], checks[name]['validation']['overlaps'])
             self.assertIsNone(checks[name]['validation']['coverage_gap'])
-        self.assertEqual('incomplete', rooms['SANDY-CAVE']['status'])
-        self.assertIsNotNone(checks['SANDY-CAVE']['validation']['coverage_gap'])
+        self.assertEqual('ready', rooms['SANDY-CAVE']['status'])
+        self.assertIsNone(checks['SANDY-CAVE']['validation']['coverage_gap'])
         self.assertEqual('ready', rooms['LIVING-ROOM']['status'])
         self.assertEqual(8, len(rooms['LIVING-ROOM']['states']))
         self.assertTrue(checks['LIVING-ROOM']['validation']['predicate_partition_complete'])
@@ -365,6 +362,20 @@ class CorpusTests(unittest.TestCase):
             self.assertEqual(not rug and not opened, 'large oriental rug' in text)
         self.assertTrue(all(r['validation']['predicate_partition_complete'] for r in report['rooms']))
 
+    def test_shaft_basket_and_visibility_partition(self):
+        dictionary, report, _ = build(self.source, ['SHAFT-ROOM', 'LOWER-SHAFT'])
+        for room in dictionary['rooms']:
+            self.assertEqual('ready', room['status'])
+            self.assertEqual({'CAGE-TOP', 'LIT'}, {o['id'] for o in room['observe']})
+            for top in (False, True):
+                for lit in (0, 1, 65535):
+                    matches = [s['id'] for s in room['states']
+                               if evaluate(s['match'], {'CAGE-TOP': top, 'LIT': lit})]
+                    expected = ('VISIBILITY-DARK' if lit == 0 else
+                                'INITIAL' if top else 'BASKET-LOWERED')
+                    self.assertEqual([expected], matches, (room['id'], top, lit))
+        self.assertTrue(all(r['validation']['predicate_partition_complete'] for r in report['rooms']))
+
     def test_optional_legacy_comparison_cannot_affect_recognition(self):
         plain = build(self.source, ['SANDY-CAVE', 'ATLANTIS-ROOM'])
         legacy = build(self.source, ['SANDY-CAVE', 'ATLANTIS-ROOM'], ROOT / 'assets/source/scene-facts')
@@ -397,7 +408,7 @@ class CorpusTests(unittest.TestCase):
         b = build(self.source, list(reversed(rooms)), ROOT / 'assets/source/scene-facts')
         self.assertEqual(a, b)
         self.assertEqual(110, a[1]['summary']['rooms_processed'])
-        self.assertGreater(a[1]['summary']['rooms_not_ready'], 0)
+        self.assertEqual(a[1]['summary']['rooms_not_ready'], 0)
         summary = a[1]['summary']
         total = sum(len(r['states']) for r in a[0]['rooms'])
         self.assertEqual(total, sum(summary[k] for k in ('resolved_states', 'unresolved_states', 'ambiguous_states', 'contradictory_states')))
@@ -406,6 +417,7 @@ class CorpusTests(unittest.TestCase):
             self.assertEqual(room['status'], report['status'])
             self.assertEqual(room['status'] == 'ready', report['validation']['ready'])
             used = set().union(*(refs(s['match']) for s in room['states'] if 'match' in s))
+            used |= refs(room.get('recognition_domain', {}).get('condition', True))
             self.assertEqual(used, {o['id'] for o in room['observe']})
 
 

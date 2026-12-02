@@ -1,0 +1,12 @@
+{
+  "schema": "woh_batch_artifact_validation_v1",
+  "records": 1,
+  "image_generation_calls": 1,
+  "limit": 12,
+  "errors": [],
+  "checks": [
+    "RGB/YAE 256x159; KIMG v1 YAE mode and payload",
+    "JSON schema checked; WHT1 decodes to room 212, null state, and three hotspot entries",
+    "original and derived SHA-256"
+  ]
+}

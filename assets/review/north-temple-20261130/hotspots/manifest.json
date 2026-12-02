@@ -1,0 +1,16 @@
+{
+  "schema": "woh_hotspot_pilot_index_v1",
+  "image_size": [
+    256,
+    159
+  ],
+  "scenes": [
+    {
+      "asset_key": "room-220-state-1",
+      "manifest": "hotspots/json/room-220-state-1.json",
+      "binary": "hotspots/binary/room-220-state-1.wht",
+      "annotated_preview": "hotspots/room-220-state-1.png",
+      "binary_bytes": 234
+    }
+  ]
+}

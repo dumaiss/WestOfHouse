@@ -1,0 +1,14 @@
+{
+  "schema": "woh_batch_artifact_validation_v1",
+  "records": 8,
+  "image_generation_calls": 12,
+  "limit": 12,
+  "errors": [],
+  "checks": [
+    "original/RGB/KIMG/decoded-YAE hashes recorded",
+    "256x159 previews and KIMG YAE mode=3, 40720 bytes",
+    "scene-hotspot JSON schema validation",
+    "WHT1 decode room/state/hotspot-count identity",
+    "visual continuity reviewed at original and final preview scale"
+  ]
+}

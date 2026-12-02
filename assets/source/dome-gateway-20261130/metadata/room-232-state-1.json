@@ -1,0 +1,24 @@
+{
+  "schema": "scene_image_generation_metadata_v1",
+  "asset_key": "room-232-state-1",
+  "tool": "image_gen.imagegen",
+  "generation_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-9370b182-c335-4731-9a74-0dcf5895f169.png",
+  "original_path": "assets/source/dome-gateway-20261130/originals/room-232-state-1-v2.png",
+  "original_sha256": "320ca37ae69af7b13a1d066caef228de2b6fa75dd077bed1df26038183cc1b45",
+  "original_dimensions": [
+    1448,
+    1086
+  ],
+  "prompt_path": "assets/source/dome-gateway-20261130/prompts/room-232-state-1-v2.md",
+  "prompt_sha256": "346f36f58c008e15d8242dfa8c5836be57d5db51fab8c6e2cf6be7d07fd819d3",
+  "reference": null,
+  "runtime_pair": {
+    "room": 232,
+    "state": 1,
+    "symbolic_state": "LOOK-12DF34E64BFB"
+  },
+  "generated_at": "2026-11-30",
+  "call_index": 5,
+  "generation_prompt": "Edit the provided Entrance to Hades illustration. Preserve the exact camera, composition, open stone gateway, inscription panel (no legible text), stonework, lighting, palette, and distant hall. The source story requires a pile of mangled bodies in one corner beyond the gate: make that pile clearly recognizable at the 256x159 crop as several overlapping, clothed human forms, distant and non-graphic, in the far right corner of the hall. Keep the threshold unobstructed and keep spirits absent. Add no other people or props. Painterly adventure illustration with broad readable forms; no text, UI, borders, collage, or gore.",
+  "revision": "v2: make source-described distant pile of bodies recognizable"
+}

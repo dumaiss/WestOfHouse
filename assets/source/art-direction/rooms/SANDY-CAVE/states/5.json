@@ -1,0 +1,86 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "SANDY-CAVE",
+  "title": "Sandy Cave",
+  "runtime_room": 126,
+  "runtime_state": 5,
+  "symbolic_state": "VISIBILITY-DARK",
+  "condition": {
+    "ref": "LIT",
+    "eq": 0
+  },
+  "extracted_states": [],
+  "description_ids": [],
+  "canonical": [],
+  "required_environmental_features": [],
+  "required_visible_objects": [],
+  "artistic": {
+    "continuity": [
+      "FRIGID-RIVER"
+    ],
+    "camera": "Stand low within the sand-filled cave looking toward the southwest mouth.",
+    "composition": "Use sand accumulation to compress the cave volume; no digging variants are created unless assigned by the runtime mapping.",
+    "lighting_palette": "Muted sand ochre and cool recess shadow.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Pure black: no visible room, objects, characters, eyes, silhouettes or hotspots.",
+    "omit_source_dressing": [
+      "SAND",
+      "SCARAB"
+    ]
+  },
+  "invariants": {
+    "canonical_text": [],
+    "artistic": {
+      "continuity": [
+        "FRIGID-RIVER"
+      ],
+      "camera": "Stand low within the sand-filled cave looking toward the southwest mouth.",
+      "composition": "Use sand accumulation to compress the cave volume; no digging variants are created unless assigned by the runtime mapping.",
+      "lighting_palette": "Muted sand ochre and cool recess shadow.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [],
+  "reference": {
+    "room": "SANDY-CAVE",
+    "runtime_room": 126,
+    "runtime_state": 1,
+    "asset_key": "room-126-state-1",
+    "status": "preferred future Phase 2 reference; no illustration exists yet"
+  },
+  "asset_key": "room-126-state-5",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "prompt": "Create one complete static illustration of Sandy Cave.\n\nViewpoint: Stand low within the sand-filled cave looking toward the southwest mouth.\n\nThe scene establishes these features: \n\nComposition: Use sand accumulation to compress the cave volume; no digging variants are created unless assigned by the runtime mapping.\n\nAppearance of this illustration: Pure black: no visible room, objects, characters, eyes, silhouettes or hotspots.\n\nLighting and color: Muted sand ochre and cool recess shadow.\n\nShared world design: Pale warm cliffs in large horizontal rock masses, dark teal water, chalk-white foam and restrained blue-gray mist; one consistent gorge and falls silhouette.\n\nStyle: Painterly adventure-game illustration recalling fine late-1980s and early-1990s computer artwork; natural proportions, restrained brushwork, readable silhouettes and broad tonal masses. Aim for roughly 256 visually significant colors, broad related color regions, controlled shading and clear dark/light separation. No exact RGB-count requirement, photographic color noise, excessive gradients or microtextures.\n\nKeep this room camera, underlying architecture, terrain layout, light direction and palette consistent across its variants. Depict the complete scene, including the appearance stated above.\n\nLandscape source composition near 4:3. Final scene is 256 by 159 pixels. Allow safe center cropping to 256:159, keeping essential subjects inside the central 82.8 percent of source height and away from the side boundaries. Use clear silhouettes and broad readable shapes at that final size.\n\nExclude game UI, borders, captions, labels, readable lettering, photographic detail, pixel grids and enlarged pixels. Do not add characters, significant props, openings or events beyond the established scene. Do not depict an action in progress or a before/after collage.\n",
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/sandy-cave.scene.json",
+    "scene_sha256": "d47de6e39d02c469c38bf83891b119de9c3f614bf6d4064c7eaeacae291eb5ed",
+    "runtime_source": {
+      "file": "gverbs.zil",
+      "line": 1635,
+      "expression": "<ROUTINE DESCRIBE-ROOM (\"OPTIONAL\" (LOOK? <>) \"AUX\" V? STR AV) <SET V? <OR .LOOK? ,VERBOSE>> <COND (<NOT ,LIT> <TELL \"It is pitch black.\"> <COND (<NOT ,SPRAYED?> <TELL \" You are likely to be eaten by a grue.\">)> <CRLF> % <COND (<==? ,ZORK-NUMBER 3> ' <COND (<EQUAL? ,HERE ,DARK-2> <TELL \"The ground continues to slope upwards away from the lake. You can barely\\ndetect a dim light from the east.\" CR>)>) (T ' <NULL-F>)> <RFALSE>)> <COND (<NOT <FSET? ,HERE ,TOUCHBIT>> <FSET ,HERE ,TOUCHBIT> <SET V? T>)> % <COND (<==? ,ZORK-NUMBER 1> ' <COND (<FSET? ,HERE ,MAZEBIT> <FCLEAR ,HERE ,TOUCHBIT>)>) (T ' <NULL-F>)> <COND (<IN? ,HERE ,ROOMS> <TELL D ,HERE> <COND (<FSET? <SET AV <LOC ,WINNER>> ,VEHBIT> <TELL \", in the \" D .AV>)> <CRLF>)> <COND (% <COND (<==? ,ZORK-NUMBER 2> ' <OR .LOOK? <NOT ,SUPER-BRIEF> <EQUAL? ,HERE ,ZORK3>>) (ELSE ' <OR .LOOK? <NOT ,SUPER-BRIEF>>)> <SET AV <LOC ,WINNER>> <COND (<AND .V? <APPLY <GETP ,HERE ,P?ACTION> ,M-LOOK>> <RTRUE>) (<AND .V? <SET STR <GETP ,HERE ,P?LDESC>>> <TELL .STR CR>) (T <APPLY <GETP ,HERE ,P?ACTION> ,M-FLASH>)> <COND (<AND <NOT <EQUAL? ,HERE .AV>> <FSET? .AV ,VEHBIT>> <APPLY <GETP .AV ,P?ACTION> ,M-LOOK>)>)> T>",
+      "description": "It is pitch black."
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "caf4dbf0f6de37419dff312d5189cb64fe52316e724c8138cbc9f80ebc9ea55b",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "437c353571036867b0e57b1679be1fccc7338c94bec77295c078968fb5f91880",
+    "story_sha256": "9123f67bfdd469bbc5c2af560ba1b99edf4e213baad7e6cc154cf53480cbc1c4"
+  },
+  "unresolved": []
+}

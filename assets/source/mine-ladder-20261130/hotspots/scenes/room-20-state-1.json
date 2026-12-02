@@ -1,0 +1,154 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 20,
+  "state": 1,
+  "room_name": "LADDER-BOTTOM",
+  "binding": "mapped",
+  "asset_key": "room-20-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/mine-ladder-20261130/previews/rgb/room-20-state-1.png",
+    "sha256": "a4c92a8686c716f04efb2ea8151974159630e22dac76fb1029138d07086c63d6",
+    "original_path": "assets/source/mine-ladder-20261130/originals/room-20-state-1.png",
+    "original_sha256": "8aba9c559a4bd6ba8c63c514d6769823edc6d3845cc78fe21e37a19ebea977da",
+    "crop_box": [
+      0,
+      3,
+      1587,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "LADDER",
+      "label": "Ladder",
+      "rect": [
+        189,
+        0,
+        46,
+        101
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible source-listed ladder in the exact final crop.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine ladder",
+          "source_refs": [
+            "SRC-OBJECT-LADDER"
+          ],
+          "parser_source": {
+            "kind": "source_object_synonyms",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        },
+        {
+          "label": "Go up",
+          "command": "up",
+          "source_refs": [
+            "SRC-OBJECT-LADDER"
+          ],
+          "parser_source": {
+            "kind": "source_room_exit",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-LADDER"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-WEST",
+      "label": "West",
+      "rect": [
+        0,
+        29,
+        63,
+        97
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible west route in the final crop, corresponding to the source exit.",
+      "actions": [
+        {
+          "label": "West",
+          "command": "west",
+          "source_refs": [
+            "SRC-ROOM-LADDER-BOTTOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-LADDER-BOTTOM"
+        ]
+      }
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-SOUTH",
+      "label": "South",
+      "rect": [
+        82,
+        106,
+        80,
+        53
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible south route in the final crop, corresponding to the source exit.",
+      "actions": [
+        {
+          "label": "South",
+          "command": "south",
+          "source_refs": [
+            "SRC-ROOM-LADDER-BOTTOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-LADDER-BOTTOM"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Vision inspection of exact final 256x159 RGB previews; rectangles estimated directly in preview pixels.",
+    "observations": "assets/source/mine-ladder-20261130/hotspots/observations.json",
+    "observations_sha256": "bcb18b03f39c71ebfec6e65ce3bc3b440f935af94f2992fb49925acf49d64ca7"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/ladder-bottom.scene.json",
+    "scene_sha256": "0897df784eeee474ffa453c2750f8f70789a783cdcf720143af2d56efa3a7622",
+    "phase1_specification": "assets/source/art-direction/rooms/LADDER-BOTTOM/states/1.json",
+    "phase1_specification_sha256": "e232ef317b1caf873b8d6f2b238aded9e55c9987112f856deb70fbfddfd68255"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

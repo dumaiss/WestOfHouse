@@ -1,0 +1,238 @@
+{
+  "schema": "woh_illustration_job_v1",
+  "batch": "dam-reservoir-levels-20261130",
+  "room": "RESERVOIR-NORTH",
+  "runtime_room": 172,
+  "status": "approved",
+  "mode": "generate-and-review",
+  "inputs": {
+    "runtime_mapping": "generated-zil/woh-state-ids.json",
+    "runtime_mapping_sha256": "e6b546fb14124b66bf68df606b9941bb91d41afcd270d63225461cfa9588a613",
+    "room_specification": "assets/source/art-direction/rooms/RESERVOIR-NORTH/room.json",
+    "room_specification_sha256": "0575041e4f55f936f7f2d505df1c4d114efde96852934860d0258eddce1bb189",
+    "story_sha256": "9458b9c88333f54f3439abb551d5630a209bb8c53b28e1cc579c0c2aabf1f853",
+    "zil_source_hashes": {},
+    "direction_sha256": "6695111255ea4d9e6e967370736828120e0b537191870c9815a3ecb45ded4390"
+  },
+  "visibility_review": {
+    "status": "resolved",
+    "evidence": [
+      "No room-related lighting state; user policy excludes generic dark variants. Existing mapped LOW-TIDE/GATES-OPEN presentation states remain."
+    ]
+  },
+  "continuity_groups": [
+    "DAM-RESERVOIR"
+  ],
+  "references": [],
+  "anchor_state": 4,
+  "states": [
+    {
+      "runtime_state": 1,
+      "symbolic_state": "LOOK-3F8156A3B59F",
+      "asset_key": "room-172-state-1",
+      "specification": "assets/source/art-direction/rooms/RESERVOIR-NORTH/states/1.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/RESERVOIR-NORTH/prompts/1.md",
+      "operation": "precise-object-edit",
+      "edit_target": "room-172-state-4",
+      "changed_features": [
+        "state-specific water extent"
+      ],
+      "invariants": [
+        "Rock/basin geometry fixed across variants.",
+        "Northern stair and pump remain fixed in Reservoir North.",
+        "No water over dam/spillway in low-water states."
+      ],
+      "original": "assets/source/dam-reservoir-levels-20261130/originals/room-172-state-1.png",
+      "generation_prompt": "assets/source/dam-reservoir-levels-20261130/prompts/room-172-state-1.md",
+      "generation_metadata": "assets/source/dam-reservoir-levels-20261130/metadata/room-172-state-1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_preview": "assets/review/dam-reservoir-levels-20261130/previews/rgb/room-172-state-1.png",
+      "yjk_preview": "assets/review/dam-reservoir-levels-20261130/previews/yjk/room-172-state-1.png",
+      "yae_preview": "assets/review/dam-reservoir-levels-20261130/previews/yae/room-172-state-1.png",
+      "kimg": "assets/source/dam-reservoir-levels-20261130/kimg-yae/room-172-state-1.img",
+      "hotspot_observations": "assets/source/dam-reservoir-levels-20261130/hotspots/observations.json#/room-172-state-1",
+      "hotspot_json": "assets/source/dam-reservoir-levels-20261130/hotspots/scenes/room-172-state-1.json",
+      "hotspot_binary": "assets/source/dam-reservoir-levels-20261130/hotspots/binary/room-172-state-1.wht",
+      "output_hashes": {
+        "original": "36a9c85c72d813b160376062a2c793541d485cae07c494f16e773077629ccd32",
+        "rgb": "dec3e38a48c011aee41e87afd0e97e4fe9c794825778a23bd2426e260e2da6bc",
+        "yjk": "deeeba07a33ce94c1ace2a350bc5426f32153f8ca5fee0a54dff6bf77532fce4",
+        "yae": "eabe965c3a4ff83570059139ef3fd0b2389c202c73bc6908773ddf24822053ee",
+        "hotspot_json": "255fbc3e404686d3492e65e4163e977f392dec4ded8363fb8052e6e8f33f875d",
+        "hotspot_binary": "fd2db162323e898614721415c93cd4ac9afa234f2769a20cab2fa95c7bb1eee5"
+      },
+      "status": "approved"
+    },
+    {
+      "runtime_state": 2,
+      "symbolic_state": "LOOK-8E0C0E5B26A2",
+      "asset_key": "room-172-state-2",
+      "specification": "assets/source/art-direction/rooms/RESERVOIR-NORTH/states/2.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/RESERVOIR-NORTH/prompts/2.md",
+      "operation": "precise-object-edit",
+      "edit_target": "room-172-state-4",
+      "changed_features": [
+        "state-specific water extent"
+      ],
+      "invariants": [
+        "Rock/basin geometry fixed across variants.",
+        "Northern stair and pump remain fixed in Reservoir North.",
+        "No water over dam/spillway in low-water states."
+      ],
+      "original": "assets/source/dam-reservoir-levels-20261130/originals/room-172-state-2.png",
+      "generation_prompt": "assets/source/dam-reservoir-levels-20261130/prompts/room-172-state-2.md",
+      "generation_metadata": "assets/source/dam-reservoir-levels-20261130/metadata/room-172-state-2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_preview": "assets/review/dam-reservoir-levels-20261130/previews/rgb/room-172-state-2.png",
+      "yjk_preview": "assets/review/dam-reservoir-levels-20261130/previews/yjk/room-172-state-2.png",
+      "yae_preview": "assets/review/dam-reservoir-levels-20261130/previews/yae/room-172-state-2.png",
+      "kimg": "assets/source/dam-reservoir-levels-20261130/kimg-yae/room-172-state-2.img",
+      "hotspot_observations": "assets/source/dam-reservoir-levels-20261130/hotspots/observations.json#/room-172-state-2",
+      "hotspot_json": "assets/source/dam-reservoir-levels-20261130/hotspots/scenes/room-172-state-2.json",
+      "hotspot_binary": "assets/source/dam-reservoir-levels-20261130/hotspots/binary/room-172-state-2.wht",
+      "output_hashes": {
+        "original": "1dae3d0abeea6847cdee0a0a98b35e2301289997a9bb7aa0920c2ce86d38c665",
+        "rgb": "6bf1968d15f8c5e091e8c71ffa206e5d5a64455a81bbcd79b8c4a7dd4df519fc",
+        "yjk": "3638238a7136cb9e6a0e97e2eef6c8dc56868adc796f127f9aacd4320c15c516",
+        "yae": "cdf6299dbb20a900c60e0577874800c84160f21df0827b70ac65fc512189e1ca",
+        "hotspot_json": "12d43a9118df7342ec654d5adac19539830d80c15bd40209f53931d0ac0d5ed4",
+        "hotspot_binary": "fa6b7d1396ff742fe8deb0d833c1d3fecb779b35d5a12178930434b0b727d536"
+      },
+      "status": "approved"
+    },
+    {
+      "runtime_state": 3,
+      "symbolic_state": "LOOK-AF3761505961",
+      "asset_key": "room-172-state-3",
+      "specification": "assets/source/art-direction/rooms/RESERVOIR-NORTH/states/3.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/RESERVOIR-NORTH/prompts/3.md",
+      "operation": "precise-object-edit",
+      "edit_target": "room-172-state-2",
+      "changed_features": [
+        "state-specific water extent"
+      ],
+      "invariants": [
+        "Rock/basin geometry fixed across variants.",
+        "Northern stair and pump remain fixed in Reservoir North.",
+        "No water over dam/spillway in low-water states."
+      ],
+      "original": "assets/source/dam-reservoir-levels-20261130/originals/room-172-state-3.png",
+      "generation_prompt": "assets/source/dam-reservoir-levels-20261130/prompts/room-172-state-3.md",
+      "generation_metadata": "assets/source/dam-reservoir-levels-20261130/metadata/room-172-state-3.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_preview": "assets/review/dam-reservoir-levels-20261130/previews/rgb/room-172-state-3.png",
+      "yjk_preview": "assets/review/dam-reservoir-levels-20261130/previews/yjk/room-172-state-3.png",
+      "yae_preview": "assets/review/dam-reservoir-levels-20261130/previews/yae/room-172-state-3.png",
+      "kimg": "assets/source/dam-reservoir-levels-20261130/kimg-yae/room-172-state-3.img",
+      "hotspot_observations": "assets/source/dam-reservoir-levels-20261130/hotspots/observations.json#/room-172-state-3",
+      "hotspot_json": "assets/source/dam-reservoir-levels-20261130/hotspots/scenes/room-172-state-3.json",
+      "hotspot_binary": "assets/source/dam-reservoir-levels-20261130/hotspots/binary/room-172-state-3.wht",
+      "output_hashes": {
+        "original": "afbb0b815472a56159521e0362b125093fb0b6b52e3d81a637f589033f60c2d2",
+        "rgb": "e770b597a6183f0a39fe14d247498bef5faa39cd0faa81d0c3c10eb584d3ffa3",
+        "yjk": "f623c182e699f8028965455130e1f85bfdc447927e98237008a0ce7d9bab787f",
+        "yae": "c37297d8cdde5341294d3d7f8db57b5ec91345dbf3b466497ddce0cfd15a6995",
+        "hotspot_json": "3eeb8a41e627ce354bf86c4b037e14cb9462b4f58cc9ef4d357f4d9b40fefe83",
+        "hotspot_binary": "5aafb383bdd9212bc82269b7c43cf6b2f3b497411f7b515f3872ae1ee743a9c8"
+      },
+      "status": "approved"
+    },
+    {
+      "runtime_state": 4,
+      "symbolic_state": "LOOK-DE5C3C4A172E",
+      "asset_key": "room-172-state-4",
+      "specification": "assets/source/art-direction/rooms/RESERVOIR-NORTH/states/4.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/RESERVOIR-NORTH/prompts/4.md",
+      "operation": "generate",
+      "edit_target": null,
+      "changed_features": [
+        "state-specific water extent"
+      ],
+      "invariants": [
+        "Rock/basin geometry fixed across variants.",
+        "Northern stair and pump remain fixed in Reservoir North.",
+        "No water over dam/spillway in low-water states."
+      ],
+      "original": "assets/source/dam-reservoir-levels-20261130/originals/room-172-state-4.png",
+      "generation_prompt": "assets/source/dam-reservoir-levels-20261130/prompts/room-172-state-4.md",
+      "generation_metadata": "assets/source/dam-reservoir-levels-20261130/metadata/room-172-state-4.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_preview": "assets/review/dam-reservoir-levels-20261130/previews/rgb/room-172-state-4.png",
+      "yjk_preview": "assets/review/dam-reservoir-levels-20261130/previews/yjk/room-172-state-4.png",
+      "yae_preview": "assets/review/dam-reservoir-levels-20261130/previews/yae/room-172-state-4.png",
+      "kimg": "assets/source/dam-reservoir-levels-20261130/kimg-yae/room-172-state-4.img",
+      "hotspot_observations": "assets/source/dam-reservoir-levels-20261130/hotspots/observations.json#/room-172-state-4",
+      "hotspot_json": "assets/source/dam-reservoir-levels-20261130/hotspots/scenes/room-172-state-4.json",
+      "hotspot_binary": "assets/source/dam-reservoir-levels-20261130/hotspots/binary/room-172-state-4.wht",
+      "output_hashes": {
+        "original": "40031c2b8cd7a95bd4e8d6c9527ad235857710d316d3c1503dde3b02e790125f",
+        "rgb": "f72205d8ae5c4dd3f6c857f6dbf17a892817f92ff5b61d2dfcca6769b1b3641c",
+        "yjk": "ae7bd39ed2b0c24c56e822ad1111242bbe1e3bf6fa3a386d7ec0570ffdce9567",
+        "yae": "48b4d16540516e57858a1bed7ffcf6800c3c6db80af395eccad07ce2909d1b2b",
+        "hotspot_json": "f6249cdc4da9103507765a3451800eaf2dc7872eddef76b840355aa517aa9a54",
+        "hotspot_binary": "521ea4fd1f5484af15c86631753d5260930172abbf0533445417cb3971e3c033"
+      },
+      "status": "approved"
+    }
+  ],
+  "state_record_template": {
+    "runtime_state": null,
+    "symbolic_state": null,
+    "asset_key": null,
+    "specification": null,
+    "phase1_prompt": null,
+    "operation": null,
+    "edit_target": null,
+    "changed_features": [],
+    "invariants": [],
+    "original": null,
+    "generation_prompt": null,
+    "generation_metadata": null,
+    "crop_box": null,
+    "rgb_preview": null,
+    "yae_preview": null,
+    "kimg": null,
+    "hotspot_observations": null,
+    "hotspot_json": null,
+    "hotspot_binary": null,
+    "output_hashes": {},
+    "status": "planned"
+  },
+  "limits": {
+    "maximum_calls_per_image": 2,
+    "calls_used": 4,
+    "per_image_calls": {
+      "room-172-state-1": 1,
+      "room-172-state-2": 1,
+      "room-172-state-3": 1,
+      "room-172-state-4": 1
+    },
+    "over_limit_images": []
+  },
+  "approval": {
+    "artwork": "approved",
+    "by": "user",
+    "packaging_authorized": false
+  },
+  "blocked_reasons": []
+}

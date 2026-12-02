@@ -4,7 +4,7 @@
   "room": "MAINTENANCE-ROOM",
   "title": "Maintenance Room",
   "runtime_room": 199,
-  "runtime_status": "incomplete",
+  "runtime_status": "ready",
   "canonical": {
     "descriptions": [
       {
@@ -855,10 +855,5 @@
       "ACTION-STATE conditions describe source mutations and may overlap; arbitrary ZIL was not executed."
     ]
   },
-  "unresolved": [
-    {
-      "kind": "runtime_unknown",
-      "detail": "The resolver returns state 0; no positive runtime state or image is assigned."
-    }
-  ]
+  "unresolved": []
 }

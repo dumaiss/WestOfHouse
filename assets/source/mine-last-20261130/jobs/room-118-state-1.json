@@ -1,0 +1,17 @@
+{
+  "schema": "woh_scene_image_job_v1",
+  "batch": "mine-last-20261130",
+  "room": "DEAD-END-5",
+  "runtime_room": 118,
+  "state": 1,
+  "symbolic_state": "INITIAL",
+  "asset_key": "room-118-state-1",
+  "status": "approved",
+  "image_call": 2,
+  "selected_original": "assets/source/mine-last-20261130/originals/room-118-state-1.png",
+  "prompt_file": "assets/source/mine-last-20261130/prompts/room-118-state-1.md",
+  "phase1_specification": "assets/source/art-direction/rooms/DEAD-END-5/states/1.json",
+  "hotspot_json": "assets/source/mine-last-20261130/hotspots/scenes/room-118-state-1.json",
+  "hotspot_binary": "assets/source/mine-last-20261130/hotspots/binary/room-118-state-1.wht",
+  "approval": "user scope: generated images in this goal are approved"
+}

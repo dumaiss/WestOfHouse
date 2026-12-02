@@ -1,0 +1,53 @@
+{
+  "schema": "scene_image_generation_metadata_v1",
+  "asset_key": "room-220-state-1",
+  "tool": "image_gen.imagegen",
+  "generation_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-c7c16ff5-8cf0-41e6-bf29-23071d3c2eee.png",
+  "original_path": "assets/source/north-temple-20261130/originals/room-220-state-1.png",
+  "original_sha256": "d57622e17ace1c6a611f45bdb14365e9ebb681ac9050480e21eac3433471474a",
+  "original_dimensions": [
+    1448,
+    1086
+  ],
+  "prompt_path": "assets/source/north-temple-20261130/prompts/room-220-state-1.md",
+  "prompt_sha256": "201269d212f0539d1b9e1dfbb21c4e793e9a30d177546baac3645e1a2c1b3886",
+  "reference": {
+    "path": "assets/source/dome-gateway-20261130/originals/room-232-state-1-v2.png",
+    "sha256": "320ca37ae69af7b13a1d066caef228de2b6fa75dd077bed1df26038183cc1b45",
+    "role": "approved DOME-TEMPLE stone, inscription-carrier and painterly palette reference only"
+  },
+  "runtime_pair": {
+    "room": 220,
+    "state": 1,
+    "symbolic_state": "INITIAL"
+  },
+  "generated_at": "2026-11-30",
+  "call_index": 4,
+  "generation_prompt": "Edit only the brass bell resting by the staircase. Enlarge it modestly (about 1.5 times), retain its clear small hand-bell silhouette, and give it a slightly brighter warm brass highlight so it remains identifiable in a tiny 256x159 converted preview. Keep it on the same stone step, resting freely with no hook or stand. Preserve exactly the non-readable carved prayer marks, plaque, columns, north passage, granite wall, staircase, lighting, palette and camera. Add or remove nothing else; no text, symbols, UI, borders, collage or photorealistic detail.",
+  "revision_history": [
+    {
+      "call": 1,
+      "prompt": "assets/source/north-temple-20261130/prompts/room-220-state-1-candidate1.md",
+      "output": "assets/source/north-temple-20261130/originals/room-220-state-1-candidate1.png",
+      "status": "superseded: brass bell was wall-mounted by image generation"
+    },
+    {
+      "call": 2,
+      "prompt": "assets/source/north-temple-20261130/prompts/room-220-state-1.md",
+      "output": "assets/source/north-temple-20261130/originals/room-220-state-1.png",
+      "status": "selected: bell rests by the stair as takeable object"
+    },
+    {
+      "call": 3,
+      "prompt": "assets/source/north-temple-20261130/prompts/room-220-state-1.md",
+      "output": "assets/source/north-temple-20261130/originals/room-220-state-1.png",
+      "status": "selected: add non-readable ancient inscription marks on the prayer panel"
+    },
+    {
+      "call": 4,
+      "prompt": "assets/source/north-temple-20261130/prompts/room-220-state-1.md",
+      "output": "assets/source/north-temple-20261130/originals/room-220-state-1.png",
+      "status": "selected: slightly enlarge and brighten the takeable bell so it survives YAE conversion"
+    }
+  ]
+}

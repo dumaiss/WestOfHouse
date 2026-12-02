@@ -1,6 +1,6 @@
-/* Actual story and compact VM over mapped RAM. Models the story object's
- * views (tests/host/views.c) and allocation/read failures, not OS timing,
- * interrupts, or physical decoding. */
+/* Actual story and the C VM over the mapped story's byte callbacks. Models
+ * the story object's views (tests/host/views.c) and allocation/read
+ * failures, not OS timing, interrupts, or physical decoding. */
 #include "kos.h"
 #include "game.h"
 #include "probe.h"
@@ -15,45 +15,12 @@ static int file_open, missing, source_failure, staging_failure;
 woh_probe_t woh_probe;
 static panel_t panel;
 extern game_t game;
-static unsigned int byte_calls, view_calls;
-static zvm_error_t counted_read(void *user, uint32_t at, uint8_t *out)
-{ ++byte_calls; return mapped_story_read(user,at,out); }
-static zvm_error_t counted_write(void *user, uint32_t at, uint8_t v)
-{ ++byte_calls; return mapped_story_write(user,at,v); }
-static uint8_t *counted_page(void *user, uint32_t at, uint8_t write)
-{ ++view_calls; return mapped_story_page(user,at,write); }
-static void pointer_hits(void)
-{
- zvm_state_t *s=ZVM_STATE(&game.vm);
- mapped_story_t *m=&game.mapped;
- uint8_t value;
- unsigned int before=host_maps;
- s->read_byte=counted_read; s->write_byte=counted_write; s->page=counted_page;
- m->active=1; m->held=0; m->held_slot=255;
- byte_calls=view_calls=0;
- for (unsigned int i=0;i<100;++i) {
-  assert(zvm_mem_fetch(s,64,&value)==ZVM_OK && value==original[64]);
-  assert(zvm_mem_read(s,65,&value)==ZVM_OK && value==original[65]);
- }
- assert(byte_calls==0 && view_calls==2 && host_maps==before+1);
- /* Different instruction/data regions, including more than 256 switches. */
- for (unsigned int i=0;i<300;++i) {
-  assert(zvm_mem_read(s,8192,&value)==ZVM_OK && value==original[8192]);
-  assert(zvm_mem_fetch(s,64,&value)==ZVM_OK && value==original[64]);
- }
- assert(byte_calls==0 && host_maps==before+601 && host_open_views()==1);
- assert(zvm_mem_write(s,8192,0x5a)==ZVM_OK);
- assert(zvm_mem_read(s,8192,&value)==ZVM_OK && value==0x5a);
- assert(zvm_mem_write(s,8192,original[8192])==ZVM_OK);
- assert(zvm_mem_write(s,s->static_base,1)==ZVM_EREADONLY);
- assert(byte_calls==0);
- mapped_story_release(m);
- assert(!host_open_views() && !mapped_story_page(m,64,0));
- /* Old mapped pointers must be rejected after restoring caller memory. */
- assert(zvm_mem_fetch(s,64,&value)==ZVM_OK && value==original[64]);
- assert(byte_calls==1 && !host_open_views());
- puts("mapped pointer hits: PASS (zero byte callbacks, reuse, 600 region switches, write-through, scope invalidation)");
-}
+/* The host's C core takes the 512-byte page contract; the target page
+ * callback (src/mapped_story_page.asm, the region contract) has no host
+ * build: here the page callback refuses and the core uses the byte
+ * callbacks. */
+uint8_t *mapped_story_page(void *user, uint32_t address, uint8_t write)
+{ (void)user; (void)address; (void)write; return 0; }
 int open(const char *path, unsigned char flags)
 { (void)path; (void)flags; if (missing) return -KOS_ENOENT; assert(!file_open); file_open=1; return 1; }
 int close(unsigned int handle) { assert(handle==1 && file_open); file_open=0; return 0; }
@@ -94,22 +61,24 @@ int main(int argc, char **argv)
  reset(); source[2]^=1; assert(game_open(&game,"story",&panel)==-3); game_close(&game);
  reset(); host_alloc_failure=1; assert(game_open(&game,"story",&panel)==-7); game_close(&game);
  reset(); staging_failure=1; assert(game_open(&game,"story",&panel)==-7); game_close(&game);
+ reset(); host_view_failure=1; assert(game_open(&game,"story",&panel)==-7); game_close(&game);
  reset(); assert(game_open(&game,"story",&panel)==0);
  assert(host_objects==1 && host_object_pages==(source_size+8191)/8192);
- /* No view: a byte the callbacks cannot show is out of bounds. */
+ /* The resident area holds the story's first 16 KiB. */
+ assert(!memcmp(host_zdyn,original,source_size<sizeof(host_zdyn)?source_size:sizeof(host_zdyn)));
+ /* Every page has its view: the last byte reads through the callbacks. */
  {
   uint8_t value;
   uint32_t last=source_size-1;
-  assert(game.mapped.page_view[last/8192]==MAPPED_STORY_NONE);
-  host_view_failure=1;
-  assert(mapped_story_read(&game.mapped,last,&value)==ZVM_EBOUNDS && !host_open_views());
-  host_view_failure=0;
+  assert(mapped_story_read(&game.mapped,last,&value)==ZVM_OK && value==original[last] &&
+         !host_open_views());
  }
  preload_reads=source_calls;
- pointer_hits();
  assert(advance()==ZVM_NEED_INPUT && game_observe(&game)==0 && game.here==180 && game.state==1);
  game_output_finish(&panel); panel_finish(&panel); panel_begin(&panel,"north");
- assert(zvm_submit_input(&game.vm,"north")==ZVM_OK);
+ assert(game_submit(&game,"north")==ZVM_OK);
+ assert(!host_open_views() && !game.mapped.active && game.mapped.held_slot==MAPPED_STORY_NONE);
+ game.mapped.active=1; assert(game_submit(&game,"north")==ZVM_ESTATE); game.mapped.active=0;
  assert(advance()==ZVM_NEED_INPUT && game_observe(&game)==0 && game.here==81 && game.state==1);
  assert(source_calls==preload_reads && !memcmp(source,original,source_size));
  game_output_finish(&panel); game_close(&game);
@@ -117,6 +86,6 @@ int main(int argc, char **argv)
  ZVM_STATE(&game.vm)->pc=source_size;
  assert(advance()==ZVM_FAULT && zvm_error(&game.vm)==ZVM_EBOUNDS); game_close(&game);
  reset(); assert(!strcmp(game_load_error(-7),"story page preload failed"));
- puts("game integration: PASS (real story/movement, no runtime source reads, mapped scope restoration, preload failures, VM fault, cleanup)");
+ puts("game integration: PASS (real story/movement, no runtime source reads, mapped scope restoration, resident area filled, preload and view failures, VM fault, cleanup)");
  return 0;
 }

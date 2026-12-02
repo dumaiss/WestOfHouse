@@ -1,0 +1,340 @@
+{
+  "schema": "woh_visual_observations_v1",
+  "method": "Visual inspection of final 256x159 crops; exits are assigned using the authored camera layout and source room destinations. Button commands use source parser syntax; none were exercised in a running game.",
+  "scenes": {
+    "dam-lobby-initial": {
+      "image_sha256": "83b6a2aa1c2270d0fdb98b8f95e57e6479bc97e0bb779c93956945e306159033",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-NORTH",
+          "label": "North doorway",
+          "rect": [
+            48,
+            39,
+            31,
+            65
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Distinct visible opening; direction follows the authored visual layout in the selected camera.",
+          "actions": [
+            {
+              "label": "NORTH",
+              "command": "north",
+              "source_refs": [
+                "SRC-ROOM-DAM-LOBBY"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/1dungeon.zil",
+                "line": 2155
+              },
+              "authority": "Source room exit; direction-to-opening mapping is an explicit artistic camera choice."
+            }
+          ],
+          "provenance": {
+            "pointer": "/exits",
+            "source_refs": [
+              "SRC-ROOM-DAM-LOBBY"
+            ]
+          }
+        },
+        {
+          "id": "h2",
+          "object_id": "EXIT-EAST",
+          "label": "East doorway",
+          "rect": [
+            218,
+            39,
+            32,
+            65
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Distinct visible opening; direction follows the authored visual layout in the selected camera.",
+          "actions": [
+            {
+              "label": "EAST",
+              "command": "east",
+              "source_refs": [
+                "SRC-ROOM-DAM-LOBBY"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/1dungeon.zil",
+                "line": 2156
+              },
+              "authority": "Source room exit; direction-to-opening mapping is an explicit artistic camera choice."
+            }
+          ],
+          "provenance": {
+            "pointer": "/exits",
+            "source_refs": [
+              "SRC-ROOM-DAM-LOBBY"
+            ]
+          }
+        },
+        {
+          "id": "h3",
+          "object_id": "EXIT-SOUTH",
+          "label": "Dam path",
+          "rect": [
+            100,
+            22,
+            86,
+            74
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Distinct visible opening; direction follows the authored visual layout in the selected camera.",
+          "actions": [
+            {
+              "label": "SOUTH",
+              "command": "south",
+              "source_refs": [
+                "SRC-ROOM-DAM-LOBBY"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/1dungeon.zil",
+                "line": 2154
+              },
+              "authority": "Source room exit; direction-to-opening mapping is an explicit artistic camera choice."
+            }
+          ],
+          "provenance": {
+            "pointer": "/exits",
+            "source_refs": [
+              "SRC-ROOM-DAM-LOBBY"
+            ]
+          }
+        }
+      ],
+      "unresolved": [],
+      "visual_note": "Private north/east doorways and south dam path."
+    },
+    "maintenance-dry": {
+      "image_sha256": "524ec00b155795ed8497d4b0bc4bf51ed03de95ffaafc5da2014ad1888b587bc",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "BLUE-BUTTON",
+          "label": "Blue button",
+          "rect": [
+            119,
+            48,
+            10,
+            17
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "One of the four colored wall buttons is visibly distinct in the final crop.",
+          "actions": [
+            {
+              "label": "PUSH",
+              "command": "push blue button",
+              "source_refs": [
+                "SRC-OBJECT-BLUE-BUTTON",
+                "SRC-ROUTINE-BUTTON-F"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 378
+              },
+              "authority": "Source-backed PUSH syntax and BUTTON-F handler."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects/BLUE-BUTTON",
+            "source_refs": [
+              "SRC-OBJECT-BLUE-BUTTON",
+              "SRC-ROUTINE-BUTTON-F"
+            ]
+          }
+        },
+        {
+          "id": "h2",
+          "object_id": "YELLOW-BUTTON",
+          "label": "Yellow button",
+          "rect": [
+            128,
+            48,
+            10,
+            17
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "One of the four colored wall buttons is visibly distinct in the final crop.",
+          "actions": [
+            {
+              "label": "PUSH",
+              "command": "push yellow button",
+              "source_refs": [
+                "SRC-OBJECT-YELLOW-BUTTON",
+                "SRC-ROUTINE-BUTTON-F"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 378
+              },
+              "authority": "Source-backed PUSH syntax and BUTTON-F handler."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects/YELLOW-BUTTON",
+            "source_refs": [
+              "SRC-OBJECT-YELLOW-BUTTON",
+              "SRC-ROUTINE-BUTTON-F"
+            ]
+          }
+        },
+        {
+          "id": "h3",
+          "object_id": "BROWN-BUTTON",
+          "label": "Brown button",
+          "rect": [
+            138,
+            48,
+            10,
+            17
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "One of the four colored wall buttons is visibly distinct in the final crop.",
+          "actions": [
+            {
+              "label": "PUSH",
+              "command": "push brown button",
+              "source_refs": [
+                "SRC-OBJECT-BROWN-BUTTON",
+                "SRC-ROUTINE-BUTTON-F"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 378
+              },
+              "authority": "Source-backed PUSH syntax and BUTTON-F handler."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects/BROWN-BUTTON",
+            "source_refs": [
+              "SRC-OBJECT-BROWN-BUTTON",
+              "SRC-ROUTINE-BUTTON-F"
+            ]
+          }
+        },
+        {
+          "id": "h4",
+          "object_id": "RED-BUTTON",
+          "label": "Red button",
+          "rect": [
+            148,
+            48,
+            10,
+            17
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "One of the four colored wall buttons is visibly distinct in the final crop.",
+          "actions": [
+            {
+              "label": "PUSH",
+              "command": "push red button",
+              "source_refs": [
+                "SRC-OBJECT-RED-BUTTON",
+                "SRC-ROUTINE-BUTTON-F"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 378
+              },
+              "authority": "Source-backed PUSH syntax and BUTTON-F handler."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects/RED-BUTTON",
+            "source_refs": [
+              "SRC-OBJECT-RED-BUTTON",
+              "SRC-ROUTINE-BUTTON-F"
+            ]
+          }
+        },
+        {
+          "id": "h5",
+          "object_id": "EXIT-WEST",
+          "label": "West door",
+          "rect": [
+            8,
+            31,
+            34,
+            94
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Open doorway on left; this is the authored west doorway in the selected camera layout.",
+          "actions": [
+            {
+              "label": "WEST",
+              "command": "west",
+              "source_refs": [
+                "SRC-ROOM-MAINTENANCE-ROOM"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/1dungeon.zil",
+                "line": 2167
+              },
+              "authority": "Source room exit; visual layout is artistic."
+            }
+          ],
+          "provenance": {
+            "pointer": "/exits",
+            "source_refs": [
+              "SRC-ROOM-MAINTENANCE-ROOM"
+            ]
+          }
+        },
+        {
+          "id": "h6",
+          "object_id": "EXIT-SOUTH",
+          "label": "South door",
+          "rect": [
+            214,
+            31,
+            35,
+            94
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Open doorway on right; this is the authored south doorway in the selected camera layout.",
+          "actions": [
+            {
+              "label": "SOUTH",
+              "command": "south",
+              "source_refs": [
+                "SRC-ROOM-MAINTENANCE-ROOM"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/1dungeon.zil",
+                "line": 2166
+              },
+              "authority": "Source room exit; visual layout is artistic."
+            }
+          ],
+          "provenance": {
+            "pointer": "/exits",
+            "source_refs": [
+              "SRC-ROOM-MAINTENANCE-ROOM"
+            ]
+          }
+        }
+      ],
+      "unresolved": [],
+      "visual_note": "Dry stripped maintenance room with four colored buttons and west/south doors."
+    },
+    "maintenance-dark": {
+      "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "hotspots": [],
+      "unresolved": [],
+      "visual_note": "Pure black, no features."
+    }
+  }
+}

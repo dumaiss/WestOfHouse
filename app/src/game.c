@@ -1,4 +1,5 @@
 #include "kos.h"
+#include "zones.h"
 #include "game.h"
 #include "woh_bindings.h"
 game_t game;
@@ -40,21 +41,22 @@ static int game_load(game_t *g, panel_t *panel)
     uint8_t header[64], i;
     uint16_t dynamic, checksum;
     uint32_t end;
+    struct kos_seg_info zdyn;
     if (kos_reader_read_full(&g->reader, 0, header, 64) != 64) return -2;
     for (i = 0; i < 64u; ++i) if (header[i] != woh_story_header[i]) return -3;
     dynamic = ((uint16_t)header[14] << 8) | header[15];
     end = ((uint32_t)header[26] << 9) | ((uint32_t)header[27] << 1);
     if (!dynamic || dynamic > KOS_XMEM_MAX_OBJECT || end < 64ul ||
         end > g->reader.size || dynamic > end) return -4;
-    /* VM storage is scratch only until zvm_init_memory initializes it. */
-    if (mapped_story_init(&g->mapped, &g->reader, dynamic, end, &checksum,
-                          (uint8_t *)&g->vm) < 0) {
-        memset(&g->vm, 0, sizeof(g->vm));
-        return -7;
-    }
+    if (mapped_story_init(&g->mapped, &g->reader, dynamic, end, &checksum) < 0) return -7;
     if (zvm_init_memory(&g->vm, mapped_story_read, mapped_story_write, &g->mapped,
                         g->reader.size) != ZVM_OK) return -8;
     g->initialized = 1;
+    /* The story's first 16 KiB run from the segment zdyn (the setup filled it). */
+    if (seginfo(SEG_ZDYN, &zdyn) != 0 ||
+        zvm_set_resident(&g->vm, (uint8_t)zdyn.view, (uint8_t *)ZONE_EXEC_BASE,
+                         g->reader.size < 0x4000ul ? (uint16_t)g->reader.size : 0x4000u) != ZVM_OK)
+        return -8;
     if (zvm_set_page_access(&g->vm, mapped_story_page, &g->mapped.held_slot) != ZVM_OK)
         return -8;
     if (zvm_set_story_checksum(&g->vm, checksum) != ZVM_OK ||
@@ -68,8 +70,23 @@ int game_observe(game_t *g)
     return zvm_global(&g->vm, WOH_STATE_INDEX, &g->state) == ZVM_OK ? 0 : -1;
 }
 
-/* Small cooperative slices let the hardware pointer move during slow turns. */
-zvm_status_t game_step(game_t *g) { return mapped_story_run(&g->mapped, &g->vm, 50u); }
+/* Small cooperative slices let the hardware pointer move and the music
+ * play during slow turns: 100 work units (an instruction 1, a story page
+ * switch or an output byte 2 more). */
+zvm_status_t game_step(game_t *g) { return mapped_story_run(&g->mapped, &g->vm, 100u); }
+
+zvm_error_t game_submit(game_t *g, const char *text)
+{
+    zvm_error_t error;
+    mapped_story_t *m = &g->mapped;
+    if (m->active) return ZVM_ESTATE;
+    m->active = 1;
+    m->held = 0;
+    m->held_slot = MAPPED_STORY_NONE;
+    error = zvm_submit_input(&g->vm, text);
+    mapped_story_release(m);
+    return error;
+}
 
 void game_close(game_t *g)
 {

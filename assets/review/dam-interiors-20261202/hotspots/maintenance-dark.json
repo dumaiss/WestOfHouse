@@ -1,0 +1,44 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 199,
+  "state": null,
+  "room_name": "MAINTENANCE-ROOM",
+  "binding": "unbound-concept",
+  "asset_key": "room-199-state-unbound",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/dam-interiors-20261202/rgb/maintenance-dark.png",
+    "sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "original_path": "assets/source/dam-interiors-20261202/originals/maintenance-dark.png",
+    "original_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "crop_box": [
+      0,
+      0,
+      256,
+      159
+    ],
+    "coordinate_reference": "final 256x159 RGB preview; no additional scaling transform"
+  },
+  "hotspots": [],
+  "unresolved": [],
+  "localization": {
+    "method": "Visual inspection of final 256x159 crops; exits are assigned using the authored camera layout and source room destinations. Button commands use source parser syntax; none were exercised in a running game.",
+    "observations": "assets/source/dam-interiors-20261202/metadata/visual-observations.json",
+    "observations_sha256": "9dc0eca1f6e7ec07a0a9075733f45330eea22007f8f52524e2b38e53e7a93d4e"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/maintenance-room.scene.json",
+    "scene_sha256": "c0e439f150475fafc253ff341aa4736b335b5fd638ca9eefa4ab7b1638b8344d",
+    "phase1_specification": "assets/source/art-direction/rooms/MAINTENANCE-ROOM/room.json",
+    "pilot_manifest": "assets/source/dam-interiors-20261202/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    }
+  },
+  "overlap_policy": "Smallest rectangle wins; button target regions are disjoint."
+}

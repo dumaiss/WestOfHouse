@@ -1,0 +1,60 @@
+{
+  "asset_key": "room-172-state-3",
+  "room": "RESERVOIR-NORTH",
+  "runtime_room": 172,
+  "runtime_state": 3,
+  "symbolic_state": "LOOK-AF3761505961",
+  "operation": "precise-object-edit",
+  "image_call": 6,
+  "tool": "imagegen.imagegen",
+  "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-01b0ee06-0995-4876-9b3f-3db6d4ca57e5.png",
+  "selected_original": "assets/source/dam-reservoir-levels-20261130/originals/room-172-state-3.png",
+  "original_sha256": "afbb0b815472a56159521e0362b125093fb0b6b52e3d81a637f589033f60c2d2",
+  "prompt_file": "assets/source/dam-reservoir-levels-20261130/prompts/room-172-state-3.md",
+  "prompt_sha256": "a938fe7d4e7b6223126a88d9e7425a5e979b2646f4f86da5a596f67b2dbba4d0",
+  "source_spec": "assets/source/art-direction/rooms/RESERVOIR-NORTH/states/3.json",
+  "source_phase1_prompt": "assets/source/art-direction/rooms/RESERVOIR-NORTH/prompts/3.md",
+  "reference_roles": [
+    {
+      "path": "assets/source/dam-reservoir-levels-20261130/originals/room-172-state-2.png",
+      "role": "edit target; broaden the stream only"
+    }
+  ],
+  "edit_target": "room-172-state-2",
+  "status": "approved",
+  "original_dimensions": [
+    1448,
+    1086
+  ],
+  "crop_box": [
+    0,
+    93,
+    1448,
+    992
+  ],
+  "rgb_preview_path": "assets/review/dam-reservoir-levels-20261130/previews/rgb/room-172-state-3.png",
+  "rgb_preview_sha256": "e770b597a6183f0a39fe14d247498bef5faa39cd0faa81d0c3c10eb584d3ffa3",
+  "rgb_preview_dimensions": [
+    256,
+    159
+  ],
+  "yjk_path": "assets/source/dam-reservoir-levels-20261130/kimg-yjk/room-172-state-3.img",
+  "yjk_sha256": "f623c182e699f8028965455130e1f85bfdc447927e98237008a0ce7d9bab787f",
+  "yjk_preview_path": "assets/review/dam-reservoir-levels-20261130/previews/yjk/room-172-state-3.png",
+  "yjk_preview_sha256": "7e43b65acad956f7dba7dbb890a9270355ec4d7b6c1bac1b7a323a135c709f1b",
+  "yae_path": "assets/source/dam-reservoir-levels-20261130/kimg-yae/room-172-state-3.img",
+  "yae_sha256": "c37297d8cdde5341294d3d7f8db57b5ec91345dbf3b466497ddce0cfd15a6995",
+  "yae_preview_path": "assets/review/dam-reservoir-levels-20261130/previews/yae/room-172-state-3.png",
+  "yae_preview_sha256": "ad9904522ffd9b1e5cc5c81b57f22b2fb74bbcf463990bd531f981a854796432",
+  "encoder": "ZephyrOS tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "encoder_options": {
+    "size": "256x159",
+    "resample": "box",
+    "yjk_quality": "optimized"
+  },
+  "hotspot_json": "assets/source/dam-reservoir-levels-20261130/hotspots/scenes/room-172-state-3.json",
+  "hotspot_sha256": "3eeb8a41e627ce354bf86c4b037e14cb9462b4f58cc9ef4d357f4d9b40fefe83",
+  "hotspot_binary": "assets/source/dam-reservoir-levels-20261130/hotspots/binary/room-172-state-3.wht",
+  "hotspot_binary_sha256": "5aafb383bdd9212bc82269b7c43cf6b2f3b497411f7b515f3872ae1ee743a9c8"
+}

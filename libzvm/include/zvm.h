@@ -35,7 +35,13 @@ typedef enum {
 
 /* Fixed caller-owned storage keeps allocation explicit while hiding internals.
  * The pointer member supplies suitable alignment on both host and Z80 ABI;
- * the size holds the state of every build (profiling included) with room. */
+ * the size holds the state of every build (profiling included) with room.
+ * Target (Z80 assembly core): one context is bound at a time, from
+ * zvm_init/zvm_init_memory to zvm_release; a call naming another context
+ * while one is bound returns ZVM_ESTATE (ZVM_FAULT from zvm_run and
+ * zvm_status).  The storage holds the evaluation stack, the frames, the
+ * story's header fields and a 128-byte line of the resident area
+ * (zvm_set_resident); the core's hot state and its code are its own. */
 typedef union {
 	void *_alignment;
 #if defined(__SDCC)
@@ -51,11 +57,19 @@ typedef union {
  * pointer with the validity contract described by zvm_set_page_access(). */
 typedef zvm_error_t (*zvm_memory_read_fn)(void *user, uint32_t address, uint8_t *value);
 typedef zvm_error_t (*zvm_memory_write_fn)(void *user, uint32_t address, uint8_t value);
-/* The backend's native view of the 512-byte page holding `address` (a
- * pointer to the page's first byte), or NULL to serve that page through the
- * byte callbacks. With `write` set the VM stores into the page: the backend
- * lends only writable dynamic memory. A cache must treat that page as dirty;
- * a mapped RAM backend writes through directly. */
+/* Host (C core): the backend's native view of the 512-byte page holding
+ * `address` (a pointer to the page's first byte), or NULL to serve that
+ * page through the byte callbacks. With `write` set the VM stores into the
+ * page: the backend lends only writable dynamic memory. A cache must treat
+ * that page as dirty; a mapped RAM backend writes through directly.
+ * Target (Z80 assembly core): the region contract.  The core asks for the
+ * first byte of an 8 KiB region (address & ~1FFFh) and the backend lends
+ * the whole region: while the generation byte equals the region number,
+ * every story byte of the region is at the returned pointer plus
+ * (address & 1FFFh), for reads and for writes below static memory; every
+ * lend returns the same 256-byte-aligned native base.  NULL: the byte
+ * callbacks serve that access (an instruction fetch from a refused region
+ * faults ZVM_EBOUNDS). */
 typedef uint8_t *(*zvm_memory_page_fn)(void *user, uint32_t address, uint8_t write);
 typedef zvm_error_t (*zvm_output_fn)(void *user, uint8_t channel, uint8_t byte);
 typedef zvm_error_t (*zvm_status_fn)(void *user, uint16_t location, uint16_t value1,
@@ -64,7 +78,9 @@ typedef zvm_error_t (*zvm_status_fn)(void *user, uint16_t location, uint16_t val
 enum { ZVM_OUTPUT_NARRATIVE = 0, ZVM_OUTPUT_STATUS = 1 };
 
 /* Borrow a complete writable story buffer, validate its V3 header and cache
- * the original checksum. Keep the buffer alive until release. No allocation. */
+ * the original checksum. Keep the buffer alive until release. No allocation.
+ * Target: the buffer is 256-byte aligned (ZVM_EINVAL otherwise); a story
+ * size past 128 KiB counts as 128 KiB in both initializers. */
 zvm_error_t zvm_init(zvm_t *vm, uint8_t *story, uint32_t story_size);
 /* Alternative for banked/page-backed stories. Both callbacks are required.
  * The caller owns backend/user storage. Reads cover [0, story_size); the VM
@@ -72,7 +88,8 @@ zvm_error_t zvm_init(zvm_t *vm, uint8_t *story, uint32_t story_size);
  * does not compute the original checksum; use zvm_set_story_checksum(). */
 zvm_error_t zvm_init_memory(zvm_t *vm, zvm_memory_read_fn read_byte, zvm_memory_write_fn write_byte,
 			    void *user, uint32_t story_size);
-/* Optional fast path for zvm_init_memory backends. The VM reads and writes
+/* Optional fast path for zvm_init_memory backends (required on the target:
+ * zvm_run without it faults with ZVM_EUNSUPPORTED). The VM reads and writes
  * bytes straight in pages that `page` lent while the byte at `generation`
  * keeps its value. For resident caches, change that byte on any refill/reuse
  * and update the same cache through byte callbacks. A mapped backend may
@@ -84,6 +101,17 @@ zvm_error_t zvm_init_memory(zvm_t *vm, zvm_memory_read_fn read_byte, zvm_memory_
  * NULL `page` turns the fast path off. */
 zvm_error_t zvm_set_page_access(zvm_t *vm, zvm_memory_page_fn page,
 				const volatile uint8_t *generation);
+/* Target only (zvm_init_memory contexts): the story's bytes [0, length)
+ * live at base + address in the program's CODE view `view` (base 256-byte
+ * aligned, base + length <= 10000h; length <= 4000h, <= the story size and
+ * a multiple of 256 unless it is the size), which the caller fills with the
+ * story's first bytes before the first run; the backend's copy of them is
+ * not read or written again.  zvm_run ENTERs the view (RST 28h) for the
+ * slice and LEAVEs it on every return; outside a slice the core shows it
+ * for each access through a 128-byte line kept in the context.  The view
+ * holds data only, and the zvm_t, the core and its callbacks stay visible
+ * while it is shown. */
+zvm_error_t zvm_set_resident(zvm_t *vm, uint8_t view, uint8_t *base, uint16_t length);
 /* Reset PC, evaluation stack, root frame, status and error only. Story bytes
  * and other state are retained: this is not a complete story restart. */
 zvm_error_t zvm_reset(zvm_t *vm);
@@ -102,7 +130,16 @@ zvm_error_t zvm_seed_random(zvm_t *vm, uint16_t seed);
 zvm_error_t zvm_set_story_checksum(zvm_t *vm, uint16_t checksum);
 
 /* Execute at most budget instructions. Budget zero yields immediately.
- * NEED_INPUT, FINISHED and FAULT do not advance on subsequent run calls. */
+ * NEED_INPUT, FINISHED and FAULT do not advance on subsequent run calls.
+ * Target: the budget counts work units, an instruction 1, a region switch
+ * and an output byte 2 more each; at least one instruction runs.  A text
+ * instruction (print, print_ret, print_addr, print_paddr, print_obj)
+ * yields when an output byte's charge exhausts the budget and the next run
+ * resumes it before any other instruction; during such a yield
+ * zvm_program_counter is the instruction's start.  The PC is checked
+ * against the story's end per 256-byte line, and code in the resident
+ * area runs from the backend's copy of it.  A context whose
+ * header validation failed does not run (ZVM_FAULT). */
 zvm_status_t zvm_run(zvm_t *vm, uint16_t budget);
 /* Only valid for a pending NEED_INPUT. Truncate to V3 buffer capacity minus
  * one, lowercase ASCII, replace unsupported input with ?, then tokenize.

@@ -1,0 +1,56 @@
+{
+  "schema": "woh_hotspot_visual_observations_v1",
+  "method": "Visual inspection of final 256x159 RGB crop and decoded YJK+YAE preview; coordinates estimated directly from final RGB pixels. Annotated overlays inspected after compilation.",
+  "scenes": {
+    "room-232-state-1": {
+      "image_sha256": "616971408b43499983d81ed05694d9fb3258c7f452e4e6976b517493b13cc2a2",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-SOUTH",
+          "label": "South",
+          "rect": [
+            56,
+            36,
+            144,
+            99
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "Open gateway is the visible south passage. The source conditions traversal on LLD-FLAG; the suggested direction remains source-grounded."
+        },
+        {
+          "id": "h2",
+          "object_id": "BODIES",
+          "label": "Bodies",
+          "rect": [
+            153,
+            82,
+            36,
+            25
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The small but distinct overlapping clothed forms in the far-right distant corner match the source-described pile; rectangle localizes only that pile."
+        }
+      ],
+      "unresolved": [
+        {
+          "object_id": "GHOSTS",
+          "status": "not_visible",
+          "detail": "This compiled presentation has no spirits; they are absent from the open threshold."
+        },
+        {
+          "object_id": "EXIT-UP",
+          "status": "not_visible",
+          "detail": "UP returns to TINY-CAVE behind the camera; no visible opening is assigned."
+        },
+        {
+          "object_id": "EXIT-IN",
+          "status": "not_visible",
+          "detail": "The IN synonym shares the gate route; EXIT-SOUTH is the visible, source-backed direction hotspot."
+        }
+      ]
+    }
+  }
+}

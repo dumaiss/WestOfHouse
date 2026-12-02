@@ -1,0 +1,16 @@
+{
+  "schema": "woh_preload_validation_v1",
+  "rooms": 110,
+  "pairs": 205,
+  "all_rooms_included_once": true,
+  "all_pairs_match_verified_archive": true,
+  "neighbor_destinations_resolved": true,
+  "impossible_chimney_descent_excluded": true,
+  "prefetch_excludes_current_room": true,
+  "prefetch_initial_presentation_only": true,
+  "prefetch_one_asset_per_neighbor": true,
+  "endgame_neighbors_last": true,
+  "current_pair_precedes_speculative_reads": true,
+  "errors": [],
+  "queue_sha256": "0bf7905479ddc2ec10858c091a4fe03fcefe04d8835cacdea462a3d12bca879c"
+}

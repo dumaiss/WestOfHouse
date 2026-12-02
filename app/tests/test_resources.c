@@ -17,16 +17,18 @@ static int io_read(void *ctx,void *dst,unsigned int n)
 static int io_seek(void *ctx,uint32_t at)
 { (void)ctx; return fseek(archive_file,(long)at,SEEK_SET) ? -KOS_EIO : 0; }
 const struct kres_io kres_io_konaos_read={io_open,io_close,io_size,io_read,0,io_seek,0,0,0,0};
-static uint8_t pixels[54272];
+static uint8_t buffer[256];
+/* The image's steps, whole rows each, end at the image's end. */
 static void match_pixels(const char *path,unsigned int count)
 {
- uint8_t expected[256]; unsigned int at,chunk; FILE *file=fopen(path,"rb");assert(file);
+ uint8_t expected[2048]; const uint8_t *data; unsigned int at; int n; FILE *file=fopen(path,"rb");assert(file);
  assert(!fseek(file,16,SEEK_SET));
- for(at=0;at<count;at+=chunk) {
-  chunk=count-at; if(chunk>256)chunk=256;
-  assert(resources_pixels(pixels+at,(uint16_t)chunk)==(int)chunk);
-  assert(fread(expected,1,chunk,file)==chunk && !memcmp(expected,pixels+at,chunk));
+ for(at=0;(n=resources_step(buffer,2048,&data))>0;at+=(unsigned int)n) {
+  assert(!(n&255) && at+(unsigned int)n<=count);
+  assert(fread(expected,1,(size_t)n,file)==(size_t)n && !memcmp(expected,data,(size_t)n));
+  resources_step_done();
  }
+ assert(n==0 && at==count);
  fclose(file);
 }
 int main(int argc,char **argv)
@@ -35,6 +37,7 @@ int main(int argc,char **argv)
  unsigned int i; char path[512],*base;
  kos_reader_t reader; menu_t menu; uint8_t header[64],again[64];char command[81];
  assert(argc==4);
+ assert(resources_cache()<0 && resources_catalog()<0); /* the host has no XMEM */
  assert(resources_open(argv[1])==0 && resources_story(&reader)==0);
  assert(kos_reader_read_full(&reader,0,header,64)==64 && header[0]==3);
  assert(resources_title()==0);match_pixels(argv[3],54272);

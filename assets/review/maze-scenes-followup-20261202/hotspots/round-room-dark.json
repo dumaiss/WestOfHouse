@@ -1,0 +1,42 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 107,
+  "state": null,
+  "room_name": "ROUND-ROOM",
+  "binding": "unbound-concept",
+  "asset_key": "room-107-state-unbound",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/maze-scenes-followup-20261202/rgb/round-room-dark.png",
+    "sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "original_path": "assets/source/maze-scenes-followup-20261202/originals/round-room-dark.png",
+    "original_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "crop_box": [
+      0,
+      0,
+      256,
+      159
+    ],
+    "coordinate_reference": "final 256x159 RGB preview; no additional scaling transform"
+  },
+  "hotspots": [],
+  "unresolved": [],
+  "localization": {
+    "method": "Visual inspection of the final 256x159 RGB crops; directional commands cite the source room exits; no unsupported direction-to-opening correspondence is inferred. Parser commands were checked against source syntax, not exercised in a running game.",
+    "observations": "assets/source/maze-scenes-followup-20261202/metadata/visual-observations.json",
+    "observations_sha256": "95c6848b5a91a8b55dfa542742a8ee3a868e85f7bc8a96996caa0ece08d5ada2"
+  },
+  "provenance": {
+    "scene_file": "vendor/infocom-zork1/1dungeon.zil",
+    "scene_sha256": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+    "phase1_specification": "assets/source/art-direction/rooms/ROUND-ROOM/room.json",
+    "pilot_manifest": "assets/source/maze-scenes-followup-20261202/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766"
+    }
+  },
+  "overlap_policy": "No regions; no overlap."
+}

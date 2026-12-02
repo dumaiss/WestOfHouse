@@ -1,0 +1,188 @@
+{
+  "schema": "woh_scene_batch_v1",
+  "batch": "machine-room-20261202",
+  "scope": {
+    "rooms": [
+      "MACHINE-ROOM"
+    ],
+    "max_rooms": 3,
+    "image_generation_call_limit": 12,
+    "planned_image_generation_calls": 2,
+    "packaged": false,
+    "image_generation_calls_used": 2
+  },
+  "status": "approved_art_runtime_binding_pending",
+  "room_jobs": [
+    {
+      "room": "MACHINE-ROOM",
+      "runtime_room": 157,
+      "state_binding": "unbound",
+      "generation_ready_in_queue": false,
+      "presentations": [
+        "lid closed",
+        "lid open, empty",
+        "pure black when unlit"
+      ],
+      "excluded_context": [
+        "contents and the brief switch color display do not add backgrounds"
+      ]
+    }
+  ],
+  "input_hashes": {
+    "assets/source/art-direction/manifest.json": "81bb26383d39452af5431cc28c09761814127af2b20ca57fc63345e03338705c",
+    "assets/source/art-direction/rooms/MACHINE-ROOM/room.json": "9b26a972e5bc97d5e3575ad0d9974dfac66ad99ef6ba4e307c25e9cb09644850",
+    "assets/source/scene-facts/machine-room.scene.json": "b6ba126c886351f71e9c4ab05491c42601cc45fc0baba8a7cda698ca5650253d",
+    "assets/source/mine-core-20261130/originals/room-19-state-1.png": "cd4be2efbc319ea8b539fcc63531b2b034cf8e35aa7e8e562e48903adbde33a6",
+    "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+    "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+    "vendor/infocom-zork1/gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+  },
+  "queue_snapshot_hash": "013659ee6c0eabb4426425ca6a8fe604692080247a7a561b92bb09bcbb3ffbed",
+  "queue_input_hashes": {
+    "assets/source/art-direction/manifest.json": "81bb26383d39452af5431cc28c09761814127af2b20ca57fc63345e03338705c",
+    "generated-zil/woh-state-ids.json": "e6b546fb14124b66bf68df606b9941bb91d41afcd270d63225461cfa9588a613",
+    "generated-room-states/room-states.yaml": "9cb08be8f4f1e34b894009165a281fb386fa1c2a67a5d9606f4272c45dc01023",
+    "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+    "tools/scene-art/direction.json": "6695111255ea4d9e6e967370736828120e0b537191870c9815a3ecb45ded4390",
+    "tools/scene-art/runtime-room-ids.json": "1395f366a85c714dfe98cf39277c8732c17afea4082566d37843269fa7c06bd9"
+  },
+  "reference": {
+    "path": "assets/source/mine-core-20261130/originals/room-19-state-1.png",
+    "sha256": "cd4be2efbc319ea8b539fcc63531b2b034cf8e35aa7e8e562e48903adbde33a6",
+    "role": "approved mine geology, rock palette and lighting vocabulary"
+  },
+  "records": [
+    {
+      "slug": "machine-closed",
+      "room": "MACHINE-ROOM",
+      "number": 157,
+      "presentation": "closed",
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-157-state-unbound",
+      "dark": false,
+      "image_generation_call_id": "exec-5270933e-833a-4b33-8b8b-18fa9f30dfaf.png",
+      "original": "assets/source/machine-room-20261202/originals/machine-closed.png",
+      "original_sha256": "f600894dce00877c99cc94aeb80b320cbe482ef72fb27116c0ed762e42ed72a9",
+      "prompt": "assets/source/machine-room-20261202/prompts/machine-closed-correction.md",
+      "prompt_sha256": "6f90aed21cd090a0114322464728cec221d625dc169a454b8a3e89f7a8b54ec1",
+      "reference": "assets/source/mine-core-20261130/originals/room-19-state-1.png",
+      "reference_sha256": "cd4be2efbc319ea8b539fcc63531b2b034cf8e35aa7e8e562e48903adbde33a6",
+      "source_dimensions": [
+        1591,
+        989
+      ],
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "rgb_preview": "assets/review/machine-room-20261202/rgb/machine-closed.png",
+      "rgb_sha256": "a352477cbaea465f6560bd06096a9526c7398b2604b7e32b2c357ca43cc84cc6",
+      "kimg": "assets/review/machine-room-20261202/yae/machine-closed.kimg",
+      "kimg_sha256": "aede387312f30a9710415297f8045e8697995111324b57a6388507bfffddc687",
+      "yae_preview": "assets/review/machine-room-20261202/yae/machine-closed.png",
+      "yae_preview_sha256": "54563de9567e6a745939a2dfc7f6f996e2559f041eb34e067db52095a82c2101",
+      "status": "approved_unbound_runtime_binding_pending"
+    },
+    {
+      "slug": "machine-open",
+      "room": "MACHINE-ROOM",
+      "number": 157,
+      "presentation": "open",
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-157-state-unbound",
+      "dark": false,
+      "image_generation_call_id": "exec-fff0b4d8-0bc1-47f0-ae51-a203d2c0e27e.png",
+      "original": "assets/source/machine-room-20261202/originals/machine-open.png",
+      "original_sha256": "1533b78392073193a3b40a542a1e9aa9f84b2c3a6d4f59cf5d6468ca37e3eb83",
+      "prompt": "assets/source/machine-room-20261202/prompts/machine-open-selected.md",
+      "prompt_sha256": "f793a857f9f7fe201eb4e7601f10e4247119e750085f6068922d2d0e6790344d",
+      "reference": "assets/source/mine-core-20261130/originals/room-19-state-1.png",
+      "reference_sha256": "cd4be2efbc319ea8b539fcc63531b2b034cf8e35aa7e8e562e48903adbde33a6",
+      "source_dimensions": [
+        1591,
+        989
+      ],
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "rgb_preview": "assets/review/machine-room-20261202/rgb/machine-open.png",
+      "rgb_sha256": "8254f3ef45fa6dfd8de062c5abf49a5b15f7f0eca3dead15329bb1f6b689dfba",
+      "kimg": "assets/review/machine-room-20261202/yae/machine-open.kimg",
+      "kimg_sha256": "ffaa1f684a9a7d83732af15bb9c99739304eb6dec62e6f8b094e1cb4db126a80",
+      "yae_preview": "assets/review/machine-room-20261202/yae/machine-open.png",
+      "yae_preview_sha256": "3edc196b07110ba14bc74b4d79e2f504da2513b1fb625a8bbcf9094fba764b9c",
+      "status": "approved_unbound_runtime_binding_pending"
+    },
+    {
+      "slug": "machine-dark",
+      "room": "MACHINE-ROOM",
+      "number": 157,
+      "presentation": "VISIBILITY-DARK",
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-157-state-unbound",
+      "dark": true,
+      "image_generation_call_id": null,
+      "original": "assets/source/machine-room-20261202/originals/machine-dark.png",
+      "original_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "prompt": "assets/source/machine-room-20261202/prompts/machine-dark.md",
+      "prompt_sha256": "6e299ed8e8e061f0eeeb5c7f0aa7a472d7cb5c622413aa920947f8c1a2aef715",
+      "reference": null,
+      "reference_sha256": null,
+      "source_dimensions": [
+        256,
+        159
+      ],
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "rgb_preview": "assets/review/machine-room-20261202/rgb/machine-dark.png",
+      "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "kimg": "assets/review/machine-room-20261202/yae/machine-dark.kimg",
+      "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+      "yae_preview": "assets/review/machine-room-20261202/yae/machine-dark.png",
+      "yae_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "status": "approved_unbound_runtime_binding_pending"
+    }
+  ],
+  "notes": [
+    "MACHINE.OPENBIT yields distinct closed and open lid views; no contents or momentary switch display are depicted.",
+    "Unlit view is pure black.",
+    "Runtime state binding remains null pending authoritative code-agent mapping."
+  ],
+  "authoritative_packaged_selection": "assets/source/artwork-completion-20261201/manifest.json",
+  "packaged_bindings": [
+    {
+      "room": "MACHINE-ROOM",
+      "runtime_room": 157,
+      "runtime_state": 1,
+      "symbolic_state": "LOOK-12B047283F82",
+      "resource": "room-157-state-1.img"
+    },
+    {
+      "room": "MACHINE-ROOM",
+      "runtime_room": 157,
+      "runtime_state": 2,
+      "symbolic_state": "LOOK-1AFCCD72346D",
+      "resource": "room-157-state-2.img"
+    },
+    {
+      "room": "MACHINE-ROOM",
+      "runtime_room": 157,
+      "runtime_state": 3,
+      "symbolic_state": "VISIBILITY-DARK",
+      "resource": "room-157-state-3.img"
+    }
+  ],
+  "runtime_binding_status": "bound_and_packaged"
+}

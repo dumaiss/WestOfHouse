@@ -1,0 +1,53 @@
+{
+  "schema": "woh_scene_reference_graph_v1",
+  "records": {
+    "shaft-room-basket-up": {
+      "original": "assets/source/shaft-endpoints-20261202/originals/shaft-room-basket-up.png",
+      "original_sha256": "926ba8d523bd8d9d0bbc7622a1c92e1deb11a42f79b63856b4ecc556018b8d57",
+      "reference": "assets/source/mine-core-20261130/originals/room-19-state-1.png",
+      "reference_sha256": "cd4be2efbc319ea8b539fcc63531b2b034cf8e35aa7e8e562e48903adbde33a6",
+      "prompt": "assets/source/shaft-endpoints-20261202/prompts/shaft-room-basket-up.md",
+      "prompt_sha256": "5f40c477c0e23cecdd832717a3b78644fe6b8fcfbc9df4125ad1ce9ff73849ce"
+    },
+    "shaft-room-basket-down": {
+      "original": "assets/source/shaft-endpoints-20261202/originals/shaft-room-basket-down.png",
+      "original_sha256": "75f9375140a206394c771bf90d1fa8b86f538d280af786a2cf9b7a9567b69886",
+      "reference": "assets/source/mine-core-20261130/originals/room-19-state-1.png",
+      "reference_sha256": "cd4be2efbc319ea8b539fcc63531b2b034cf8e35aa7e8e562e48903adbde33a6",
+      "prompt": "assets/source/shaft-endpoints-20261202/prompts/shaft-room-basket-down.md",
+      "prompt_sha256": "a3dea77019af2da8f3d2e5fe364cc784254bc3e84a85ca53189dd17b3274c421"
+    },
+    "lower-shaft-basket-up": {
+      "original": "assets/source/shaft-endpoints-20261202/originals/lower-shaft-basket-up.png",
+      "original_sha256": "d23da9f0912912bdc53d8ec32a48630059a5538ae744a8778f0b85b2a798c3e7",
+      "reference": "assets/source/mine-core-20261130/originals/room-19-state-1.png",
+      "reference_sha256": "cd4be2efbc319ea8b539fcc63531b2b034cf8e35aa7e8e562e48903adbde33a6",
+      "prompt": "assets/source/shaft-endpoints-20261202/prompts/lower-shaft-basket-up.md",
+      "prompt_sha256": "e9182b249074b6590cd0405b2beeb48f1cab7ab70465a88034045d8550e91a53"
+    },
+    "lower-shaft-basket-down": {
+      "original": "assets/source/shaft-endpoints-20261202/originals/lower-shaft-basket-down.png",
+      "original_sha256": "553ee83e16b8087fe27c8c423e5aa00956834b5ad73c2dd271c00cf0976a0804",
+      "reference": "assets/source/mine-core-20261130/originals/room-19-state-1.png",
+      "reference_sha256": "cd4be2efbc319ea8b539fcc63531b2b034cf8e35aa7e8e562e48903adbde33a6",
+      "prompt": "assets/source/shaft-endpoints-20261202/prompts/lower-shaft-basket-down.md",
+      "prompt_sha256": "7561818a5acb3ad12eea41450323b4ee0480af88f924772e60c32133dceda98a"
+    },
+    "shaft-room-dark": {
+      "original": "assets/source/shaft-endpoints-20261202/originals/shaft-room-dark.png",
+      "original_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "reference": null,
+      "reference_sha256": null,
+      "prompt": "assets/source/shaft-endpoints-20261202/prompts/shaft-dark.md",
+      "prompt_sha256": "a64de2fd1d1a29b725f54af9a2529f403fc7f82d1482016c927de73efb9f1f88"
+    },
+    "lower-shaft-dark": {
+      "original": "assets/source/shaft-endpoints-20261202/originals/lower-shaft-dark.png",
+      "original_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "reference": null,
+      "reference_sha256": null,
+      "prompt": "assets/source/shaft-endpoints-20261202/prompts/lower-dark.md",
+      "prompt_sha256": "82cf989ddea77d5ac3edb370e7c0564badf9f803e5bd0ace76dfaa3d84409647"
+    }
+  }
+}

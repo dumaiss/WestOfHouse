@@ -1,0 +1,160 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 150,
+  "state": 1,
+  "room_name": "MIRROR-ROOM-1",
+  "binding": "mapped",
+  "asset_key": "room-150-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/mirror-room-1-20261130/previews/rgb/room-150-state-1.png",
+    "sha256": "6a363ec8a96630ef99277049e0e4581e06e9af7f0aa8d4317e73fc7f0e7cf368",
+    "original_path": "assets/source/mirror-room-1-20261130/originals/room-150-state-1.png",
+    "original_sha256": "296b4a707642cd50d10c6c897cf225012dd210e314d398572fbe7763f1975a14",
+    "crop_box": [
+      0,
+      0,
+      1591,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "MIRROR-1",
+      "label": "Mirror",
+      "rect": [
+        62,
+        36,
+        134,
+        83
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The whole wall mirror and both side arches are clearly visible in this crop.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine mirror",
+          "source_refs": [
+            "SRC-OBJECT-MIRROR-1"
+          ],
+          "parser_source": {
+            "kind": "source_object_synonyms",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        },
+        {
+          "label": "Take",
+          "command": "take mirror",
+          "source_refs": [
+            "SRC-OBJECT-MIRROR-1"
+          ],
+          "parser_source": {
+            "kind": "generic parser refusal supported by object action",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-MIRROR-1"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-EAST",
+      "label": "East",
+      "rect": [
+        0,
+        53,
+        32,
+        94
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The whole wall mirror and both side arches are clearly visible in this crop.",
+      "actions": [
+        {
+          "label": "East",
+          "command": "east",
+          "source_refs": [
+            "SRC-ROOM-MIRROR-ROOM-1"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-MIRROR-ROOM-1"
+        ]
+      }
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-WEST",
+      "label": "West",
+      "rect": [
+        223,
+        53,
+        33,
+        94
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The whole wall mirror and both side arches are clearly visible in this crop.",
+      "actions": [
+        {
+          "label": "West",
+          "command": "west",
+          "source_refs": [
+            "SRC-ROOM-MIRROR-ROOM-1"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-MIRROR-ROOM-1"
+        ]
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-NORTH",
+      "status": "unseen",
+      "detail": "The north exit is behind the camera in this south-facing view; ordinary north movement remains available."
+    }
+  ],
+  "localization": {
+    "method": "Vision inspection of each exact final 256x159 RGB preview; rectangles estimated directly in those pixels. Left/right exit IDs follow the source room orientation with the view facing south.",
+    "observations": "assets/source/mirror-room-1-20261130/hotspots/observations.json",
+    "observations_sha256": "51e2730ad67267987e940db76675b97e5eaaa22ee227e900a7ad7564f9db7e99"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/mirror-room-1.scene.json",
+    "scene_sha256": "195e311b5f87c9282811b65e1478dcf5b62e641c9db47d4432078b1554b009f4",
+    "phase1_specification": "assets/source/art-direction/rooms/MIRROR-ROOM-1/states/1.json",
+    "phase1_specification_sha256": "fdb808870367f6b377be293ef59265343e4517c2863f246e6861bd6c37a54faa"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

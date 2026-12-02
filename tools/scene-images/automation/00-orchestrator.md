@@ -17,6 +17,14 @@ Execute these stages sequentially; this prompt does not authorize sub-agents.
 
 ## Procedure
 
+0. Read `blocked-room-resolutions.md` and the matching records in
+   `blocked-room-resolutions.json` when continuing the remaining queue or
+   revisiting a blocked room. They preserve the source review, proposed image
+   partitions, pinned evidence and actual remaining decisions. Revalidate changed
+   evidence; do not ask again about facts already established. A recorded plan
+   does not itself supply runtime IDs or make a blocked job generation-ready.
+   When the task includes repairing mappings, complete the handoff's dependency
+   sequence before stage 1. Keep mapping implementation separate from image work.
 1. Read `01-preflight.md`. Check the inventory's input hashes and reconstruct
    remaining pairs if stale. Exclude packaged/approved pairs, unless replacement
    was requested. Do not infer approval merely from a PNG existing on disk.

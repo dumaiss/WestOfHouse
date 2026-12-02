@@ -1,7 +1,7 @@
 {
   "schema": "woh_scene_image_batch_v1",
   "batch": "mirror-room-2-20261129",
-  "status": "awaiting_user_review",
+  "status": "approved",
   "mode": "generate-and-review",
   "limits": {
     "max_rooms": 3,
@@ -60,14 +60,14 @@
     {
       "room": "MIRROR-ROOM-2",
       "runtime_room": 152,
-      "status": "awaiting_user_review",
+      "status": "approved",
       "states": [
         {
           "asset_key": "room-152-state-1",
           "runtime_room": 152,
           "runtime_state": 1,
           "symbolic_state": "LOOK-09722ADD1423",
-          "status": "awaiting_user_review",
+          "status": "approved",
           "specification": "assets/source/art-direction/rooms/MIRROR-ROOM-2/states/1.json",
           "specification_sha256": "34a3ee3656eabceafc7d76d64aca85b89675179a6b88abb3a44790479063c8a2",
           "original": "assets/source/mirror-room-2-20261129/originals/room-152-state-1.png",
@@ -99,7 +99,7 @@
           "runtime_room": 152,
           "runtime_state": 2,
           "symbolic_state": "LOOK-0FB4A68B2D6C",
-          "status": "awaiting_user_review",
+          "status": "approved",
           "specification": "assets/source/art-direction/rooms/MIRROR-ROOM-2/states/2.json",
           "specification_sha256": "3f8c991051b3f63436748531c58a9d7bf8960f1ae9b6787d5e11801721645d9e",
           "original": "assets/source/mirror-room-2-20261129/originals/room-152-state-2.png",
@@ -135,7 +135,7 @@
       "runtime_room": 152,
       "runtime_state": 1,
       "symbolic_state": "LOOK-09722ADD1423",
-      "status": "awaiting_user_review",
+      "status": "approved",
       "specification": "assets/source/art-direction/rooms/MIRROR-ROOM-2/states/1.json",
       "specification_sha256": "34a3ee3656eabceafc7d76d64aca85b89675179a6b88abb3a44790479063c8a2",
       "original": "assets/source/mirror-room-2-20261129/originals/room-152-state-1.png",
@@ -167,7 +167,7 @@
       "runtime_room": 152,
       "runtime_state": 2,
       "symbolic_state": "LOOK-0FB4A68B2D6C",
-      "status": "awaiting_user_review",
+      "status": "approved",
       "specification": "assets/source/art-direction/rooms/MIRROR-ROOM-2/states/2.json",
       "specification_sha256": "3f8c991051b3f63436748531c58a9d7bf8960f1ae9b6787d5e11801721645d9e",
       "original": "assets/source/mirror-room-2-20261129/originals/room-152-state-2.png",
@@ -204,5 +204,10 @@
       "assets/review/mirror-room-2-20261129/contact-sheet-hotspots.png"
     ],
     "observations": "assets/source/mirror-room-2-20261129/hotspots/observations.json"
+  },
+  "approval": {
+    "artwork": "approved",
+    "packaging_authorized": false,
+    "decision": "User approved on 2026-11-30"
   }
 }

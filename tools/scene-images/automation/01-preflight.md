@@ -2,6 +2,12 @@
 
 For each selected room, read:
 
+- `blocked-room-resolutions.md` and the room's record in
+  `blocked-room-resolutions.json`, if present. Check the evidence hashes and use
+  its source interpretation and recorded user decisions. `generation_ready:
+  false` means runtime/spec dependencies still need implementation, not that the
+  source questions should be asked again. Proposed presentation names/counts are
+  not numeric runtime bindings.
 - `assets/source/art-direction/manifest.json` and its room/state specifications
   and prompts; these establish the existing positive image pairs.
 - `generated-zil/woh-state-ids.json`, `generated-room-states/room-states.yaml`
@@ -22,8 +28,9 @@ do not rebuild shared outputs over another agent's work without coordination.
 Read the shared `DESCRIBE-ROOM` visibility gate and any relevant room entry,
 description or event handlers. In particular, determine whether `LIT` can be
 false in this room. A room's `ONBIT` and actual source mutations matter; lantern
-ownership alone does not determine light. The extractor currently models the
-shared darkness gate explicitly for Attic and Cellar, not all underground rooms.
+ownership alone does not determine light. The extractor models the shared
+darkness gate for an explicit reviewed room set; inspect its current
+`REVIEWED_DARKNESS_ROOMS` rather than assuming it covers all underground rooms.
 
 If the game can hide the room in darkness but the assigned states cannot
 distinguish it, mark the room `blocked` for a focused extraction review. Do not

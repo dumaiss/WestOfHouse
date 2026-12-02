@@ -1,0 +1,47 @@
+{
+  "schema": "imagegen_call_ledger_v1",
+  "batch_limit": 12,
+  "calls_used": 4,
+  "calls": [
+    {
+      "call_id": "exec-f3c2b93e-4282-4d22-96ad-4ef426924e73.png",
+      "slug": "undug",
+      "prompt_path": "assets/source/frigid-sandy-cave-20261202/prompts/undug.md",
+      "prompt_sha256": "f73e66b3e0b3977dd9c543857a55c76e0abaf1ec88074502fce095aa508de622",
+      "reference_path": "assets/source/frigid-river-shores-20261129/originals/room-120-state-1.png",
+      "reference_sha256": "5ec29c5f01537fa8a7a35bdeff1e289700fd55a01434f8c97420653f95621e2b",
+      "output": "assets/source/frigid-sandy-cave-20261202/originals/undug.png",
+      "output_sha256": "679568617684fbaa23224a5c8c5b8bf9e877f5b8277a39b955da4143bf96aa0d"
+    },
+    {
+      "call_id": "exec-76808c87-6bb3-4952-894d-db943e360263.png",
+      "slug": "shallow-hole",
+      "prompt_path": "assets/source/frigid-sandy-cave-20261202/prompts/shallow.md",
+      "prompt_sha256": "720d3d27c2baaada5adbefc9fb2b12c0429994363822a7eda213a2a8cec4b4fd",
+      "reference_path": "assets/source/frigid-sandy-cave-20261202/originals/undug.png",
+      "reference_sha256": "679568617684fbaa23224a5c8c5b8bf9e877f5b8277a39b955da4143bf96aa0d",
+      "output": "assets/source/frigid-sandy-cave-20261202/originals/shallow-hole.png",
+      "output_sha256": "82b4efdd23f60386446b5d7647fefac70bba3d70b15a930cf7e4a905cf8e1a6f"
+    },
+    {
+      "call_id": "exec-5f4a9014-541a-409f-b8a6-5212737e8a7e.png",
+      "slug": "deeper-hole",
+      "prompt_path": "assets/source/frigid-sandy-cave-20261202/prompts/deeper.md",
+      "prompt_sha256": "dda6fbebfaed88b84340bcd0c98f2b38d5aa53bfd27c45198dc89be8b6aec613",
+      "reference_path": "assets/source/frigid-sandy-cave-20261202/originals/shallow-hole.png",
+      "reference_sha256": "82b4efdd23f60386446b5d7647fefac70bba3d70b15a930cf7e4a905cf8e1a6f",
+      "output": "assets/source/frigid-sandy-cave-20261202/originals/deeper-hole.png",
+      "output_sha256": "3b399fb24f105668fd987aac352da8281bfb40488f72c01c2066d18902aed36d"
+    },
+    {
+      "call_id": "exec-3e621ed9-1b85-4839-a750-baee6ce2fb20.png",
+      "slug": "deepest-hole",
+      "prompt_path": "assets/source/frigid-sandy-cave-20261202/prompts/deepest.md",
+      "prompt_sha256": "50bd855fcb2f42252447b2df707a56b8a281e58a398c2597f81280de68118636",
+      "reference_path": "assets/source/frigid-sandy-cave-20261202/originals/deeper-hole.png",
+      "reference_sha256": "3b399fb24f105668fd987aac352da8281bfb40488f72c01c2066d18902aed36d",
+      "output": "assets/source/frigid-sandy-cave-20261202/originals/deepest-hole.png",
+      "output_sha256": "e22267294a407005948452182f30e08e7cca2af23762de8cfd7f6946cf66e4a1"
+    }
+  ]
+}

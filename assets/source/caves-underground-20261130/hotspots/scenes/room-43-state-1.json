@@ -1,0 +1,107 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 43,
+  "state": 1,
+  "room_name": "WINDING-PASSAGE",
+  "binding": "mapped",
+  "asset_key": "room-43-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/caves-underground-20261130/previews/rgb/room-43-state-1.png",
+    "sha256": "18287498c78603f27f4efb13e111245a8127b0fced3720a492be42694ba1b338",
+    "original_path": "assets/source/caves-underground-20261130/originals/room-43-state-1.png",
+    "original_sha256": "8e6a2b3c433d15332b5276204450ec61d830c6af45e9ef4a47dfe612a3a6232b",
+    "crop_box": [
+      0,
+      1,
+      1590,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "label": "North",
+      "rect": [
+        6,
+        37,
+        50,
+        61
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Left-hand passage mouth is visible in the final RGB crop; its association with the north exit follows the scene prompt\u2019s two-opening layout.",
+      "actions": [
+        {
+          "label": "N",
+          "command": "north",
+          "source_refs": [
+            "SRC-ROOM-WINDING-PASSAGE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-WINDING-PASSAGE"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-EAST",
+      "label": "East",
+      "rect": [
+        216,
+        51,
+        40,
+        67
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Right-hand passage mouth is visible in the final RGB crop; its association with the east exit follows the scene prompt\u2019s two-opening layout.",
+      "actions": [
+        {
+          "label": "E",
+          "command": "east",
+          "source_refs": [
+            "SRC-ROOM-WINDING-PASSAGE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-WINDING-PASSAGE"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Vision inspection of the selected original and final RGB preview; coordinates estimated directly in preview pixels.",
+    "observations": "assets/source/caves-underground-20261130/hotspots/observations.json"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/winding-passage.scene.json",
+    "scene_sha256": "0d08ae534327d82fbc3a1b5ac52d9a017af4224203ef50d950346d6678cc87a8",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766"
+    },
+    "phase1_specification": "assets/source/art-direction/rooms/WINDING-PASSAGE/states/1.json"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

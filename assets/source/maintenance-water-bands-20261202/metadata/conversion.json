@@ -1,0 +1,95 @@
+{
+  "schema": "woh_scene_batch_conversion_v1",
+  "target": [
+    256,
+    159
+  ],
+  "mode": "YJK+YAE",
+  "kimg_mode_number": 3,
+  "encoder": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "records": [
+    {
+      "slug": "maintenance-water-ankles",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "kimg_sha256": "8d3f020aed27c11e8540847fb0c8965d92e5497093c2b4a8d4109b50e23fe1c9"
+    },
+    {
+      "slug": "maintenance-water-shin",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "kimg_sha256": "7095d4b2e80766bb8911a21be3dd54e9b721516d89a76ccf00da2546a7b5d87b"
+    },
+    {
+      "slug": "maintenance-water-knees",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "kimg_sha256": "88bbdbd8630c9b001649065c60d11e0825c7935bb32fd23a1652ef25818bc194"
+    },
+    {
+      "slug": "maintenance-water-hips",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "kimg_sha256": "a422ff5b4c1e3887eca6b9b2d3c8384f510107565660294aa772b70fb06165ba"
+    },
+    {
+      "slug": "maintenance-water-waist",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "kimg_sha256": "13ac427b59bb6fa013069d3041d4971c13a9e45244217ae23da0af62813c9a28"
+    },
+    {
+      "slug": "maintenance-water-chest",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "kimg_sha256": "dc4763c13f4e9614888b83f9fc7a9cc556378a44c9e6434f03ba84ea83eb8866"
+    },
+    {
+      "slug": "maintenance-water-neck",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "kimg_sha256": "b1c9467f97d3b41cae1b17f6400f1d222571d9c5e72792d098124b54c657af65"
+    },
+    {
+      "slug": "maintenance-water-plugged-retained",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "kimg_sha256": "236fbc283d2b371e487a0c6cc5c15ef0a4e70b95745b3a3a436caea0e582e24a"
+    }
+  ],
+  "errors": [],
+  "scope": "Host decoded previews only."
+}

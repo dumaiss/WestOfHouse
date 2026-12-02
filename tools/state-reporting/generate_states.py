@@ -124,9 +124,14 @@ def generate(dictionary):
             raise ValueError('Invalid state identities/count')
         if any('match' not in s or 'status' in s for s in states):
             raise ValueError('Ready room contains an unsupported state')
-        predicates = [emitter.condition(s['match']) for s in states]
+        domain = room.get('recognition_domain')
+        if domain and not domain.get('source_proof'):
+            raise ValueError('Recognition domain needs source proof: ' + name)
+        guard = domain['condition'] if domain else True
+        predicates = [emitter.condition({'all': [guard, s['match']]}) if domain
+                      else emitter.condition(s['match']) for s in states]
         models = [State(s['id'], s['match'], '', {}) for s in states]
-        checks = validate(models, emitter.models)
+        checks = validate(models, emitter.models, valid_when=guard)
         if not checks['ready']:
             raise ValueError(f'Ready room {name} fails recognition validation: {checks["blocking_reasons"]}')
         lines += [f'  (<EQUAL? ,HERE {symbol(name)}>', '   <COND']

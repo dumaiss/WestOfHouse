@@ -1,0 +1,16 @@
+{
+  "schema": "woh_batch_artifact_validation_v1",
+  "records": 12,
+  "image_generation_calls": 5,
+  "limit": 12,
+  "errors": [],
+  "checks": [
+    "SHA-256 matches for original, RGB, KIMG and decoded YAE preview",
+    "RGB/YAE dimensions 256x159",
+    "KIMG header and tool info mode=yae, 256x159, payload 40704",
+    "Hotspot JSON passes scene-hotspots-v1 schema in build",
+    "WHT1 bytes decode to expected room, null state, and hotspot count in build",
+    "three dark source images are 256x159 pure black"
+  ],
+  "scope": "format/hash/bounds and host decode only; no emulator, hardware or parser runtime checks"
+}

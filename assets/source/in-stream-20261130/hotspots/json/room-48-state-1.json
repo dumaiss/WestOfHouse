@@ -1,0 +1,125 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 48,
+  "state": 1,
+  "room_name": "IN-STREAM",
+  "binding": "mapped",
+  "asset_key": "room-48-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/in-stream-20261130/previews/rgb/room-48-state-1.png",
+    "sha256": "a71dcf03922cec957cdcad485fad05484ee51b8ca90d169327f14a8052ac1902",
+    "original_path": "assets/source/in-stream-20261130/originals/room-48-state-1.png",
+    "original_sha256": "6a120769bf5635281e9d53ce1bbf56220ee01a1df06b07ec48cd3acd6891b86f",
+    "crop_box": [
+      0,
+      0,
+      1591,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-LAND",
+      "label": "Land",
+      "rect": [
+        205,
+        92,
+        49,
+        49
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The narrow sandy beach is visible on the right edge; source explicitly names it as the landing place.",
+      "actions": [
+        {
+          "label": "Land",
+          "command": "land",
+          "source_refs": [
+            "SRC-ROOM-IN-STREAM"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Source-grounded ordinary command; parser outcome not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-IN-STREAM"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "GLOBAL-WATER",
+      "label": "Water",
+      "rect": [
+        0,
+        78,
+        256,
+        81
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "The channel water fills the foreground; source describes the room as being on a gently flowing stream. This broad region intentionally includes the beach; the smaller Land target wins overlap.",
+      "actions": [
+        {
+          "label": "Drink",
+          "command": "drink water",
+          "source_refs": [
+            "SRC-OBJECT-GLOBAL-WATER",
+            "SRC-ROOM-IN-STREAM"
+          ],
+          "parser_source": {
+            "kind": "generic_parser_syntax",
+            "note": "Source-grounded ordinary command; parser outcome not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-GLOBAL-WATER",
+          "SRC-ROOM-IN-STREAM"
+        ]
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "EXIT-DOWN",
+      "status": "unseen",
+      "note": "The downstream route is explicitly invisible behind twisting walls."
+    },
+    {
+      "id": "EXIT-EAST",
+      "status": "unseen",
+      "note": "Source maps this route to RESERVOIR, but the downstream continuation is hidden."
+    },
+    {
+      "id": "EXIT-UP",
+      "status": "blocked",
+      "note": "The channel is too narrow; no navigation hotspot."
+    },
+    {
+      "id": "EXIT-WEST",
+      "status": "blocked",
+      "note": "The channel is too narrow; no navigation hotspot."
+    },
+    {
+      "id": "PSEUDO-STREAM",
+      "status": "not_localized",
+      "note": "No separate feature distinct from the water is identifiable."
+    }
+  ],
+  "source_scene": "assets/source/scene-facts/in-stream.scene.json"
+}

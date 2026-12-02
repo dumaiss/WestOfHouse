@@ -1,0 +1,21 @@
+{
+  "schema": "imagegen_call_ledger_v1",
+  "batch_limit": 12,
+  "calls_used": 2,
+  "calls": [
+    {
+      "call_id": "exec-fff0b4d8-0bc1-47f0-ae51-a203d2c0e27e.png",
+      "status": "selected-open-state-despite-closed-prompt",
+      "selected_as": "machine-open",
+      "prompt_path": "assets/source/machine-room-20261202/prompts/machine-closed.md",
+      "output_path": "assets/source/machine-room-20261202/originals/machine-open.png"
+    },
+    {
+      "call_id": "exec-5270933e-833a-4b33-8b8b-18fa9f30dfaf.png",
+      "status": "selected-closed-state-targeted-edit",
+      "selected_as": "machine-closed",
+      "prompt_path": "assets/source/machine-room-20261202/prompts/machine-closed-correction.md",
+      "output_path": "assets/source/machine-room-20261202/originals/machine-closed.png"
+    }
+  ]
+}

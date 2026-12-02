@@ -4,7 +4,7 @@
   "room": "UP-A-TREE",
   "title": "Up a Tree",
   "runtime_room": 88,
-  "runtime_status": "incomplete",
+  "runtime_status": "ready",
   "canonical": {
     "descriptions": [
       {
@@ -568,10 +568,5 @@
       "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values."
     ]
   },
-  "unresolved": [
-    {
-      "kind": "runtime_unknown",
-      "detail": "The resolver returns state 0; no positive runtime state or image is assigned."
-    }
-  ]
+  "unresolved": []
 }

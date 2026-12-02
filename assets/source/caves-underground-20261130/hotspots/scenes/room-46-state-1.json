@@ -1,0 +1,142 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 46,
+  "state": 1,
+  "room_name": "TINY-CAVE",
+  "binding": "mapped",
+  "asset_key": "room-46-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/caves-underground-20261130/previews/rgb/room-46-state-1.png",
+    "sha256": "a732ec55c7fdc1bca83f58f5f1b56cb720a59d886df330cc567f7e01e3d67a52",
+    "original_path": "assets/source/caves-underground-20261130/originals/room-46-state-1.png",
+    "original_sha256": "3c881a323049f973057afe14e7976dfc36d2235fc55536cdb706d00afeaf8326",
+    "crop_box": [
+      0,
+      0,
+      1590,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-WEST",
+      "label": "West",
+      "rect": [
+        0,
+        35,
+        47,
+        72
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Westward passage mouth at the left edge of the final RGB crop.",
+      "actions": [
+        {
+          "label": "W",
+          "command": "west",
+          "source_refs": [
+            "SRC-ROOM-TINY-CAVE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-TINY-CAVE"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-NORTH",
+      "label": "North",
+      "rect": [
+        67,
+        34,
+        45,
+        54
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Separate farther passage mouth centered beyond the chamber in the final RGB crop.",
+      "actions": [
+        {
+          "label": "N",
+          "command": "north",
+          "source_refs": [
+            "SRC-ROOM-TINY-CAVE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-TINY-CAVE"
+        ]
+      }
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-DOWN",
+      "label": "Down",
+      "rect": [
+        160,
+        67,
+        83,
+        91
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Dark stair opening and first descending steps occupy the lower-right region; darkness is confined to the stair, while the cave remains visible.",
+      "actions": [
+        {
+          "label": "Down",
+          "command": "down",
+          "source_refs": [
+            "SRC-ROOM-TINY-CAVE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-TINY-CAVE"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Vision inspection of the selected original and final RGB preview; coordinates estimated directly in preview pixels.",
+    "observations": "assets/source/caves-underground-20261130/hotspots/observations.json"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/tiny-cave.scene.json",
+    "scene_sha256": "74913181da84ead8f2fb02a41b76d181f2a951e1e509685d96738272b859359e",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7"
+    },
+    "phase1_specification": "assets/source/art-direction/rooms/TINY-CAVE/states/1.json"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

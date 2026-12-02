@@ -1,0 +1,44 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 126,
+  "state": null,
+  "room_name": "SANDY-CAVE",
+  "binding": "unbound-concept",
+  "asset_key": "room-126-state-unbound",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/frigid-sandy-cave-20261202/rgb/visibility-dark.png",
+    "sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "original_path": "assets/source/frigid-sandy-cave-20261202/originals/visibility-dark.png",
+    "original_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "crop_box": [
+      0,
+      0,
+      256,
+      159
+    ],
+    "coordinate_reference": "final 256x159 RGB preview; no additional scaling transform"
+  },
+  "hotspots": [],
+  "unresolved": [],
+  "localization": {
+    "method": "Visual inspection of each final 256x159 RGB crop; regions are based on visible passage and sand floor. Parser command syntax is source-cited but was not exercised in the game.",
+    "observations": "assets/source/frigid-sandy-cave-20261202/metadata/visual-observations.json",
+    "observations_sha256": "1ce5ce4e2f07cf83ba15ffecfa877d1fbf9bfef741093575d0d557b2cb4972c3"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/sandy-cave.scene.json",
+    "scene_sha256": "d47de6e39d02c469c38bf83891b119de9c3f614bf6d4064c7eaeacae291eb5ed",
+    "phase1_specification": "assets/source/art-direction/rooms/SANDY-CAVE/room.json",
+    "pilot_manifest": "assets/source/frigid-sandy-cave-20261202/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    }
+  },
+  "overlap_policy": "Smaller target wins; sand area excludes passage target."
+}

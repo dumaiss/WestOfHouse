@@ -1,0 +1,142 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 17,
+  "state": 1,
+  "room_name": "MINE-3",
+  "binding": "mapped",
+  "asset_key": "room-17-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/mine-core-20261130/previews/rgb/room-17-state-1.png",
+    "sha256": "7e0f42cf30132dc24a54a7b4aa711844f4c228171e5b40fb60540a93d551679c",
+    "original_path": "assets/source/mine-core-20261130/originals/room-17-state-1.png",
+    "original_sha256": "da3149329859332b85f49a0727906d5815b6f5f553f9016a89286b779d6b763a",
+    "crop_box": [
+      0,
+      3,
+      1587,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-SW",
+      "label": "SW",
+      "rect": [
+        0,
+        46,
+        57,
+        76
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible mine passage assigned to the source-defined southwest exit; there are no landmark objects in this nondescript room.",
+      "actions": [
+        {
+          "label": "SW",
+          "command": "southwest",
+          "source_refs": [
+            "SRC-ROOM-MINE-3"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is source-defined; parser result was not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-MINE-3"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-SOUTH",
+      "label": "S",
+      "rect": [
+        77,
+        30,
+        94,
+        99
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible mine passage assigned to the source-defined south exit; there are no landmark objects in this nondescript room.",
+      "actions": [
+        {
+          "label": "S",
+          "command": "south",
+          "source_refs": [
+            "SRC-ROOM-MINE-3"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is source-defined; parser result was not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-MINE-3"
+        ]
+      }
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-EAST",
+      "label": "E",
+      "rect": [
+        190,
+        38,
+        66,
+        96
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible mine passage assigned to the source-defined east exit; there are no landmark objects in this nondescript room.",
+      "actions": [
+        {
+          "label": "E",
+          "command": "east",
+          "source_refs": [
+            "SRC-ROOM-MINE-3"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is source-defined; parser result was not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-MINE-3"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Vision inspection of exact final 256x159 RGB previews; the three visible passage regions were estimated directly in each crop and assigned to the source-defined exit directions by the saved creative brief.",
+    "observations": "assets/source/mine-core-20261130/hotspots/observations.json",
+    "observations_sha256": "2b5b7c09eb3e6dad40c78e3c4365613442357d05c3266e1c50039330c481a656"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/mine-3.scene.json",
+    "scene_sha256": "ef023c50b577de99cf64a467f74dca8db57518469cf5950728e4d3d7f143009a",
+    "phase1_specification": "assets/source/art-direction/rooms/MINE-3/states/1.json",
+    "phase1_specification_sha256": "65a5a8768377606c0a76f6decb243606e4ab17b6e208f38f65c5a6d7df629d2b"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

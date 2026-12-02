@@ -1,0 +1,6 @@
+{
+  "canonical": "A large square room with tall ceilings, an enormous south-wall mirror, and exits on north, east and west. The room action adds a broken-mirror line when MIRROR-MUNG is true.",
+  "state_difference": "state 1 (MIRROR-MUNG true): destroyed mirror; state 2 (false): intact mirror.",
+  "continuity": "Mirror frame and room finish checked against approved MIRROR-ROOM-2; not an edit target. State 2 was edited from state 1 to retain exact geometry.",
+  "exit_view": "East and west arches are visible; north exit is behind the south-facing camera and has no hotspot."
+}

@@ -1,0 +1,53 @@
+{
+  "asset_key": "room-46-state-1",
+  "room": "TINY-CAVE",
+  "runtime_room": 46,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "image_call": 2,
+  "tool": "imagegen.imagegen",
+  "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-1e4b0056-7776-4a4c-9e03-b74f86d951f9.png",
+  "selected_original": "assets/source/caves-underground-20261130/originals/room-46-state-1.png",
+  "original_sha256": "3c881a323049f973057afe14e7976dfc36d2235fc55536cdb706d00afeaf8326",
+  "prompt_file": "assets/source/caves-underground-20261130/prompts/room-46-state-1.md",
+  "prompt_sha256": "782254a3e250e033d65d364f4eb97822c3a68b65833673dde8b2613f702e18e2",
+  "source_spec": "assets/source/art-direction/rooms/TINY-CAVE/states/1.json",
+  "reference_roles": [],
+  "status": "approved",
+  "original_dimensions": [
+    1591,
+    988
+  ],
+  "crop_box": [
+    0,
+    0,
+    1590,
+    988
+  ],
+  "rgb_preview_path": "assets/review/caves-underground-20261130/previews/rgb/room-46-state-1.png",
+  "rgb_preview_sha256": "a732ec55c7fdc1bca83f58f5f1b56cb720a59d886df330cc567f7e01e3d67a52",
+  "rgb_preview_dimensions": [
+    256,
+    159
+  ],
+  "yjk_path": "assets/source/caves-underground-20261130/kimg/room-46-state-1.img",
+  "yjk_sha256": "cdcce66e92a943dfe1f97517c02e1418eb8ae35c4cc9cf7daff55bcc4bfc65b3",
+  "yjk_preview_path": "assets/review/caves-underground-20261130/previews/yjk/room-46-state-1.png",
+  "yjk_preview_sha256": "bba9ed45526f5764b94cca2838b68948dff58e87de80c2a57cb64590aecc924c",
+  "yae_path": "assets/source/caves-underground-20261130/kimg-yae/room-46-state-1.img",
+  "yae_sha256": "cf55c958f5931299415119e7735b4010604ff4b441b9fb32eed38de2ddf3dff0",
+  "yae_preview_path": "assets/review/caves-underground-20261130/previews/yae/room-46-state-1.png",
+  "yae_preview_sha256": "2c2e60b07f449016ae44844d0c2fb5bb1bf2f8dd2aef81464b13b5a70e26ef20",
+  "encoder": "ZephyrOS tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "encoder_options": {
+    "mode": "yjk and yae",
+    "size": "256x159",
+    "resample": "box",
+    "yjk_quality": "optimized"
+  },
+  "hotspot_json": "assets/source/caves-underground-20261130/hotspots/scenes/room-46-state-1.json",
+  "hotspot_sha256": "5a2ea7dd69010dc9b1ab23d65c41b155e2559f8528988f3de40baaa5931ad9b4",
+  "hotspot_binary": "assets/source/caves-underground-20261130/hotspots/binary/room-46-state-1.wht",
+  "hotspot_binary_sha256": "780734ccd00a5e14518253c90f8bf84443321245aed3397ac57945b49cfbc896"
+}

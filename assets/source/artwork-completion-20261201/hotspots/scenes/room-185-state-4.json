@@ -1,0 +1,145 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 185,
+  "state": 4,
+  "room_name": "CYCLOPS-ROOM",
+  "binding": "mapped",
+  "asset_key": "room-185-state-4",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/maze-scenes-followup-20261202/rgb/cyclops-gasping.png",
+    "sha256": "51a8d59b9c62f6775faa09d8a9cb7bed3de3d0a35c14e7168ed33a53bd58e299",
+    "original_path": "assets/source/maze-scenes-followup-20261202/originals/cyclops-gasping-one-eye.png",
+    "original_sha256": "fd872932f2dccce4440e1203b31f82ace572cd060ef5f7983091ff7f37753a8b",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "coordinate_reference": "final 256x159 RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "CYCLOPS",
+      "label": "Cyclops",
+      "rect": [
+        134,
+        10,
+        82,
+        121
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "Cyclops visible; anatomy constraint is exactly one centered eye.",
+      "actions": [
+        {
+          "label": "LOOK",
+          "command": "look at cyclops",
+          "source_refs": [
+            "SRC-OBJECT-CYCLOPS"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 301
+          },
+          "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+        }
+      ],
+      "provenance": {
+        "pointer": "/objects",
+        "source_refs": [
+          "SRC-OBJECT-CYCLOPS"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "CYCLOPS-ROOM.NORTHWEST",
+      "label": "Northwest passage",
+      "rect": [
+        18,
+        38,
+        68,
+        80
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "Northwest passage opening is visible.",
+      "actions": [
+        {
+          "label": "NW",
+          "command": "northwest",
+          "source_refs": [
+            "SRC-ROOM-CYCLOPS-ROOM"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 1731
+          },
+          "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+        }
+      ],
+      "provenance": {
+        "pointer": "/exits",
+        "source_refs": [
+          "SRC-ROOM-CYCLOPS-ROOM"
+        ]
+      }
+    },
+    {
+      "id": "h3",
+      "object_id": "STAIRS",
+      "label": "Stairs",
+      "rect": [
+        178,
+        0,
+        72,
+        110
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "Stone stairs are visible; source condition may refuse passage.",
+      "actions": [
+        {
+          "label": "CLIMB",
+          "command": "climb stairs",
+          "source_refs": [
+            "SRC-OBJECT-STAIRS"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 134
+          },
+          "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+        }
+      ],
+      "provenance": {
+        "pointer": "/objects",
+        "source_refs": [
+          "SRC-OBJECT-STAIRS"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Reuse the approved final-crop geometry and saved observations; bind positive compiled IDs. The only command correction is PUTTY -> supported GUNK.",
+    "observations": "assets/source/artwork-completion-20261201/observations.json",
+    "observations_sha256": "5d817406ee3f7e199cbea0aa81c14855a33457a5f058dfed3b4f378396ab718d"
+  },
+  "provenance": {
+    "scene_file": "vendor/infocom-zork1/1dungeon.zil",
+    "scene_sha256": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+    "phase1_specification": "assets/source/art-direction/rooms/CYCLOPS-ROOM/states/4.json",
+    "pilot_manifest": "assets/source/artwork-completion-20261201/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766"
+    }
+  },
+  "overlap_policy": "No regions; no overlap."
+}

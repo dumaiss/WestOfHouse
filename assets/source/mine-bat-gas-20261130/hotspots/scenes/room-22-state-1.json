@@ -1,0 +1,108 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 22,
+  "state": 1,
+  "room_name": "SMELLY-ROOM",
+  "binding": "mapped",
+  "asset_key": "room-22-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/mine-bat-gas-20261130/previews/rgb/room-22-state-1.png",
+    "sha256": "fa5b2c1f7159a2a8f88c49251e305ccbecc980aab3a1763ad40f17b8c4a53e81",
+    "original_path": "assets/source/mine-bat-gas-20261130/originals/room-22-state-1.png",
+    "original_sha256": "2530de9c4665e310be166f946f68c3d1bb91ead624bea5cfe8c696265f5e50ce",
+    "crop_box": [
+      0,
+      0,
+      1590,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-DOWN",
+      "label": "Down",
+      "rect": [
+        0,
+        85,
+        53,
+        66
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The down is visibly identifiable in the final crop and aligns with the source room presentation.",
+      "actions": [
+        {
+          "label": "Down",
+          "command": "down",
+          "source_refs": [
+            "SRC-ROOM-SMELLY-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-SMELLY-ROOM"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-SOUTH",
+      "label": "South",
+      "rect": [
+        203,
+        17,
+        53,
+        109
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The south is visibly identifiable in the final crop and aligns with the source room presentation.",
+      "actions": [
+        {
+          "label": "South",
+          "command": "south",
+          "source_refs": [
+            "SRC-ROOM-SMELLY-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-SMELLY-ROOM"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Vision inspection of exact final 256x159 RGB previews; rectangles estimated directly in preview pixels.",
+    "observations": "assets/source/mine-bat-gas-20261130/hotspots/observations.json",
+    "observations_sha256": "44b8a76edb95e39157089943219d4d28f8e9d007c12574c7317bf8c68523b4eb"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/smelly-room.scene.json",
+    "scene_sha256": "28f594f78909322dc548b677c4c1974d7ac922213228d30d78349691ffa4f1cb",
+    "phase1_specification": "assets/source/art-direction/rooms/SMELLY-ROOM/states/1.json",
+    "phase1_specification_sha256": "a74bcaaa7344a2e50ad3ffec96f2d3528852216438f6a5c0210bf27e6cbf5b17"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

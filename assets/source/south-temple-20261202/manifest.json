@@ -1,0 +1,95 @@
+{
+  "schema": "woh_scene_batch_v1",
+  "batch": "south-temple-20261202",
+  "scope": {
+    "rooms": [
+      "SOUTH-TEMPLE"
+    ],
+    "max_rooms": 3,
+    "image_generation_call_limit": 12,
+    "planned_image_generation_calls": 1,
+    "packaged": false
+  },
+  "status": "approved_art_runtime_binding_pending",
+  "room_jobs": [
+    {
+      "room": "SOUTH-TEMPLE",
+      "runtime_room": 212,
+      "state_binding": "unbound",
+      "generation_ready_in_queue": false,
+      "presentations": [
+        "lit INITIAL; no dark presentation because source room carries ONBIT"
+      ],
+      "source_interpretation": "Altar and small downward hole are fixed room features. Candles are shown as the story describes them at the initial view; no portable-object image variants."
+    }
+  ],
+  "input_hashes": {
+    "assets/source/art-direction/manifest.json": "81bb26383d39452af5431cc28c09761814127af2b20ca57fc63345e03338705c",
+    "assets/source/art-direction/rooms/SOUTH-TEMPLE/room.json": "7e85e1523a801285451c87cd2e919a765f37157b78e50b53d6ef1c2c62d37286",
+    "assets/source/scene-facts/south-temple.scene.json": "15e25aa5413de419441bf6df7610dddbd8b1f5054c7a590d889475065127ed6c",
+    "assets/source/north-temple-20261130/originals/room-220-state-1.png": "d57622e17ace1c6a611f45bdb14365e9ebb681ac9050480e21eac3433471474a",
+    "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+    "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7"
+  },
+  "queue_snapshot_hash": "013659ee6c0eabb4426425ca6a8fe604692080247a7a561b92bb09bcbb3ffbed",
+  "queue_input_hashes": {
+    "assets/source/art-direction/manifest.json": "81bb26383d39452af5431cc28c09761814127af2b20ca57fc63345e03338705c",
+    "generated-zil/woh-state-ids.json": "e6b546fb14124b66bf68df606b9941bb91d41afcd270d63225461cfa9588a613",
+    "generated-room-states/room-states.yaml": "9cb08be8f4f1e34b894009165a281fb386fa1c2a67a5d9606f4272c45dc01023",
+    "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+    "tools/scene-art/direction.json": "6695111255ea4d9e6e967370736828120e0b537191870c9815a3ecb45ded4390",
+    "tools/scene-art/runtime-room-ids.json": "1395f366a85c714dfe98cf39277c8732c17afea4082566d37843269fa7c06bd9"
+  },
+  "reference": {
+    "path": "assets/source/north-temple-20261130/originals/room-220-state-1.png",
+    "sha256": "d57622e17ace1c6a611f45bdb14365e9ebb681ac9050480e21eac3433471474a",
+    "role": "approved matching temple architecture and material palette"
+  },
+  "records": [
+    {
+      "slug": "south-temple-initial",
+      "room": "SOUTH-TEMPLE",
+      "runtime_room": 212,
+      "presentation": "INITIAL",
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-212-state-unbound",
+      "original": "assets/source/south-temple-20261202/originals/south-temple-initial.png",
+      "original_sha256": "3a2840e17a5dead152763b19b4e320b1338e779a4ed55e1c74905dc439a74915",
+      "prompt": "assets/source/south-temple-20261202/prompts/south-temple-initial.md",
+      "prompt_sha256": "19a415ad181ea7603e672afcd528976dbe6be5501f0c73d84cfb58a8f3fff4c2",
+      "imagegen_call_id": "exec-7c8d0140-4e4c-4b6b-b80b-45bb07ce1bfc.png",
+      "reference": "assets/source/north-temple-20261130/originals/room-220-state-1.png",
+      "reference_sha256": "d57622e17ace1c6a611f45bdb14365e9ebb681ac9050480e21eac3433471474a",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "rgb_preview": "assets/review/south-temple-20261202/rgb/south-temple-initial.png",
+      "rgb_sha256": "ae7ded8bde7cddcaf0992b8298dc3ec5f0268be47e0c2387a1165c92c5bf0537",
+      "kimg": "assets/review/south-temple-20261202/yae/south-temple-initial.kimg",
+      "kimg_sha256": "5913ad06756cbb992043c4abd47749736bb2dfdf2ab4d87cdf611be790ef799b",
+      "yae_preview": "assets/review/south-temple-20261202/yae/south-temple-initial.png",
+      "yae_preview_sha256": "8d257aa5ef740d20eb64fc805940308c6e652fc7b7afd1147cfe235eebf33420",
+      "status": "approved_unbound_runtime_binding_pending"
+    }
+  ],
+  "notes": [
+    "South Temple carries its own ONBIT: source-reviewed plan is one lit illustration, not a generic dark pair.",
+    "Candles are present in the initial source description and shown as fixed story dressing; no portable-item state variants.",
+    "All state identifiers remain unbound until the code agent provides authoritative mappings."
+  ],
+  "authoritative_packaged_selection": "assets/source/artwork-completion-20261201/manifest.json",
+  "packaged_bindings": [
+    {
+      "room": "SOUTH-TEMPLE",
+      "runtime_room": 212,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "resource": "room-212-state-1.img"
+    }
+  ],
+  "runtime_binding_status": "bound_and_packaged"
+}

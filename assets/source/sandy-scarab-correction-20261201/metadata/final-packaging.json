@@ -1,0 +1,21 @@
+{
+  "status": "packaged_and_verified",
+  "scene_pairs": 205,
+  "verified_payloads": 413,
+  "scarab_pair": [
+    126,
+    6
+  ],
+  "restored_undug_pair": [
+    126,
+    1
+  ],
+  "archive": "app/build/WestOfHouse/WOH.KPR",
+  "archive_sha256": "9d3c67a97876da1dc6dcc79f5846e0d646b240652fbbe27d97ced0d063fed3b5",
+  "executable": "app/build/WestOfHouse/woh.exe",
+  "executable_sha256": "d403d0b237eb44423a284a5bf94af3760f483b59be47ab44936e35e7a65c9bd7",
+  "checksums": "app/build/WestOfHouse/SHA256SUMS",
+  "preload_queue_matches_package": true,
+  "build_log": "build/state-reporting/sandy-scarab-correction-20261201/final-package-build.log",
+  "tests_run": false
+}

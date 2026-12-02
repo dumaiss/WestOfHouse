@@ -1,0 +1,54 @@
+{
+  "schema": "woh_hotspot_visual_observations_v1",
+  "method": "Vision inspection of final RGB 256x159 preview. Rectangles estimated directly in final preview.",
+  "scenes": {
+    "room-230-state-1": {
+      "image_sha256": "bfb73556fbcaa8b8825e6c07757986a4e723698ae365d06358105ac6eaa916e9",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-NORTH",
+          "label": "North",
+          "rect": [
+            69,
+            0,
+            102,
+            88
+          ],
+          "confidence": "high",
+          "background": true,
+          "basis": "The arch frames the visible corridor; source explicitly describes a passage exiting north."
+        },
+        {
+          "id": "h2",
+          "object_id": "BODIES",
+          "label": "Remains",
+          "rect": [
+            151,
+            69,
+            103,
+            43
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The pile of remains occupies the corner along the right wall; these are the remains explicitly called out in the room description."
+        },
+        {
+          "id": "h3",
+          "object_id": "SKULL",
+          "label": "Skull",
+          "rect": [
+            214,
+            89,
+            21,
+            24
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "The small pale skull at the base of the remains is localized as the crystal skull; its material distinction is subdued at 256x159."
+        }
+      ],
+      "unresolved": []
+    }
+  }
+}

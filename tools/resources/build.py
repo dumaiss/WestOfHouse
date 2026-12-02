@@ -123,25 +123,73 @@ def declaration(manifest):
     completed = pilot.get('schema') == 'woh_white_house_completion_v1'
     expected = {(r['runtime_room'], r['runtime_state']) for r in pilot['records']
                 if completed or r['binding'] == 'mapped'}
-    selected = {r['asset_key']:r for r in pilot['records']}
+    selected = {r['asset_key']: (r, 'white-house') for r in pilot['records']}
+    package_records = {}
+    for collection_path in manifest.get('additional_scene_collections', []):
+        collection_data = read(local(collection_path, 'assets/source'))
+        if collection_data.get('schema') != 'woh_approved_scene_package_v1':
+            raise ValueError('Unsupported additional scene collection: ' + collection_path)
+        for record in collection_data['records']:
+            key = record['asset_key']
+            pair = (record['room'], record['state'])
+            if (record.get('approval') != 'approved' or key in selected or
+                    key != 'room-%d-state-%d' % pair):
+                raise ValueError('Invalid or duplicate approved package selection: ' + key)
+            expected.add(pair)
+            package_records[key] = record
+            selected[key] = (record, 'approved-package')
     for row in pairs['scene'].values():
-        record=selected.get(row['id'][:-4])
+        pair = (row['room'], row['state'])
+        selected_record=selected.get(row['id'][:-4])
+        record, collection_kind = selected_record if selected_record else (None, None)
         if row.get('size') != [256,159] or row.get('mode') != 'yae' or row.get('yjk_quality') != 'optimized' or row.get('resample') != 'box':
             raise ValueError('Unsupported scene conversion recipe: '+row['id'])
-        if record:
+        if record and collection_kind == 'white-house':
             approved=(ROOT/record['original'] if completed else ROOT/'assets/source/white-house'/record['original']).resolve()
             if local(row['source'])!=approved or row['crop_box']!=record['crop_box']:
                 raise ValueError('Scene crop/source differs from hotspot coordinate reference: '+row['id'])
             if completed and sha(approved) != record['original_sha256']:
                 raise ValueError('Approved scene source changed: ' + row['id'])
+        elif record and collection_kind == 'approved-package':
+            approved = local(record['source'], 'assets/source')
+            mismatches = []
+            if local(row['source']) != approved: mismatches.append('source path')
+            if row['crop_box'] != record['crop_box']: mismatches.append('crop')
+            if row['specification'] != record['specification']: mismatches.append('specification')
+            if sha(approved) != record['source_sha256']: mismatches.append('source hash')
+            if pairs['hotspots'][pair]['source'] != record['hotspot_json']: mismatches.append('hotspot path (' + repr(pairs['hotspots'][pair]['source']) + ' != ' + repr(record['hotspot_json']) + ')')
+            if sha(local(record['hotspot_json'], 'assets/source')) != record['hotspot_sha256']: mismatches.append('hotspot hash')
+            if mismatches:
+                raise ValueError('Approved package provenance differs (' + ', '.join(mismatches) + '): ' + row['id'])
+            if (record['specification_sha256'] != sha(local(record['specification'], 'assets/source/art-direction')) or
+                    record['rgb_preview_sha256'] != sha(local(record['rgb_preview'], 'assets'))):
+                raise ValueError('Approved package specification/preview changed: ' + row['id'])
+            if record.get('render_source'):
+                render_source = local(record['render_source'], 'assets')
+                if (row.get('render_source') != record['render_source'] or
+                        row.get('render_crop_box') != record.get('render_crop_box') or
+                        sha(render_source) != record.get('render_source_sha256')):
+                    raise ValueError('Approved preview render input changed: ' + row['id'])
+                from PIL import Image
+                with Image.open(render_source) as preview:
+                    if preview.size != (256, 159) or preview.mode not in ('RGB', 'RGBA') or record['render_crop_box'] != [0, 0, 256, 159]:
+                        raise ValueError('Invalid approved preview render input: ' + row['id'])
+            if record.get('observations'):
+                if sha(local(record['observations'], 'assets/source')) != record['observations_sha256']:
+                    raise ValueError('Approved package observations changed: ' + row['id'])
         elif completed:
             raise ValueError('Scene absent from approved collection: ' + row['id'])
+    if package_records and {(r['room'], r['state']) for r in package_records.values()} - pairs['scene'].keys():
+        raise ValueError('An approved additional collection pair is not declared in resources')
     if not expected <= pairs['scene'].keys():
         raise ValueError('Missing mapped pilot scene')
     for p in manifest['unbound_concepts']:
         if read(local(p))['state'] is not None:
             raise ValueError('Concept unexpectedly acquired a runtime state')
     extras = {p.resolve() for p in (ROOT / 'assets/runtime').rglob('*') if p.is_file()} - paths
+    # The music's 16 kHz master (<id>-16k.pcm) stays beside the packed stream.
+    extras -= {(ROOT / r['path']).with_name(Path(r['path']).stem + '-16k.pcm').resolve()
+               for r in manifest['resources'] if r['type'] == 'music'}
     if extras:
         raise ValueError('Orphan/unexpected runtime files: ' + ', '.join(str(p.relative_to(ROOT)) for p in extras))
     return pairs
@@ -154,30 +202,74 @@ def completion_validator(manifest):
     Completion tables use their own saved observations and the same WHT1 format.
     Both paths reject changes to reviewed geometry, commands and provenance.
     """
-    if not manifest.get('scene_collection'):
+    if not manifest.get('scene_collection') and not manifest.get('additional_scene_collections'):
         return None
-    collection = read(local(manifest['scene_collection'], 'assets/source'))
-    if collection.get('schema') != 'woh_white_house_completion_v1':
-        raise ValueError('Unsupported selected scene collection')
-    path = ROOT/'tools/scene-images/build_white_house_completion.py'
-    spec = importlib.util.spec_from_file_location('woh_completion', path)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    observations_path = local(manifest['scene_collection']).parent/'observations.json'
-    observations = read(observations_path)
-    records = {r['asset_key']: r for r in collection['records']}
-    source = module.Source(ROOT/'vendor/infocom-zork1')
     import jsonschema
     schema = read(ROOT/'schemas/scene-hotspots-v1.schema.json')
+    checks = {}
+    if manifest.get('scene_collection'):
+        collection = read(local(manifest['scene_collection'], 'assets/source'))
+        if collection.get('schema') != 'woh_white_house_completion_v1':
+            raise ValueError('Unsupported selected scene collection')
+        path = ROOT/'tools/scene-images/build_white_house_completion.py'
+        spec = importlib.util.spec_from_file_location('woh_completion', path)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        observations_path = local(manifest['scene_collection']).parent/'observations.json'
+        observations = read(observations_path)
+        records = {r['asset_key']: r for r in collection['records']}
+        source = module.Source(ROOT/'vendor/infocom-zork1')
+        for key, record in records.items():
+            def check_white_house(scene, key=key, record=record):
+                if scene.get('asset_key') != key:
+                    return
+                jsonschema.validate(scene, schema)
+                expected = module.hotspot_scene(record, observations['scenes'][key], source, observations_path)
+                if scene != expected:
+                    raise ValueError('Hotspots differ from reviewed source/vision observations: ' + key)
+            checks[key] = check_white_house
+    for collection_path in manifest.get('additional_scene_collections', []):
+        collection = read(local(collection_path, 'assets/source'))
+        if collection.get('schema') != 'woh_approved_scene_package_v1':
+            raise ValueError('Unsupported additional scene collection: ' + collection_path)
+        for record in collection['records']:
+            key = record['asset_key']
+            source_path = local(record['hotspot_json'], 'assets/source')
+            if sha(source_path) != record['hotspot_sha256']:
+                raise ValueError('Approved hotspot source changed: ' + key)
+            reviewed = read(source_path)
+            def check_approved(scene, key=key, record=record, reviewed=reviewed):
+                if scene.get('asset_key') != key:
+                    return
+                # Older reviewed batches contain additive provenance keys that
+                # predate the current JSON Schema's closed provenance object.
+                # WHT1 encoding and the strict package identity checks below
+                # validate every runtime-consumed field without discarding them.
+                encode(scene)
+                if scene != reviewed:
+                    raise ValueError('Hotspots differ from approved package source: ' + key)
+                image = scene.get('image', {})
+                if (scene.get('binding') != 'mapped' or
+                        (scene.get('room'), scene.get('state')) != (record['room'], record['state']) or
+                        image.get('original_path') != record['source'] or
+                        image.get('original_sha256') != record['source_sha256'] or
+                        image.get('crop_box') != record['crop_box'] or
+                        image.get('path') != record['rgb_preview'] or
+                        image.get('sha256') != record['rgb_preview_sha256']):
+                    raise ValueError('Approved hotspot source/image association differs: ' + key)
+                localization = scene.get('localization', {})
+                if record.get('observations'):
+                    if (localization.get('observations') != record['observations'] or
+                            (localization.get('observations_sha256') and
+                             localization['observations_sha256'] != record['observations_sha256'])):
+                        raise ValueError('Approved hotspot observation link differs: ' + key)
+            checks[key] = check_approved
 
     def check(scene):
-        key = scene['asset_key']
-        if key not in records:
-            raise ValueError('Hotspots absent from approved collection: ' + key)
-        jsonschema.validate(scene, schema)
-        expected = module.hotspot_scene(records[key], observations['scenes'][key], source, observations_path)
-        if scene != expected:
-            raise ValueError('Hotspots differ from reviewed source/vision observations: ' + key)
+        key = scene.get('asset_key')
+        if key not in checks:
+            raise ValueError('Hotspots absent from an approved collection: ' + str(key))
+        checks[key](scene)
     return check
 
 
@@ -196,7 +288,8 @@ def build_rows(manifest, sdk, build, rebuild):
     for row in manifest['resources']:
         source, output = local(row['source']), local(row['path'])
         kind = row['type']
-        dependencies = {'source': sha(source), 'recipe': row}
+        render_source = local(row.get('render_source', row['source']))
+        dependencies = {'source': sha(source), 'render_source': sha(render_source), 'recipe': row}
         if kind == 'scene':
             dependencies.update(encoder=sha(encoder), pillow=Image.__version__)
         fingerprint = hashlib.sha256(json.dumps(dependencies, sort_keys=True).encode()).hexdigest()
@@ -222,8 +315,8 @@ def build_rows(manifest, sdk, build, rebuild):
                 write_changed(output, data); changed.append(row['id'])
         elif kind == 'scene' and (rebuild or not output.exists() or previous.get(row['id']) != {'input': fingerprint, 'output': sha(output)}):
             # Use the recorded approved crop, never the converter's default crop.
-            with Image.open(source) as image:
-                box = row['crop_box']
+            with Image.open(render_source) as image:
+                box = row.get('render_crop_box', row['crop_box']) if row.get('render_source') else row['crop_box']
                 if not (0 <= box[0] < box[2] <= image.width and 0 <= box[1] < box[3] <= image.height):
                     raise ValueError('Invalid approved crop')
                 image = image.convert('RGB').crop(box).resize((256, 159), Image.Resampling.BOX)
@@ -257,7 +350,6 @@ def build_rows(manifest, sdk, build, rebuild):
 
 
 def generated_header(manifest, pairs, path):
-    rows = sorted(pairs['scene'].items())
     story = next(r['id'] for r in manifest['resources'] if r['type'] == 'story')
     title = next(r['id'] for r in manifest['resources'] if r.get('role') == 'title')
     bound = max(local(r['path']).stat().st_size for r in pairs['hotspots'].values())
@@ -267,17 +359,72 @@ def generated_header(manifest, pairs, path):
             f'#define WOH_TITLE_RESOURCE "{title}"\n'
             f'#define WOH_STORY_RESOURCE "{story}"\n#define WOH_HOTSPOT_BYTES {bound}u\n'
             + (f'#define WOH_MUSIC_RESOURCE "{music[0]}"\n' if music else '') +
-            'typedef struct { uint16_t room, state; const char *image; } scene_key_t;\n'
-            'static const scene_key_t scene_keys[] = {\n')
-    for (room, state), row in rows:
-        # Declaration validation guarantees the same base name for image/WHT.
-        # Avoid keeping both full names in the limited resident constant area.
-        text += f'    {{{room}u,{state}u,"{row["id"]}"}},\n'
-    text += '};\n#define WOH_SCENE_COUNT %du\n#endif\n' % len(rows)
+            f'#define WOH_SCENE_TABLE_RESOURCE "{SCENE_TABLE}"\n'
+            '#endif\n')
     write_changed(path, text.encode())
 
 
-def pack(manifest, sdk, archive, build):
+SCENE_TABLE = 'scenes.tbl'
+PRELOAD = ROOT / 'tools/scene-images/automation/queue.json'
+
+
+def scene_table(pairs):
+    """The game's scene table (WST1, little-endian), packed as SCENE_TABLE:
+    game data only, no archive offsets, indices or sizes.  Header
+    {"WST1", scenes u8, rooms u8, prefetch u16}; scene rows {room u8,
+    state u8, image u8 (the first scene row with the same native image)},
+    grouped by room in its asset_order; room rows by room number {room u8,
+    first scene u8, states u8, prefetch count u8, prefetch offset u16};
+    the prefetch lists (scene indices, endgame destinations last) from
+    /preload of queue.json.  The resource name of a row is
+    room-R-state-S.img (and .wht)."""
+    plan = read(PRELOAD)['preload']
+    assets = {a['asset_key']: a for a in plan['assets']}
+    rooms = sorted(plan['rooms'], key=lambda r: r['runtime_room'])
+    scenes, index, first_image = [], {}, {}
+    for room in rooms:
+        for key in room['asset_order']:
+            a = assets[key]
+            pair = (a['runtime_room'], a['runtime_state'])
+            if pair not in pairs['scene'] or key != 'room-%d-state-%d' % pair:
+                raise ValueError('Preload plan names an undeclared scene: ' + key)
+            index[key] = len(scenes)
+            image = first_image.setdefault(a['native_sha256'], len(scenes))
+            scenes.append((pair[0], pair[1], image))
+    if len(scenes) != len(pairs['scene']) or len(scenes) > 255 or len(rooms) > 255:
+        raise ValueError('Preload plan and declared scenes differ')
+    prefetch = b''
+    rows = b''
+    for room in rooms:
+        order = [index[k] for k in room.get('prefetch_asset_order', [])]
+        endgame = [assets[k]['defer_until_endgame'] for k in room.get('prefetch_asset_order', [])]
+        if endgame != sorted(endgame):
+            raise ValueError('Endgame prefetch not last: room %d' % room['runtime_room'])
+        first = index[room['asset_order'][0]]
+        if room['runtime_room'] > 255 or len(order) > 255:
+            raise ValueError('Scene table field overflow: room %d' % room['runtime_room'])
+        rows += struct.pack('<BBBBH', room['runtime_room'], first, len(room['asset_order']),
+                            len(order), len(prefetch))
+        prefetch += bytes(order)
+    body = b''.join(struct.pack('<BBB', *s) for s in scenes)
+    data = struct.pack('<4sBBH', b'WST1', len(scenes), len(rooms), len(prefetch)) + body + rows + prefetch
+    if len(data) > 8192 - 1024:
+        raise ValueError('Scene table exceeds its cache page')
+    return data, scenes
+
+
+def check_scene_table(data, scenes, names):
+    """Every row of the packed table names a packed image and hotspot table."""
+    magic, count, _, _ = struct.unpack_from('<4sBBH', data)
+    if magic != b'WST1' or count != len(scenes):
+        raise ValueError('Packed scene table differs')
+    for room, state, image in scenes:
+        key = 'room-%d-state-%d' % (room, state)
+        if key + '.img' not in names or key + '.wht' not in names or scenes[image][2] != image:
+            raise ValueError('Scene table row not in the archive: ' + key)
+
+
+def pack(manifest, sdk, archive, build, table):
     tool = sdk / 'tools/kres'
     if not tool.is_file():
         raise ValueError('SDK tools/kres is missing; install the current SDK')
@@ -287,6 +434,7 @@ def pack(manifest, sdk, archive, build):
         stage = Path(temp)/'stage'; stage.mkdir()
         for row in sorted(manifest['resources'], key=lambda r: r['id'].encode('ascii')):
             shutil.copyfile(local(row['path']), stage/row['id'])
+        (stage/SCENE_TABLE).write_bytes(table[0])
         result = Path(temp)/'WOH.KPR'
         subprocess.run([str(tool), 'pack', str(stage), str(result)], check=True)
         subprocess.run([str(tool), 'verify', str(result)], check=True)
@@ -295,8 +443,11 @@ def pack(manifest, sdk, archive, build):
         extracted = Path(temp)/'unpacked'
         subprocess.run([str(tool), 'unpack', str(result), str(extracted)], check=True)
         actual = {p.name for p in extracted.iterdir()}
-        if actual != {r['id'] for r in manifest['resources']}:
+        if actual != {r['id'] for r in manifest['resources']} | {SCENE_TABLE}:
             raise ValueError('KRES catalog differs from explicit selection')
+        if (extracted/SCENE_TABLE).read_bytes() != table[0]:
+            raise ValueError('KRES payload differs: ' + SCENE_TABLE)
+        check_scene_table(table[0], table[1], actual)
         for row in manifest['resources']:
             if sha(extracted/row['id']) != sha(local(row['path'])):
                 raise ValueError('KRES payload differs: ' + row['id'])
@@ -317,7 +468,7 @@ def main():
     manifest = read(args.manifest)
     pairs, changed = build_rows(manifest, args.sdk, args.build, args.rebuild_images)
     generated_header(manifest, pairs, args.build/'resource_names.h')
-    pack(manifest, args.sdk, args.archive, args.build)
+    pack(manifest, args.sdk, args.archive, args.build, scene_table(pairs))
     report = {'schema': 'woh_resource_build_v1', 'resources': len(manifest['resources']),
               'mapped_scenes': len(pairs['scene']), 'unbound_packaged': 0,
               'archive_sha256': sha(args.archive), 'archive_bytes': args.archive.stat().st_size,

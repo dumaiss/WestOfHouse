@@ -43,7 +43,12 @@ def build(output, baseline=False, dictionary=None):
         (source/path.name).write_text(text)
     if not baseline:
         dictionary = Path(dictionary or ROOT/'generated-room-states/room-states.yaml')
-        text, mapping = generate(yaml.safe_load(dictionary.read_text()))
+        recognition = yaml.safe_load(dictionary.read_text())
+        for room in recognition['rooms']:
+            for name, expected in room.get('recognition_domain', {}).get('source_hashes', {}).items():
+                if Path(name).name != name or hashlib.sha256((original / name).read_bytes()).hexdigest() != expected:
+                    raise ValueError('Recognition domain source proof is stale: ' + room['id'] + '/' + name)
+        text, mapping = generate(recognition)
         generated = ROOT/'generated-zil'
         generated.mkdir(exist_ok=True)
         (generated/'woh-states.zil').write_text(text)

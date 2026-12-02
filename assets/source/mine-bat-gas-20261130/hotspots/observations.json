@@ -1,0 +1,162 @@
+{
+  "schema": "woh_hotspot_visual_observations_v1",
+  "method": "Vision inspection of exact final 256x159 RGB previews; rectangles estimated directly in preview pixels.",
+  "scenes": {
+    "room-222-state-1": {
+      "image_sha256": "1fa077a7d18792d443d744b9469b2952df84555a5d91a8bbd3441aaf8af156d5",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "BAT",
+          "label": "Bat",
+          "rect": [
+            85,
+            0,
+            69,
+            29
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The bat is visibly identifiable in the final crop and aligns with the source room presentation."
+        },
+        {
+          "id": "h2",
+          "object_id": "JADE",
+          "label": "Jade",
+          "rect": [
+            131,
+            119,
+            25,
+            27
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The jade is visibly identifiable in the final crop and aligns with the source room presentation."
+        },
+        {
+          "id": "h3",
+          "object_id": "EXIT-SOUTH",
+          "label": "South",
+          "rect": [
+            21,
+            39,
+            68,
+            91
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The south is visibly identifiable in the final crop and aligns with the source room presentation."
+        },
+        {
+          "id": "h4",
+          "object_id": "EXIT-EAST",
+          "label": "East",
+          "rect": [
+            203,
+            27,
+            53,
+            108
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The east is visibly identifiable in the final crop and aligns with the source room presentation."
+        }
+      ],
+      "unresolved": [
+        {
+          "object_id": "BAT",
+          "status": "position_only",
+          "detail": "Bat is visible as an actor; no interaction beyond ordinary examination is localized."
+        }
+      ]
+    },
+    "room-22-state-1": {
+      "image_sha256": "fa5b2c1f7159a2a8f88c49251e305ccbecc980aab3a1763ad40f17b8c4a53e81",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-DOWN",
+          "label": "Down",
+          "rect": [
+            0,
+            85,
+            53,
+            66
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The down is visibly identifiable in the final crop and aligns with the source room presentation."
+        },
+        {
+          "id": "h2",
+          "object_id": "EXIT-SOUTH",
+          "label": "South",
+          "rect": [
+            203,
+            17,
+            53,
+            109
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The south is visibly identifiable in the final crop and aligns with the source room presentation."
+        }
+      ],
+      "unresolved": []
+    },
+    "room-124-state-1": {
+      "image_sha256": "9e05a4ee3e59e20dc1650a319f6262c63e5dc16917b403c8748074ee71321e1b",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "STAIRS",
+          "label": "Stairs",
+          "rect": [
+            0,
+            21,
+            67,
+            103
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The stairs is visibly identifiable in the final crop and aligns with the source room presentation."
+        },
+        {
+          "id": "h2",
+          "object_id": "EXIT-EAST",
+          "label": "East",
+          "rect": [
+            174,
+            21,
+            82,
+            117
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The east is visibly identifiable in the final crop and aligns with the source room presentation."
+        },
+        {
+          "id": "h3",
+          "object_id": "BRACELET",
+          "label": "Bracelet",
+          "rect": [
+            84,
+            124,
+            45,
+            27
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The bracelet is visibly identifiable in the final crop and aligns with the source room presentation."
+        }
+      ],
+      "unresolved": [
+        {
+          "object_id": "EXIT-UP",
+          "status": "unseen",
+          "detail": "Source exit up to SMELLY-ROOM is not separately visible in this image."
+        }
+      ]
+    }
+  }
+}

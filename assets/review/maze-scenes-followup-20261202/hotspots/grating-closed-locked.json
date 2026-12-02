@@ -1,0 +1,89 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 57,
+  "state": null,
+  "room_name": "GRATING-ROOM",
+  "binding": "unbound-concept",
+  "asset_key": "room-57-state-unbound",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/maze-scenes-followup-20261202/rgb/grating-closed-locked.png",
+    "sha256": "2928090f4d06bc3a2463d4d75d7087e02363596ce7afd82bb84e9b479efaea31",
+    "original_path": "assets/source/maze-scenes-followup-20261202/originals/grating-closed-locked.png",
+    "original_sha256": "2e9e62991f8afe0e65f3d752c49dcfdca3f8a96a7e47c031517fac08a40f69d8",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "coordinate_reference": "final 256x159 RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "GRATE",
+      "label": "Grate",
+      "rect": [
+        72,
+        0,
+        122,
+        47
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "Locked overhead grate is clearly visible.",
+      "actions": [
+        {
+          "label": "LOOK",
+          "command": "look at grate",
+          "source_refs": [
+            "SRC-OBJECT-GRATE"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 301
+          },
+          "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+        },
+        {
+          "label": "OPEN",
+          "command": "open grate",
+          "source_refs": [
+            "SRC-OBJECT-GRATE"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 337
+          },
+          "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+        }
+      ],
+      "provenance": {
+        "pointer": "/objects",
+        "source_refs": [
+          "SRC-OBJECT-GRATE"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Visual inspection of the final 256x159 RGB crops; directional commands cite the source room exits; no unsupported direction-to-opening correspondence is inferred. Parser commands were checked against source syntax, not exercised in a running game.",
+    "observations": "assets/source/maze-scenes-followup-20261202/metadata/visual-observations.json",
+    "observations_sha256": "95c6848b5a91a8b55dfa542742a8ee3a868e85f7bc8a96996caa0ece08d5ada2"
+  },
+  "provenance": {
+    "scene_file": "vendor/infocom-zork1/1dungeon.zil",
+    "scene_sha256": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+    "phase1_specification": "assets/source/art-direction/rooms/GRATING-ROOM/room.json",
+    "pilot_manifest": "assets/source/maze-scenes-followup-20261202/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766"
+    }
+  },
+  "overlap_policy": "No regions; no overlap."
+}

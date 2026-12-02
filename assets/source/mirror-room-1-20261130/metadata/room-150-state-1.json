@@ -1,0 +1,70 @@
+{
+  "asset_key": "room-150-state-1",
+  "room": "MIRROR-ROOM-1",
+  "runtime_room": 150,
+  "runtime_state": 1,
+  "symbolic_state": "LOOK-09722ADD1423",
+  "tool": "imagegen.imagegen",
+  "operation": "generate",
+  "image_call": 1,
+  "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-6c52bcf1-7c24-41fb-a1c4-c87bdf554334.png",
+  "selected_original": "assets/source/mirror-room-1-20261130/originals/room-150-state-1.png",
+  "original_sha256": "296b4a707642cd50d10c6c897cf225012dd210e314d398572fbe7763f1975a14",
+  "original_dimensions": [
+    1591,
+    989
+  ],
+  "prompt_file": "assets/source/mirror-room-1-20261130/prompts/room-150-state-1.md",
+  "prompt_sha256": "d7fbeca4445d8ad038533bc87848a71fd1269c03d68c06abbcf192fadf846709",
+  "source_spec": "assets/source/art-direction/rooms/MIRROR-ROOM-1/states/1.json",
+  "source_spec_sha256": "fdb808870367f6b377be293ef59265343e4517c2863f246e6861bd6c37a54faa",
+  "room_specification": "assets/source/art-direction/rooms/MIRROR-ROOM-1/room.json",
+  "room_specification_sha256": "549b18c4f119bccfcee79526720d20cc26bbc776ed2f6db4ede4bc18490100dc",
+  "scene_facts": "assets/source/scene-facts/mirror-room-1.scene.json",
+  "scene_facts_sha256": "195e311b5f87c9282811b65e1478dcf5b62e641c9db47d4432078b1554b009f4",
+  "reference_roles": [
+    {
+      "path": "assets/source/mirror-room-2-20261129/originals/room-152-state-2.png",
+      "sha256": "416b4d2e5e92cf12f630d9daa2cbd737830121e5de9f0180631a289d269eaf80",
+      "role": "continuity check only: pale stone, tall mirror frame and restrained reflected light; not sent to the generation tool"
+    }
+  ],
+  "crop_box": [
+    0,
+    0,
+    1591,
+    988
+  ],
+  "rgb_preview_path": "assets/review/mirror-room-1-20261130/previews/rgb/room-150-state-1.png",
+  "rgb_preview_sha256": "6a363ec8a96630ef99277049e0e4581e06e9af7f0aa8d4317e73fc7f0e7cf368",
+  "rgb_preview_dimensions": [
+    256,
+    159
+  ],
+  "yjk_path": "assets/source/mirror-room-1-20261130/kimg-yjk/room-150-state-1.img",
+  "yjk_sha256": "a484fd96a6fd59f6454d49750bb6f62872dc45f03fc2d9bc922f9091e1ddd855",
+  "yjk_preview_path": "assets/review/mirror-room-1-20261130/previews/yjk/room-150-state-1.png",
+  "yjk_preview_sha256": "b823e3048c6b6e5eff8417f451f069942d355ab4445c135496e861aca6a51d15",
+  "yae_path": "assets/source/mirror-room-1-20261130/kimg-yae/room-150-state-1.img",
+  "yae_sha256": "140ebce62d95f67b60ddf86d4b2ac439e4d46db727dc283edcbd66f2a60debde",
+  "yae_preview_path": "assets/review/mirror-room-1-20261130/previews/yae/room-150-state-1.png",
+  "yae_preview_sha256": "200545487d41e316cb9bdfc0e7d6578c8bcde491142b6abdd7292b600754bc31",
+  "encoder": "/home/kitamura/Documents/ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "encoder_options": {
+    "mode": [
+      "yjk",
+      "yae"
+    ],
+    "size": [
+      256,
+      159
+    ],
+    "resample": "box",
+    "yjk_quality": "optimized"
+  },
+  "status": "approved",
+  "hotspot_json": "assets/source/mirror-room-1-20261130/hotspots/scenes/room-150-state-1.json",
+  "hotspot_binary": "assets/source/mirror-room-1-20261130/hotspots/binary/room-150-state-1.wht",
+  "hotspot_sha256": "dbe0d77f38f1fd42e59d371da998d8d2703478de1636376ff4008a8514e942b5"
+}

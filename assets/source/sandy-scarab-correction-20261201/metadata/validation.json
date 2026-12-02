@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scarab_correction_acceptance_v1",
+  "status": "passed",
+  "runtime_pair": [
+    126,
+    6
+  ],
+  "restored_pair": [
+    126,
+    1
+  ],
+  "scene_pairs": 205,
+  "rooms": 110,
+  "resources": 413,
+  "new_image_calls": 1,
+  "all_existing_state_numbers_preserved": true,
+  "other_resource_declarations_unchanged": true,
+  "restored_initial_native_matches_original": true,
+  "story_and_binding_hashes_match": true,
+  "queue_input_hashes_match": true,
+  "sdk_archive_verify_unpack_byte_comparison": "413 of 413 payloads",
+  "sdk_executable_validation": "passed in normal app bundle",
+  "tests_run": false,
+  "unresolved_questions": [],
+  "archive_sha256": "9d3c67a97876da1dc6dcc79f5846e0d646b240652fbbe27d97ced0d063fed3b5",
+  "exe_sha256": "d403d0b237eb44423a284a5bf94af3760f483b59be47ab44936e35e7a65c9bd7",
+  "queue_sha256": "8f10cb03804f91c797d7cd9af9b6c36b3b48df414421e0a3e00f6db18f2139a1"
+}

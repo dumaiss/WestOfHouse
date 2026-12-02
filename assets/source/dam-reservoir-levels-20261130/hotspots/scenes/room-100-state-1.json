@@ -1,0 +1,153 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 100,
+  "state": 1,
+  "room_name": "RESERVOIR",
+  "binding": "mapped",
+  "asset_key": "room-100-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/dam-reservoir-levels-20261130/previews/rgb/room-100-state-1.png",
+    "sha256": "3019ccace555a23a61bdc74cd002b6ba04b32faf30d093476346c3a41edf9e28",
+    "original_path": "assets/source/dam-reservoir-levels-20261130/originals/room-100-state-1.png",
+    "original_sha256": "9a99d1d67aac92eaa14f86cb4bb850aec02198d5a0b25fcb049a2874468da888",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "label": "North",
+      "rect": [
+        0,
+        54,
+        54,
+        39
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "North bank is visible on the left side of the basin.",
+      "actions": [
+        {
+          "label": "North",
+          "command": "north",
+          "source_refs": [
+            "SRC-ROOM-RESERVOIR"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits",
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-SOUTH",
+      "label": "South",
+      "rect": [
+        196,
+        53,
+        60,
+        45
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "South bank is visible on the right side of the basin.",
+      "actions": [
+        {
+          "label": "South",
+          "command": "south",
+          "source_refs": [
+            "SRC-ROOM-RESERVOIR"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits",
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR"
+        ]
+      }
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-UP",
+      "label": "Upstream",
+      "rect": [
+        58,
+        12,
+        39,
+        41
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Rock cleft with a small upstream trickle is visible at the far end.",
+      "actions": [
+        {
+          "label": "Upstream",
+          "command": "up",
+          "source_refs": [
+            "SRC-ROOM-RESERVOIR"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "label": "W",
+          "command": "west",
+          "source_refs": [
+            "SRC-ROOM-RESERVOIR"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits",
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Vision inspection of selected original and actual final 256x159 RGB preview.",
+    "observations": "assets/source/dam-reservoir-levels-20261130/hotspots/observations.json"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/reservoir.scene.json",
+    "scene_sha256": "9e6ed14c2122d116d67f7c5a7281bc94e2f7cbf24d258679193d28dbc4c08ab6",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7"
+    },
+    "phase1_specification": "assets/source/art-direction/rooms/RESERVOIR/states/1.json"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

@@ -1,0 +1,141 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 96,
+  "state": 1,
+  "room_name": "ENGRAVINGS-CAVE",
+  "binding": "mapped",
+  "asset_key": "room-96-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/caves-underground-20261130/previews/rgb/room-96-state-1.png",
+    "sha256": "bbeea6b7cf7c7ba0895426f4e7ddba0c62c343b868589750028e7eb447e07f05",
+    "original_path": "assets/source/caves-underground-20261130/originals/room-96-state-1.png",
+    "original_sha256": "ee908f2bc1e800b373c3cc57d00faa62269cd524eebd0d52f54375922bb5835a",
+    "crop_box": [
+      0,
+      0,
+      1590,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "ENGRAVINGS",
+      "label": "Engravings",
+      "rect": [
+        59,
+        28,
+        142,
+        71
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Shallow carved marks occupy the central wall in the final RGB crop; no lettering is legible.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine engravings",
+          "source_refs": [
+            "SRC-OBJECT-ENGRAVINGS"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "expression": "EXAMINE OBJECT = V-EXAMINE"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-ENGRAVINGS"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-NW",
+      "label": "NW",
+      "rect": [
+        0,
+        39,
+        46,
+        84
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Northwest passage mouth visible on the left beneath the low ceiling.",
+      "actions": [
+        {
+          "label": "NW",
+          "command": "nw",
+          "source_refs": [
+            "SRC-ROOM-ENGRAVINGS-CAVE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-ENGRAVINGS-CAVE"
+        ]
+      }
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-EAST",
+      "label": "East",
+      "rect": [
+        211,
+        42,
+        45,
+        76
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "East passage mouth visible on the right beneath the low ceiling.",
+      "actions": [
+        {
+          "label": "E",
+          "command": "east",
+          "source_refs": [
+            "SRC-ROOM-ENGRAVINGS-CAVE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-ENGRAVINGS-CAVE"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Vision inspection of the selected original and final RGB preview; coordinates estimated directly in preview pixels.",
+    "observations": "assets/source/caves-underground-20261130/hotspots/observations.json"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/engravings-cave.scene.json",
+    "scene_sha256": "f0f06ccda5cb28b5d611e6dcc11c50698a8cc661c1f11464da320e11e2257116",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766"
+    },
+    "phase1_specification": "assets/source/art-direction/rooms/ENGRAVINGS-CAVE/states/1.json"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

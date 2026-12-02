@@ -1,0 +1,108 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 23,
+  "state": 1,
+  "room_name": "SQUEEKY-ROOM",
+  "binding": "mapped",
+  "asset_key": "room-23-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/mine-entrance-set-20261130/previews/rgb/room-23-state-1.png",
+    "sha256": "341ed093c94e89d528ac131a91fda89a017088bd93951bef9caf036eaa03c955",
+    "original_path": "assets/source/mine-entrance-set-20261130/originals/room-23-state-1.png",
+    "original_sha256": "2264077041aa6ffecde5ae9eb9c04af63514153550d414279e90cfb1163cc248",
+    "crop_box": [
+      0,
+      0,
+      1590,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "label": "North",
+      "rect": [
+        69,
+        24,
+        58,
+        94
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The north passage is visible in the final crop and matches the source exit to BAT-ROOM.",
+      "actions": [
+        {
+          "label": "North",
+          "command": "north",
+          "source_refs": [
+            "SRC-ROOM-SQUEEKY-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-SQUEEKY-ROOM"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-EAST",
+      "label": "East",
+      "rect": [
+        196,
+        27,
+        60,
+        104
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The east passage is visible in the final crop and matches the source exit to MINE-ENTRANCE.",
+      "actions": [
+        {
+          "label": "East",
+          "command": "east",
+          "source_refs": [
+            "SRC-ROOM-SQUEEKY-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-SQUEEKY-ROOM"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Vision inspection of exact final 256x159 RGB previews; hotspot rectangles estimated directly in preview pixels.",
+    "observations": "assets/source/mine-entrance-set-20261130/hotspots/observations.json",
+    "observations_sha256": "b7a3e3b277f705552ebc54f2e59aab1ccf1c76e6fd4a1207dd7c3888e86a03be"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/squeeky-room.scene.json",
+    "scene_sha256": "6ab1270f27f5dea5a38be755f931ad3bb288242a5eaa006d253bb9dddc42af53",
+    "phase1_specification": "assets/source/art-direction/rooms/SQUEEKY-ROOM/states/1.json",
+    "phase1_specification_sha256": "d4757dd63305f94df952d562ef08a680c15bd875192b148bdfdfa6b7b1c7b4be"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

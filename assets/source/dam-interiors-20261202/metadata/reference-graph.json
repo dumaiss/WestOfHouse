@@ -1,0 +1,29 @@
+{
+  "schema": "woh_scene_reference_graph_v1",
+  "records": {
+    "dam-lobby-initial": {
+      "original": "assets/source/dam-interiors-20261202/originals/dam-lobby.png",
+      "original_sha256": "8c299a2835ccabe3de92560be3a71dc93136dd113a09a1f5902b0c8b633944ae",
+      "reference": "assets/source/dam-stream-upper-20261129/originals/room-215-state-1.png",
+      "reference_sha256": "ca36afa70b5b6ff049a1acbfc48bf27ec7cccc1ad9977ba3e1d003642be2bd3c",
+      "prompt": "assets/source/dam-interiors-20261202/prompts/dam-lobby-correction.md",
+      "prompt_sha256": "fd84552beaa2fad80845e003cdb62715beaecd313b8d9d915efdc827e55b84d9"
+    },
+    "maintenance-dry": {
+      "original": "assets/source/dam-interiors-20261202/originals/maintenance-dry.png",
+      "original_sha256": "d7e638a46a3be7790cfd31ab4cb8aa3404f6858f97e24c3ceaeac777689d8fbf",
+      "reference": "assets/source/dam-interiors-20261202/originals/dam-lobby.png",
+      "reference_sha256": "8c299a2835ccabe3de92560be3a71dc93136dd113a09a1f5902b0c8b633944ae",
+      "prompt": "assets/source/dam-interiors-20261202/prompts/maintenance-dry.md",
+      "prompt_sha256": "8d97c815272e1a220dc11341b22a3ab47b720f16c8481019f3d0ebe6337ed5f3"
+    },
+    "maintenance-dark": {
+      "original": "assets/source/dam-interiors-20261202/originals/maintenance-dark.png",
+      "original_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "reference": null,
+      "reference_sha256": null,
+      "prompt": "assets/source/dam-interiors-20261202/prompts/maintenance-dark.md",
+      "prompt_sha256": "5b8f1fcad2c950eb1a88dd22f8009a815b8a6691cc74e5adbacba1319f473506"
+    }
+  }
+}

@@ -193,3 +193,17 @@ Living Room, plus observation kinds, ordered mutations, boolean conditions,
 unsupported source, contradictions, overlaps, coverage, strict mode, optional
 comparison isolation, valid YAML/schema and full-corpus determinism. See
 [DESIGN](DESIGN.md) for source-analysis boundaries.
+
+## Completed artwork partitions
+
+The nine remaining handoff rooms use source-pinned projections in
+`reviewed_rooms.py`. All 110 rooms now validate, with 205 image states. Portable
+contents and transient action replies remain supporting context; fixed room
+mechanisms and ordered LOOK branches remain explicit. At user request, Sandy Cave
+has a revealed-scarab view gated by counter 3, immediate room parent and cleared
+INVISIBLE; taking the scarab restores the empty deepest-hole view. `recognition_domain` records a source-proven
+normal-input domain for Sandy Cave and Maintenance Room. Validation checks
+coverage inside that domain, and the emitted resolver guards every predicate so
+observations outside it return state 0. The story builder verifies the pinned
+source hashes before compiling a dictionary with such a domain. Maintenance
+water bands use the reported height before the event increments the level.

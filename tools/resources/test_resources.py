@@ -68,16 +68,31 @@ class ResourceTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             folder=Path(temp);archive=folder/'WOH.KPR'
             pairs,changed=build.build_rows(self.manifest,sdk,folder,False)
-            build.pack(self.manifest,sdk,archive,folder)
+            build.pack(self.manifest,sdk,archive,folder,build.scene_table(pairs))
             digest=build.sha(archive)
             runtime={r['id']:(build.local(r['path']).stat().st_mtime_ns,build.sha(build.local(r['path']))) for r in self.manifest['resources']}
             pairs,changed=build.build_rows(self.manifest,sdk,folder,False)
             self.assertEqual(changed,[])
-            build.pack(self.manifest,sdk,archive,folder)
+            build.pack(self.manifest,sdk,archive,folder,build.scene_table(pairs))
             self.assertEqual(digest,build.sha(archive))
             for row in self.manifest['resources']:
                 p=build.local(row['path'])
                 self.assertEqual(runtime[row['id']],(p.stat().st_mtime_ns,build.sha(p)))
+
+    def test_scene_table(self):
+        import struct
+        pairs=build.declaration(self.manifest)
+        data,scenes=build.scene_table(pairs)
+        magic,count,rooms,prefetch=struct.unpack_from('<4sBBH',data)
+        self.assertEqual((magic,count),(b'WST1',len(pairs['scene'])))
+        self.assertEqual(len(data),8+3*count+6*rooms+prefetch)
+        self.assertEqual({(r,s) for r,s,_ in scenes},set(pairs['scene']))
+        at=8+3*count
+        numbers=[data[at+6*i] for i in range(rooms)]
+        self.assertEqual(numbers,sorted(numbers))
+        names={'room-%d-state-%d.%s'%(r,s,x) for r,s,_ in scenes for x in ('img','wht')}
+        build.check_scene_table(data,scenes,names)
+        with self.assertRaises(ValueError):build.check_scene_table(data,scenes,names-{'room-180-state-1.wht'})
 
     def test_bad_kimg_and_hotspot_bounds(self):
         from codec import encode,decode

@@ -1,0 +1,202 @@
+{
+  "schema": "woh_scene_batch_v1",
+  "batch": "dam-interiors-20261202",
+  "scope": {
+    "rooms": [
+      "DAM-LOBBY",
+      "MAINTENANCE-ROOM"
+    ],
+    "max_rooms": 3,
+    "image_generation_call_limit": 12,
+    "planned_image_generation_calls": 2,
+    "packaged": false,
+    "image_generation_calls_used": 3
+  },
+  "status": "approved_art_runtime_binding_pending",
+  "room_jobs": [
+    {
+      "room": "DAM-LOBBY",
+      "runtime_room": 154,
+      "state_binding": "unbound",
+      "generation_ready_in_queue": false,
+      "presentations": [
+        "one fixed ONBIT-lit waiting room"
+      ],
+      "story_interpretation": "Two private doorways north/east and a south path over the dam; no dark pair. Portable matchbook/guidebook do not add variants."
+    },
+    {
+      "room": "MAINTENANCE-ROOM",
+      "runtime_room": 199,
+      "state_binding": "unbound",
+      "generation_ready_in_queue": false,
+      "presentations": [
+        "lit dry INITIAL",
+        "pure black when final LIT is false"
+      ],
+      "blocked_presentations": [
+        "active rising-water height bands and plugged-leak retained water; leave untouched pending source timing implementation and user decision MAINTENANCE-PLUGGED-WATER"
+      ],
+      "story_interpretation": "Four colored buttons and west/south doors; dry anchor only. No flooding is inferred."
+    }
+  ],
+  "input_hashes": {
+    "assets/source/art-direction/manifest.json": "81bb26383d39452af5431cc28c09761814127af2b20ca57fc63345e03338705c",
+    "assets/source/art-direction/rooms/DAM-LOBBY/room.json": "e568827afe23491622f05ed1f29c314fbf55fbcadbf3fa013dd943bbcda900c7",
+    "assets/source/scene-facts/dam-lobby.scene.json": "66550d9b5514d9256a336d9f8968ed918cbffef57b6092c89cfb3d1cb9a0b996",
+    "assets/source/art-direction/rooms/MAINTENANCE-ROOM/room.json": "0f561ce1b5e7a7b9f9fccdbc62ebf7ab5ec71f2976edfef90757e9d36ef83a63",
+    "assets/source/scene-facts/maintenance-room.scene.json": "c0e439f150475fafc253ff341aa4736b335b5fd638ca9eefa4ab7b1638b8344d",
+    "assets/source/dam-stream-upper-20261129/originals/room-215-state-1.png": "ca36afa70b5b6ff049a1acbfc48bf27ec7cccc1ad9977ba3e1d003642be2bd3c",
+    "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+    "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7"
+  },
+  "queue_snapshot_hash": "013659ee6c0eabb4426425ca6a8fe604692080247a7a561b92bb09bcbb3ffbed",
+  "queue_input_hashes": {
+    "assets/source/art-direction/manifest.json": "81bb26383d39452af5431cc28c09761814127af2b20ca57fc63345e03338705c",
+    "generated-zil/woh-state-ids.json": "e6b546fb14124b66bf68df606b9941bb91d41afcd270d63225461cfa9588a613",
+    "generated-room-states/room-states.yaml": "9cb08be8f4f1e34b894009165a281fb386fa1c2a67a5d9606f4272c45dc01023",
+    "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+    "tools/scene-art/direction.json": "6695111255ea4d9e6e967370736828120e0b537191870c9815a3ecb45ded4390",
+    "tools/scene-art/runtime-room-ids.json": "1395f366a85c714dfe98cf39277c8732c17afea4082566d37843269fa7c06bd9"
+  },
+  "references": [
+    {
+      "path": "assets/source/dam-stream-upper-20261129/originals/room-215-state-1.png",
+      "sha256": "ca36afa70b5b6ff049a1acbfc48bf27ec7cccc1ad9977ba3e1d003642be2bd3c",
+      "role": "dam facility materials/architecture reference"
+    }
+  ],
+  "records": [
+    {
+      "slug": "dam-lobby-initial",
+      "room": "DAM-LOBBY",
+      "number": 154,
+      "presentation": "INITIAL",
+      "original": "assets/source/dam-interiors-20261202/originals/dam-lobby.png",
+      "prompt": "assets/source/dam-interiors-20261202/prompts/dam-lobby-correction.md",
+      "callid": "exec-12f76493-d1dc-4bc9-8ad7-1dc49dc99665.png",
+      "reference": "assets/source/dam-stream-upper-20261129/originals/room-215-state-1.png",
+      "dark": false,
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-154-state-unbound",
+      "original_sha256": "8c299a2835ccabe3de92560be3a71dc93136dd113a09a1f5902b0c8b633944ae",
+      "prompt_sha256": "fd84552beaa2fad80845e003cdb62715beaecd313b8d9d915efdc827e55b84d9",
+      "reference_sha256": "ca36afa70b5b6ff049a1acbfc48bf27ec7cccc1ad9977ba3e1d003642be2bd3c",
+      "source_dimensions": [
+        1591,
+        989
+      ],
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "rgb_preview": "assets/review/dam-interiors-20261202/rgb/dam-lobby-initial.png",
+      "rgb_sha256": "83b6a2aa1c2270d0fdb98b8f95e57e6479bc97e0bb779c93956945e306159033",
+      "kimg": "assets/review/dam-interiors-20261202/yae/dam-lobby-initial.kimg",
+      "kimg_sha256": "f574e379ef3d7a18e23203db9cfadb0c9ff88d98003f67b31e776831a995866a",
+      "yae_preview": "assets/review/dam-interiors-20261202/yae/dam-lobby-initial.png",
+      "yae_preview_sha256": "c38468c19083691f8620cf4e9ef3e167dc7af1d4fd3aabaa52dac16795a23b92",
+      "status": "approved_unbound_runtime_binding_pending"
+    },
+    {
+      "slug": "maintenance-dry",
+      "room": "MAINTENANCE-ROOM",
+      "number": 199,
+      "presentation": "INITIAL-DRY",
+      "original": "assets/source/dam-interiors-20261202/originals/maintenance-dry.png",
+      "prompt": "assets/source/dam-interiors-20261202/prompts/maintenance-dry.md",
+      "callid": "exec-81fe0f36-f5b8-419a-ac06-d57436ca9fcc.png",
+      "reference": "assets/source/dam-interiors-20261202/originals/dam-lobby.png",
+      "dark": false,
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-199-state-unbound",
+      "original_sha256": "d7e638a46a3be7790cfd31ab4cb8aa3404f6858f97e24c3ceaeac777689d8fbf",
+      "prompt_sha256": "8d97c815272e1a220dc11341b22a3ab47b720f16c8481019f3d0ebe6337ed5f3",
+      "reference_sha256": "8c299a2835ccabe3de92560be3a71dc93136dd113a09a1f5902b0c8b633944ae",
+      "source_dimensions": [
+        1591,
+        989
+      ],
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "rgb_preview": "assets/review/dam-interiors-20261202/rgb/maintenance-dry.png",
+      "rgb_sha256": "524ec00b155795ed8497d4b0bc4bf51ed03de95ffaafc5da2014ad1888b587bc",
+      "kimg": "assets/review/dam-interiors-20261202/yae/maintenance-dry.kimg",
+      "kimg_sha256": "5dbed465dfcb15ed46dc1bd69431514ff3e42ac00afc545c6577751f265afd31",
+      "yae_preview": "assets/review/dam-interiors-20261202/yae/maintenance-dry.png",
+      "yae_preview_sha256": "ead6cf35f0088ae9d612041131ad11d4a934ed04a3730bb7985a869d91f6628c",
+      "status": "approved_unbound_runtime_binding_pending"
+    },
+    {
+      "slug": "maintenance-dark",
+      "room": "MAINTENANCE-ROOM",
+      "number": 199,
+      "presentation": "VISIBILITY-DARK",
+      "original": "assets/source/dam-interiors-20261202/originals/maintenance-dark.png",
+      "prompt": "assets/source/dam-interiors-20261202/prompts/maintenance-dark.md",
+      "callid": null,
+      "reference": null,
+      "dark": true,
+      "runtime_state": null,
+      "binding": "unbound-concept",
+      "asset_key": "room-199-state-unbound",
+      "original_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "prompt_sha256": "5b8f1fcad2c950eb1a88dd22f8009a815b8a6691cc74e5adbacba1319f473506",
+      "reference_sha256": null,
+      "source_dimensions": [
+        256,
+        159
+      ],
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "rgb_preview": "assets/review/dam-interiors-20261202/rgb/maintenance-dark.png",
+      "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "kimg": "assets/review/dam-interiors-20261202/yae/maintenance-dark.kimg",
+      "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+      "yae_preview": "assets/review/dam-interiors-20261202/yae/maintenance-dark.png",
+      "yae_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "status": "approved_unbound_runtime_binding_pending"
+    }
+  ],
+  "notes": [
+    "DAM-LOBBY is own-ONBIT and has one image, no black pair.",
+    "MAINTENANCE-ROOM includes independent dry view and pure-black view. Water height variants and the plugged-leak representation remain excluded pending source timing implementation and the open user decision.",
+    "All state bindings remain null/unbound pending code-agent authoritative mappings."
+  ],
+  "authoritative_packaged_selection": "assets/source/artwork-completion-20261201/manifest.json",
+  "packaged_bindings": [
+    {
+      "room": "DAM-LOBBY",
+      "runtime_room": 154,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "resource": "room-154-state-1.img"
+    },
+    {
+      "room": "MAINTENANCE-ROOM",
+      "runtime_room": 199,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "resource": "room-199-state-1.img"
+    },
+    {
+      "room": "MAINTENANCE-ROOM",
+      "runtime_room": 199,
+      "runtime_state": 3,
+      "symbolic_state": "VISIBILITY-DARK",
+      "resource": "room-199-state-3.img"
+    }
+  ],
+  "runtime_binding_status": "bound_and_packaged"
+}

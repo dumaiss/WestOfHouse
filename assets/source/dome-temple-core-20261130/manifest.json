@@ -1,0 +1,156 @@
+{
+  "schema": "woh_scene_image_batch_v1",
+  "batch": "dome-temple-core-20261130",
+  "mode": "generate-and-review",
+  "max_rooms": 3,
+  "max_image_calls": 12,
+  "max_total_image_calls": 72,
+  "image_calls_used": 10,
+  "queue_input_sha256": {
+    "assets/source/art-direction/manifest.json": "81bb26383d39452af5431cc28c09761814127af2b20ca57fc63345e03338705c",
+    "generated-zil/woh-state-ids.json": "e6b546fb14124b66bf68df606b9941bb91d41afcd270d63225461cfa9588a613",
+    "generated-room-states/room-states.yaml": "9cb08be8f4f1e34b894009165a281fb386fa1c2a67a5d9606f4272c45dc01023",
+    "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+    "tools/scene-art/direction.json": "6695111255ea4d9e6e967370736828120e0b537191870c9815a3ecb45ded4390",
+    "tools/scene-art/runtime-room-ids.json": "1395f366a85c714dfe98cf39277c8732c17afea4082566d37843269fa7c06bd9"
+  },
+  "story_sha256": "9458b9c88333f54f3439abb551d5630a209bb8c53b28e1cc579c0c2aabf1f853",
+  "rooms": [
+    {
+      "room": "DOME-ROOM",
+      "runtime_room": 133,
+      "room_specification": "assets/source/art-direction/rooms/DOME-ROOM/room.json",
+      "room_specification_sha256": "7d1961bb18942ef508aed9b831b70e5c4914871a7ed488a51c90a54858fd7c89",
+      "continuity_groups": [
+        "DOME-TEMPLE"
+      ],
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "LOOK-0D8CE95169D7",
+          "asset_key": "room-133-state-1",
+          "specification": "assets/source/art-direction/rooms/DOME-ROOM/states/1.json",
+          "specification_sha256": "89f88d553e7a019750865f27e45c84d340d8edcde61115058f2aedf53405b077",
+          "source_prompt": "assets/source/art-direction/rooms/DOME-ROOM/prompts/1.md",
+          "prompt_sha256": "a65fb73ca7ff0c605c3b852fcd51cb799e16d7bb34ece907db79ee69521fb2df",
+          "status": "preflight_passed"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "LOOK-CDF246C6FE2A",
+          "asset_key": "room-133-state-2",
+          "specification": "assets/source/art-direction/rooms/DOME-ROOM/states/2.json",
+          "specification_sha256": "8d68142e9ea6d8d1d410c65cbe0f20faf418f58ba806b02ac8418f9e94754392",
+          "source_prompt": "assets/source/art-direction/rooms/DOME-ROOM/prompts/2.md",
+          "prompt_sha256": "1194721dd0f281e21d4e17bb73a86e4e52f8d4f57bf2874b0d043fceaf2ea468",
+          "status": "preflight_passed"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "room": "TORCH-ROOM",
+      "runtime_room": 105,
+      "room_specification": "assets/source/art-direction/rooms/TORCH-ROOM/room.json",
+      "room_specification_sha256": "6e77216bf8791324276b9a7061a2257e52a69792dc6a2ecaf109b0d21a33ee04",
+      "continuity_groups": [
+        "DOME-TEMPLE"
+      ],
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "LOOK-42D6C3BB6AB5",
+          "asset_key": "room-105-state-1",
+          "specification": "assets/source/art-direction/rooms/TORCH-ROOM/states/1.json",
+          "specification_sha256": "79a290046aebf71a07747ca2aab50a43fff9949925dd65435567e2f58b990cd1",
+          "source_prompt": "assets/source/art-direction/rooms/TORCH-ROOM/prompts/1.md",
+          "prompt_sha256": "8b4dac373c4d043da49521813ef7faad15e663a6279884c1227afed4856e190a",
+          "status": "preflight_passed"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "LOOK-4703A4F94993",
+          "asset_key": "room-105-state-2",
+          "specification": "assets/source/art-direction/rooms/TORCH-ROOM/states/2.json",
+          "specification_sha256": "d3f69b7df9ee2259b0c0dcfcf13971ba8acd54c94283b925e5e28412a5741d5d",
+          "source_prompt": "assets/source/art-direction/rooms/TORCH-ROOM/prompts/2.md",
+          "prompt_sha256": "b8ae7071ad9c9d9bbbe1f319a3bd1970c53048a38657030b311f4bd419a903e6",
+          "status": "preflight_passed"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "room": "EGYPT-ROOM",
+      "runtime_room": 175,
+      "room_specification": "assets/source/art-direction/rooms/EGYPT-ROOM/room.json",
+      "room_specification_sha256": "ae816a20cd3bc8082973fe1e99c13426ec09b962220e87fd65fd7d0cd9f395eb",
+      "continuity_groups": [
+        "DOME-TEMPLE"
+      ],
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "asset_key": "room-175-state-1",
+          "specification": "assets/source/art-direction/rooms/EGYPT-ROOM/states/1.json",
+          "specification_sha256": "f16f2190ea0717e5eb9d377b881d9594566344ab773513a49e2fd5dd192f16e1",
+          "source_prompt": "assets/source/art-direction/rooms/EGYPT-ROOM/prompts/1.md",
+          "prompt_sha256": "22f65ad04e5a4eb6bff0587540b7e48d8cbb66cdf06ac8ad33f3e425b8cdc17e",
+          "status": "preflight_passed"
+        }
+      ],
+      "status": "approved"
+    }
+  ],
+  "status": "approved",
+  "packaging_authorized": false,
+  "derivatives": [
+    {
+      "key": "room-133-state-1",
+      "rgb": "assets/review/dome-temple-core-20261130/previews/rgb/room-133-state-1.png",
+      "yjk": "assets/review/dome-temple-core-20261130/previews/yjk/room-133-state-1.png",
+      "yae": "assets/review/dome-temple-core-20261130/previews/yae/room-133-state-1.png"
+    },
+    {
+      "key": "room-133-state-2",
+      "rgb": "assets/review/dome-temple-core-20261130/previews/rgb/room-133-state-2.png",
+      "yjk": "assets/review/dome-temple-core-20261130/previews/yjk/room-133-state-2.png",
+      "yae": "assets/review/dome-temple-core-20261130/previews/yae/room-133-state-2.png"
+    },
+    {
+      "key": "room-105-state-1",
+      "rgb": "assets/review/dome-temple-core-20261130/previews/rgb/room-105-state-1.png",
+      "yjk": "assets/review/dome-temple-core-20261130/previews/yjk/room-105-state-1.png",
+      "yae": "assets/review/dome-temple-core-20261130/previews/yae/room-105-state-1.png"
+    },
+    {
+      "key": "room-105-state-2",
+      "rgb": "assets/review/dome-temple-core-20261130/previews/rgb/room-105-state-2.png",
+      "yjk": "assets/review/dome-temple-core-20261130/previews/yjk/room-105-state-2.png",
+      "yae": "assets/review/dome-temple-core-20261130/previews/yae/room-105-state-2.png"
+    },
+    {
+      "key": "room-175-state-1",
+      "rgb": "assets/review/dome-temple-core-20261130/previews/rgb/room-175-state-1.png",
+      "yjk": "assets/review/dome-temple-core-20261130/previews/yjk/room-175-state-1.png",
+      "yae": "assets/review/dome-temple-core-20261130/previews/yae/room-175-state-1.png"
+    }
+  ],
+  "approval": {
+    "artwork": "approved",
+    "by": "user",
+    "date": "2026-11-30",
+    "scope": "All images generated in this goal are approved."
+  },
+  "review_paths": [
+    "assets/review/dome-temple-core-20261130/contact-sheet-originals.png",
+    "assets/review/dome-temple-core-20261130/contact-sheet-rgb.png",
+    "assets/review/dome-temple-core-20261130/contact-sheet-yjk.png",
+    "assets/review/dome-temple-core-20261130/contact-sheet-yae.png",
+    "assets/review/dome-temple-core-20261130/hotspot-contact-sheet.png"
+  ],
+  "call_limit_notes": [
+    "Egypt Room required four generation calls (initial plus three targeted edits), exceeding the job-template default of two calls per image; all ten calls remain within the batch limit of twelve."
+  ]
+}

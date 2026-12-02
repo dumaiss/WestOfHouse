@@ -1,0 +1,113 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 44,
+  "state": 1,
+  "room_name": "NARROW-PASSAGE",
+  "binding": "mapped",
+  "asset_key": "room-44-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/caves-cyclops-20261129/previews/rgb/room-44-state-1.png",
+    "sha256": "380624e6595c2f3d510a0fbd3bbab27ac8ba0c280f83a8e216f95831b194388b",
+    "original_path": "assets/source/caves-cyclops-20261129/originals/room-44-state-1.png",
+    "original_sha256": "ff67681f1ac5cd4a73164d5dab0781fe584b3bd0d7c6b54163a944b7090f680f",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "label": "North",
+      "rect": [
+        104,
+        17,
+        53,
+        53
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "The far end of the north-south passage continues through and beyond the distinct constriction. For this oblique camera view, the far continuation is assigned north.",
+      "actions": [
+        {
+          "label": "N",
+          "command": "north",
+          "source_refs": [
+            "SRC-ROOM-NARROW-PASSAGE"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded in the mapped room exit; the original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-NARROW-PASSAGE"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-SOUTH",
+      "label": "South",
+      "rect": [
+        56,
+        111,
+        143,
+        48
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "The broad near end of the same continuous corridor occupies the lower foreground. With the camera oriented toward the far north continuation, the near continuation is south.",
+      "actions": [
+        {
+          "label": "S",
+          "command": "south",
+          "source_refs": [
+            "SRC-ROOM-NARROW-PASSAGE"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded in the mapped room exit; the original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-NARROW-PASSAGE"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Visual inspection of the final 256x159 RGB preview. Rectangles are direct final-pixel estimates; the YAE preview and scaled hotspot overlays were also inspected.",
+    "observations": "assets/source/caves-cyclops-20261129/hotspots/observations/observations.json",
+    "observations_sha256": "9b5170de0d500b23c9f943e81d3c9be6b8c99fc912d603086b3c97a9e89e3e93"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/narrow-passage.scene.json",
+    "scene_sha256": "d14c9e1e69d49cd7fb4cd2f10009be694f08760dc954a32b16b154effeba6df5",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "vendor/infocom-zork1/gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    },
+    "phase1_specification": "assets/source/art-direction/rooms/NARROW-PASSAGE/states/1.json",
+    "batch_manifest": "assets/source/caves-cyclops-20261129/manifest.json"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

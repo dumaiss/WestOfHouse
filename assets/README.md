@@ -16,7 +16,7 @@ assets/
     ui/WoHTitle.png              Original title source
   runtime/
     story/zork1.z3               Exact instrumented story bytes
-    scenes/room-*-state-*.img     Twenty complete 256×159 YJK+YAE KIMG scenes
+    scenes/room-*-state-*.img     205 complete 256×159 YJK+YAE KIMG scenes
     hotspots/room-*-state-*.wht   Twenty WHT1 action/hit tables
     ui/WoHTitle.img              Existing 256×212 YJK title (unchanged)
   review/
@@ -26,14 +26,14 @@ assets/
     migration.json               Move inventory and binary preservation hashes
 ```
 
-The approved runtime collection is selected by
+The original White House runtime collection is selected by
 `source/white-house-completion/manifest.json`: 20 room/state pairs covering the
 house exterior, Kitchen, Attic, Living Room and Cellar. Attic and Cellar each
 have state 1 lit and state 2 pitch black, with empty dark-state hotspot tables.
 The eight Living Room variants preserve the underlying environment. All source
 PNGs, exact prompts and reference relationships remain in their named source
 collections. The package also includes the title, matching story and background
-music. Historical unbound concept files remain generation provenance only.
+music. An additional 142 approved scene/state pairs are selected in `source/completed-scenes-package-20261201/manifest.json`, for 162 pairs total. The seven goal-generated pairs formerly awaiting review were approved under the user’s explicit assumption; unresolved rooms remain outside the pack. Historical unbound concept files remain generation provenance only.
 The earlier `docs/west_of_house_256x144.g7` is a historical G0 fixture, retained
 for its earlier acceptance records; the current build does not consume it.
 
@@ -140,10 +140,32 @@ The runtime scene recipe is now `mode: yae`, `yjk_quality: optimized`.
 The application uses `GFX_MODE_256x212_YJK_YAE` and a seven-entry UI palette.
 Palette drawing uses indices 0–6; the hardware sprite pointer retains its fixed
 colours. Menu positions and save-under copies align to four-pixel J/K groups.
-The current approved collection contains 20 runtime room/state pairs with
-matching crop-bound hotspot/action tables and the darkness-aware story.
+The original White House completion collection contains 20 runtime room/state pairs with
+matching crop-bound hotspot/action tables and the darkness-aware story. The current
+resource pack contains 162 pairs.
 
 Earlier G7 IMG comparisons are in `review/white-house/kimg-g7/`; YJK and
 YJK+YAE comparisons remain in `kimg/` and `kimg-yae/`. The title stays pure YJK
 until the first key, then WOH switches to YJK+YAE for gameplay. Rebuild the SDK
 with its YAE drawing support before building the application.
+
+## Current resource pack
+
+The 2026-12-01 package contains 155 scene/state pairs (327 KRES resources including story, title and music). Selection provenance is in `source/completed-scenes-package-20261201/manifest.json`; build and validation evidence is in `review/package-20261201/validation.json`. The SDK archive catalog has 328 slots, with 1 remaining. Deploy `app/build/WestOfHouse/woh.exe` together with `app/build/WestOfHouse/WOH.KPR`.
+
+## Complete artwork and preload inventory
+
+The current package contains 205 scene/state pairs for all 110 rooms. The
+additional selection in `source/artwork-completion-20261201/manifest.json`
+completes the earlier 162-pair pack. All nine remaining extraction partitions
+are implemented and all 11 handoff rooms are packaged. Room 126 has six
+numbered scene/hotspot pairs. Its undug state 1 conceals the scarab; state 6 shows
+it after discovery while visible and still in the room. The corrected artwork
+is in `source/sandy-scarab-correction-20261201/`.
+
+Coding agents can consume `/preload` in
+`../tools/scene-images/automation/queue.json`: exact numeric keys, resource names,
+native hashes, state priorities, possible-neighbor lists, complete seeded walk,
+and shared image-payload groups are explicit. No story interpretation is needed.
+The current reported room/state always takes precedence over speculative reads.
+Deploy the matching `app/build/WestOfHouse/woh.exe` and `WOH.KPR` together.

@@ -1,0 +1,15 @@
+{
+  "schema": "woh_batch_artifact_validation_v1",
+  "records": 5,
+  "image_generation_calls": 4,
+  "limit": 12,
+  "errors": [],
+  "checks": [
+    "original/RGB/KIMG/YAE SHA-256",
+    "256x159 preview dimensions",
+    "KIMG v1 yae mode=3 info and 40704-byte payload",
+    "hotspot JSON schema checked during build",
+    "WHT1 decode and room/state/hotspot identity checked during build",
+    "dark original is pure black"
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "schema": "woh_hotspot_visual_observations_v1",
+  "method": "Vision inspection of exact final 256x159 RGB previews; the three visible passage regions were estimated directly in each crop and assigned to the source-defined exit directions by the saved creative brief.",
+  "scenes": {
+    "room-19-state-1": {
+      "image_sha256": "22ac88984b23c3d0d6400cad4ba16b0be6db9d8dab0b42457fca31fbbd069384",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-NORTH",
+          "label": "N",
+          "rect": [
+            0,
+            22,
+            65,
+            102
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "Visible mine passage assigned to the source-defined north exit; there are no landmark objects in this nondescript room."
+        },
+        {
+          "id": "h2",
+          "object_id": "EXIT-NE",
+          "label": "NE",
+          "rect": [
+            88,
+            17,
+            67,
+            78
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "Visible mine passage assigned to the source-defined northeast exit; there are no landmark objects in this nondescript room."
+        },
+        {
+          "id": "h3",
+          "object_id": "EXIT-EAST",
+          "label": "E",
+          "rect": [
+            179,
+            42,
+            77,
+            100
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "Visible mine passage assigned to the source-defined east exit; there are no landmark objects in this nondescript room."
+        }
+      ],
+      "unresolved": []
+    },
+    "room-18-state-1": {
+      "image_sha256": "5f3c93c1b765e722f0e30093037c5c214079b72aabc9f9807d1ecf6a37afb3be",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-NORTH",
+          "label": "N",
+          "rect": [
+            0,
+            47,
+            60,
+            77
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "Visible mine passage assigned to the source-defined north exit; there are no landmark objects in this nondescript room."
+        },
+        {
+          "id": "h2",
+          "object_id": "EXIT-SOUTH",
+          "label": "S",
+          "rect": [
+            72,
+            34,
+            90,
+            85
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "Visible mine passage assigned to the source-defined south exit; there are no landmark objects in this nondescript room."
+        },
+        {
+          "id": "h3",
+          "object_id": "EXIT-SE",
+          "label": "SE",
+          "rect": [
+            184,
+            39,
+            72,
+            99
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "Visible mine passage assigned to the source-defined southeast exit; there are no landmark objects in this nondescript room."
+        }
+      ],
+      "unresolved": []
+    },
+    "room-17-state-1": {
+      "image_sha256": "7e0f42cf30132dc24a54a7b4aa711844f4c228171e5b40fb60540a93d551679c",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-SW",
+          "label": "SW",
+          "rect": [
+            0,
+            46,
+            57,
+            76
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "Visible mine passage assigned to the source-defined southwest exit; there are no landmark objects in this nondescript room."
+        },
+        {
+          "id": "h2",
+          "object_id": "EXIT-SOUTH",
+          "label": "S",
+          "rect": [
+            77,
+            30,
+            94,
+            99
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "Visible mine passage assigned to the source-defined south exit; there are no landmark objects in this nondescript room."
+        },
+        {
+          "id": "h3",
+          "object_id": "EXIT-EAST",
+          "label": "E",
+          "rect": [
+            190,
+            38,
+            66,
+            96
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "Visible mine passage assigned to the source-defined east exit; there are no landmark objects in this nondescript room."
+        }
+      ],
+      "unresolved": []
+    }
+  }
+}

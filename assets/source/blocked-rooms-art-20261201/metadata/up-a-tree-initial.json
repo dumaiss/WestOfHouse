@@ -1,0 +1,62 @@
+{
+  "schema": "woh_scene_candidate_metadata_v1",
+  "room": "UP-A-TREE",
+  "runtime_room": 88,
+  "symbolic_state": "INITIAL",
+  "runtime_state": null,
+  "binding_status": "awaiting_code_agent_state_mapping",
+  "generation_calls_for_selected_image": 1,
+  "generated_tool": "built-in image_gen",
+  "tool_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-76a24fd6-2ca4-47ac-b734-ef69e914cc8b.png",
+  "selected_original": "assets/source/blocked-rooms-art-20261201/originals/up-a-tree-initial.png",
+  "original_sha256": "bd8cdd543a8f850dcb167b632ca2d2b1a4a51e19dac0657f563c6257a91510d0",
+  "dimensions": [
+    1448,
+    1086
+  ],
+  "references": [
+    {
+      "path": "assets/source/forest-trails-20261128/originals/room-75-state-1.png",
+      "sha256": "4cef315d7c58ebd3407c467d9fa078c532919ffb051bdc1d50c15595680402eb",
+      "role": "forest painterly style and palette"
+    },
+    {
+      "path": "assets/source/forest-outskirts-20261128/originals/room-78-state-1.png",
+      "sha256": "61a3dc765f378b9089240a32fd326631d5250f64f241a7f498bb3a7ced096ab4",
+      "role": "nearby foliage/material continuity"
+    }
+  ],
+  "prompt_path": "assets/source/blocked-rooms-art-20261201/prompts/up-a-tree-initial.md",
+  "prompt_sha256": "33f124026f09d8356afc4e114ad317c0eaa16dd299ab3a2a0a8e00dd3341ed53",
+  "crop_box": [
+    0,
+    93,
+    1448,
+    992
+  ],
+  "rgb_preview": "assets/review/blocked-rooms-art-20261201/rgb/up-a-tree-initial.png",
+  "rgb_sha256": "4fcde3dcea0c1773be586e59a46076e4348f6fc7915b581c3ff78f326da73701",
+  "yae_preview": "assets/review/blocked-rooms-art-20261201/yae/up-a-tree-initial.png",
+  "yae_sha256": "aa8e7d659fa645f4696933683743cdd8d24358a96be085ac192a6dd89542fed7",
+  "kimg": "assets/review/blocked-rooms-art-20261201/yae/up-a-tree-initial.img",
+  "kimg_sha256": "cf271b423c9499777e3c4101b63c6c92bcc97ad5ecab25ef78d410bcb70c4fe4",
+  "encoder": "../ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "mode": "yae",
+  "quality": "optimized",
+  "resample": "BOX",
+  "review_status": "approved",
+  "hotspot_json": "assets/review/blocked-rooms-art-20261201/hotspots/up-a-tree-initial.json",
+  "wht1": "assets/review/blocked-rooms-art-20261201/hotspots/up-a-tree-initial.wht",
+  "wht1_sha256": "cf0146eb0d20967d327ed6fbfafc7e09b9b87b2605d376c7184403584396298b",
+  "limitations": [
+    "Runtime state ID is not assigned; hotspot JSON/WHT1 uses the schema-approved unbound concept form.",
+    "The first generated result was not captured in the workspace; the selected artwork is from the second built-in image-generation call."
+  ],
+  "review_observation": "The crop retains the nest and elevated forest view; YJK+YAE preview keeps the major silhouettes legible with mild color/texture loss.",
+  "approval": {
+    "artwork": "approved",
+    "by": "user",
+    "basis": "Standing instruction to assume generated images in the missing-image goal are approved."
+  }
+}

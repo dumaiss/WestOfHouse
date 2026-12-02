@@ -1,0 +1,54 @@
+{
+  "schema": "woh_scene_art_batch_v1",
+  "batch": "blocked-rooms-art-20261201",
+  "status": "approved_runtime_binding_pending",
+  "mode": "artwork_only_runtime_binding_pending",
+  "selected_images": [
+    {
+      "room": "UP-A-TREE",
+      "runtime_room": 88,
+      "symbolic_state": "INITIAL",
+      "runtime_state": null,
+      "status": "approved_runtime_binding_pending",
+      "original": "assets/source/blocked-rooms-art-20261201/originals/up-a-tree-initial.png",
+      "prompt": "assets/source/blocked-rooms-art-20261201/prompts/up-a-tree-initial.md",
+      "metadata": "assets/source/blocked-rooms-art-20261201/metadata/up-a-tree-initial.json",
+      "rgb": "assets/review/blocked-rooms-art-20261201/rgb/up-a-tree-initial.png",
+      "yae": "assets/review/blocked-rooms-art-20261201/yae/up-a-tree-initial.png",
+      "hotspot_json": "assets/review/blocked-rooms-art-20261201/hotspots/up-a-tree-initial.json",
+      "wht1": "assets/review/blocked-rooms-art-20261201/hotspots/up-a-tree-initial.wht",
+      "approval": {
+        "artwork": "approved",
+        "by": "user",
+        "basis": "Standing instruction to assume generated images in the missing-image goal are approved."
+      }
+    }
+  ],
+  "call_budget": {
+    "maximum_rooms": 3,
+    "maximum_image_generation_calls": 12,
+    "selected_image_calls": 1,
+    "total_calls_including_unselected_failed_to_save": 2
+  },
+  "contact_sheets": [
+    "assets/review/blocked-rooms-art-20261201/contact-sheet-original.png",
+    "assets/review/blocked-rooms-art-20261201/contact-sheet-rgb.png",
+    "assets/review/blocked-rooms-art-20261201/contact-sheet-yae.png",
+    "assets/review/blocked-rooms-art-20261201/contact-sheet-rgb-yae.png",
+    "assets/review/blocked-rooms-art-20261201/hotspot-up-a-tree.png"
+  ],
+  "unresolved": [
+    "Numeric runtime state must be attached after the code agent validates the mapping."
+  ],
+  "authoritative_packaged_selection": "assets/source/artwork-completion-20261201/manifest.json",
+  "packaged_bindings": [
+    {
+      "room": "UP-A-TREE",
+      "runtime_room": 88,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "resource": "room-88-state-1.img"
+    }
+  ],
+  "runtime_binding_status": "bound_and_packaged"
+}

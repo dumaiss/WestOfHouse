@@ -11,10 +11,9 @@ SDAR ?= sdar
 CC ?= cc
 PYTHON ?= python3
 KOS_READER_FULL_SOURCE ?= ../../ZephyrOS/user/sdk/src/reader_full.c
-KOS_POINTER_MEMBERS_zvm := memory.rel text.rel services.rel
+# The VM's hot core calls the story and output callbacks through pointers.
+KOS_POINTER_MEMBERS_zvm :=
 include $(KOS_SDK_ROOT)/mk/kos.mk
-# The VM accesses the preloaded XMEM story's bytes directly in its data zone.
-EXE_CFLAGS += -DDYN_CACHE_PAGES=4 -DSTATIC_CACHE_PAGES=1 -DZVM_CACHE_ASM=1
 # Diagnostic builds: WOH_PROFILE=1 times each turn and records page-window
 # counts (PROF.BIN); ZVM_PROFILE=1 adds VM counters from libzvm.
 ifeq ($(WOH_PROFILE),1)
@@ -23,17 +22,30 @@ endif
 ifeq ($(ZVM_PROFILE),1)
 EXE_CFLAGS += -DZVM_PROFILE=1
 endif
+# Measurement build: WOH_MUSIC_THROUGH=1 keeps the music playing through
+# each turn, fed at every VM slice and between scene-load steps (the
+# real-time workload of ZephyrOS tests/realtime_baseline.py).  Objects do
+# not depend on the flag: make clean when switching.
+ifeq ($(WOH_MUSIC_THROUGH),1)
+EXE_CFLAGS += -DWOH_MUSIC_THROUGH=1
+endif
 VM_BUILD := build/optimized$(if $(filter 1,$(ZVM_PROFILE)),-profile,)
 VPATH := src:../libzvm/tests:../tools/scene-hotspots
 
-SOURCES := src/main.c src/game.c src/mapped_story.c src/mapped_story_run.c src/mapped_story_setup.c src/game_output.c src/render.c src/panel.c src/panel_edit.c src/menu.c src/resources.c ../tools/scene-hotspots/consumer.c
+SOURCES := src/main.c src/game.c src/mapped_story.c src/mapped_story_page.asm src/mapped_story_run.c src/mapped_story_setup.c src/game_output.c src/render.c src/panel.c src/panel_edit.c src/menu.c src/resources.c src/resources_handles.c ../tools/scene-hotspots/consumer.c src/zdyn.asm
 # Zephyr-80 Mk2 layout: permanent code, data and the stack below 8000h; a
-# CODE zone over pages 4-5 holding the VM, the application, libgfx and
-# libkres as overlays; the story's pages shown one at a time in the data
-# zone `story` (page 6).  The story callbacks and the output hooks are
-# reached through function pointers, so they and their call closure are
-# permanent; libgfx's mode member stays permanent for speed.
-$(eval $(call exe_program,woh,.,$(SOURCES),STACK=768,STACK_TOP=0x8000,LIBS=zvm:gfx:kres:snd,ZONES=exec=4+2/code:story=6+1,OVERLAYS=vm@exec:home@exec:gfx@exec:kres@exec,PERMANENT=mapped_story.c:game_output.c,PLACE=libgfx.lib(gfx_mode.rel)=permanent,INCLUDES=src:gfx:build/assets:../tools/scene-hotspots:../libzvm/include:../libzvm/tests:$(KOS_SDK_ROOT)/include/kos))
+# CODE zone over pages 4-5 holding the application, libgfx and libkres as
+# overlays (the VM's cold half in its own, `vm`); the story's pages shown one
+# at a time in the data zone `story` (page 6).  The VM's hot core, the
+# story callbacks and the output hooks are permanent: the core runs while
+# the story zone shows the story, the callbacks are reached through
+# function pointers; libgfx's mode member stays permanent for speed.  The
+# data-only segment `zdyn` in the exec zone holds the story's first 16 KiB
+# (the VM's resident area, shown while the VM runs).  resources.c's own
+# tables and buffers are private to `kres`; the KRES descriptors readers
+# hold (resources_handles.c) are permanent.  `seginfo` goes with its
+# callers into `home`.
+$(eval $(call exe_program,woh,.,$(SOURCES),STACK=768,STACK_TOP=0x8000,LIBS=zvm:gfx:kres:snd,ZONES=exec=4+2/code:story=6+1,OVERLAYS=home@exec:gfx@exec:kres@exec:vm@exec,DATASEGS=zdyn@exec,PERMANENT=game_output.c,PLACE=zdyn.asm=zdyn:libgfx.lib(gfx_mode.rel)=permanent:mapped_story.c=permanent:mapped_story_page.asm=permanent:libzvm.lib(zcore.rel)=permanent:libzvm.lib(zcold.rel)=vm:resources.c=kres:libkres.lib(kres_catalog.rel)=kres:libkres.lib(kres_xmem.rel)=kres:libkres.lib(kres_read.rel)=kres:libkres.lib(kres_state.rel)=kres:mapped_story_setup.c=gfx:libkos.lib(seg.rel)=home,PRIVATE=resources.c,INCLUDES=src:gfx:build/assets:../tools/scene-hotspots:../libzvm/include:../libzvm/tests:$(KOS_SDK_ROOT)/include/kos))
 
 .PHONY: all bundle resources test clean FORCE
 all: bundle
@@ -77,7 +89,7 @@ test: resources build/assets/woh_bindings.h
 	build/host/test_render ../assets/runtime/scenes/room-180-state-1.img
 	$(CC) -std=c99 -Wall -Wextra -Werror -Wno-int-to-pointer-cast -no-pie -Itests/host -I../libzvm/tests/host/include -I$(KOS_SDK_ROOT)/include/abi -I$(KOS_SDK_ROOT)/include -Isrc -Ibuild/assets -I../libzvm/include -I../libzvm/src -I../libzvm/tests tests/test_game.c src/game.c src/game_output.c src/panel.c src/panel_edit.c src/mapped_story.c src/mapped_story_run.c src/mapped_story_setup.c tests/host/views.c $(KOS_READER_FULL_SOURCE) $(wildcard ../libzvm/src/*.c) -o build/host/test_game
 	build/host/test_game "$(STORY)"
-	$(CC) -std=c99 -Wall -Wextra -Werror -Itests/host -I../libzvm/tests/host/include -I$(KOS_SDK_ROOT)/include/abi -I$(KOS_SDK_ROOT)/include -Isrc -Ibuild/assets -I../tools/scene-hotspots tests/test_resources.c src/resources.c src/menu.c ../tools/scene-hotspots/consumer.c ../../ZephyrOS/user/sdk/kres/src/kres_read.c ../../ZephyrOS/user/sdk/kres/src/kres_stream.c ../../ZephyrOS/user/sdk/kres/src/kres_state.c ../../ZephyrOS/user/sdk/kres/src/kres_util.c ../../ZephyrOS/user/sdk/kres/src/kres_reader.c $(KOS_READER_FULL_SOURCE) -o build/host/test_resources
+	$(CC) -std=c99 -Wall -Wextra -Werror -Itests/host -I../libzvm/tests/host/include -I$(KOS_SDK_ROOT)/include/abi -I$(KOS_SDK_ROOT)/include -Isrc -Ibuild/assets -I../tools/scene-hotspots tests/test_resources.c src/resources.c src/resources_handles.c src/menu.c ../tools/scene-hotspots/consumer.c ../../ZephyrOS/user/sdk/kres/src/kres_read.c ../../ZephyrOS/user/sdk/kres/src/kres_stream.c ../../ZephyrOS/user/sdk/kres/src/kres_state.c ../../ZephyrOS/user/sdk/kres/src/kres_util.c ../../ZephyrOS/user/sdk/kres/src/kres_reader.c $(KOS_READER_FULL_SOURCE) -o build/host/test_resources
 	build/host/test_resources build/WestOfHouse/WOH.KPR ../assets/runtime/scenes/room-180-state-1.img ../assets/runtime/ui/WoHTitle.img
 	WOH_SDK_ROOT=$(abspath $(KOS_SDK_ROOT)) $(PYTHON) -m unittest discover -s tests -p 'test_*.py' -v
 
@@ -88,5 +100,5 @@ clean:
 .PHONY: test-mapped-story
 test-mapped-story:
 	mkdir -p build/host
-	$(CC) -std=c99 -Wall -Wextra -Werror -Wno-int-to-pointer-cast -no-pie -Itests/host -I../libzvm/tests/host/include -I$(KOS_SDK_ROOT)/include/abi -I$(KOS_SDK_ROOT)/include -Isrc -I../libzvm/include tests/test_mapped_story.c src/mapped_story.c src/mapped_story_run.c tests/host/views.c -o build/host/test_mapped_story
+	$(CC) -std=c99 -Wall -Wextra -Werror -Wno-int-to-pointer-cast -no-pie -Itests/host -I../libzvm/tests/host/include -I$(KOS_SDK_ROOT)/include/abi -I$(KOS_SDK_ROOT)/include -Isrc -I../libzvm/include tests/test_mapped_story.c src/mapped_story.c src/mapped_story_run.c src/mapped_story_setup.c tests/host/views.c $(KOS_READER_FULL_SOURCE) -o build/host/test_mapped_story
 	build/host/test_mapped_story

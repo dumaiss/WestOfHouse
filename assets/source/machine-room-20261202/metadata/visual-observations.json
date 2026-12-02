@@ -1,0 +1,166 @@
+{
+  "schema": "woh_visual_observations_v1",
+  "method": "Visual inspection of 256x159 final crops. North exit and machine are distinct visible targets; action syntax is source-backed.",
+  "scenes": {
+    "machine-closed": {
+      "image_sha256": "a352477cbaea465f6560bd06096a9526c7398b2604b7e32b2c357ca43cc84cc6",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-NORTH",
+          "label": "North passage",
+          "rect": [
+            74,
+            19,
+            105,
+            74
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "The sole north passage is visible in the back wall.",
+          "actions": [
+            {
+              "label": "NORTH",
+              "command": "north",
+              "source_refs": [
+                "SRC-ROOM-MACHINE-ROOM"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/1dungeon.zil",
+                "line": 2557
+              },
+              "authority": "Source room exit."
+            }
+          ],
+          "provenance": {
+            "pointer": "/exits/EXIT-NORTH",
+            "source_refs": [
+              "SRC-ROOM-MACHINE-ROOM"
+            ]
+          }
+        },
+        {
+          "id": "h2",
+          "object_id": "MACHINE",
+          "label": "Dryer-like machine",
+          "rect": [
+            179,
+            60,
+            57,
+            60
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Large machine is visible in the room corner.",
+          "actions": [
+            {
+              "label": "LOOK",
+              "command": "look at machine",
+              "source_refs": [
+                "SRC-OBJECT-MACHINE",
+                "SRC-ROUTINE-MACHINE-ROOM-FCN"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/1actions.zil",
+                "line": 2488
+              },
+              "authority": "Machine object synonyms and LOOK room description."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects/MACHINE",
+            "source_refs": [
+              "SRC-OBJECT-MACHINE",
+              "SRC-ROUTINE-MACHINE-ROOM-FCN"
+            ]
+          }
+        }
+      ],
+      "unresolved": [],
+      "visual_note": "Machine lid closed; one north passage."
+    },
+    "machine-open": {
+      "image_sha256": "8254f3ef45fa6dfd8de062c5abf49a5b15f7f0eca3dead15329bb1f6b689dfba",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-NORTH",
+          "label": "North passage",
+          "rect": [
+            74,
+            19,
+            105,
+            74
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "The sole north passage is visible in the back wall.",
+          "actions": [
+            {
+              "label": "NORTH",
+              "command": "north",
+              "source_refs": [
+                "SRC-ROOM-MACHINE-ROOM"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/1dungeon.zil",
+                "line": 2557
+              },
+              "authority": "Source room exit."
+            }
+          ],
+          "provenance": {
+            "pointer": "/exits/EXIT-NORTH",
+            "source_refs": [
+              "SRC-ROOM-MACHINE-ROOM"
+            ]
+          }
+        },
+        {
+          "id": "h2",
+          "object_id": "MACHINE",
+          "label": "Dryer-like machine",
+          "rect": [
+            179,
+            60,
+            57,
+            60
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Large machine is visible in the room corner.",
+          "actions": [
+            {
+              "label": "LOOK",
+              "command": "look at machine",
+              "source_refs": [
+                "SRC-OBJECT-MACHINE",
+                "SRC-ROUTINE-MACHINE-ROOM-FCN"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/1actions.zil",
+                "line": 2488
+              },
+              "authority": "Machine object synonyms and LOOK room description."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects/MACHINE",
+            "source_refs": [
+              "SRC-OBJECT-MACHINE",
+              "SRC-ROUTINE-MACHINE-ROOM-FCN"
+            ]
+          }
+        }
+      ],
+      "unresolved": [],
+      "visual_note": "Machine lid open; one north passage."
+    },
+    "machine-dark": {
+      "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "hotspots": [],
+      "unresolved": [],
+      "visual_note": "Pure black with no features."
+    }
+  }
+}

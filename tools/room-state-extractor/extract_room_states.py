@@ -50,13 +50,19 @@ def build(source, selected, scene_facts=None):
     for room in sorted(set(selected)):
         discovery = Discovery(source, room)
         states = discovery.discover()
-        checks = validate(states, discovery.norm.observations, source)
+        domain = discovery.recognition_domain
+        checks = validate(states, discovery.norm.observations, source,
+                          domain['condition'] if domain else True)
         status = 'ready' if checks['ready'] else 'incomplete'
         rendered_states = [s.output(checks) for s in states]
         used = set().union(*(refs(s['match']) for s in rendered_states if 'match' in s))
+        if domain:
+            used |= refs(domain['condition'])
         observe = [discovery.norm.observations[name].output() for name in sorted(used)]
         rooms.append({'id': room, 'status': status,
                       'observe': observe, 'states': rendered_states})
+        if domain:
+            rooms[-1]['recognition_domain'] = domain
         reports.append({
             'room': room, 'status': status, 'validation': checks,
             'states': [{'id': s.id, 'basis': s.basis,
@@ -64,6 +70,10 @@ def build(source, selected, scene_facts=None):
                         'condition': s.condition, 'status': checks['state_status'][s.id],
                         'unsupported_expressions': unknowns(s.condition)} for s in states],
         })
+        if hasattr(discovery, 'reviewed_projection'):
+            reports[-1]['reviewed_projection'] = discovery.reviewed_projection
+        if domain:
+            reports[-1]['recognition_domain'] = domain
         # Optional comparison is downstream of the complete recognition result.
         # It has a separate output and cannot change predicates, reads or status.
         if scene_facts is not None:

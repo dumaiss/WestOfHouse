@@ -1,0 +1,123 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 172,
+  "state": 1,
+  "room_name": "RESERVOIR-NORTH",
+  "binding": "mapped",
+  "asset_key": "room-172-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/dam-reservoir-levels-20261130/previews/rgb/room-172-state-1.png",
+    "sha256": "dec3e38a48c011aee41e87afd0e97e4fe9c794825778a23bd2426e260e2da6bc",
+    "original_path": "assets/source/dam-reservoir-levels-20261130/originals/room-172-state-1.png",
+    "original_sha256": "36a9c85c72d813b160376062a2c793541d485cae07c494f16e773077629ccd32",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "label": "North",
+      "rect": [
+        0,
+        0,
+        48,
+        63
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Slimy stairway leading north is visible at upper left.",
+      "actions": [
+        {
+          "label": "North",
+          "command": "north",
+          "source_refs": [
+            "SRC-ROOM-RESERVOIR-NORTH"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits",
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-NORTH"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "PUMP",
+      "label": "Pump",
+      "rect": [
+        83,
+        47,
+        24,
+        34
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Small hand-held pump lies beside the stair.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine pump",
+          "source_refs": [
+            "SRC-OBJECT-PUMP"
+          ],
+          "parser_source": {
+            "kind": "source_object_verb"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "label": "Take",
+          "command": "take pump",
+          "source_refs": [
+            "SRC-OBJECT-PUMP"
+          ],
+          "parser_source": {
+            "kind": "source_object_verb"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects",
+        "source_refs": [
+          "SRC-OBJECT-PUMP"
+        ]
+      }
+    }
+  ],
+  "unresolved": [
+    "South exit is blocked by high water in this mapped state; it is not offered as an action."
+  ],
+  "localization": {
+    "method": "Vision inspection of selected original and actual final 256x159 RGB preview.",
+    "observations": "assets/source/dam-reservoir-levels-20261130/hotspots/observations.json"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/reservoir-north.scene.json",
+    "scene_sha256": "d90b836551af1e42c479eb7300cd34c7d8dc6f0266682a31975431de82760a4f",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "vendor/infocom-zork1/gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a"
+    },
+    "phase1_specification": "assets/source/art-direction/rooms/RESERVOIR-NORTH/states/1.json"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

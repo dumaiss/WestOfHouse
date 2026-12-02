@@ -52,9 +52,8 @@ then symbolic state ID order. Ordering the input YAML differently does not
 change the result. IDs may change when the room's definitions change; deploy
 future presentation assets with their matching generated mapping.
 
-The resolver supports all 101 currently ready rooms. It resets `WOH-STATE` to
-zero on every invocation and uses native ZIL conditions. The 9 incomplete
-rooms have no recognition branch. Ready predicates are validated for coverage,
+The resolver supports all 110 rooms with 205 image states. It resets `WOH-STATE` to
+zero on every invocation and uses native ZIL conditions. Sandy Cave and Maintenance Room have explicit source-proven input domains; values outside those domains return state 0. Ready predicates are validated for coverage,
 overlap and supported observations before code generation. No YAML is loaded
 by the target application.
 

@@ -1,0 +1,735 @@
+{
+  "schema": "woh_visual_observations_v1",
+  "method": "Visual inspection of the final 256x159 RGB crops; directional commands cite the source room exits; no unsupported direction-to-opening correspondence is inferred. Parser commands were checked against source syntax, not exercised in a running game.",
+  "scenes": {
+    "grating-open": {
+      "image_sha256": "316a135543c0ece5dd4ccf88138c127f32307d9f08696bfc910aa4240190b792",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "GRATE",
+          "label": "Grate",
+          "rect": [
+            72,
+            0,
+            122,
+            47
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Upper grate aperture is clearly visible.",
+          "actions": [
+            {
+              "label": "LOOK",
+              "command": "look at grate",
+              "source_refs": [
+                "SRC-OBJECT-GRATE"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 301
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            },
+            {
+              "label": "UP",
+              "command": "up",
+              "source_refs": [
+                "SRC-ROOM-GRATING-ROOM"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/1dungeon.zil",
+                "line": 1671
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects",
+            "source_refs": [
+              "SRC-OBJECT-GRATE",
+              "SRC-ROOM-GRATING-ROOM"
+            ]
+          }
+        }
+      ],
+      "unresolved": [],
+      "visual_note": "Visible GRATING-ROOM OPEN composition reviewed from this final crop."
+    },
+    "grating-closed-unlocked": {
+      "image_sha256": "3a845fceaa1703383c386456cd2554b240a6d92b1e2cd6ded921ad1ff77e3a22",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "GRATE",
+          "label": "Grate",
+          "rect": [
+            72,
+            0,
+            122,
+            47
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Closed overhead grate is clearly visible.",
+          "actions": [
+            {
+              "label": "LOOK",
+              "command": "look at grate",
+              "source_refs": [
+                "SRC-OBJECT-GRATE"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 301
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            },
+            {
+              "label": "OPEN",
+              "command": "open grate",
+              "source_refs": [
+                "SRC-OBJECT-GRATE"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 337
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects",
+            "source_refs": [
+              "SRC-OBJECT-GRATE"
+            ]
+          }
+        }
+      ],
+      "unresolved": [],
+      "visual_note": "Visible GRATING-ROOM CLOSED-UNLOCKED composition reviewed from this final crop."
+    },
+    "grating-closed-locked": {
+      "image_sha256": "2928090f4d06bc3a2463d4d75d7087e02363596ce7afd82bb84e9b479efaea31",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "GRATE",
+          "label": "Grate",
+          "rect": [
+            72,
+            0,
+            122,
+            47
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Locked overhead grate is clearly visible.",
+          "actions": [
+            {
+              "label": "LOOK",
+              "command": "look at grate",
+              "source_refs": [
+                "SRC-OBJECT-GRATE"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 301
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            },
+            {
+              "label": "OPEN",
+              "command": "open grate",
+              "source_refs": [
+                "SRC-OBJECT-GRATE"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 337
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects",
+            "source_refs": [
+              "SRC-OBJECT-GRATE"
+            ]
+          }
+        }
+      ],
+      "unresolved": [],
+      "visual_note": "Visible GRATING-ROOM CLOSED-LOCKED composition reviewed from this final crop."
+    },
+    "grating-dark": {
+      "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "hotspots": [],
+      "unresolved": [],
+      "visual_note": "Pure black with no visible features."
+    },
+    "cyclops-sleeping": {
+      "image_sha256": "e1a06c4fdd159c1e0d2b4b96540cfbdff3753f2be4cd673ae2366d10d87ded18",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "CYCLOPS",
+          "label": "Cyclops",
+          "rect": [
+            90,
+            68,
+            94,
+            82
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Cyclops visible; anatomy constraint is exactly one centered eye.",
+          "actions": [
+            {
+              "label": "LOOK",
+              "command": "look at cyclops",
+              "source_refs": [
+                "SRC-OBJECT-CYCLOPS"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 301
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects",
+            "source_refs": [
+              "SRC-OBJECT-CYCLOPS"
+            ]
+          }
+        },
+        {
+          "id": "h2",
+          "object_id": "CYCLOPS-ROOM.NORTHWEST",
+          "label": "Northwest passage",
+          "rect": [
+            18,
+            38,
+            68,
+            80
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Northwest passage opening is visible.",
+          "actions": [
+            {
+              "label": "NW",
+              "command": "northwest",
+              "source_refs": [
+                "SRC-ROOM-CYCLOPS-ROOM"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/1dungeon.zil",
+                "line": 1731
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/exits",
+            "source_refs": [
+              "SRC-ROOM-CYCLOPS-ROOM"
+            ]
+          }
+        },
+        {
+          "id": "h3",
+          "object_id": "STAIRS",
+          "label": "Stairs",
+          "rect": [
+            178,
+            0,
+            72,
+            110
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Stone stairs are visible; source condition may refuse passage.",
+          "actions": [
+            {
+              "label": "CLIMB",
+              "command": "climb stairs",
+              "source_refs": [
+                "SRC-OBJECT-STAIRS"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 134
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          }
+        }
+      ],
+      "unresolved": [],
+      "visual_note": "Visible CYCLOPS-ROOM SLEEPING composition reviewed from this final crop."
+    },
+    "cyclops-gone-opening": {
+      "image_sha256": "1deaf06c9ddce4f835b184b336a80ce5e60e54504990d4539ee812a66ee60541",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "CYCLOPS-ROOM.EAST",
+          "label": "East opening",
+          "rect": [
+            130,
+            22,
+            78,
+            74
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Cyclops-sized east opening is visible.",
+          "actions": [
+            {
+              "label": "EAST",
+              "command": "east",
+              "source_refs": [
+                "SRC-ROOM-CYCLOPS-ROOM"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/1dungeon.zil",
+                "line": 1732
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/exits",
+            "source_refs": [
+              "SRC-ROOM-CYCLOPS-ROOM"
+            ]
+          }
+        },
+        {
+          "id": "h2",
+          "object_id": "CYCLOPS-ROOM.NORTHWEST",
+          "label": "Northwest passage",
+          "rect": [
+            18,
+            38,
+            68,
+            80
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Northwest passage opening is visible.",
+          "actions": [
+            {
+              "label": "NW",
+              "command": "northwest",
+              "source_refs": [
+                "SRC-ROOM-CYCLOPS-ROOM"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/1dungeon.zil",
+                "line": 1731
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/exits",
+            "source_refs": [
+              "SRC-ROOM-CYCLOPS-ROOM"
+            ]
+          }
+        },
+        {
+          "id": "h3",
+          "object_id": "STAIRS",
+          "label": "Stairs",
+          "rect": [
+            178,
+            0,
+            72,
+            110
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Stone stairs are visible; source condition may refuse passage.",
+          "actions": [
+            {
+              "label": "CLIMB",
+              "command": "climb stairs",
+              "source_refs": [
+                "SRC-OBJECT-STAIRS"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 134
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          }
+        }
+      ],
+      "unresolved": [],
+      "visual_note": "Visible CYCLOPS-ROOM GONE-EAST-OPENING composition reviewed from this final crop."
+    },
+    "cyclops-blocking": {
+      "image_sha256": "84593d9f95d463e25abd341b333db7e491ae7ac67545a95d04c98e51ec26bee7",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "CYCLOPS",
+          "label": "Cyclops",
+          "rect": [
+            133,
+            12,
+            64,
+            111
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Cyclops visible; anatomy constraint is exactly one centered eye.",
+          "actions": [
+            {
+              "label": "LOOK",
+              "command": "look at cyclops",
+              "source_refs": [
+                "SRC-OBJECT-CYCLOPS"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 301
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects",
+            "source_refs": [
+              "SRC-OBJECT-CYCLOPS"
+            ]
+          }
+        },
+        {
+          "id": "h2",
+          "object_id": "CYCLOPS-ROOM.NORTHWEST",
+          "label": "Northwest passage",
+          "rect": [
+            18,
+            38,
+            68,
+            80
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Northwest passage opening is visible.",
+          "actions": [
+            {
+              "label": "NW",
+              "command": "northwest",
+              "source_refs": [
+                "SRC-ROOM-CYCLOPS-ROOM"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/1dungeon.zil",
+                "line": 1731
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/exits",
+            "source_refs": [
+              "SRC-ROOM-CYCLOPS-ROOM"
+            ]
+          }
+        },
+        {
+          "id": "h3",
+          "object_id": "STAIRS",
+          "label": "Stairs",
+          "rect": [
+            178,
+            0,
+            72,
+            110
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Stone stairs are visible; source condition may refuse passage.",
+          "actions": [
+            {
+              "label": "CLIMB",
+              "command": "climb stairs",
+              "source_refs": [
+                "SRC-OBJECT-STAIRS"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 134
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          }
+        }
+      ],
+      "unresolved": [],
+      "visual_note": "Visible CYCLOPS-ROOM BLOCKING composition reviewed from this final crop."
+    },
+    "cyclops-hungry": {
+      "image_sha256": "f56bca4451ff9c24f452098d6ead2e09cbbcb0469280c045c6d3157b24e42911",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "CYCLOPS",
+          "label": "Cyclops",
+          "rect": [
+            95,
+            31,
+            87,
+            110
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Cyclops visible; anatomy constraint is exactly one centered eye.",
+          "actions": [
+            {
+              "label": "LOOK",
+              "command": "look at cyclops",
+              "source_refs": [
+                "SRC-OBJECT-CYCLOPS"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 301
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects",
+            "source_refs": [
+              "SRC-OBJECT-CYCLOPS"
+            ]
+          }
+        },
+        {
+          "id": "h2",
+          "object_id": "CYCLOPS-ROOM.NORTHWEST",
+          "label": "Northwest passage",
+          "rect": [
+            18,
+            38,
+            68,
+            80
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Northwest passage opening is visible.",
+          "actions": [
+            {
+              "label": "NW",
+              "command": "northwest",
+              "source_refs": [
+                "SRC-ROOM-CYCLOPS-ROOM"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/1dungeon.zil",
+                "line": 1731
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/exits",
+            "source_refs": [
+              "SRC-ROOM-CYCLOPS-ROOM"
+            ]
+          }
+        },
+        {
+          "id": "h3",
+          "object_id": "STAIRS",
+          "label": "Stairs",
+          "rect": [
+            178,
+            0,
+            72,
+            110
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Stone stairs are visible; source condition may refuse passage.",
+          "actions": [
+            {
+              "label": "CLIMB",
+              "command": "climb stairs",
+              "source_refs": [
+                "SRC-OBJECT-STAIRS"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 134
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          }
+        }
+      ],
+      "unresolved": [],
+      "visual_note": "Visible CYCLOPS-ROOM HUNGRY composition reviewed from this final crop."
+    },
+    "cyclops-gasping": {
+      "image_sha256": "51a8d59b9c62f6775faa09d8a9cb7bed3de3d0a35c14e7168ed33a53bd58e299",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "CYCLOPS",
+          "label": "Cyclops",
+          "rect": [
+            134,
+            10,
+            82,
+            121
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Cyclops visible; anatomy constraint is exactly one centered eye.",
+          "actions": [
+            {
+              "label": "LOOK",
+              "command": "look at cyclops",
+              "source_refs": [
+                "SRC-OBJECT-CYCLOPS"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 301
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects",
+            "source_refs": [
+              "SRC-OBJECT-CYCLOPS"
+            ]
+          }
+        },
+        {
+          "id": "h2",
+          "object_id": "CYCLOPS-ROOM.NORTHWEST",
+          "label": "Northwest passage",
+          "rect": [
+            18,
+            38,
+            68,
+            80
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Northwest passage opening is visible.",
+          "actions": [
+            {
+              "label": "NW",
+              "command": "northwest",
+              "source_refs": [
+                "SRC-ROOM-CYCLOPS-ROOM"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/1dungeon.zil",
+                "line": 1731
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/exits",
+            "source_refs": [
+              "SRC-ROOM-CYCLOPS-ROOM"
+            ]
+          }
+        },
+        {
+          "id": "h3",
+          "object_id": "STAIRS",
+          "label": "Stairs",
+          "rect": [
+            178,
+            0,
+            72,
+            110
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "Stone stairs are visible; source condition may refuse passage.",
+          "actions": [
+            {
+              "label": "CLIMB",
+              "command": "climb stairs",
+              "source_refs": [
+                "SRC-OBJECT-STAIRS"
+              ],
+              "parser_source": {
+                "file": "vendor/infocom-zork1/gsyntax.zil",
+                "line": 134
+              },
+              "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+            }
+          ],
+          "provenance": {
+            "pointer": "/objects",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          }
+        }
+      ],
+      "unresolved": [],
+      "visual_note": "Visible CYCLOPS-ROOM GASPING composition reviewed from this final crop."
+    },
+    "cyclops-dark": {
+      "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "hotspots": [],
+      "unresolved": [],
+      "visual_note": "Pure black with no visible features."
+    },
+    "round-room-lit": {
+      "image_sha256": "5c99acc2194bffae81c0374a7da713c5bbe829cc982725f4a25d0cb568048ed3",
+      "hotspots": [],
+      "unresolved": [],
+      "visual_note": "Visible ROUND-ROOM INITIAL composition reviewed from this final crop. Direction correspondence intentionally left unassigned per user guidance for maze rooms."
+    },
+    "round-room-dark": {
+      "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "hotspots": [],
+      "unresolved": [],
+      "visual_note": "Pure black with no visible features."
+    }
+  }
+}

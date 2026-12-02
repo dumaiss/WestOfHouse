@@ -25,9 +25,9 @@ class GeneratorTests(unittest.TestCase):
 
     def test_all_ready_rooms_and_stable_local_ids(self):
         text, mapping = generate(self.dictionary)
-        self.assertEqual(101, sum(r['status'] == 'ready' for r in mapping['rooms']))
-        self.assertEqual(9, sum(r['status'] == 'incomplete' for r in mapping['rooms']))
-        self.assertEqual(101, text.count('(<EQUAL? ,HERE '))
+        self.assertEqual(110, sum(r['status'] == 'ready' for r in mapping['rooms']))
+        self.assertEqual(0, sum(r['status'] == 'incomplete' for r in mapping['rooms']))
+        self.assertEqual(110, text.count('(<EQUAL? ,HERE '))
         self.assertIn('<SETG WOH-STATE 0>', text)
         self.assertNotIn('<TELL', text)
         reversed_input = copy.deepcopy(self.dictionary)
@@ -165,13 +165,14 @@ class StoryTests(unittest.TestCase):
         self.assertEqual(set(range(1, 9)), {r['state'] for r in results})
         self.results['dam_room_fixture'] = results
 
-    def test_incomplete_room_and_reset(self):
+    def test_out_of_domain_room_and_reset(self):
         vm = self.machine()
         self.place(vm, 'SANDY-CAVE')
+        vm.set_global(self.symbols['globals']['BEACH-DIG'], -32768)
         vm.set_global(self.symbols['globals']['WOH-STATE'], 99)
         vm.advance('look')
         self.assertEqual((self.symbols['objects']['SANDY-CAVE'], 0), self.observed(vm))
-        self.results['incomplete_sandy_cave'] = self.observed(vm)
+        self.results['out_of_domain_sandy_cave'] = self.observed(vm)
 
     def test_living_room_all_eight_presentations(self):
         vm = self.machine()
@@ -243,6 +244,8 @@ class StoryTests(unittest.TestCase):
     def test_loud_room_shared_input_path(self):
         vm = self.machine()
         self.place(vm, 'ROUND-ROOM')
+        vm.move_object(self.symbols['objects']['LAMP'], vm.global_value(self.symbols['globals']['PLAYER']))
+        vm.attribute(self.symbols['objects']['LAMP'], self.symbols['constants']['ONBIT'], True)
         for key in ('GATES-OPEN', 'LOW-TIDE', 'LOUD-FLAG'):
             vm.set_global(self.symbols['globals'][key], 0)
         vm.advance('east')
@@ -250,6 +253,122 @@ class StoryTests(unittest.TestCase):
         vm.advance('echo')
         self.assertEqual((self.symbols['objects']['LOUD-ROOM'], 1), self.observed(vm))
         self.results['loud_room_shared_read'] = self.observed(vm)
+
+    def test_shaft_basket_commands_and_draft(self):
+        results = []
+        for room in ('SHAFT-ROOM', 'LOWER-SHAFT'):
+            vm = self.machine()
+            self.place(vm, room)
+            player = vm.global_value(self.symbols['globals']['PLAYER'])
+            vm.move_object(self.symbols['objects']['LAMP'], player)
+            vm.move_object(self.symbols['objects']['MATCH'], player)
+            sequence = [('turn on lamp', 1), ('lower basket', 2),
+                        ('raise basket', 1), ('turn off lamp', 3),
+                        ('light match', 1 if room == 'SHAFT-ROOM' else 3)]
+            for command, expected in sequence:
+                text = vm.advance(command)
+                self.assertEqual((self.symbols['objects'][room], expected), self.observed(vm),
+                                 (room, command, text))
+                if room == 'LOWER-SHAFT' and command == 'light match':
+                    self.assertIn(b'match goes out instantly', text)
+                results.append({'room': room, 'command': command, 'state': expected})
+        self.results['shaft_commands_and_draft'] = results
+
+    def test_shaft_light_moves_with_basket(self):
+        results = []
+        for room in ('SHAFT-ROOM', 'LOWER-SHAFT'):
+            vm = self.machine()
+            self.place(vm, room)
+            objects, globals_ = self.symbols['objects'], self.symbols['globals']
+            lamp = objects['LAMP']
+            vm.move_object(lamp, objects['RAISED-BASKET'])
+            vm.attribute(lamp, self.symbols['constants']['ONBIT'], True)
+            if room == 'LOWER-SHAFT':
+                # Establish the lowered fixture consistently, then use a real
+                # RAISE command to move its only light away from the player.
+                vm.move_object(objects['RAISED-BASKET'], objects['LOWER-SHAFT'])
+                vm.move_object(objects['LOWERED-BASKET'], objects['SHAFT-ROOM'])
+                vm.set_global(globals_['CAGE-TOP'], 0)
+            vm.advance('look')
+            self.assertEqual((objects[room], 1 if room == 'SHAFT-ROOM' else 2), self.observed(vm))
+            command = 'lower basket' if room == 'SHAFT-ROOM' else 'raise basket'
+            vm.advance(command)
+            self.assertEqual((objects[room], 3), self.observed(vm))
+            self.assertEqual(0, vm.global_value(globals_['LIT']))
+            results.append({'room': room, 'command': command, 'state': 3})
+        self.results['shaft_moving_light'] = results
+
+    def test_completed_room_states_and_counter_domains(self):
+        cases = {
+            'UP-A-TREE': [({}, {})], 'DAM-LOBBY': [({}, {})], 'SOUTH-TEMPLE': [({}, {})],
+            'ROUND-ROOM': [({}, {})],
+            'GRATING-ROOM': [({'GRUNLOCK': unlocked}, {'GRATE': {'OPENBIT': opened}})
+                             for opened, unlocked in itertools.product((False, True), repeat=2)],
+            'MACHINE-ROOM': [({}, {'MACHINE': {'OPENBIT': opened}}) for opened in (False, True)],
+            'CYCLOPS-ROOM': [({'MAGIC-FLAG': magic, 'CYCLOPS-FLAG': asleep, 'CYCLOWRATH': anger}, {})
+                             for magic, asleep, anger in itertools.product((0, 1), (0, 1), (-1, 0, 1))],
+            'SANDY-CAVE': [({'BEACH-DIG': n}, {}) for n in (-32768, -2, -1, 0, 1, 2, 3, 4, 32767)],
+            'MAINTENANCE-ROOM': [({'WATER-LEVEL': n}, {}) for n in (-32768, -2, -1, *range(15), 32767)],
+        }
+        results = []
+        for name, fixtures in cases.items():
+            room = next(r for r in self.dictionary['rooms'] if r['id'] == name)
+            numbers = {s['id']: s['value'] for r in self.mapping['rooms']
+                       if r['room'] == name for s in r['states']}
+            for globals_, attributes in fixtures:
+                vm = self.machine()
+                self.place(vm, name)
+                player = vm.global_value(self.symbols['globals']['PLAYER'])
+                vm.move_object(self.symbols['objects']['LAMP'], player)
+                vm.attribute(self.symbols['objects']['LAMP'], self.symbols['constants']['ONBIT'], True)
+                for key, value in globals_.items():
+                    vm.set_global(self.symbols['globals'][key], value)
+                for obj, flags in attributes.items():
+                    for flag, enabled in flags.items():
+                        vm.attribute(self.symbols['objects'][obj], self.symbols['constants'][flag], enabled)
+                vm.advance('look')
+                values = {}
+                for o in room['observe']:
+                    if o['kind'] == 'global':
+                        value = vm.global_value(self.symbols['globals'][o['symbol']])
+                        if o['value_type'] == 'signed16' and value >= 32768:
+                            value -= 65536
+                    elif o['kind'] == 'object_parent':
+                        entry = vm.object_entry(self.symbols['objects'][o['object']])
+                        parent = vm.story[entry + 4]
+                        value = next((name for name, number in self.symbols['objects'].items()
+                                      if number == parent), None)
+                    else:
+                        entry = vm.object_entry(self.symbols['objects'][o['object']])
+                        flag = self.symbols['constants'][o['attribute']]
+                        value = bool(vm.story[entry + flag // 8] & (0x80 >> (flag & 7)))
+                    values[o['id']] = value
+                valid = evaluate(room.get('recognition_domain', {}).get('condition', True), values)
+                matches = [s for s in room['states'] if evaluate(s['match'], values)] if valid else []
+                expected = numbers[matches[0]['id']] if matches else 0
+                self.assertEqual((self.symbols['objects'][name], expected), self.observed(vm), (name, values))
+                results.append({'room': name, 'values': values, 'state': expected})
+        self.results['completed_room_fixtures'] = results
+
+    def test_maintenance_water_uses_post_event_prompt_level(self):
+        vm = self.machine()
+        self.place(vm, 'MAINTENANCE-ROOM')
+        player = vm.global_value(self.symbols['globals']['PLAYER'])
+        vm.move_object(self.symbols['objects']['LAMP'], player)
+        vm.attribute(self.symbols['objects']['LAMP'], self.symbols['constants']['ONBIT'], True)
+        vm.move_object(self.symbols['objects']['PUTTY'], player)
+        numeric = {s['id']: s['value'] for r in self.mapping['rooms']
+                   if r['room'] == 'MAINTENANCE-ROOM' for s in r['states']}
+        trace = []
+        for command in ['push blue button', 'wait', 'wait', 'plug leak with gunk']:
+            text = vm.advance(command).decode('ascii')
+            level = vm.global_value(self.symbols['globals']['WATER-LEVEL'])
+            symbolic = ('LEAK-STOPPED' if level == 65535 else 'WATER-ANKLES' if level <= 2
+                        else 'WATER-SHIN' if level <= 4 else 'WATER-KNEES')
+            self.assertEqual(numeric[symbolic], self.observed(vm)[1], (command, level, text))
+            trace.append({'command': command, 'prompt_water_level': level, 'state': symbolic, 'text': text})
+        self.assertEqual(65535, trace[-1]['prompt_water_level'])
+        self.results['maintenance_event_timing'] = trace
 
     def test_metadata_rejection(self):
         vm = self.machine()

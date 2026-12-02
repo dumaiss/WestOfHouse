@@ -1,0 +1,90 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 51,
+  "state": 1,
+  "room_name": "STRANGE-PASSAGE",
+  "binding": "mapped",
+  "asset_key": "room-51-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/caves-cyclops-20261129/previews/rgb/room-51-state-1.png",
+    "sha256": "753300d3c9ac6a20787a0efe91885ac57fea75ac672932c555343b0750218efe",
+    "original_path": "assets/source/caves-cyclops-20261129/originals/room-51-state-1.png",
+    "original_sha256": "8a2b08c3b20832fcf68ba11393cfa4d7981c1311521c0c8f13002f4a6cb79a8d",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-EAST",
+      "label": "East",
+      "rect": [
+        158,
+        31,
+        57,
+        69
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The old wooden door and its Cyclops-sized opening are centered at the end of the passage; east is the visible doorway leading to Living Room.",
+      "actions": [
+        {
+          "label": "E",
+          "command": "east",
+          "source_refs": [
+            "SRC-ROOM-STRANGE-PASSAGE"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded in the mapped room exit; the original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-STRANGE-PASSAGE"
+        ]
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-WEST",
+      "status": "not_visible",
+      "detail": "The west entrance is behind the camera at the near edge of the composition. The source also gives an IN synonym to the Cyclops Room; it shares the unseen entrance, so no separate visible region is assigned."
+    },
+    {
+      "object_id": "EXIT-IN",
+      "status": "not_visible",
+      "detail": "The IN route duplicates the west-side Cyclops Room entry, which is behind the camera."
+    }
+  ],
+  "localization": {
+    "method": "Visual inspection of the final 256x159 RGB preview. Rectangles are direct final-pixel estimates; the YAE preview and scaled hotspot overlays were also inspected.",
+    "observations": "assets/source/caves-cyclops-20261129/hotspots/observations/observations.json",
+    "observations_sha256": "9b5170de0d500b23c9f943e81d3c9be6b8c99fc912d603086b3c97a9e89e3e93"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/strange-passage.scene.json",
+    "scene_sha256": "dc854099ce3fa4fd4a6d2393282593f52de71462e43d3e7dec896bcf0f471a4a",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "vendor/infocom-zork1/gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    },
+    "phase1_specification": "assets/source/art-direction/rooms/STRANGE-PASSAGE/states/1.json",
+    "batch_manifest": "assets/source/caves-cyclops-20261129/manifest.json"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

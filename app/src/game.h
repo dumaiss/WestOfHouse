@@ -19,6 +19,9 @@ const char *game_load_error(int result);
 void game_close(game_t *game);
 zvm_status_t game_step(game_t *game);
 int game_observe(game_t *game);
+/* zvm_submit_input inside the mapped-story scope: the tokenizer reads the
+ * dictionary through shown story pages. */
+zvm_error_t game_submit(game_t *game, const char *text);
 /* Kept in its own module: taking this address must not pin the controller. */
 zvm_error_t game_output(void *panel, uint8_t channel, uint8_t byte);
 void game_output_finish(panel_t *panel);

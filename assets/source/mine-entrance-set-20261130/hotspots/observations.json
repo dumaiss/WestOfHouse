@@ -1,0 +1,147 @@
+{
+  "schema": "woh_hotspot_visual_observations_v1",
+  "method": "Vision inspection of exact final 256x159 RGB previews; hotspot rectangles estimated directly in preview pixels.",
+  "scenes": {
+    "room-15-state-1": {
+      "image_sha256": "e25721c4c8e077327bce9aef9448d5bbd401372d472abe9cc990b5f671de263e",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-NORTH",
+          "label": "North",
+          "rect": [
+            0,
+            35,
+            39,
+            72
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The north passage is visible in the final crop and matches the source exit to MINE-ENTRANCE."
+        },
+        {
+          "id": "h2",
+          "object_id": "EXIT-EAST",
+          "label": "East",
+          "rect": [
+            198,
+            23,
+            58,
+            128
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The east passage is visible in the final crop and matches the source exit to COLD-PASSAGE."
+        },
+        {
+          "id": "h3",
+          "object_id": "SLIDE",
+          "label": "Slide",
+          "rect": [
+            27,
+            14,
+            81,
+            130
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The large twisting metal chute is the source-listed SLIDE object and remains legible through its full visible run."
+        },
+        {
+          "id": "h4",
+          "object_id": "EXIT-DOWN",
+          "label": "Down",
+          "rect": [
+            0,
+            123,
+            42,
+            36
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The down passage is visible in the final crop and matches the source exit to CELLAR."
+        }
+      ],
+      "unresolved": []
+    },
+    "room-24-state-1": {
+      "image_sha256": "d6d0f1b1596605bb3301529362e67c86ac7fd0bc5fbe518a0c42e18f8ee089d3",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-WEST",
+          "label": "West",
+          "rect": [
+            17,
+            27,
+            90,
+            106
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The west passage is visible in the final crop and matches the source exit to SQUEEKY-ROOM."
+        },
+        {
+          "id": "h2",
+          "object_id": "EXIT-SOUTH",
+          "label": "South",
+          "rect": [
+            198,
+            23,
+            58,
+            111
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The south passage is visible in the final crop and matches the source exit to SLIDE-ROOM."
+        }
+      ],
+      "unresolved": [
+        {
+          "object_id": "EXIT-IN",
+          "status": "unseen",
+          "detail": "Source exit in to SQUEEKY-ROOM has no separate visible region in this camera view."
+        },
+        {
+          "object_id": "EXIT-IN",
+          "status": "coincident",
+          "detail": "The source also names an IN route to the same SQUEEKY-ROOM destination as the visible west shaft; no separate physical opening is established."
+        }
+      ]
+    },
+    "room-23-state-1": {
+      "image_sha256": "341ed093c94e89d528ac131a91fda89a017088bd93951bef9caf036eaa03c955",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-NORTH",
+          "label": "North",
+          "rect": [
+            69,
+            24,
+            58,
+            94
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The north passage is visible in the final crop and matches the source exit to BAT-ROOM."
+        },
+        {
+          "id": "h2",
+          "object_id": "EXIT-EAST",
+          "label": "East",
+          "rect": [
+            196,
+            27,
+            60,
+            104
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The east passage is visible in the final crop and matches the source exit to MINE-ENTRANCE."
+        }
+      ],
+      "unresolved": []
+    }
+  }
+}

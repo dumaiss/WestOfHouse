@@ -14,20 +14,21 @@
   },
   "summary": {
     "rooms_processed": 110,
-    "rooms_ready": 101,
-    "rooms_not_ready": 9,
-    "single_state_rooms": 56,
-    "multiple_state_rooms": 54,
-    "resolved_states": 178,
-    "unresolved_states": 31,
-    "ambiguous_states": 2,
-    "contradictory_states": 2,
-    "rooms_with_recognition_overlaps": 1,
-    "rooms_with_recognition_coverage_gaps": 7,
+    "rooms_ready": 110,
+    "rooms_not_ready": 0,
+    "single_state_rooms": 57,
+    "multiple_state_rooms": 53,
+    "resolved_states": 205,
+    "unresolved_states": 0,
+    "ambiguous_states": 0,
+    "contradictory_states": 0,
+    "rooms_with_recognition_overlaps": 0,
+    "rooms_with_recognition_coverage_gaps": 0,
     "rooms_with_recognition_uncertainty": 0,
     "observation_types": [
       "global",
-      "object_attribute"
+      "object_attribute",
+      "object_parent"
     ]
   },
   "rooms": [
@@ -435,73 +436,26 @@
     },
     {
       "room": "CYCLOPS-ROOM",
-      "status": "incomplete",
+      "status": "ready",
       "validation": {
-        "ready": false,
-        "blocking_reasons": [
-          "unresolved_states",
-          "recognition_coverage_gap"
-        ],
+        "ready": true,
+        "blocking_reasons": [],
         "state_status": {
-          "LOOK-01270FE89CB9": "unresolved",
           "LOOK-17F32AC71B89": "resolved",
-          "LOOK-6DB5BBED31F9": "unresolved",
+          "LOOK-A11C7D9CBE1F": "resolved",
+          "LOOK-A26551CDC4AB": "resolved",
+          "LOOK-BE4F24828756": "resolved",
           "LOOK-D32002B7C603": "resolved",
-          "LOOK-FC16C728F351": "unresolved",
-          "LOOK-FEDCFE2160C9": "unresolved"
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
         "overlaps": [],
-        "coverage_gap": {
-          "CYCLOPS-FLAG": false,
-          "MAGIC-FLAG": false
-        },
+        "coverage_gap": null,
         "uncertainty": [],
-        "predicate_partition_complete": false
+        "predicate_partition_complete": true
       },
       "states": [
-        {
-          "id": "LOOK-01270FE89CB9",
-          "basis": "conditional_room_description",
-          "source": {
-            "file": "1actions.zil",
-            "line": 1617
-          },
-          "condition": {
-            "all": [
-              {
-                "not": {
-                  "any": [
-                    {
-                      "all": [
-                        {
-                          "ref": "MAGIC-FLAG",
-                          "eq": false
-                        },
-                        {
-                          "ref": "CYCLOPS-FLAG",
-                          "ne": false
-                        }
-                      ]
-                    },
-                    {
-                      "ref": "MAGIC-FLAG",
-                      "ne": false
-                    }
-                  ]
-                }
-              },
-              {
-                "unknown": "<0? ,CYCLOWRATH>"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "<0? ,CYCLOWRATH>"
-          ]
-        },
         {
           "id": "LOOK-17F32AC71B89",
           "basis": "conditional_room_description",
@@ -511,6 +465,10 @@
           },
           "condition": {
             "all": [
+              {
+                "ref": "LIT",
+                "ne": 0
+              },
               {
                 "ref": "MAGIC-FLAG",
                 "ne": false
@@ -535,7 +493,7 @@
           "unsupported_expressions": []
         },
         {
-          "id": "LOOK-6DB5BBED31F9",
+          "id": "LOOK-A11C7D9CBE1F",
           "basis": "conditional_room_description",
           "source": {
             "file": "1actions.zil",
@@ -545,7 +503,11 @@
             "all": [
               {
                 "ref": "CYCLOWRATH",
-                "lt": 0
+                "gt": 0
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
               },
               {
                 "not": {
@@ -564,41 +526,14 @@
                     },
                     {
                       "ref": "CYCLOWRATH",
-                      "gt": 0
+                      "eq": 0
                     },
                     {
                       "ref": "MAGIC-FLAG",
                       "ne": false
-                    },
-                    {
-                      "unknown": "<0? ,CYCLOWRATH>"
                     }
                   ]
                 }
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "<0? ,CYCLOWRATH>"
-          ]
-        },
-        {
-          "id": "LOOK-D32002B7C603",
-          "basis": "conditional_room_description",
-          "source": {
-            "file": "1actions.zil",
-            "line": 1617
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "MAGIC-FLAG",
-                "eq": false
-              },
-              {
-                "ref": "CYCLOPS-FLAG",
-                "ne": false
               }
             ]
           },
@@ -606,7 +541,7 @@
           "unsupported_expressions": []
         },
         {
-          "id": "LOOK-FC16C728F351",
+          "id": "LOOK-A26551CDC4AB",
           "basis": "conditional_room_description",
           "source": {
             "file": "1actions.zil",
@@ -616,7 +551,11 @@
             "all": [
               {
                 "ref": "CYCLOWRATH",
-                "gt": 0
+                "eq": 0
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
               },
               {
                 "not": {
@@ -636,66 +575,124 @@
                     {
                       "ref": "MAGIC-FLAG",
                       "ne": false
-                    },
-                    {
-                      "unknown": "<0? ,CYCLOWRATH>"
                     }
                   ]
                 }
               }
             ]
           },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "<0? ,CYCLOWRATH>"
-          ]
+          "status": "resolved",
+          "unsupported_expressions": []
         },
         {
-          "id": "LOOK-FEDCFE2160C9",
+          "id": "LOOK-BE4F24828756",
           "basis": "conditional_room_description",
           "source": {
             "file": "1actions.zil",
             "line": 1617
           },
           "condition": {
-            "not": {
-              "any": [
-                {
-                  "all": [
+            "all": [
+              {
+                "ref": "CYCLOWRATH",
+                "lt": 0
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              },
+              {
+                "not": {
+                  "any": [
                     {
-                      "ref": "MAGIC-FLAG",
-                      "eq": false
+                      "all": [
+                        {
+                          "ref": "MAGIC-FLAG",
+                          "eq": false
+                        },
+                        {
+                          "ref": "CYCLOPS-FLAG",
+                          "ne": false
+                        }
+                      ]
                     },
                     {
-                      "ref": "CYCLOPS-FLAG",
+                      "ref": "CYCLOWRATH",
+                      "eq": 0
+                    },
+                    {
+                      "ref": "CYCLOWRATH",
+                      "gt": 0
+                    },
+                    {
+                      "ref": "MAGIC-FLAG",
                       "ne": false
                     }
                   ]
-                },
-                {
-                  "ref": "CYCLOWRATH",
-                  "gt": 0
-                },
-                {
-                  "ref": "CYCLOWRATH",
-                  "lt": 0
-                },
-                {
-                  "ref": "MAGIC-FLAG",
-                  "ne": false
-                },
-                {
-                  "unknown": "<0? ,CYCLOWRATH>"
                 }
-              ]
-            }
+              }
+            ]
           },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "<0? ,CYCLOWRATH>"
-          ]
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "LOOK-D32002B7C603",
+          "basis": "conditional_room_description",
+          "source": {
+            "file": "1actions.zil",
+            "line": 1617
+          },
+          "condition": {
+            "all": [
+              {
+                "ref": "MAGIC-FLAG",
+                "eq": false
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              },
+              {
+                "ref": "CYCLOPS-FLAG",
+                "ne": false
+              }
+            ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1635
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
         }
-      ]
+      ],
+      "reviewed_projection": {
+        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "source_hashes": {
+          "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+          "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+          "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+          "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397"
+        },
+        "supporting_context": [
+          "Portable contents and transient action replies do not add room backgrounds.",
+          "Fixed mechanisms and source LOOK branches remain explicit presentations."
+        ],
+        "proven_impossible_candidates": [
+          "LOOK-FB346C8D6BC7"
+        ]
+      }
     },
     {
       "room": "DAM-BASE",
@@ -729,306 +726,46 @@
     },
     {
       "room": "DAM-LOBBY",
-      "status": "incomplete",
+      "status": "ready",
       "validation": {
-        "ready": false,
-        "blocking_reasons": [
-          "unresolved_states",
-          "contradictory_states",
-          "recognition_coverage_gap"
-        ],
+        "ready": true,
+        "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "unresolved",
-          "POST-MATCH-FUNCTION-1C515F21B29D": "unresolved",
-          "POST-MATCH-FUNCTION-41FDA3126B66": "unresolved",
-          "POST-MATCH-FUNCTION-5142E79C1020": "contradictory",
-          "POST-MATCH-FUNCTION-67AB36ACF15D": "unresolved",
-          "POST-MATCH-FUNCTION-68257CB91C04": "contradictory",
-          "POST-MATCH-FUNCTION-7DE50324B580": "unresolved"
+          "INITIAL": "resolved"
         },
         "observation_issues": [],
-        "contradictory_states": [
-          "POST-MATCH-FUNCTION-5142E79C1020",
-          "POST-MATCH-FUNCTION-68257CB91C04"
-        ],
+        "contradictory_states": [],
         "overlaps": [],
-        "coverage_gap": {},
+        "coverage_gap": null,
         "uncertainty": [],
-        "predicate_partition_complete": false
+        "predicate_partition_complete": true
       },
       "states": [
         {
           "id": "INITIAL",
-          "basis": "base_room_description",
+          "basis": "reviewed_background_projection",
           "source": {
             "file": "1dungeon.zil",
             "line": 2147
           },
-          "condition": {
-            "unknown": "No source-proven default complement for presentation variants"
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "No source-proven default complement for presentation variants"
-          ]
-        },
-        {
-          "id": "POST-MATCH-FUNCTION-1C515F21B29D",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 2265
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "MATCH.FLAMEBIT",
-                "eq": true
-              },
-              {
-                "ref": "MATCH.ONBIT",
-                "eq": true
-              },
-              {
-                "not": {
-                  "any": [
-                    {
-                      "ref": "MATCH-COUNT",
-                      "le": 0
-                    },
-                    {
-                      "unknown": "<EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>"
-                    }
-                  ]
-                }
-              },
-              {
-                "not": {
-                  "unknown": ",LIT"
-                }
-              },
-              {
-                "unknown": "<ENABLE <QUEUE I-MATCH 2>>; <SETG LIT T>; <V-LOOK>"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "<EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>",
-            ",LIT",
-            "<ENABLE <QUEUE I-MATCH 2>>; <SETG LIT T>; <V-LOOK>"
-          ]
-        },
-        {
-          "id": "POST-MATCH-FUNCTION-41FDA3126B66",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 2265
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "MATCH.FLAMEBIT",
-                "eq": false
-              },
-              {
-                "ref": "MATCH.ONBIT",
-                "eq": false
-              },
-              {
-                "not": {
-                  "unknown": ",LIT"
-                }
-              },
-              {
-                "unknown": "<SETG LIT <LIT? ,HERE>>"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            ",LIT",
-            "<SETG LIT <LIT? ,HERE>>"
-          ]
-        },
-        {
-          "id": "POST-MATCH-FUNCTION-5142E79C1020",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 2265
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "MATCH.FLAMEBIT",
-                "eq": true
-              },
-              {
-                "ref": "MATCH.ONBIT",
-                "eq": true
-              },
-              {
-                "ref": "MATCH-COUNT",
-                "le": 0
-              },
-              {
-                "not": {
-                  "any": [
-                    {
-                      "ref": "MATCH-COUNT",
-                      "le": 0
-                    },
-                    {
-                      "unknown": "<EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>"
-                    }
-                  ]
-                }
-              },
-              {
-                "unknown": ",LIT"
-              },
-              {
-                "unknown": "<ENABLE <QUEUE I-MATCH 2>>"
-              }
-            ]
-          },
-          "status": "contradictory",
-          "unsupported_expressions": [
-            "<EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>",
-            ",LIT",
-            "<ENABLE <QUEUE I-MATCH 2>>"
-          ]
-        },
-        {
-          "id": "POST-MATCH-FUNCTION-67AB36ACF15D",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 2265
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "MATCH.FLAMEBIT",
-                "eq": true
-              },
-              {
-                "ref": "MATCH.ONBIT",
-                "eq": true
-              },
-              {
-                "not": {
-                  "any": [
-                    {
-                      "ref": "MATCH-COUNT",
-                      "le": 0
-                    },
-                    {
-                      "unknown": "<EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>"
-                    }
-                  ]
-                }
-              },
-              {
-                "unknown": ",LIT"
-              },
-              {
-                "unknown": "<ENABLE <QUEUE I-MATCH 2>>"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "<EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>",
-            ",LIT",
-            "<ENABLE <QUEUE I-MATCH 2>>"
-          ]
-        },
-        {
-          "id": "POST-MATCH-FUNCTION-68257CB91C04",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 2265
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "MATCH.FLAMEBIT",
-                "eq": true
-              },
-              {
-                "ref": "MATCH.ONBIT",
-                "eq": true
-              },
-              {
-                "ref": "MATCH-COUNT",
-                "le": 0
-              },
-              {
-                "not": {
-                  "any": [
-                    {
-                      "ref": "MATCH-COUNT",
-                      "le": 0
-                    },
-                    {
-                      "unknown": "<EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>"
-                    }
-                  ]
-                }
-              },
-              {
-                "not": {
-                  "unknown": ",LIT"
-                }
-              },
-              {
-                "unknown": "<ENABLE <QUEUE I-MATCH 2>>; <SETG LIT T>; <V-LOOK>"
-              }
-            ]
-          },
-          "status": "contradictory",
-          "unsupported_expressions": [
-            "<EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>",
-            ",LIT",
-            "<ENABLE <QUEUE I-MATCH 2>>; <SETG LIT T>; <V-LOOK>"
-          ]
-        },
-        {
-          "id": "POST-MATCH-FUNCTION-7DE50324B580",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 2265
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "MATCH.FLAMEBIT",
-                "eq": false
-              },
-              {
-                "ref": "MATCH.ONBIT",
-                "eq": false
-              },
-              {
-                "unknown": ",LIT"
-              },
-              {
-                "unknown": "<SETG LIT <LIT? ,HERE>>"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            ",LIT",
-            "<SETG LIT <LIT? ,HERE>>"
-          ]
+          "condition": true,
+          "status": "resolved",
+          "unsupported_expressions": []
         }
-      ]
+      ],
+      "reviewed_projection": {
+        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "source_hashes": {
+          "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+          "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+          "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+          "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397"
+        },
+        "supporting_context": [
+          "Portable contents and transient action replies do not add room backgrounds.",
+          "Fixed mechanisms and source LOOK branches remain explicit presentations."
+        ]
+      }
     },
     {
       "room": "DAM-ROOM",
@@ -2343,24 +2080,22 @@
     },
     {
       "room": "GRATING-ROOM",
-      "status": "incomplete",
+      "status": "ready",
       "validation": {
-        "ready": false,
-        "blocking_reasons": [
-          "unresolved_states"
-        ],
+        "ready": true,
+        "blocking_reasons": [],
         "state_status": {
           "LOOK-48644D1B8C55": "resolved",
           "LOOK-74E22E4B6FB2": "resolved",
           "LOOK-C32D4D702045": "resolved",
-          "POST-GRATE-FUNCTION-7BD7DD42DDFA": "unresolved"
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
         "overlaps": [],
         "coverage_gap": null,
         "uncertainty": [],
-        "predicate_partition_complete": false
+        "predicate_partition_complete": true
       },
       "states": [
         {
@@ -2371,18 +2106,26 @@
             "line": 836
           },
           "condition": {
-            "not": {
-              "any": [
-                {
-                  "ref": "GRATE.OPENBIT",
-                  "eq": true
-                },
-                {
-                  "ref": "GRUNLOCK",
-                  "ne": false
+            "all": [
+              {
+                "ref": "LIT",
+                "ne": 0
+              },
+              {
+                "not": {
+                  "any": [
+                    {
+                      "ref": "GRATE.OPENBIT",
+                      "eq": true
+                    },
+                    {
+                      "ref": "GRUNLOCK",
+                      "ne": false
+                    }
+                  ]
                 }
-              ]
-            }
+              }
+            ]
           },
           "status": "resolved",
           "unsupported_expressions": []
@@ -2396,6 +2139,10 @@
           },
           "condition": {
             "all": [
+              {
+                "ref": "LIT",
+                "ne": 0
+              },
               {
                 "ref": "GRUNLOCK",
                 "ne": false
@@ -2417,58 +2164,49 @@
             "line": 836
           },
           "condition": {
-            "ref": "GRATE.OPENBIT",
-            "eq": true
-          },
-          "status": "resolved",
-          "unsupported_expressions": []
-        },
-        {
-          "id": "POST-GRATE-FUNCTION-7BD7DD42DDFA",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 850
-          },
-          "condition": {
             "all": [
-              {
-                "ref": "LEAVES.parent",
-                "eq": "GRATING-ROOM"
-              },
-              {
-                "ref": "GRATE-REVEALED",
-                "eq": true
-              },
               {
                 "ref": "GRATE.OPENBIT",
                 "eq": true
               },
               {
-                "ref": "GRATING-ROOM.ONBIT",
-                "eq": true
-              },
-              {
-                "ref": "GRUNLOCK",
-                "ne": false
-              },
-              {
-                "not": {
-                  "unknown": "<EQUAL? ,HERE ,CLEARING>"
-                }
-              },
-              {
-                "unknown": "<OPEN-CLOSE ,GRATE <COND (<EQUAL? ,HERE ,CLEARING> \"The grating opens.\") (T \"The grating opens to reveal trees above you.\")> \"The grating is closed.\">"
+                "ref": "LIT",
+                "ne": 0
               }
             ]
           },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "<EQUAL? ,HERE ,CLEARING>",
-            "<OPEN-CLOSE ,GRATE <COND (<EQUAL? ,HERE ,CLEARING> \"The grating opens.\") (T \"The grating opens to reveal trees above you.\")> \"The grating is closed.\">"
-          ]
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1635
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
         }
-      ]
+      ],
+      "reviewed_projection": {
+        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "source_hashes": {
+          "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+          "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+          "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+          "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397"
+        },
+        "supporting_context": [
+          "Portable contents and transient action replies do not add room backgrounds.",
+          "Fixed mechanisms and source LOOK branches remain explicit presentations."
+        ],
+        "proven_impossible_candidates": []
+      }
     },
     {
       "room": "IN-STREAM",
@@ -3084,7 +2822,9 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "BASKET-LOWERED": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -3101,7 +2841,54 @@
             "file": "1dungeon.zil",
             "line": 2536
           },
-          "condition": true,
+          "condition": {
+            "all": [
+              {
+                "ref": "CAGE-TOP",
+                "eq": true
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              }
+            ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "BASKET-LOWERED",
+          "basis": "reviewed_fixed_mechanism",
+          "source": {
+            "file": "1actions.zil",
+            "line": 277
+          },
+          "condition": {
+            "all": [
+              {
+                "ref": "CAGE-TOP",
+                "eq": false
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              }
+            ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -3109,36 +2896,21 @@
     },
     {
       "room": "MACHINE-ROOM",
-      "status": "incomplete",
+      "status": "ready",
       "validation": {
-        "ready": false,
-        "blocking_reasons": [
-          "unresolved_states",
-          "ambiguous_states"
-        ],
+        "ready": true,
+        "blocking_reasons": [],
         "state_status": {
-          "LOOK-12B047283F82": "ambiguous",
+          "LOOK-12B047283F82": "resolved",
           "LOOK-1AFCCD72346D": "resolved",
-          "POST-MACHINE-F-36647D41A0F7": "unresolved",
-          "POST-MACHINE-F-3B5A4BED76A8": "ambiguous",
-          "POST-MACHINE-F-CC1FE147707F": "unresolved"
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
-        "overlaps": [
-          {
-            "states": [
-              "LOOK-12B047283F82",
-              "POST-MACHINE-F-3B5A4BED76A8"
-            ],
-            "witness": {
-              "MACHINE.OPENBIT": false
-            }
-          }
-        ],
+        "overlaps": [],
         "coverage_gap": null,
         "uncertainty": [],
-        "predicate_partition_complete": false
+        "predicate_partition_complete": true
       },
       "states": [
         {
@@ -3149,10 +2921,18 @@
             "line": 2489
           },
           "condition": {
-            "ref": "MACHINE.OPENBIT",
-            "ne": true
+            "all": [
+              {
+                "ref": "LIT",
+                "ne": 0
+              },
+              {
+                "ref": "MACHINE.OPENBIT",
+                "ne": true
+              }
+            ]
           },
-          "status": "ambiguous",
+          "status": "resolved",
           "unsupported_expressions": []
         },
         {
@@ -3163,210 +2943,357 @@
             "line": 2489
           },
           "condition": {
-            "ref": "MACHINE.OPENBIT",
-            "eq": true
+            "all": [
+              {
+                "ref": "MACHINE.OPENBIT",
+                "eq": true
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              }
+            ]
           },
           "status": "resolved",
           "unsupported_expressions": []
         },
         {
-          "id": "POST-MACHINE-F-36647D41A0F7",
-          "basis": "explicit_presentation_mutation",
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
           "source": {
-            "file": "1actions.zil",
-            "line": 2502
+            "file": "gverbs.zil",
+            "line": 1635
           },
           "condition": {
-            "all": [
-              {
-                "ref": "MACHINE.OPENBIT",
-                "eq": true
-              },
-              {
-                "unknown": "<FIRST? ,MACHINE>"
-              },
-              {
-                "unknown": "<PRINT-CONTENTS ,MACHINE>"
-              }
-            ]
+            "ref": "LIT",
+            "eq": 0
           },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "<FIRST? ,MACHINE>",
-            "<PRINT-CONTENTS ,MACHINE>"
-          ]
-        },
-        {
-          "id": "POST-MACHINE-F-3B5A4BED76A8",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 2502
-          },
-          "condition": {
-            "ref": "MACHINE.OPENBIT",
-            "eq": false
-          },
-          "status": "ambiguous",
+          "status": "resolved",
           "unsupported_expressions": []
-        },
-        {
-          "id": "POST-MACHINE-F-CC1FE147707F",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 2502
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "MACHINE.OPENBIT",
-                "eq": true
-              },
-              {
-                "unknown": "Mutation invalidates compound guard: {\"not\":{\"any\":[{\"eq\":true,\"ref\":\"MACHINE.OPENBIT\"},{\"unknown\":\"<FIRST? ,MACHINE>\"}]}}"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "Mutation invalidates compound guard: {\"not\":{\"any\":[{\"eq\":true,\"ref\":\"MACHINE.OPENBIT\"},{\"unknown\":\"<FIRST? ,MACHINE>\"}]}}"
-          ]
         }
-      ]
+      ],
+      "reviewed_projection": {
+        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "source_hashes": {
+          "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+          "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+          "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+          "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397"
+        },
+        "supporting_context": [
+          "Portable contents and transient action replies do not add room backgrounds.",
+          "Fixed mechanisms and source LOOK branches remain explicit presentations."
+        ],
+        "proven_impossible_candidates": []
+      }
     },
     {
       "room": "MAINTENANCE-ROOM",
-      "status": "incomplete",
+      "status": "ready",
       "validation": {
-        "ready": false,
-        "blocking_reasons": [
-          "unresolved_states",
-          "recognition_coverage_gap"
-        ],
+        "ready": true,
+        "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "unresolved",
-          "POST-BUTTON-F-22951005A6EF": "unresolved",
-          "POST-BUTTON-F-80D46805D383": "unresolved",
-          "POST-BUTTON-F-BBB2AF8D229A": "unresolved"
+          "INITIAL": "resolved",
+          "LEAK-STOPPED": "resolved",
+          "VISIBILITY-DARK": "resolved",
+          "WATER-ANKLES": "resolved",
+          "WATER-CHEST": "resolved",
+          "WATER-HIPS": "resolved",
+          "WATER-KNEES": "resolved",
+          "WATER-NECK": "resolved",
+          "WATER-SHIN": "resolved",
+          "WATER-WAIST": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
         "overlaps": [],
-        "coverage_gap": {},
+        "coverage_gap": null,
         "uncertainty": [],
-        "predicate_partition_complete": false
+        "predicate_partition_complete": true
       },
       "states": [
         {
           "id": "INITIAL",
-          "basis": "base_room_description",
+          "basis": "reviewed_background_projection",
           "source": {
             "file": "1dungeon.zil",
             "line": 2159
           },
           "condition": {
-            "unknown": "No source-proven default complement for presentation variants"
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "No source-proven default complement for presentation variants"
-          ]
-        },
-        {
-          "id": "POST-BUTTON-F-22951005A6EF",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 1298
-          },
-          "condition": {
             "all": [
               {
-                "ref": "MAINTENANCE-ROOM.ONBIT",
-                "eq": true
+                "ref": "WATER-LEVEL",
+                "eq": 0
               },
               {
-                "not": {
-                  "unknown": "<EQUAL? ,PRSO ,BLUE-BUTTON>"
-                }
-              },
-              {
-                "unknown": "<EQUAL? ,PRSO ,RED-BUTTON>"
+                "ref": "LIT",
+                "ne": 0
               }
             ]
           },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "<EQUAL? ,PRSO ,BLUE-BUTTON>",
-            "<EQUAL? ,PRSO ,RED-BUTTON>"
-          ]
+          "status": "resolved",
+          "unsupported_expressions": []
         },
         {
-          "id": "POST-BUTTON-F-80D46805D383",
-          "basis": "explicit_presentation_mutation",
+          "id": "LEAK-STOPPED",
+          "basis": "reviewed_background_projection",
           "source": {
-            "file": "1actions.zil",
-            "line": 1298
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "MAINTENANCE-ROOM.ONBIT",
-                "eq": false
-              },
-              {
-                "not": {
-                  "unknown": "<EQUAL? ,PRSO ,BLUE-BUTTON>"
-                }
-              },
-              {
-                "unknown": "<EQUAL? ,PRSO ,RED-BUTTON>"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "<EQUAL? ,PRSO ,BLUE-BUTTON>",
-            "<EQUAL? ,PRSO ,RED-BUTTON>"
-          ]
-        },
-        {
-          "id": "POST-BUTTON-F-BBB2AF8D229A",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 1298
+            "file": "1dungeon.zil",
+            "line": 2159
           },
           "condition": {
             "all": [
               {
                 "ref": "WATER-LEVEL",
-                "eq": 1
+                "eq": -1
               },
               {
-                "ref": "LEAK.INVISIBLE",
-                "eq": false
-              },
-              {
-                "unknown": "<0? ,WATER-LEVEL>"
-              },
-              {
-                "unknown": "<ENABLE <QUEUE I-MAINT-ROOM -1>>"
-              },
-              {
-                "unknown": "<EQUAL? ,PRSO ,BLUE-BUTTON>"
+                "ref": "LIT",
+                "ne": 0
               }
             ]
           },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "<0? ,WATER-LEVEL>",
-            "<ENABLE <QUEUE I-MAINT-ROOM -1>>",
-            "<EQUAL? ,PRSO ,BLUE-BUTTON>"
-          ]
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1635
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "WATER-ANKLES",
+          "basis": "reviewed_background_projection",
+          "source": {
+            "file": "1dungeon.zil",
+            "line": 2159
+          },
+          "condition": {
+            "all": [
+              {
+                "ref": "WATER-LEVEL",
+                "ge": 1
+              },
+              {
+                "ref": "WATER-LEVEL",
+                "le": 2
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              }
+            ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "WATER-CHEST",
+          "basis": "reviewed_background_projection",
+          "source": {
+            "file": "1dungeon.zil",
+            "line": 2159
+          },
+          "condition": {
+            "all": [
+              {
+                "ref": "WATER-LEVEL",
+                "ge": 11
+              },
+              {
+                "ref": "WATER-LEVEL",
+                "le": 12
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              }
+            ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "WATER-HIPS",
+          "basis": "reviewed_background_projection",
+          "source": {
+            "file": "1dungeon.zil",
+            "line": 2159
+          },
+          "condition": {
+            "all": [
+              {
+                "ref": "WATER-LEVEL",
+                "ge": 7
+              },
+              {
+                "ref": "WATER-LEVEL",
+                "le": 8
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              }
+            ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "WATER-KNEES",
+          "basis": "reviewed_background_projection",
+          "source": {
+            "file": "1dungeon.zil",
+            "line": 2159
+          },
+          "condition": {
+            "all": [
+              {
+                "ref": "WATER-LEVEL",
+                "ge": 5
+              },
+              {
+                "ref": "WATER-LEVEL",
+                "le": 6
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              }
+            ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "WATER-NECK",
+          "basis": "reviewed_background_projection",
+          "source": {
+            "file": "1dungeon.zil",
+            "line": 2159
+          },
+          "condition": {
+            "all": [
+              {
+                "ref": "WATER-LEVEL",
+                "ge": 13
+              },
+              {
+                "ref": "WATER-LEVEL",
+                "le": 13
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              }
+            ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "WATER-SHIN",
+          "basis": "reviewed_background_projection",
+          "source": {
+            "file": "1dungeon.zil",
+            "line": 2159
+          },
+          "condition": {
+            "all": [
+              {
+                "ref": "WATER-LEVEL",
+                "ge": 3
+              },
+              {
+                "ref": "WATER-LEVEL",
+                "le": 4
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              }
+            ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "WATER-WAIST",
+          "basis": "reviewed_background_projection",
+          "source": {
+            "file": "1dungeon.zil",
+            "line": 2159
+          },
+          "condition": {
+            "all": [
+              {
+                "ref": "WATER-LEVEL",
+                "ge": 9
+              },
+              {
+                "ref": "WATER-LEVEL",
+                "le": 10
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              }
+            ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
         }
-      ]
+      ],
+      "reviewed_projection": {
+        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "source_hashes": {
+          "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+          "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+          "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+          "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397"
+        },
+        "supporting_context": [
+          "Portable contents and transient action replies do not add room backgrounds.",
+          "Fixed mechanisms and source LOOK branches remain explicit presentations.",
+          "Stopped leak uses generalized retained water by user decision. Band bounds apply at the input prompt after incrementing."
+        ]
+      },
+      "recognition_domain": {
+        "condition": {
+          "all": [
+            {
+              "ref": "MAINTENANCE-ROOM.RMUNGBIT",
+              "eq": false
+            },
+            {
+              "ref": "WATER-LEVEL",
+              "ge": -1
+            },
+            {
+              "ref": "WATER-LEVEL",
+              "le": 13
+            }
+          ]
+        },
+        "source_proof": "WATER-LEVEL starts at 0; blue sets 1. I-MAINT-ROOM reports the old height then increments. At 14 it mungs the room and kills an occupant. FIX-MAINT-LEAK sets -1 and cancels the event. A munged room is inaccessible.",
+        "source_hashes": {
+          "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+          "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+          "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+          "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397"
+        },
+        "outside_domain": "unknown_state_0"
+      }
     },
     {
       "room": "MAZE-1",
@@ -5101,440 +5028,64 @@
     },
     {
       "room": "ROUND-ROOM",
-      "status": "incomplete",
+      "status": "ready",
       "validation": {
-        "ready": false,
-        "blocking_reasons": [
-          "unresolved_states",
-          "recognition_coverage_gap"
-        ],
+        "ready": true,
+        "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "unresolved",
-          "POST-ROBBER-FUNCTION-13B40FADB7BF": "unresolved",
-          "POST-ROBBER-FUNCTION-14B174F9609C": "unresolved",
-          "POST-ROBBER-FUNCTION-2BBE998CDD2E": "unresolved",
-          "POST-ROBBER-FUNCTION-398B67B2BF62": "unresolved",
-          "POST-ROBBER-FUNCTION-9ABE8A7FC022": "unresolved",
-          "POST-ROBBER-FUNCTION-CCA5834D7A01": "unresolved",
-          "POST-ROBBER-FUNCTION-EA8CCCD05CFE": "unresolved",
-          "POST-ROBBER-FUNCTION-FC2122E4CE07": "unresolved"
+          "INITIAL": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
         "overlaps": [],
-        "coverage_gap": {},
+        "coverage_gap": null,
         "uncertainty": [],
-        "predicate_partition_complete": false
+        "predicate_partition_complete": true
       },
       "states": [
         {
           "id": "INITIAL",
-          "basis": "base_room_description",
+          "basis": "reviewed_background_projection",
           "source": {
             "file": "1dungeon.zil",
             "line": 1952
           },
           "condition": {
-            "unknown": "No source-proven default complement for presentation variants"
+            "ref": "LIT",
+            "ne": 0
           },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "No source-proven default complement for presentation variants"
-          ]
+          "status": "resolved",
+          "unsupported_expressions": []
         },
         {
-          "id": "POST-ROBBER-FUNCTION-13B40FADB7BF",
-          "basis": "explicit_presentation_mutation",
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
           "source": {
-            "file": "1actions.zil",
-            "line": 1947
+            "file": "gverbs.zil",
+            "line": 1635
           },
           "condition": {
-            "all": [
-              {
-                "ref": "LARGE-BAG.parent",
-                "eq": "THIEF"
-              },
-              {
-                "ref": "STILETTO.parent",
-                "eq": "THIEF"
-              },
-              {
-                "ref": "THIEF.INVISIBLE",
-                "eq": true
-              },
-              {
-                "ref": "THIEF.FIGHTBIT",
-                "ne": true
-              },
-              {
-                "unknown": ".X"
-              },
-              {
-                "unknown": "<FIRST? ,THIEF>"
-              },
-              {
-                "unknown": "<MOVE ,PRSO ,HERE>; <SET X <>>; <MOVE-ALL ,THIEF ,HERE>"
-              },
-              {
-                "unknown": "<PROB 10 0>"
-              }
-            ]
+            "ref": "LIT",
+            "eq": 0
           },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            ".X",
-            "<FIRST? ,THIEF>",
-            "<MOVE ,PRSO ,HERE>; <SET X <>>; <MOVE-ALL ,THIEF ,HERE>",
-            "<PROB 10 0>"
-          ]
-        },
-        {
-          "id": "POST-ROBBER-FUNCTION-14B174F9609C",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 1947
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "LARGE-BAG.parent",
-                "eq": "THIEF"
-              },
-              {
-                "ref": "STILETTO.parent",
-                "eq": "THIEF"
-              },
-              {
-                "ref": "THIEF.INVISIBLE",
-                "eq": true
-              },
-              {
-                "ref": "THIEF.FIGHTBIT",
-                "ne": true
-              },
-              {
-                "not": {
-                  "unknown": "<FIRST? ,THIEF>"
-                }
-              },
-              {
-                "unknown": ".X"
-              },
-              {
-                "unknown": "<MOVE ,PRSO ,HERE>; <SET X <>>; <SET X T>"
-              },
-              {
-                "unknown": "<PROB 10 0>"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "<FIRST? ,THIEF>",
-            ".X",
-            "<MOVE ,PRSO ,HERE>; <SET X <>>; <SET X T>",
-            "<PROB 10 0>"
-          ]
-        },
-        {
-          "id": "POST-ROBBER-FUNCTION-2BBE998CDD2E",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 1947
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "LARGE-BAG.parent",
-                "eq": "THIEF"
-              },
-              {
-                "ref": "THIEF.INVISIBLE",
-                "eq": true
-              },
-              {
-                "ref": "STILETTO.parent",
-                "ne": "THIEF"
-              },
-              {
-                "ref": "THIEF.FIGHTBIT",
-                "ne": true
-              },
-              {
-                "not": {
-                  "unknown": ".X"
-                }
-              },
-              {
-                "not": {
-                  "unknown": "<FIRST? ,THIEF>"
-                }
-              },
-              {
-                "unknown": "<MOVE ,PRSO ,HERE>; <SET X <>>"
-              },
-              {
-                "unknown": "<PROB 10 0>"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            ".X",
-            "<FIRST? ,THIEF>",
-            "<MOVE ,PRSO ,HERE>; <SET X <>>",
-            "<PROB 10 0>"
-          ]
-        },
-        {
-          "id": "POST-ROBBER-FUNCTION-398B67B2BF62",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 1947
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "LARGE-BAG.parent",
-                "eq": "THIEF"
-              },
-              {
-                "ref": "STILETTO.parent",
-                "eq": "THIEF"
-              },
-              {
-                "ref": "THIEF.INVISIBLE",
-                "eq": true
-              },
-              {
-                "ref": "THIEF.FIGHTBIT",
-                "ne": true
-              },
-              {
-                "not": {
-                  "unknown": "<FIRST? ,THIEF>"
-                }
-              },
-              {
-                "unknown": ".X"
-              },
-              {
-                "unknown": "<MOVE ,PRSO ,HERE>; <SET X <>>"
-              },
-              {
-                "unknown": "<PROB 10 0>"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "<FIRST? ,THIEF>",
-            ".X",
-            "<MOVE ,PRSO ,HERE>; <SET X <>>",
-            "<PROB 10 0>"
-          ]
-        },
-        {
-          "id": "POST-ROBBER-FUNCTION-9ABE8A7FC022",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 1947
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "LARGE-BAG.parent",
-                "eq": "THIEF"
-              },
-              {
-                "ref": "STILETTO.parent",
-                "eq": null
-              },
-              {
-                "ref": "THIEF.INVISIBLE",
-                "eq": true
-              },
-              {
-                "ref": "THIEF.FIGHTBIT",
-                "ne": true
-              },
-              {
-                "not": {
-                  "unknown": ".X"
-                }
-              },
-              {
-                "unknown": "<FIRST? ,THIEF>"
-              },
-              {
-                "unknown": "<MOVE ,PRSO ,HERE>; <SET X <>>; <SET X T>; <MOVE-ALL ,THIEF ,HERE>"
-              },
-              {
-                "unknown": "<PROB 10 0>"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            ".X",
-            "<FIRST? ,THIEF>",
-            "<MOVE ,PRSO ,HERE>; <SET X <>>; <SET X T>; <MOVE-ALL ,THIEF ,HERE>",
-            "<PROB 10 0>"
-          ]
-        },
-        {
-          "id": "POST-ROBBER-FUNCTION-CCA5834D7A01",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 1947
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "LARGE-BAG.parent",
-                "eq": "THIEF"
-              },
-              {
-                "ref": "THIEF.INVISIBLE",
-                "eq": true
-              },
-              {
-                "ref": "STILETTO.parent",
-                "ne": "THIEF"
-              },
-              {
-                "ref": "THIEF.FIGHTBIT",
-                "ne": true
-              },
-              {
-                "not": {
-                  "unknown": ".X"
-                }
-              },
-              {
-                "unknown": "<FIRST? ,THIEF>"
-              },
-              {
-                "unknown": "<MOVE ,PRSO ,HERE>; <SET X <>>; <MOVE-ALL ,THIEF ,HERE>"
-              },
-              {
-                "unknown": "<PROB 10 0>"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            ".X",
-            "<FIRST? ,THIEF>",
-            "<MOVE ,PRSO ,HERE>; <SET X <>>; <MOVE-ALL ,THIEF ,HERE>",
-            "<PROB 10 0>"
-          ]
-        },
-        {
-          "id": "POST-ROBBER-FUNCTION-EA8CCCD05CFE",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 1947
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "LARGE-BAG.parent",
-                "eq": "THIEF"
-              },
-              {
-                "ref": "STILETTO.parent",
-                "eq": "THIEF"
-              },
-              {
-                "ref": "THIEF.INVISIBLE",
-                "eq": true
-              },
-              {
-                "ref": "THIEF.FIGHTBIT",
-                "ne": true
-              },
-              {
-                "unknown": ".X"
-              },
-              {
-                "unknown": "<FIRST? ,THIEF>"
-              },
-              {
-                "unknown": "<MOVE ,PRSO ,HERE>; <SET X <>>; <SET X T>; <MOVE-ALL ,THIEF ,HERE>"
-              },
-              {
-                "unknown": "<PROB 10 0>"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            ".X",
-            "<FIRST? ,THIEF>",
-            "<MOVE ,PRSO ,HERE>; <SET X <>>; <SET X T>; <MOVE-ALL ,THIEF ,HERE>",
-            "<PROB 10 0>"
-          ]
-        },
-        {
-          "id": "POST-ROBBER-FUNCTION-FC2122E4CE07",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 1947
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "LARGE-BAG.parent",
-                "eq": "THIEF"
-              },
-              {
-                "ref": "STILETTO.parent",
-                "eq": null
-              },
-              {
-                "ref": "THIEF.INVISIBLE",
-                "eq": true
-              },
-              {
-                "ref": "THIEF.FIGHTBIT",
-                "ne": true
-              },
-              {
-                "not": {
-                  "unknown": ".X"
-                }
-              },
-              {
-                "not": {
-                  "unknown": "<FIRST? ,THIEF>"
-                }
-              },
-              {
-                "unknown": "<MOVE ,PRSO ,HERE>; <SET X <>>; <SET X T>"
-              },
-              {
-                "unknown": "<PROB 10 0>"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            ".X",
-            "<FIRST? ,THIEF>",
-            "<MOVE ,PRSO ,HERE>; <SET X <>>; <SET X T>",
-            "<PROB 10 0>"
-          ]
+          "status": "resolved",
+          "unsupported_expressions": []
         }
-      ]
+      ],
+      "reviewed_projection": {
+        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "source_hashes": {
+          "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+          "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+          "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+          "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397"
+        },
+        "supporting_context": [
+          "Portable contents and transient action replies do not add room backgrounds.",
+          "Fixed mechanisms and source LOOK branches remain explicit presentations."
+        ]
+      }
     },
     {
       "room": "SANDY-BEACH",
@@ -5568,95 +5119,167 @@
     },
     {
       "room": "SANDY-CAVE",
-      "status": "incomplete",
+      "status": "ready",
       "validation": {
-        "ready": false,
-        "blocking_reasons": [
-          "recognition_coverage_gap"
-        ],
+        "ready": true,
+        "blocking_reasons": [],
         "state_status": {
           "INITIAL": "resolved",
-          "BEACH-DIG-STATE-0": "resolved",
-          "BEACH-DIG-STATE-1": "resolved",
-          "BEACH-DIG-STATE-2": "resolved",
-          "POST-SAND-FUNCTION-718C9EE8E654": "resolved"
+          "DIG-DEEPER": "resolved",
+          "DIG-DEEPEST": "resolved",
+          "DIG-SHALLOW": "resolved",
+          "VISIBILITY-DARK": "resolved",
+          "VISIBLE-SCARAB": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
         "overlaps": [],
-        "coverage_gap": {
-          "BEACH-DIG": -32768,
-          "SCARAB.INVISIBLE": false
-        },
+        "coverage_gap": null,
         "uncertainty": [],
-        "predicate_partition_complete": false
+        "predicate_partition_complete": true
       },
       "states": [
         {
           "id": "INITIAL",
-          "basis": "base_room_description",
+          "basis": "reviewed_background_projection",
           "source": {
             "file": "1dungeon.zil",
             "line": 2311
           },
           "condition": {
-            "ref": "BEACH-DIG",
-            "eq": -1
+            "all": [
+              {
+                "ref": "BEACH-DIG",
+                "eq": -1
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              }
+            ]
           },
           "status": "resolved",
           "unsupported_expressions": []
         },
         {
-          "id": "BEACH-DIG-STATE-0",
-          "basis": "indexed_presentation_text",
+          "id": "DIG-DEEPER",
+          "basis": "reviewed_background_projection",
           "source": {
-            "file": "1actions.zil",
-            "line": 2869
+            "file": "1dungeon.zil",
+            "line": 2311
           },
           "condition": {
-            "ref": "BEACH-DIG",
+            "all": [
+              {
+                "ref": "BEACH-DIG",
+                "eq": 1
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              }
+            ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "DIG-DEEPEST",
+          "basis": "reviewed_background_projection",
+          "source": {
+            "file": "1dungeon.zil",
+            "line": 2311
+          },
+          "condition": {
+            "all": [
+              {
+                "any": [
+                  {
+                    "ref": "BEACH-DIG",
+                    "eq": 2
+                  },
+                  {
+                    "ref": "BEACH-DIG",
+                    "eq": 3
+                  }
+                ]
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              },
+              {
+                "not": {
+                  "all": [
+                    {
+                      "ref": "SCARAB.parent",
+                      "eq": "SANDY-CAVE"
+                    },
+                    {
+                      "ref": "BEACH-DIG",
+                      "eq": 3
+                    },
+                    {
+                      "ref": "SCARAB.INVISIBLE",
+                      "eq": false
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "DIG-SHALLOW",
+          "basis": "reviewed_background_projection",
+          "source": {
+            "file": "1dungeon.zil",
+            "line": 2311
+          },
+          "condition": {
+            "all": [
+              {
+                "ref": "BEACH-DIG",
+                "eq": 0
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              }
+            ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1635
+          },
+          "condition": {
+            "ref": "LIT",
             "eq": 0
           },
           "status": "resolved",
           "unsupported_expressions": []
         },
         {
-          "id": "BEACH-DIG-STATE-1",
-          "basis": "indexed_presentation_text",
+          "id": "VISIBLE-SCARAB",
+          "basis": "reviewed_background_projection",
           "source": {
-            "file": "1actions.zil",
-            "line": 2869
-          },
-          "condition": {
-            "ref": "BEACH-DIG",
-            "eq": 1
-          },
-          "status": "resolved",
-          "unsupported_expressions": []
-        },
-        {
-          "id": "BEACH-DIG-STATE-2",
-          "basis": "indexed_presentation_text",
-          "source": {
-            "file": "1actions.zil",
-            "line": 2869
-          },
-          "condition": {
-            "ref": "BEACH-DIG",
-            "eq": 2
-          },
-          "status": "resolved",
-          "unsupported_expressions": []
-        },
-        {
-          "id": "POST-SAND-FUNCTION-718C9EE8E654",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 2855
+            "file": "1dungeon.zil",
+            "line": 2311
           },
           "condition": {
             "all": [
+              {
+                "ref": "SCARAB.parent",
+                "eq": "SANDY-CAVE"
+              },
               {
                 "ref": "BEACH-DIG",
                 "eq": 3
@@ -5664,13 +5287,53 @@
               {
                 "ref": "SCARAB.INVISIBLE",
                 "eq": false
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
               }
             ]
           },
           "status": "resolved",
           "unsupported_expressions": []
         }
-      ]
+      ],
+      "reviewed_projection": {
+        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "source_hashes": {
+          "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+          "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+          "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+          "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397"
+        },
+        "supporting_context": [
+          "Portable contents and transient action replies do not add room backgrounds.",
+          "Fixed mechanisms and source LOOK branches remain explicit presentations.",
+          "User-requested scarab artwork exception: counter 3, visible flag, and immediate room parent select the revealed scarab view. Taking it restores the empty deepest-hole view. INITIAL and both earlier dig stages keep the concealed scarab hidden."
+        ]
+      },
+      "recognition_domain": {
+        "condition": {
+          "all": [
+            {
+              "ref": "BEACH-DIG",
+              "ge": -1
+            },
+            {
+              "ref": "BEACH-DIG",
+              "le": 3
+            }
+          ]
+        },
+        "source_proof": "BEACH-DIG starts at -1. SAND-FUNCTION increments it; values above 3 immediately reset to -1 and kill the player. Every write is in the pinned source.",
+        "source_hashes": {
+          "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+          "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+          "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+          "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397"
+        },
+        "outside_domain": "unknown_state_0"
+      }
     },
     {
       "room": "SHAFT-ROOM",
@@ -5679,7 +5342,9 @@
         "ready": true,
         "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "resolved"
+          "INITIAL": "resolved",
+          "BASKET-LOWERED": "resolved",
+          "VISIBILITY-DARK": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
@@ -5696,7 +5361,54 @@
             "file": "1dungeon.zil",
             "line": 2449
           },
-          "condition": true,
+          "condition": {
+            "all": [
+              {
+                "ref": "CAGE-TOP",
+                "eq": true
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              }
+            ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "BASKET-LOWERED",
+          "basis": "reviewed_fixed_mechanism",
+          "source": {
+            "file": "1actions.zil",
+            "line": 277
+          },
+          "condition": {
+            "all": [
+              {
+                "ref": "CAGE-TOP",
+                "eq": false
+              },
+              {
+                "ref": "LIT",
+                "ne": 0
+              }
+            ]
+          },
+          "status": "resolved",
+          "unsupported_expressions": []
+        },
+        {
+          "id": "VISIBILITY-DARK",
+          "basis": "shared_darkness_description",
+          "source": {
+            "file": "gverbs.zil",
+            "line": 1637
+          },
+          "condition": {
+            "ref": "LIT",
+            "eq": 0
+          },
           "status": "resolved",
           "unsupported_expressions": []
         }
@@ -5854,154 +5566,46 @@
     },
     {
       "room": "SOUTH-TEMPLE",
-      "status": "incomplete",
+      "status": "ready",
       "validation": {
-        "ready": false,
-        "blocking_reasons": [
-          "unresolved_states",
-          "recognition_coverage_gap"
-        ],
+        "ready": true,
+        "blocking_reasons": [],
         "state_status": {
-          "INITIAL": "unresolved",
-          "POST-CANDLES-FCN-117707383254": "unresolved",
-          "POST-CANDLES-FCN-CF80D0415F2E": "unresolved",
-          "POST-CANDLES-FCN-E7CA682FE322": "unresolved"
+          "INITIAL": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
         "overlaps": [],
-        "coverage_gap": {},
+        "coverage_gap": null,
         "uncertainty": [],
-        "predicate_partition_complete": false
+        "predicate_partition_complete": true
       },
       "states": [
         {
           "id": "INITIAL",
-          "basis": "base_room_description",
+          "basis": "reviewed_background_projection",
           "source": {
             "file": "1dungeon.zil",
             "line": 2116
           },
-          "condition": {
-            "unknown": "No source-proven default complement for presentation variants"
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "No source-proven default complement for presentation variants"
-          ]
-        },
-        {
-          "id": "POST-CANDLES-FCN-117707383254",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 2343
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "CANDLES.ONBIT",
-                "eq": true
-              },
-              {
-                "ref": "MATCH.ONBIT",
-                "eq": true
-              },
-              {
-                "not": {
-                  "any": [
-                    {
-                      "ref": "CANDLES.RMUNGBIT",
-                      "eq": true
-                    },
-                    {
-                      "not": {
-                        "unknown": ",PRSI"
-                      }
-                    }
-                  ]
-                }
-              },
-              {
-                "unknown": "<ENABLE <INT I-CANDLES>>"
-              },
-              {
-                "unknown": "<EQUAL? ,PRSI ,MATCH>"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            ",PRSI",
-            "<ENABLE <INT I-CANDLES>>",
-            "<EQUAL? ,PRSI ,MATCH>"
-          ]
-        },
-        {
-          "id": "POST-CANDLES-FCN-CF80D0415F2E",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 2343
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "CANDLES.ONBIT",
-                "eq": false
-              },
-              {
-                "ref": "CANDLES.TOUCHBIT",
-                "eq": true
-              },
-              {
-                "not": {
-                  "unknown": ",LIT"
-                }
-              },
-              {
-                "unknown": "<DISABLE <INT I-CANDLES>>; <SETG LIT <LIT? ,HERE>>"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            ",LIT",
-            "<DISABLE <INT I-CANDLES>>; <SETG LIT <LIT? ,HERE>>"
-          ]
-        },
-        {
-          "id": "POST-CANDLES-FCN-E7CA682FE322",
-          "basis": "explicit_presentation_mutation",
-          "source": {
-            "file": "1actions.zil",
-            "line": 2343
-          },
-          "condition": {
-            "all": [
-              {
-                "ref": "CANDLES.ONBIT",
-                "eq": false
-              },
-              {
-                "ref": "CANDLES.TOUCHBIT",
-                "eq": true
-              },
-              {
-                "unknown": ",LIT"
-              },
-              {
-                "unknown": "<DISABLE <INT I-CANDLES>>; <SETG LIT <LIT? ,HERE>>"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            ",LIT",
-            "<DISABLE <INT I-CANDLES>>; <SETG LIT <LIT? ,HERE>>"
-          ]
+          "condition": true,
+          "status": "resolved",
+          "unsupported_expressions": []
         }
-      ]
+      ],
+      "reviewed_projection": {
+        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "source_hashes": {
+          "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+          "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+          "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+          "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397"
+        },
+        "supporting_context": [
+          "Portable contents and transient action replies do not add room backgrounds.",
+          "Fixed mechanisms and source LOOK branches remain explicit presentations."
+        ]
+      }
     },
     {
       "room": "SQUEEKY-ROOM",
@@ -6389,78 +5993,47 @@
     },
     {
       "room": "UP-A-TREE",
-      "status": "incomplete",
+      "status": "ready",
       "validation": {
-        "ready": false,
-        "blocking_reasons": [
-          "unresolved_states",
-          "recognition_coverage_gap"
-        ],
+        "ready": true,
+        "blocking_reasons": [],
         "state_status": {
-          "LOOK-1C843A54E82D": "unresolved",
-          "LOOK-53342DB6179F": "unresolved"
+          "INITIAL": "resolved"
         },
         "observation_issues": [],
         "contradictory_states": [],
         "overlaps": [],
-        "coverage_gap": {},
+        "coverage_gap": null,
         "uncertainty": [],
-        "predicate_partition_complete": false
+        "predicate_partition_complete": true
       },
       "states": [
         {
-          "id": "LOOK-1C843A54E82D",
-          "basis": "conditional_room_description",
+          "id": "INITIAL",
+          "basis": "reviewed_background_projection",
           "source": {
-            "file": "1actions.zil",
-            "line": 2881
+            "file": "1dungeon.zil",
+            "line": 1379
           },
-          "condition": {
-            "all": [
-              {
-                "unknown": "<NEXT? .F>"
-              },
-              {
-                "unknown": "<PRINT-CONTENTS ,PATH>"
-              },
-              {
-                "unknown": "<SET F <FIRST? ,PATH>>"
-              }
-            ]
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "<NEXT? .F>",
-            "<PRINT-CONTENTS ,PATH>",
-            "<SET F <FIRST? ,PATH>>"
-          ]
-        },
-        {
-          "id": "LOOK-53342DB6179F",
-          "basis": "conditional_room_description",
-          "source": {
-            "file": "1actions.zil",
-            "line": 2881
-          },
-          "condition": {
-            "not": {
-              "all": [
-                {
-                  "unknown": "<NEXT? .F>"
-                },
-                {
-                  "unknown": "<SET F <FIRST? ,PATH>>"
-                }
-              ]
-            }
-          },
-          "status": "unresolved",
-          "unsupported_expressions": [
-            "<NEXT? .F>",
-            "<SET F <FIRST? ,PATH>>"
-          ]
+          "condition": true,
+          "status": "resolved",
+          "unsupported_expressions": []
         }
-      ]
+      ],
+      "reviewed_projection": {
+        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "source_hashes": {
+          "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+          "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+          "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+          "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397"
+        },
+        "supporting_context": [
+          "Portable contents and transient action replies do not add room backgrounds.",
+          "Fixed mechanisms and source LOOK branches remain explicit presentations.",
+          "The PATH object list below the tree is inventory context."
+        ]
+      }
     },
     {
       "room": "WEST-OF-HOUSE",

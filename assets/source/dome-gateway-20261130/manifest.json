@@ -1,0 +1,190 @@
+{
+  "schema": "scene_image_batch_v1",
+  "batch": "dome-gateway-20261130",
+  "status": "approved",
+  "mode": "generate-and-review",
+  "continuity_group": "DOME-TEMPLE",
+  "selected_rooms": [
+    "ENTRANCE-TO-HADES"
+  ],
+  "limits": {
+    "max_rooms": 3,
+    "max_image_generation_calls": 12,
+    "planned_calls": 2
+  },
+  "image_generation_calls_used": 6,
+  "queue_snapshot_sha256": "f252a79187ccc322bcdd880e1b3079516dad7fa6498b527af7f81907b00e6a62",
+  "input_hashes": {
+    "assets/source/art-direction/manifest.json": "81bb26383d39452af5431cc28c09761814127af2b20ca57fc63345e03338705c",
+    "generated-zil/woh-state-ids.json": "e6b546fb14124b66bf68df606b9941bb91d41afcd270d63225461cfa9588a613",
+    "generated-room-states/room-states.yaml": "9cb08be8f4f1e34b894009165a281fb386fa1c2a67a5d9606f4272c45dc01023",
+    "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+    "tools/scene-art/direction.json": "6695111255ea4d9e6e967370736828120e0b537191870c9815a3ecb45ded4390",
+    "tools/scene-art/runtime-room-ids.json": "1395f366a85c714dfe98cf39277c8732c17afea4082566d37843269fa7c06bd9",
+    "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+    "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+    "vendor/infocom-zork1/gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+    "vendor/infocom-zork1/gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397"
+  },
+  "selection_basis": "The next new room in saved White House walking order after the approved CAVES route; Winding Passage and Tiny Cave were blocked by missing visibility-state mappings. ENTRANCE-TO-HADES is an independent ONBIT-lit room in the DOME-TEMPLE continuity group with two compiled ghost-presentation states.",
+  "selection_exclusions": [
+    {
+      "room": "WINDING-PASSAGE",
+      "reason": "RLANDBIT room with no ONBIT and only INITIAL mapped. Shared DESCRIBE-ROOM returns pitch black whenever LIT is false; current state dictionary has no VISIBILITY-DARK binding. Needs a source-backed visibility mapping before this room can be considered complete."
+    },
+    {
+      "room": "TINY-CAVE",
+      "reason": "RLANDBIT room with no ONBIT and only INITIAL mapped. CAVE2-ROOM can extinguish the player’s lit candles at M-END, then explicitly reports “It is now completely dark”; shared DESCRIBE-ROOM returns pitch black while LIT is false. Needs a source-backed VISIBILITY-DARK binding before illustration."
+    }
+  ],
+  "reference_selections": [],
+  "preflight": {
+    "canonical": "Open stone gateway with an inscription carrier, desolation and pile of bodies beyond; ghost variant is controlled by LLD-FLAG/DEAD.",
+    "visibility": "RLANDBIT + ONBIT makes the room intrinsically lit; no dark image pair is needed.",
+    "mapping": "Runtime room 232; state 1 LOOK-12DF34E64BFB has no spirits, state 2 LOOK-C4CBA21BEBA2 has spirits; queue, generated state IDs and YAML agree.",
+    "state_difference": "State 2 adds source-defined spirits across the open threshold. Preserve gate and background architecture exactly.",
+    "source_notes": [
+      "Only artwork in DOME-TEMPLE currently approved in inventory is from other room groups; use no architecture reference. State 1 will be anchor for state 2 edit."
+    ],
+    "canonical_sources": [
+      "vendor/infocom-zork1/1dungeon.zil",
+      "vendor/infocom-zork1/1actions.zil",
+      "vendor/infocom-zork1/gverbs.zil"
+    ],
+    "ambiguities": [
+      "Inscription text is described in prose, but art direction explicitly requires the inscription carrier without legible lettering."
+    ]
+  },
+  "runtime_room_ids": {
+    "ENTRANCE-TO-HADES": 232
+  },
+  "anchor_state": 1,
+  "reference_graph": [
+    {
+      "asset_key": "room-232-state-2",
+      "reference_asset_key": "room-232-state-1",
+      "role": "add spirits across the same open gateway; preserve all geometry and background"
+    }
+  ],
+  "image_generation_calls": [
+    {
+      "call": 1,
+      "room": "ENTRANCE-TO-HADES",
+      "state": 1,
+      "output": "assets/source/dome-gateway-20261130/originals/room-232-state-1.png",
+      "tool_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-a9db269d-165f-47c7-bf41-f1ca63cb8e0e.png",
+      "prompt": "assets/source/dome-gateway-20261130/prompts/room-232-state-1.md",
+      "prompt_sha256": "d9da58fc8736bf34918cc1dd821554e0d09982ed48b367b123047fa965d20847",
+      "metadata": "assets/source/dome-gateway-20261130/metadata/room-232-state-1.json",
+      "original_sha256": "f902dd20f72d9c4848b76c1f185ce4510e5e13b4393fb16cccdb29ad8644c1ee"
+    },
+    {
+      "call": 2,
+      "room": "ENTRANCE-TO-HADES",
+      "state": 2,
+      "output": "assets/source/dome-gateway-20261130/originals/room-232-state-2.png",
+      "tool_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-26aeba4e-b939-43fc-bd5a-d183e30205d4.png",
+      "prompt": "assets/source/dome-gateway-20261130/prompts/room-232-state-2.md",
+      "prompt_sha256": "d63340de76395ca1e67fde65d717cc641bf6112f37ce82a215c7510b80c5e438",
+      "metadata": "assets/source/dome-gateway-20261130/metadata/room-232-state-2.json",
+      "original_sha256": "c3282d97620ad3aec6d561bd94712b1bec93fb91d7d0294a60dcae4e1339c22b",
+      "reference_sha256": "f902dd20f72d9c4848b76c1f185ce4510e5e13b4393fb16cccdb29ad8644c1ee"
+    },
+    {
+      "call": 3,
+      "room": "ENTRANCE-TO-HADES",
+      "state": 1,
+      "purpose": "revision experiment; returned output was not persisted as an asset",
+      "status": "discarded_unselected",
+      "prompt": "assets/source/dome-gateway-20261130/prompts/room-232-state-1-v2.md"
+    },
+    {
+      "call": 4,
+      "room": "ENTRANCE-TO-HADES",
+      "state": 1,
+      "purpose": "duplicate revision experiment; output was not persisted as an asset",
+      "status": "discarded_unselected",
+      "prompt": "assets/source/dome-gateway-20261130/prompts/room-232-state-1-v2.md"
+    },
+    {
+      "call": 5,
+      "room": "ENTRANCE-TO-HADES",
+      "state": 1,
+      "purpose": "selected revision showing the canonical bodies pile",
+      "status": "selected",
+      "output": "assets/source/dome-gateway-20261130/originals/room-232-state-1-v2.png",
+      "prompt": "assets/source/dome-gateway-20261130/prompts/room-232-state-1-v2.md",
+      "original_sha256": "320ca37ae69af7b13a1d066caef228de2b6fa75dd077bed1df26038183cc1b45"
+    },
+    {
+      "call": 6,
+      "room": "ENTRANCE-TO-HADES",
+      "state": 2,
+      "purpose": "selected dependent revision adding spirits over revised anchor",
+      "status": "selected",
+      "output": "assets/source/dome-gateway-20261130/originals/room-232-state-2-v2.png",
+      "prompt": "assets/source/dome-gateway-20261130/prompts/room-232-state-2-v2.md",
+      "original_sha256": "2e7f0028d5dabcdd548cce42768e874b18f5e23a67bebb1df62c3b58ae906e19",
+      "reference_sha256": "320ca37ae69af7b13a1d066caef228de2b6fa75dd077bed1df26038183cc1b45"
+    }
+  ],
+  "failed_calls": [],
+  "jobs": [
+    {
+      "room": "ENTRANCE-TO-HADES",
+      "runtime_room": 232,
+      "job_manifest": "assets/source/dome-gateway-20261130/briefs/entrance-to-hades.job.json",
+      "status": "awaiting_user_review",
+      "states": [
+        {
+          "asset_key": "room-232-state-1",
+          "runtime_state": 1,
+          "symbolic_state": "LOOK-12DF34E64BFB",
+          "status": "awaiting_user_review",
+          "specification": "assets/source/art-direction/rooms/ENTRANCE-TO-HADES/states/1.json",
+          "specification_sha256": "bb486b25e439d7168037ceb49334909fbca012dc5e2736810351f7dec9b10e1a",
+          "phase1_prompt": "assets/source/art-direction/rooms/ENTRANCE-TO-HADES/prompts/1.md",
+          "phase1_prompt_sha256": "4fda6eaf308c4a86f9776a06684cf67be498d5607fd44891e01d3713a9c69260"
+        },
+        {
+          "asset_key": "room-232-state-2",
+          "runtime_state": 2,
+          "symbolic_state": "LOOK-C4CBA21BEBA2",
+          "status": "awaiting_user_review",
+          "specification": "assets/source/art-direction/rooms/ENTRANCE-TO-HADES/states/2.json",
+          "specification_sha256": "e400509cba8eb35fb41a691383c5cbdd76432a176662bc61aae907dde2a8d614",
+          "phase1_prompt": "assets/source/art-direction/rooms/ENTRANCE-TO-HADES/prompts/2.md",
+          "phase1_prompt_sha256": "c62c5e6e6f4945856b2fa18ba12c65d645a70925c99801d605123617b4630a2c"
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "kind": "review",
+      "path": "assets/review/dome-gateway-20261130/review.md"
+    },
+    {
+      "kind": "selected-originals-contact-sheet",
+      "path": "assets/review/dome-gateway-20261130/contact/contact-sheet-originals.png"
+    },
+    {
+      "kind": "rgb-contact-sheet",
+      "path": "assets/review/dome-gateway-20261130/contact/contact-sheet-rgb.png"
+    },
+    {
+      "kind": "yae-contact-sheet",
+      "path": "assets/review/dome-gateway-20261130/contact/contact-sheet-yjk-yae.png"
+    },
+    {
+      "kind": "hotspot-contact-sheet",
+      "path": "assets/review/dome-gateway-20261130/contact/contact-sheet-hotspots.png"
+    }
+  ],
+  "approval": {
+    "artwork": "approved",
+    "approved_at": "2026-11-30",
+    "source": "user approval",
+    "packaging_authorized": false
+  }
+}

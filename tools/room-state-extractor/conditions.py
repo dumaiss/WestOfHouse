@@ -250,6 +250,10 @@ class Normalizer:
             return combine('all' if op == 'AND' else 'any', [self.condition(v) for v in args])
         if op == 'NOT' and len(args) == 1:
             return negate(self.condition(args[0]))
+        if op in {'0?', 'ZERO?'} and len(args) == 1:
+            obs = self.operand(args[0])
+            if obs and obs.value_type in {'boolean', 'signed16', 'unsigned16'}:
+                return {'ref': obs.id, 'eq': False if obs.value_type == 'boolean' else 0}
         if op == 'FSET?' and len(args) == 2:
             obj, flag = self.object_symbol(args[0]), zil.symbol(args[1])
             if obj and flag:

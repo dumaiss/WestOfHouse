@@ -683,13 +683,77 @@
     {
       "room": "CYCLOPS-ROOM",
       "runtime_room": 185,
-      "runtime_status": "incomplete",
+      "runtime_status": "ready",
       "specification": "rooms/CYCLOPS-ROOM/room.json",
-      "states": [],
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "LOOK-17F32AC71B89",
+          "asset_key": "room-185-state-1",
+          "specification": "rooms/CYCLOPS-ROOM/states/1.json",
+          "prompt": "rooms/CYCLOPS-ROOM/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "LOOK-A11C7D9CBE1F",
+          "asset_key": "room-185-state-2",
+          "specification": "rooms/CYCLOPS-ROOM/states/2.json",
+          "prompt": "rooms/CYCLOPS-ROOM/prompts/2.md"
+        },
+        {
+          "runtime_state": 3,
+          "symbolic_state": "LOOK-A26551CDC4AB",
+          "asset_key": "room-185-state-3",
+          "specification": "rooms/CYCLOPS-ROOM/states/3.json",
+          "prompt": "rooms/CYCLOPS-ROOM/prompts/3.md"
+        },
+        {
+          "runtime_state": 4,
+          "symbolic_state": "LOOK-BE4F24828756",
+          "asset_key": "room-185-state-4",
+          "specification": "rooms/CYCLOPS-ROOM/states/4.json",
+          "prompt": "rooms/CYCLOPS-ROOM/prompts/4.md"
+        },
+        {
+          "runtime_state": 5,
+          "symbolic_state": "LOOK-D32002B7C603",
+          "asset_key": "room-185-state-5",
+          "specification": "rooms/CYCLOPS-ROOM/states/5.json",
+          "prompt": "rooms/CYCLOPS-ROOM/prompts/5.md"
+        },
+        {
+          "runtime_state": 6,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-185-state-6",
+          "specification": "rooms/CYCLOPS-ROOM/states/6.json",
+          "prompt": "rooms/CYCLOPS-ROOM/prompts/6.md"
+        }
+      ],
       "diagnostics": [
         {
-          "kind": "runtime_unknown",
-          "detail": "The resolver returns state 0; no positive runtime state or image is assigned."
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "LOOK-17F32AC71B89",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "LOOK-A11C7D9CBE1F",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "LOOK-A26551CDC4AB",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "LOOK-BE4F24828756",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "LOOK-D32002B7C603",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
         }
       ],
       "unmapped_extracted_states": [
@@ -1086,13 +1150,22 @@
     {
       "room": "DAM-LOBBY",
       "runtime_room": 154,
-      "runtime_status": "incomplete",
+      "runtime_status": "ready",
       "specification": "rooms/DAM-LOBBY/room.json",
-      "states": [],
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "asset_key": "room-154-state-1",
+          "specification": "rooms/DAM-LOBBY/states/1.json",
+          "prompt": "rooms/DAM-LOBBY/prompts/1.md"
+        }
+      ],
       "diagnostics": [
         {
-          "kind": "runtime_unknown",
-          "detail": "The resolver returns state 0; no positive runtime state or image is assigned."
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
         }
       ],
       "unmapped_extracted_states": [
@@ -2601,13 +2674,53 @@
     {
       "room": "GRATING-ROOM",
       "runtime_room": 57,
-      "runtime_status": "incomplete",
+      "runtime_status": "ready",
       "specification": "rooms/GRATING-ROOM/room.json",
-      "states": [],
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "LOOK-48644D1B8C55",
+          "asset_key": "room-57-state-1",
+          "specification": "rooms/GRATING-ROOM/states/1.json",
+          "prompt": "rooms/GRATING-ROOM/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "LOOK-74E22E4B6FB2",
+          "asset_key": "room-57-state-2",
+          "specification": "rooms/GRATING-ROOM/states/2.json",
+          "prompt": "rooms/GRATING-ROOM/prompts/2.md"
+        },
+        {
+          "runtime_state": 3,
+          "symbolic_state": "LOOK-C32D4D702045",
+          "asset_key": "room-57-state-3",
+          "specification": "rooms/GRATING-ROOM/states/3.json",
+          "prompt": "rooms/GRATING-ROOM/prompts/3.md"
+        },
+        {
+          "runtime_state": 4,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-57-state-4",
+          "specification": "rooms/GRATING-ROOM/states/4.json",
+          "prompt": "rooms/GRATING-ROOM/prompts/4.md"
+        }
+      ],
       "diagnostics": [
         {
-          "kind": "runtime_unknown",
-          "detail": "The resolver returns state 0; no positive runtime state or image is assigned."
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "LOOK-48644D1B8C55",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "LOOK-74E22E4B6FB2",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "LOOK-C32D4D702045",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
         }
       ],
       "unmapped_extracted_states": [
@@ -3356,12 +3469,31 @@
           "asset_key": "room-228-state-1",
           "specification": "rooms/LOWER-SHAFT/states/1.json",
           "prompt": "rooms/LOWER-SHAFT/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "BASKET-LOWERED",
+          "asset_key": "room-228-state-2",
+          "specification": "rooms/LOWER-SHAFT/states/2.json",
+          "prompt": "rooms/LOWER-SHAFT/prompts/2.md"
+        },
+        {
+          "runtime_state": 3,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-228-state-3",
+          "specification": "rooms/LOWER-SHAFT/states/3.json",
+          "prompt": "rooms/LOWER-SHAFT/prompts/3.md"
         }
       ],
       "diagnostics": [
         {
           "kind": "legacy_state_relationship_unresolved",
           "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "BASKET-LOWERED",
           "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
         }
       ],
@@ -3496,13 +3628,41 @@
     {
       "room": "MACHINE-ROOM",
       "runtime_room": 157,
-      "runtime_status": "incomplete",
+      "runtime_status": "ready",
       "specification": "rooms/MACHINE-ROOM/room.json",
-      "states": [],
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "LOOK-12B047283F82",
+          "asset_key": "room-157-state-1",
+          "specification": "rooms/MACHINE-ROOM/states/1.json",
+          "prompt": "rooms/MACHINE-ROOM/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "LOOK-1AFCCD72346D",
+          "asset_key": "room-157-state-2",
+          "specification": "rooms/MACHINE-ROOM/states/2.json",
+          "prompt": "rooms/MACHINE-ROOM/prompts/2.md"
+        },
+        {
+          "runtime_state": 3,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-157-state-3",
+          "specification": "rooms/MACHINE-ROOM/states/3.json",
+          "prompt": "rooms/MACHINE-ROOM/prompts/3.md"
+        }
+      ],
       "diagnostics": [
         {
-          "kind": "runtime_unknown",
-          "detail": "The resolver returns state 0; no positive runtime state or image is assigned."
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "LOOK-12B047283F82",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "LOOK-1AFCCD72346D",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
         }
       ],
       "unmapped_extracted_states": [
@@ -3563,13 +3723,125 @@
     {
       "room": "MAINTENANCE-ROOM",
       "runtime_room": 199,
-      "runtime_status": "incomplete",
+      "runtime_status": "ready",
       "specification": "rooms/MAINTENANCE-ROOM/room.json",
-      "states": [],
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "asset_key": "room-199-state-1",
+          "specification": "rooms/MAINTENANCE-ROOM/states/1.json",
+          "prompt": "rooms/MAINTENANCE-ROOM/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "LEAK-STOPPED",
+          "asset_key": "room-199-state-2",
+          "specification": "rooms/MAINTENANCE-ROOM/states/2.json",
+          "prompt": "rooms/MAINTENANCE-ROOM/prompts/2.md"
+        },
+        {
+          "runtime_state": 3,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-199-state-3",
+          "specification": "rooms/MAINTENANCE-ROOM/states/3.json",
+          "prompt": "rooms/MAINTENANCE-ROOM/prompts/3.md"
+        },
+        {
+          "runtime_state": 4,
+          "symbolic_state": "WATER-ANKLES",
+          "asset_key": "room-199-state-4",
+          "specification": "rooms/MAINTENANCE-ROOM/states/4.json",
+          "prompt": "rooms/MAINTENANCE-ROOM/prompts/4.md"
+        },
+        {
+          "runtime_state": 5,
+          "symbolic_state": "WATER-CHEST",
+          "asset_key": "room-199-state-5",
+          "specification": "rooms/MAINTENANCE-ROOM/states/5.json",
+          "prompt": "rooms/MAINTENANCE-ROOM/prompts/5.md"
+        },
+        {
+          "runtime_state": 6,
+          "symbolic_state": "WATER-HIPS",
+          "asset_key": "room-199-state-6",
+          "specification": "rooms/MAINTENANCE-ROOM/states/6.json",
+          "prompt": "rooms/MAINTENANCE-ROOM/prompts/6.md"
+        },
+        {
+          "runtime_state": 7,
+          "symbolic_state": "WATER-KNEES",
+          "asset_key": "room-199-state-7",
+          "specification": "rooms/MAINTENANCE-ROOM/states/7.json",
+          "prompt": "rooms/MAINTENANCE-ROOM/prompts/7.md"
+        },
+        {
+          "runtime_state": 8,
+          "symbolic_state": "WATER-NECK",
+          "asset_key": "room-199-state-8",
+          "specification": "rooms/MAINTENANCE-ROOM/states/8.json",
+          "prompt": "rooms/MAINTENANCE-ROOM/prompts/8.md"
+        },
+        {
+          "runtime_state": 9,
+          "symbolic_state": "WATER-SHIN",
+          "asset_key": "room-199-state-9",
+          "specification": "rooms/MAINTENANCE-ROOM/states/9.json",
+          "prompt": "rooms/MAINTENANCE-ROOM/prompts/9.md"
+        },
+        {
+          "runtime_state": 10,
+          "symbolic_state": "WATER-WAIST",
+          "asset_key": "room-199-state-10",
+          "specification": "rooms/MAINTENANCE-ROOM/states/10.json",
+          "prompt": "rooms/MAINTENANCE-ROOM/prompts/10.md"
+        }
+      ],
       "diagnostics": [
         {
-          "kind": "runtime_unknown",
-          "detail": "The resolver returns state 0; no positive runtime state or image is assigned."
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "LEAK-STOPPED",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "WATER-ANKLES",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "WATER-CHEST",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "WATER-HIPS",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "WATER-KNEES",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "WATER-NECK",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "WATER-SHIN",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "WATER-WAIST",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
         }
       ],
       "unmapped_extracted_states": [
@@ -5915,13 +6187,29 @@
     {
       "room": "ROUND-ROOM",
       "runtime_room": 107,
-      "runtime_status": "incomplete",
+      "runtime_status": "ready",
       "specification": "rooms/ROUND-ROOM/room.json",
-      "states": [],
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "asset_key": "room-107-state-1",
+          "specification": "rooms/ROUND-ROOM/states/1.json",
+          "prompt": "rooms/ROUND-ROOM/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-107-state-2",
+          "specification": "rooms/ROUND-ROOM/states/2.json",
+          "prompt": "rooms/ROUND-ROOM/prompts/2.md"
+        }
+      ],
       "diagnostics": [
         {
-          "kind": "runtime_unknown",
-          "detail": "The resolver returns state 0; no positive runtime state or image is assigned."
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
         }
       ],
       "unmapped_extracted_states": [
@@ -6249,13 +6537,77 @@
     {
       "room": "SANDY-CAVE",
       "runtime_room": 126,
-      "runtime_status": "incomplete",
+      "runtime_status": "ready",
       "specification": "rooms/SANDY-CAVE/room.json",
-      "states": [],
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "asset_key": "room-126-state-1",
+          "specification": "rooms/SANDY-CAVE/states/1.json",
+          "prompt": "rooms/SANDY-CAVE/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "DIG-DEEPER",
+          "asset_key": "room-126-state-2",
+          "specification": "rooms/SANDY-CAVE/states/2.json",
+          "prompt": "rooms/SANDY-CAVE/prompts/2.md"
+        },
+        {
+          "runtime_state": 3,
+          "symbolic_state": "DIG-DEEPEST",
+          "asset_key": "room-126-state-3",
+          "specification": "rooms/SANDY-CAVE/states/3.json",
+          "prompt": "rooms/SANDY-CAVE/prompts/3.md"
+        },
+        {
+          "runtime_state": 4,
+          "symbolic_state": "DIG-SHALLOW",
+          "asset_key": "room-126-state-4",
+          "specification": "rooms/SANDY-CAVE/states/4.json",
+          "prompt": "rooms/SANDY-CAVE/prompts/4.md"
+        },
+        {
+          "runtime_state": 5,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-126-state-5",
+          "specification": "rooms/SANDY-CAVE/states/5.json",
+          "prompt": "rooms/SANDY-CAVE/prompts/5.md"
+        },
+        {
+          "runtime_state": 6,
+          "symbolic_state": "VISIBLE-SCARAB",
+          "asset_key": "room-126-state-6",
+          "specification": "rooms/SANDY-CAVE/states/6.json",
+          "prompt": "rooms/SANDY-CAVE/prompts/6.md"
+        }
+      ],
       "diagnostics": [
         {
-          "kind": "runtime_unknown",
-          "detail": "The resolver returns state 0; no positive runtime state or image is assigned."
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "DIG-DEEPER",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "DIG-DEEPEST",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "DIG-SHALLOW",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "VISIBLE-SCARAB",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
         }
       ],
       "unmapped_extracted_states": [
@@ -6358,12 +6710,31 @@
           "asset_key": "room-226-state-1",
           "specification": "rooms/SHAFT-ROOM/states/1.json",
           "prompt": "rooms/SHAFT-ROOM/prompts/1.md"
+        },
+        {
+          "runtime_state": 2,
+          "symbolic_state": "BASKET-LOWERED",
+          "asset_key": "room-226-state-2",
+          "specification": "rooms/SHAFT-ROOM/states/2.json",
+          "prompt": "rooms/SHAFT-ROOM/prompts/2.md"
+        },
+        {
+          "runtime_state": 3,
+          "symbolic_state": "VISIBILITY-DARK",
+          "asset_key": "room-226-state-3",
+          "specification": "rooms/SHAFT-ROOM/states/3.json",
+          "prompt": "rooms/SHAFT-ROOM/prompts/3.md"
         }
       ],
       "diagnostics": [
         {
           "kind": "legacy_state_relationship_unresolved",
           "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+        },
+        {
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "BASKET-LOWERED",
           "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
         }
       ],
@@ -6721,13 +7092,22 @@
     {
       "room": "SOUTH-TEMPLE",
       "runtime_room": 212,
-      "runtime_status": "incomplete",
+      "runtime_status": "ready",
       "specification": "rooms/SOUTH-TEMPLE/room.json",
-      "states": [],
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "asset_key": "room-212-state-1",
+          "specification": "rooms/SOUTH-TEMPLE/states/1.json",
+          "prompt": "rooms/SOUTH-TEMPLE/prompts/1.md"
+        }
+      ],
       "diagnostics": [
         {
-          "kind": "runtime_unknown",
-          "detail": "The resolver returns state 0; no positive runtime state or image is assigned."
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
         }
       ],
       "unmapped_extracted_states": [
@@ -7344,13 +7724,22 @@
     {
       "room": "UP-A-TREE",
       "runtime_room": 88,
-      "runtime_status": "incomplete",
+      "runtime_status": "ready",
       "specification": "rooms/UP-A-TREE/room.json",
-      "states": [],
+      "states": [
+        {
+          "runtime_state": 1,
+          "symbolic_state": "INITIAL",
+          "asset_key": "room-88-state-1",
+          "specification": "rooms/UP-A-TREE/states/1.json",
+          "prompt": "rooms/UP-A-TREE/prompts/1.md"
+        }
+      ],
       "diagnostics": [
         {
-          "kind": "runtime_unknown",
-          "detail": "The resolver returns state 0; no positive runtime state or image is assigned."
+          "kind": "legacy_state_relationship_unresolved",
+          "state": "INITIAL",
+          "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
         }
       ],
       "unmapped_extracted_states": [
@@ -7801,5 +8190,5 @@
     "source_aspect": "4:3 landscape",
     "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
   },
-  "story_sha256": "9458b9c88333f54f3439abb551d5630a209bb8c53b28e1cc579c0c2aabf1f853"
+  "story_sha256": "9123f67bfdd469bbc5c2af560ba1b99edf4e213baad7e6cc154cf53480cbc1c4"
 }

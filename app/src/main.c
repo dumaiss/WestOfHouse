@@ -122,6 +122,15 @@ static void music_service(void)
         music_stop();          /* a stream that cannot resume ends */
 }
 
+#if WOH_MUSIC_THROUGH
+/* The measurement build plays through turns: the scene loader feeds the
+ * music between its steps (render.c). */
+void woh_music_feed(void)
+{
+    music_service();
+}
+#endif
+
 /* An empty input wait: while music plays, feed it on every interrupt (the
  * ring holds 192 ms, the staging one read) and poll the keyboard every
  * eighth; otherwise the SDK's input pacing. */
@@ -157,7 +166,9 @@ static int submit(const char *text)
 {
     /* The turn's work starts here (the panel redraw included): pause
      * first, so the music fades rather than starves. */
+#if !WOH_MUSIC_THROUGH
     music_pause();
+#endif
     if (close_menu() < 0) return -1;
     panel_begin(&panel,text);
     /* Show acceptance before input tokenization and story execution. The
@@ -165,7 +176,7 @@ static int submit(const char *text)
      * selected/typed command should not wait for a whole VM turn to appear. */
     panel_latest(&panel);
     if (render_panel(&panel,0) < 0) return -1;
-    if (zvm_submit_input(&game.vm,text) != ZVM_OK) return -2;
+    if (game_submit(&game,text) != ZVM_OK) return -2;
     panel.command[0] = 0;
     panel.command_length = panel.cursor = 0;
     waiting = 0;
@@ -283,7 +294,12 @@ int main(int argc, char **argv)
     if (render_open() < 0) { error = "graphics initialization failed"; goto done; }
     woh_probe.magic[0] = 'W'; woh_probe.magic[1] = 'O';
     woh_probe.magic[2] = 'H'; woh_probe.magic[3] = '0';
+    /* The scene cache before the title (its reads go through it); the
+     * catalog cache and the scene table while the title shows.  Without
+     * them the game reads as without a cache. */
+    (void)resources_cache();
     if (render_title() < 0) { error = "title resource display failed"; goto done; }
+    (void)resources_catalog();
     music_start();
     woh_probe.title = 1;
     for (;;) {
@@ -299,7 +315,8 @@ int main(int argc, char **argv)
     if (render_game_screen() < 0) { error = "game screen initialization failed"; goto done; }
     panel_init(&panel);
     panel_begin(&panel,0);
-    if (render_scene(0,0) < 0 || render_panel(&panel,0) < 0 || render_prompt(&panel,0) < 0) {
+    if (render_scene(0,0) < 0 || render_panel(&panel,0) < 0 || render_prompt(&panel,0) < 0 ||
+        render_present() < 0) {
         error = "initial screen failed"; goto done;
     }
 #if WOH_PROFILE
@@ -324,7 +341,9 @@ int main(int argc, char **argv)
     woh_probe.magic[2] = 'H'; woh_probe.magic[3] = '0';
     for (;;) {
         if (!waiting) {
+#if !WOH_MUSIC_THROUGH
             music_pause();
+#endif
             {
                 PROF_START(t0);
                 status = game_step(&game);
@@ -341,8 +360,15 @@ int main(int argc, char **argv)
                 panel_finish(&panel);
                 {
                     PROF_START(t1);
-                    if (render_scene(game.here,game.state) < 0 || render_panel(&panel,0) < 0 ||
-                        render_prompt(&panel,!finished) < 0) { error = "screen update failed"; break; }
+                    /* A new scene builds on the hidden page; the panel and
+                     * prompt draw there and the flip shows them together. */
+                    if (render_scene(game.here,game.state) < 0 || render_panel(&panel,0) < 0) {
+                        error = "screen update failed"; break;
+                    }
+                    music_service();
+                    if (render_prompt(&panel,!finished) < 0 || render_present() < 0) {
+                        error = "screen update failed"; break;
+                    }
                     PROF_ADD(prof_render,t1);
                 }
 #if WOH_PROFILE
@@ -356,8 +382,13 @@ int main(int argc, char **argv)
         }
         /* Empty input waits use SDK pacing. Each bounded VM slice returns
          * here too, so pointer movement and the music's feed do not wait
-         * for the whole turn; the music is fed only while the game waits. */
+         * for the whole turn; the music is fed only while the game waits
+         * (at every slice in the measurement build). */
+#if WOH_MUSIC_THROUGH
+        music_service();
+#else
         if (waiting) music_service();
+#endif
         if (mouse_event() < 0) { error = "mouse rendering failed"; break; }
         probe();
         if (waiting) {

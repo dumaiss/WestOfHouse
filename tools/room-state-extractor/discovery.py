@@ -23,7 +23,8 @@ REVIEWED_DARKNESS_ROOMS = {
     'DEAD-END-3', 'MAZE-14', 'MAZE-15', 'EW-PASSAGE', 'DAMP-CAVE', 'NS-PASSAGE',
     'LOUD-ROOM', 'DEEP-CANYON', 'RESERVOIR-SOUTH',
     'CHASM-ROOM',
-    'MAZE-9', 'MAZE-10', 'MAZE-11', 'MAZE-13', 'MAZE-12', 'DEAD-END-4', 'MAZE-2'
+    'MAZE-9', 'MAZE-10', 'MAZE-11', 'MAZE-13', 'MAZE-12', 'DEAD-END-4', 'MAZE-2',
+    'SHAFT-ROOM', 'LOWER-SHAFT'
 }
 
 
@@ -101,6 +102,7 @@ class Discovery:
         self.counter_states = {}
         self.look_objects = set()
         self.covered_action_ids = set()
+        self.recognition_domain = None
 
     def local_value(self, node, path):
         if isinstance(node, zil.Atom) and node.value.startswith('.'):
@@ -440,6 +442,10 @@ class Discovery:
                                'explicit_presentation_mutation', provenance(routine.form), path.text))
 
     def discover(self):
+        from reviewed_rooms import project_reviewed_room
+        if project_reviewed_room(self):
+            self.states.sort(key=lambda s: (s.id != 'INITIAL', s.id))
+            return self.states
         room = self.source.index['ROOM'][self.room]
         action = self.source.property_values(room, 'ACTION')
         handler = self.source.index['ROUTINE'].get(zil.symbol(action[0])) if action else None
@@ -464,9 +470,44 @@ class Discovery:
                 condition = True
             base_text = tuple(zil.strings_in(self.source.property_values(room, 'LDESC')))
             self.add(State('INITIAL', condition, 'base_room_description', provenance(room.form), base_text))
+        self.shaft_basket_states()
         self.house_visibility_states()
         self.states.sort(key=lambda s: (s.id != 'INITIAL', s.id))
         return self.states
+
+    def shaft_basket_states(self):
+        """Project the reviewed fixed basket mechanism into both shaft views.
+
+        RAISED-BASKET is the real container and LOWERED-BASKET is the remote
+        parser proxy. CAGE-TOP describes their shared physical position; basket
+        contents and the passage's EMPTY-HANDED check do not add backgrounds.
+        Keep the existing INITIAL identity for the initial (top) position.
+        """
+        if self.room not in {'SHAFT-ROOM', 'LOWER-SHAFT'}:
+            return
+        routine = self.source.index['ROUTINE'].get('BASKET-F')
+        flag = self.source.index['GLOBAL'].get('CAGE-TOP')
+        required = {
+            '<MOVE ,RAISED-BASKET ,SHAFT-ROOM>',
+            '<MOVE ,LOWERED-BASKET ,LOWER-SHAFT>',
+            '<MOVE ,RAISED-BASKET ,LOWER-SHAFT>',
+            '<MOVE ,LOWERED-BASKET ,SHAFT-ROOM>',
+            '<SETG CAGE-TOP T>', '<SETG CAGE-TOP <>>',
+        }
+        forms = {zil.render(n) for n in zil.walk(routine.form)} if routine else set()
+        if (not flag or zil.scalar(flag.form.items[2]) is not True
+                or not required <= forms or len(self.states) != 1
+                or self.states[0].id != 'INITIAL' or self.states[0].condition is not True
+                or self.source.location(self.source.objects['RAISED-BASKET']) != 'SHAFT-ROOM'
+                or self.source.location(self.source.objects['LOWERED-BASKET']) != 'LOWER-SHAFT'):
+            self.add(State('BASKET-LOWERED', {'unknown': 'Reviewed shaft basket mechanism changed'},
+                           'reviewed_fixed_mechanism', provenance(self.source.objects[self.room].form)))
+            return
+        observation = self.norm.observe(Observation('global', 'CAGE-TOP', 'boolean'))
+        initial = self.states[0]
+        initial.condition = {'ref': observation.id, 'eq': True}
+        self.add(State('BASKET-LOWERED', {'ref': observation.id, 'eq': False},
+                       'reviewed_fixed_mechanism', provenance(routine.form), initial.text))
 
     def house_visibility_states(self):
         """Apply the source's shared darkness gate to explicitly reviewed rooms.

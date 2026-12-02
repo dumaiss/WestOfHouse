@@ -24,7 +24,7 @@ static zvm_error_t encode_word(const uint8_t *word, uint8_t length, uint8_t out[
 				n = 1;
 			} else if (j < sizeof(punct) - 1u) {
 				base[0] = 5;
-				base[1] = (uint8_t)(j + 8u);
+				base[1] = (uint8_t)(j + 7u);
 				n = 2;
 			} else {
 				base[0] = 5;

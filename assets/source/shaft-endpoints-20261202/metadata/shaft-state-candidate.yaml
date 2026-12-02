@@ -1,0 +1,37 @@
+# Symbolic handoff candidate only; not the authoritative generated dictionary.
+schema: room_state_dictionary_v1
+rooms:
+- id: SHAFT-ROOM
+  status: ready
+  observe: &id001
+  - id: LIT
+    kind: global
+    symbol: LIT
+    value_type: unsigned16
+  - id: CAGE-TOP
+    kind: global
+    symbol: CAGE-TOP
+    value_type: boolean
+  states: &id002
+  - id: INITIAL
+    match:
+      all:
+      - ref: LIT
+        ne: 0
+      - ref: CAGE-TOP
+        eq: true
+  - id: BASKET-LOWERED
+    match:
+      all:
+      - ref: LIT
+        ne: 0
+      - ref: CAGE-TOP
+        eq: false
+  - id: VISIBILITY-DARK
+    match:
+      ref: LIT
+      eq: 0
+- id: LOWER-SHAFT
+  status: ready
+  observe: *id001
+  states: *id002

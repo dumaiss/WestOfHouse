@@ -17,3 +17,7 @@ Status: awaiting user review. One room, two mapped states, two image-generation 
 
 ## Open interpretation
 The north exit is shown and localized as a doorway reflected by the large mirror. The story says exits are on the other three sides but does not specify what the mirror reflects; keyboard `north` remains available.
+
+User approval: approved 2026-11-29. Packaging remains unauthorized.
+
+User approval: artwork approved 2026-11-30. Packaging remains unauthorized.

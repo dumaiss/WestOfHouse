@@ -1,0 +1,276 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 220,
+  "state": 1,
+  "room_name": "NORTH-TEMPLE",
+  "binding": "mapped",
+  "asset_key": "room-220-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/north-temple-20261130/previews/rgb/room-220-state-1.png",
+    "sha256": "dba959704418d8ba57678a949051975030b3fc70ede773a8349c7a72d15e110b",
+    "original_path": "assets/source/north-temple-20261130/originals/room-220-state-1.png",
+    "original_sha256": "d57622e17ace1c6a611f45bdb14365e9ebb681ac9050480e21eac3433471474a",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "label": "North",
+      "rect": [
+        51,
+        14,
+        91,
+        97
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The huge marble pillars at the far end frame the visible north passage; the same threshold has source-backed north, out and up aliases.",
+      "actions": [
+        {
+          "label": "N",
+          "command": "north",
+          "source_refs": [
+            "SRC-ROOM-NORTH-TEMPLE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "label": "Up",
+          "command": "up",
+          "source_refs": [
+            "SRC-ROOM-NORTH-TEMPLE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "label": "Out",
+          "command": "out",
+          "source_refs": [
+            "SRC-ROOM-NORTH-TEMPLE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-NORTH-TEMPLE"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "PRAYER",
+      "label": "Prayer",
+      "rect": [
+        173,
+        18,
+        79,
+        57
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The rectangular ancient inscription carrier on the east wall is the prayer; marks remain non-legible in the final crop.",
+      "actions": [
+        {
+          "label": "Read",
+          "command": "read prayer",
+          "source_refs": [
+            "SRC-OBJECT-PRAYER"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 401,
+            "expression": "<SYNTAX READ OBJECT (FIND READBIT) (HELD CARRIED ON-GROUND IN-ROOM TAKE) = V-READ PRE-READ>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "label": "Examine",
+          "command": "examine prayer",
+          "source_refs": [
+            "SRC-OBJECT-PRAYER"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/1",
+        "source_refs": [
+          "SRC-OBJECT-PRAYER"
+        ]
+      }
+    },
+    {
+      "id": "h3",
+      "object_id": "STAIRS",
+      "label": "Stairs",
+      "rect": [
+        155,
+        77,
+        99,
+        76
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The stone stair directly beneath the prayer is the source-described descending staircase.",
+      "actions": [
+        {
+          "label": "Down",
+          "command": "down",
+          "source_refs": [
+            "SRC-ROOM-NORTH-TEMPLE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "label": "East",
+          "command": "east",
+          "source_refs": [
+            "SRC-ROOM-NORTH-TEMPLE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/2",
+        "source_refs": [
+          "SRC-OBJECT-STAIRS"
+        ]
+      }
+    },
+    {
+      "id": "h4",
+      "object_id": "BELL",
+      "label": "Bell",
+      "rect": [
+        174,
+        105,
+        18,
+        20
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The small brass bell rests visibly by itself on a low stone step; the hit area generously covers the bell only.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine bell",
+          "source_refs": [
+            "SRC-OBJECT-BELL"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "label": "Take",
+          "command": "take bell",
+          "source_refs": [
+            "SRC-OBJECT-BELL"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 469,
+            "expression": "<SYNTAX TAKE OBJECT (FIND TAKEBIT) (ON-GROUND IN-ROOM MANY) = V-TAKE PRE-TAKE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "label": "Ring",
+          "command": "ring bell",
+          "source_refs": [
+            "SRC-OBJECT-BELL"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 413,
+            "expression": "<SYNTAX RING OBJECT (TAKE) = V-RING>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-BELL"
+        ]
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-SOUTH",
+      "status": "not_visible",
+      "detail": "The south route to SOUTH-TEMPLE is not represented by a visible opening in this north-facing composition."
+    },
+    {
+      "object_id": "EXIT-IN",
+      "status": "not_visible",
+      "detail": "The IN synonym is not a separate visible opening."
+    }
+  ],
+  "localization": {
+    "method": "Visual inspection of the final 256x159 RGB crop and decoded YJK+YAE preview; rectangles estimated directly in final RGB pixels and checked against annotated overlay.",
+    "observations": "assets/source/north-temple-20261130/hotspots/observations/room-220-state-1.json",
+    "observations_sha256": "13a9bf21ff5c8851a41a58f05ddaa6a9961d215d249000e7281fa97a0a6e287a"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/north-temple.scene.json",
+    "scene_sha256": "bf2da30bf101e90ced959e1cbbb52503c81b6b9f926265f1a3808a6bb9131e20",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "assets/source/art-direction/rooms/NORTH-TEMPLE/states/1.json",
+    "pilot_manifest": "assets/source/north-temple-20261130/manifest.json"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

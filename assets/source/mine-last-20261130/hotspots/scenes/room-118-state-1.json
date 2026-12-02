@@ -1,0 +1,92 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 118,
+  "state": 1,
+  "room_name": "DEAD-END-5",
+  "binding": "mapped",
+  "asset_key": "room-118-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/mine-last-20261130/previews/rgb/room-118-state-1.png",
+    "sha256": "a779ee9e018d984b172ecd0d6815594e0d1e96b3554792e99b6f8a257f6de521",
+    "original_path": "assets/source/mine-last-20261130/originals/room-118-state-1.png",
+    "original_sha256": "4147cb24414a6f1cf5a6be215890023edf5dd9390c621346db7f8c14f14254b6",
+    "crop_box": [
+      0,
+      2,
+      1588,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "COAL",
+      "label": "Coal",
+      "rect": [
+        95,
+        111,
+        62,
+        24
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "The source-listed pile is visibly identifiable in the exact final crop.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine coal",
+          "source_refs": [
+            "SRC-OBJECT-COAL"
+          ],
+          "parser_source": {
+            "kind": "source_object_synonyms",
+            "note": "Source-backed ordinary command; parser result was not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        },
+        {
+          "label": "Take",
+          "command": "take coal",
+          "source_refs": [
+            "SRC-OBJECT-COAL"
+          ],
+          "parser_source": {
+            "kind": "TAKEBIT object",
+            "note": "Source-backed ordinary command; parser result was not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-COAL"
+        ]
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-NORTH",
+      "status": "unseen",
+      "detail": "The source north exit to LADDER-BOTTOM lies behind the camera or is concealed by the dead-end framing."
+    }
+  ],
+  "localization": {
+    "method": "Vision inspection of the exact final 256x159 RGB previews; rectangles estimated directly in preview pixels.",
+    "observations": "assets/source/mine-last-20261130/hotspots/observations.json",
+    "observations_sha256": "4893bcd49653d638bcfbafc1047a402caede0d6a7e15a8cb32f1c93b4fd25eab"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/dead-end-5.scene.json",
+    "scene_sha256": "e11e3f7eeed371d57f76a8ce8ca7f0980fe9f63b21085dacf3a4168a9007505c",
+    "phase1_specification": "assets/source/art-direction/rooms/DEAD-END-5/states/1.json",
+    "phase1_specification_sha256": "41ec3a2fe47d201f94d2549ab066535777f6b0f9baf26acc57f009d30e2d43f2"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

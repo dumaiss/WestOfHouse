@@ -1,0 +1,132 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 21,
+  "state": 1,
+  "room_name": "LADDER-TOP",
+  "binding": "mapped",
+  "asset_key": "room-21-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/mine-ladder-20261130/previews/rgb/room-21-state-1.png",
+    "sha256": "38040392d171ecb0edc3ea90d695ff86d888c532929e3c4a6c071cb46f01b705",
+    "original_path": "assets/source/mine-ladder-20261130/originals/room-21-state-1.png",
+    "original_sha256": "342ccbc72fc1dd625b0e5a6ef43d6c4e07ac92de1ade7feaccf242c4b3cd94a7",
+    "crop_box": [
+      0,
+      3,
+      1587,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "LADDER",
+      "label": "Ladder",
+      "rect": [
+        14,
+        51,
+        42,
+        106
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible source-listed ladder in the exact final crop.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine ladder",
+          "source_refs": [
+            "SRC-OBJECT-LADDER"
+          ],
+          "parser_source": {
+            "kind": "source_object_synonyms",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        },
+        {
+          "label": "Go down",
+          "command": "down",
+          "source_refs": [
+            "SRC-OBJECT-LADDER"
+          ],
+          "parser_source": {
+            "kind": "source_room_exit",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-LADDER"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "STAIRS",
+      "label": "Stairs",
+      "rect": [
+        190,
+        0,
+        66,
+        116
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible source-listed stairs in the exact final crop.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine stairs",
+          "source_refs": [
+            "SRC-OBJECT-STAIRS"
+          ],
+          "parser_source": {
+            "kind": "source_object_synonyms",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        },
+        {
+          "label": "Go up",
+          "command": "up",
+          "source_refs": [
+            "SRC-OBJECT-STAIRS"
+          ],
+          "parser_source": {
+            "kind": "source_room_exit",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/1",
+        "source_refs": [
+          "SRC-OBJECT-STAIRS"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Vision inspection of exact final 256x159 RGB previews; rectangles estimated directly in preview pixels.",
+    "observations": "assets/source/mine-ladder-20261130/hotspots/observations.json",
+    "observations_sha256": "bcb18b03f39c71ebfec6e65ce3bc3b440f935af94f2992fb49925acf49d64ca7"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/ladder-top.scene.json",
+    "scene_sha256": "eec9d515f1f7135b3b1fd71d0a6a449097641d7dc801c6fbde97b6cc218ff6ec",
+    "phase1_specification": "assets/source/art-direction/rooms/LADDER-TOP/states/1.json",
+    "phase1_specification_sha256": "8ee26f19f770d5f27c9efa21270c72a064619a7ff6c8080376a61e9b761b1709"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "woh_hotspot_visual_observations_v1",
+  "method": "Vision inspection of the final 256x159 RGB preview; rectangles estimated directly in those pixels.",
+  "scenes": {
+    "room-187-state-1": {
+      "image_sha256": "89461280c09bfca1f9020a8c0bd11dc8d548b5fd6006742a29b44a4749a6aa2a",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "TRIDENT",
+          "label": "Trident",
+          "rect": [
+            9,
+            93,
+            96,
+            27
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The bright three-pronged crystal trident is fully visible on the left foreground shore."
+        },
+        {
+          "id": "h2",
+          "object_id": "STAIRS",
+          "label": "Stairs",
+          "rect": [
+            119,
+            0,
+            83,
+            96
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The only ascending staircase occupies the center rear of the room."
+        }
+      ],
+      "unresolved": [
+        {
+          "object_id": "EXIT-SOUTH",
+          "status": "unseen",
+          "detail": "Source establishes the south exit, but this viewpoint shows no separately identifiable doorway; ordinary south movement remains available."
+        }
+      ]
+    }
+  }
+}

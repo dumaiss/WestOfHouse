@@ -1,0 +1,28 @@
+{
+  "schema": "scene_image_generation_metadata_v1",
+  "asset_key": "room-232-state-2",
+  "tool": "image_gen.imagegen",
+  "generation_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-187085d8-9341-4514-b18a-aabdeed1a2f7.png",
+  "original_path": "assets/source/dome-gateway-20261130/originals/room-232-state-2-v2.png",
+  "original_sha256": "2e7f0028d5dabcdd548cce42768e874b18f5e23a67bebb1df62c3b58ae906e19",
+  "original_dimensions": [
+    1448,
+    1086
+  ],
+  "prompt_path": "assets/source/dome-gateway-20261130/prompts/room-232-state-2-v2.md",
+  "prompt_sha256": "05ff153e447be3abbef992068b62a745e8024b08ead54837223ccfb2048f0802",
+  "reference": {
+    "path": "assets/source/dome-gateway-20261130/originals/room-232-state-1-v2.png",
+    "sha256": "320ca37ae69af7b13a1d066caef228de2b6fa75dd077bed1df26038183cc1b45",
+    "role": "revised anchor; add spirits while preserving gateway and bodies"
+  },
+  "runtime_pair": {
+    "room": 232,
+    "state": 2,
+    "symbolic_state": "LOOK-C4CBA21BEBA2"
+  },
+  "generated_at": "2026-11-30",
+  "call_index": 6,
+  "generation_prompt": "Edit this Entrance to Hades anchor only by adding several pale, diffuse evil spirits gathered across the open gateway threshold, visibly barring passage. Preserve exactly the camera, gateway and stonework, inscription panel without legible writing, desolate hall, and especially the clearly recognizable distant non-graphic pile of overlapping clothed bodies in the far right corner. Keep the gate open. Spirits should be translucent silhouettes; do not obscure the bodies completely. Add nothing else. Painterly adventure illustration, no text/UI/borders/collage.",
+  "revision": "v2: make source-described distant pile of bodies recognizable"
+}

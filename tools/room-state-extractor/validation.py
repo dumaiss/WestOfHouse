@@ -43,11 +43,12 @@ def domains(predicates, observations):
     return result
 
 
-def valuations(predicates, observations):
-    domain = domains(predicates, observations)
+def valuations(predicates, observations, valid_when=True):
+    domain = domains([*predicates, valid_when], observations)
     if prod(map(len, domain.values())) > CELL_LIMIT:
         return None
-    return (dict(zip(domain, values)) for values in product(*domain.values()))
+    values = (dict(zip(domain, values)) for values in product(*domain.values()))
+    return (value for value in values if evaluate(valid_when, value) is True)
 
 
 def equivalent(left, right, observations):
@@ -108,7 +109,7 @@ def observation_issues(states, observations, source=None):
     return issues
 
 
-def validate(states, observations, source=None):
+def validate(states, observations, source=None, valid_when=True):
     """Single authority for state classification, room readiness and strict mode.
 
     Discovery warnings and optional legacy comparisons are not inputs. The four
@@ -116,20 +117,22 @@ def validate(states, observations, source=None):
     then resolved. A domain/cell-limit issue can still make a room incomplete
     even when its individual state predicates are supported.
     """
-    invalid_observations = observation_issues(states, observations, source)
+    from types import SimpleNamespace
+    domain_state = SimpleNamespace(id='recognition-domain', condition=valid_when)
+    invalid_observations = observation_issues([*states, domain_state], observations, source)
     invalid = {issue['state'] for issue in invalid_observations}
     supported = [s for s in states if not unknowns(s.condition) and s.id not in invalid]
     contradictions, overlaps, uncertain = [], [], []
     for state in states:
         if state.id in invalid:
             continue
-        values = valuations([state.condition], observations)
+        values = valuations([state.condition], observations, valid_when)
         if values is None:
             uncertain.append({'state': state.id, 'reason': 'validation_cell_limit'})
         elif all(evaluate(state.condition, value) is False for value in values):
             contradictions.append(state.id)
     for a, b in combinations(supported, 2):
-        values = valuations([a.condition, b.condition], observations)
+        values = valuations([a.condition, b.condition], observations, valid_when)
         if values is None:
             uncertain.append({'states': [a.id, b.id], 'reason': 'validation_cell_limit'})
             continue
@@ -137,7 +140,7 @@ def validate(states, observations, source=None):
                         evaluate(b.condition, v) is True), None)
         if witness is not None:
             overlaps.append({'states': [a.id, b.id], 'witness': witness})
-    values = valuations([s.condition for s in supported], observations)
+    values = valuations([s.condition for s in supported], observations, valid_when)
     gap = None
     if values is None:
         uncertain.append({'reason': 'coverage_cell_limit'})
@@ -152,6 +155,10 @@ def validate(states, observations, source=None):
         for s in states
     }
     blockers = []
+    domain_values = valuations([], observations, valid_when)
+    if (unknowns(valid_when) or 'recognition-domain' in invalid or
+            domain_values is None or next(domain_values, None) is None):
+        blockers.append('invalid_recognition_domain')
     if not states:
         blockers.append('no_candidate_states')
     for status in ('unresolved', 'contradictory', 'ambiguous'):

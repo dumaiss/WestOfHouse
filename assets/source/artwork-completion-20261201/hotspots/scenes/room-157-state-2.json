@@ -1,0 +1,115 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 157,
+  "state": 2,
+  "room_name": "MACHINE-ROOM",
+  "binding": "mapped",
+  "asset_key": "room-157-state-2",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/machine-room-20261202/rgb/machine-open.png",
+    "sha256": "8254f3ef45fa6dfd8de062c5abf49a5b15f7f0eca3dead15329bb1f6b689dfba",
+    "original_path": "assets/source/machine-room-20261202/originals/machine-open.png",
+    "original_sha256": "1533b78392073193a3b40a542a1e9aa9f84b2c3a6d4f59cf5d6468ca37e3eb83",
+    "crop_box": [
+      0,
+      0,
+      1591,
+      988
+    ],
+    "coordinate_reference": "final 256x159 RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "label": "North passage",
+      "rect": [
+        74,
+        19,
+        105,
+        74
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "The sole north passage is visible in the back wall.",
+      "actions": [
+        {
+          "label": "NORTH",
+          "command": "north",
+          "source_refs": [
+            "SRC-ROOM-MACHINE-ROOM"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 2557
+          },
+          "authority": "Source room exit."
+        }
+      ],
+      "provenance": {
+        "pointer": "/exits/EXIT-NORTH",
+        "source_refs": [
+          "SRC-ROOM-MACHINE-ROOM"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "MACHINE",
+      "label": "Dryer-like machine",
+      "rect": [
+        179,
+        60,
+        57,
+        60
+      ],
+      "confidence": "medium",
+      "background": false,
+      "basis": "Large machine is visible in the room corner.",
+      "actions": [
+        {
+          "label": "LOOK",
+          "command": "look at machine",
+          "source_refs": [
+            "SRC-OBJECT-MACHINE",
+            "SRC-ROUTINE-MACHINE-ROOM-FCN"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1actions.zil",
+            "line": 2488
+          },
+          "authority": "Machine object synonyms and LOOK room description."
+        }
+      ],
+      "provenance": {
+        "pointer": "/objects/MACHINE",
+        "source_refs": [
+          "SRC-OBJECT-MACHINE",
+          "SRC-ROUTINE-MACHINE-ROOM-FCN"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Reuse the approved final-crop geometry and saved observations; bind positive compiled IDs. The only command correction is PUTTY -> supported GUNK.",
+    "observations": "assets/source/artwork-completion-20261201/observations.json",
+    "observations_sha256": "5d817406ee3f7e199cbea0aa81c14855a33457a5f058dfed3b4f378396ab718d"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/machine-room.scene.json",
+    "scene_sha256": "b6ba126c886351f71e9c4ab05491c42601cc45fc0baba8a7cda698ca5650253d",
+    "phase1_specification": "assets/source/art-direction/rooms/MACHINE-ROOM/states/2.json",
+    "pilot_manifest": "assets/source/artwork-completion-20261201/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    }
+  },
+  "overlap_policy": "Smallest rectangle wins."
+}

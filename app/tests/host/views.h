@@ -2,7 +2,8 @@
 #ifndef WOH_HOST_VIEWS_H
 #define WOH_HOST_VIEWS_H
 #define HOST_OBJECT_PAGES 16u
-extern unsigned char host_zone[8192], host_own[8192];
+#define HOST_ZDYN_VIEW 15u
+extern unsigned char host_zone[8192], host_own[8192], host_zdyn[16384];
 extern unsigned char host_pages[HOST_OBJECT_PAGES][8192];
 extern unsigned int host_object_pages, host_objects, host_maps, host_prepares;
 extern int host_alloc_failure, host_view_failure;

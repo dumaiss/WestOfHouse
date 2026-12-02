@@ -64,13 +64,38 @@
       "room": "CANYON-BOTTOM",
       "state": "INITIAL",
       "decision": "Use current verified runtime INITIAL binding despite legacy relationship not being proven in extraction.",
-      "authorization": "User instruction: “use INITIAL for now”"
+      "authorization": "User instruction: \u201cuse INITIAL for now\u201d"
     }
   ],
   "approved_at": "2026-11-28",
   "approval": {
     "artwork": "approved",
-    "authorized_by_user": "User instruction: “The image work is complete, and the three new scenes are awaiting review. --> approved”",
+    "authorized_by_user": "User instruction: \u201cThe image work is complete, and the three new scenes are awaiting review. --> approved\u201d",
     "packaging_authorized": false
-  }
+  },
+  "authoritative_packaged_selection": "assets/source/artwork-completion-20261201/manifest.json",
+  "packaged_bindings": [
+    {
+      "room": "CANYON-VIEW",
+      "runtime_room": 25,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "resource": "room-25-state-1.img"
+    },
+    {
+      "room": "CLIFF-MIDDLE",
+      "runtime_room": 26,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "resource": "room-26-state-1.img"
+    },
+    {
+      "room": "CANYON-BOTTOM",
+      "runtime_room": 27,
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "resource": "room-27-state-1.img"
+    }
+  ],
+  "runtime_binding_status": "bound_and_packaged"
 }

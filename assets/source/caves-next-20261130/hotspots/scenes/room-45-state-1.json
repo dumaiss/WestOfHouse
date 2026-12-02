@@ -1,0 +1,80 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 45,
+  "state": 1,
+  "room_name": "COLD-PASSAGE",
+  "binding": "mapped",
+  "asset_key": "room-45-state-1",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/caves-next-20261130/previews/rgb/room-45-state-1.png",
+    "sha256": "6d360b57666b7382b55fd3b3f566a47e17d80ffa5b7d8b373aadcf37990a9266",
+    "original_path": "assets/source/caves-next-20261130/originals/room-45-state-1.png",
+    "original_sha256": "4742bf736c6cde0135fbe83cc8fb8f7ca0ab1c1e3edb290580bc52121a58852d",
+    "crop_box": [
+      0,
+      0,
+      1591,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-SOUTH",
+      "label": "South",
+      "rect": [
+        137,
+        23,
+        74,
+        91
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible south passage in the final crop; source exit is south to MIRROR-ROOM-1.",
+      "actions": [
+        {
+          "label": "South",
+          "command": "south",
+          "source_refs": [
+            "SRC-ROOM-COLD-PASSAGE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit; ordinary parser outcome not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-COLD-PASSAGE"
+        ]
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-WEST",
+      "status": "unseen",
+      "detail": "Source exit west leads to SLIDE-ROOM, but the final crop does not identify a separate view for it."
+    }
+  ],
+  "localization": {
+    "method": "Vision inspection of the final 256x159 RGB previews; exit rectangles estimated directly in those pixels.",
+    "observations": "assets/source/caves-next-20261130/hotspots/observations.json",
+    "observations_sha256": "e6952823c94bd44a61d00067896f0013bd5a8f7e5ed6adad7f69c4597b4a26c0"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/cold-passage.scene.json",
+    "scene_sha256": "87d19c4b13e6d6393c4b7beab5ddb63e7e8311c5083823bb362335044152855d",
+    "phase1_specification": "assets/source/art-direction/rooms/COLD-PASSAGE/states/1.json",
+    "phase1_specification_sha256": "cfcec342fef4c25bc0a97212cf12329c2ac6b7a7aeba5a59ea424ce9ccc221be"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

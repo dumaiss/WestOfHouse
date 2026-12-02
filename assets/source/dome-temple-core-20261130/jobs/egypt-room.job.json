@@ -1,0 +1,108 @@
+{
+  "schema": "woh_illustration_job_v1",
+  "batch": "dome-temple-core-20261130",
+  "room": "EGYPT-ROOM",
+  "runtime_room": 175,
+  "status": "approved",
+  "mode": "generate-and-review",
+  "inputs": {
+    "runtime_mapping": "generated-zil/woh-state-ids.json",
+    "runtime_mapping_sha256": "e6b546fb14124b66bf68df606b9941bb91d41afcd270d63225461cfa9588a613",
+    "room_specification": "assets/source/art-direction/rooms/EGYPT-ROOM/room.json",
+    "room_specification_sha256": "ae816a20cd3bc8082973fe1e99c13426ec09b962220e87fd65fd7d0cd9f395eb",
+    "story_sha256": "9458b9c88333f54f3439abb551d5630a209bb8c53b28e1cc579c0c2aabf1f853",
+    "zil_source_hashes": {},
+    "direction_sha256": "6695111255ea4d9e6e967370736828120e0b537191870c9815a3ecb45ded4390"
+  },
+  "visibility_review": {
+    "status": "resolved",
+    "evidence": [
+      "Source story variants preserved. No generic lit/unlit pair is added; room-specific light state not mapped."
+    ]
+  },
+  "continuity_groups": [
+    "DOME-TEMPLE"
+  ],
+  "references": [],
+  "anchor_state": 1,
+  "states": [
+    {
+      "runtime_state": 1,
+      "symbolic_state": "INITIAL",
+      "asset_key": "room-175-state-1",
+      "specification": "assets/source/art-direction/rooms/EGYPT-ROOM/states/1.json",
+      "phase1_prompt": "assets/source/art-direction/rooms/EGYPT-ROOM/prompts/1.md",
+      "operation": "precise-object-edit",
+      "edit_target": "assets/source/north-temple-20261130/originals/room-220-state-1.png",
+      "changed_features": [],
+      "invariants": [
+        "Canonical room openings and architecture remain fixed.",
+        "Source-described objects only."
+      ],
+      "original": "assets/source/dome-temple-core-20261130/originals/room-175-state-1.png",
+      "generation_prompt": "assets/source/dome-temple-core-20261130/prompts/room-175-state-1.md",
+      "generation_metadata": "assets/source/dome-temple-core-20261130/metadata/room-175-state-1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "rgb_preview": "assets/review/dome-temple-core-20261130/previews/rgb/room-175-state-1.png",
+      "yjk_preview": "assets/review/dome-temple-core-20261130/previews/yjk/room-175-state-1.png",
+      "yae_preview": "assets/review/dome-temple-core-20261130/previews/yae/room-175-state-1.png",
+      "kimg": "assets/source/dome-temple-core-20261130/kimg-yae/room-175-state-1.img",
+      "hotspot_observations": "assets/source/dome-temple-core-20261130/hotspots/observations.json#/room-175-state-1",
+      "hotspot_json": "assets/source/dome-temple-core-20261130/hotspots/scenes/room-175-state-1.json",
+      "hotspot_binary": "assets/source/dome-temple-core-20261130/hotspots/binary/room-175-state-1.wht",
+      "output_hashes": {
+        "original": "4c311e274e37dfae217230ff416a1a2dc06d63af32612bb0916f46dd4d6fa2a8",
+        "rgb": "b3f9b6ced38d0bc00689892baabfe7e575796c106a06ce027906a573d804e8e6",
+        "yjk": "eca6b85d8b70afa24d7b6275b6ba54c96cc89702f3a89b196e8570cfbe7b1d7a",
+        "yae": "0614607a7be50e260969d0c6b722b98cd6fa920879788198dea5424f857810e0",
+        "hotspot_json": "ece2cda9ba687c0de3ae0ffd50f8b7cbd9c92d8c6d831ad56f2b2108dba7d5e7",
+        "hotspot_binary": "d5338693892ee1aef404b7576601d81511a602f59e3c6f73ff72e3a0b10270d0"
+      },
+      "status": "approved"
+    }
+  ],
+  "state_record_template": {
+    "runtime_state": null,
+    "symbolic_state": null,
+    "asset_key": null,
+    "specification": null,
+    "phase1_prompt": null,
+    "operation": null,
+    "edit_target": null,
+    "changed_features": [],
+    "invariants": [],
+    "original": null,
+    "generation_prompt": null,
+    "generation_metadata": null,
+    "crop_box": null,
+    "rgb_preview": null,
+    "yae_preview": null,
+    "kimg": null,
+    "hotspot_observations": null,
+    "hotspot_json": null,
+    "hotspot_binary": null,
+    "output_hashes": {},
+    "status": "planned"
+  },
+  "limits": {
+    "maximum_calls_per_image": 2,
+    "calls_used": 4,
+    "per_image_calls": {
+      "room-175-state-1": 4
+    },
+    "over_limit_images": [
+      "room-175-state-1"
+    ]
+  },
+  "approval": {
+    "artwork": "approved",
+    "by": "user",
+    "packaging_authorized": false
+  },
+  "blocked_reasons": []
+}

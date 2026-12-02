@@ -1,7 +1,7 @@
 {
   "schema": "scene_art_room_bindings_v1",
-  "story_sha256": "9458b9c88333f54f3439abb551d5630a209bb8c53b28e1cc579c0c2aabf1f853",
-  "compiled_data_sha256": "a0210c4538c04980cea6a15b4a6ff95afb09a22a8081a86bff991edde0391ece",
+  "story_sha256": "9123f67bfdd469bbc5c2af560ba1b99edf4e213baad7e6cc154cf53480cbc1c4",
+  "compiled_data_sha256": "e690a61b34e7fefd9dd357c28f55526c6238dff4cc7a453182481080f5823db8",
   "method": "One-based .OBJECT declaration order from matching current-source instrumented ZILf ZAP; derived with tools/state-reporting/bindings.py.",
   "rooms": {
     "HANDS": 1,

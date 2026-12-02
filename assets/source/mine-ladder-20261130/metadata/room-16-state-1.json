@@ -1,0 +1,63 @@
+{
+  "asset_key": "room-16-state-1",
+  "room": "MINE-4",
+  "runtime_room": 16,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "tool": "imagegen.imagegen",
+  "operation": "generate",
+  "image_call": 1,
+  "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-e7f905e9-48da-4eca-a2c1-a4884052e5cb.png",
+  "selected_original": "assets/source/mine-ladder-20261130/originals/room-16-state-1.png",
+  "original_sha256": "aa8fb266d038c2c3f6916995e1e12d0a3ba1381824decf0e12745446c3aa2785",
+  "original_dimensions": [
+    1589,
+    990
+  ],
+  "prompt_file": "assets/source/mine-ladder-20261130/prompts/room-16-state-1.md",
+  "prompt_sha256": "f9f74f48a3c3151a8b4b3858272ea7b219ccf5eafaa2db070145f3bbfed13dca",
+  "source_spec": "assets/source/art-direction/rooms/MINE-4/states/1.json",
+  "source_spec_sha256": "8f6c72edadfc034d7a7d3c4eb4ae34b1e232f9deb50506007a9e3b79b2f24755",
+  "room_specification": "assets/source/art-direction/rooms/MINE-4/room.json",
+  "room_specification_sha256": "9a172932f4724b47ca5559d24cc83a969dcf68a2c35b6c88292fecb1199e052a",
+  "scene_facts": "assets/source/scene-facts/mine-4.scene.json",
+  "scene_facts_sha256": "1e21bd3735b5fbd9772941ec2ae317457dadfcd1073e416523a0c5cb31eaf1a3",
+  "crop_box": [
+    0,
+    2,
+    1589,
+    988
+  ],
+  "rgb_preview_path": "assets/review/mine-ladder-20261130/previews/rgb/room-16-state-1.png",
+  "rgb_preview_sha256": "c821279c3977b17c2ed9969ceaaf649bfc6a7936a48a18e75bd78e2fb48746c0",
+  "rgb_preview_dimensions": [
+    256,
+    159
+  ],
+  "yjk_path": "assets/source/mine-ladder-20261130/kimg-yjk/room-16-state-1.img",
+  "yjk_sha256": "f709894523c485a4f08ef54ed93f4d0ae462048d2d7f46a636418a293bbb99c4",
+  "yjk_preview_path": "assets/review/mine-ladder-20261130/previews/yjk/room-16-state-1.png",
+  "yjk_preview_sha256": "77b33bddfd1208c0ef46fc00edfae5f6e2167ac3790e24989843070c14ff2f9e",
+  "yae_path": "assets/source/mine-ladder-20261130/kimg-yae/room-16-state-1.img",
+  "yae_sha256": "f96479be8ac3786f388f1f3fe125a4a4f65da501bd79636a0bf12779af74d9a4",
+  "yae_preview_path": "assets/review/mine-ladder-20261130/previews/yae/room-16-state-1.png",
+  "yae_preview_sha256": "e9e3997d1cde3877e3428b3bd7f24795d347c966f10514e33d762fe3494c6982",
+  "encoder": "/home/kitamura/Documents/ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "encoder_options": {
+    "mode": [
+      "yjk",
+      "yae"
+    ],
+    "size": [
+      256,
+      159
+    ],
+    "resample": "box",
+    "yjk_quality": "optimized"
+  },
+  "status": "approved",
+  "hotspot_json": "assets/source/mine-ladder-20261130/hotspots/scenes/room-16-state-1.json",
+  "hotspot_binary": "assets/source/mine-ladder-20261130/hotspots/binary/room-16-state-1.wht",
+  "hotspot_sha256": "8a7bcf7d71b7a7f7e50c33ad9a3e3285291a7c3d1c759620b043e653cb5190f7"
+}

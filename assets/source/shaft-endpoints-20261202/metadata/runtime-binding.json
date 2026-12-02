@@ -1,0 +1,64 @@
+{
+  "schema": "woh_scene_runtime_binding_v1",
+  "status": "validated",
+  "story": "libzvm/build/ZORK1.Z3",
+  "story_sha256": "98e7aff0c85780b1d1d9d568b48f93a826a795775b7e8cc001b42929d134661c",
+  "state_mapping": "generated-zil/woh-state-ids.json",
+  "state_mapping_sha256": "ae79725de78dadfc8b98121c824ed6745ffeb15b40b3d383ced7d761956e88ed",
+  "room_binding": "tools/scene-art/runtime-room-ids.json",
+  "room_binding_sha256": "87c77ab6d9d3d73a51f064430c2d599d945b964d7209e13075ae7e73bdb4d050",
+  "records": [
+    {
+      "room": "SHAFT-ROOM",
+      "room_number": 226,
+      "state": 1,
+      "symbolic_state": "INITIAL",
+      "slug": "shaft-room-basket-up",
+      "asset_key": "room-226-state-1"
+    },
+    {
+      "room": "SHAFT-ROOM",
+      "room_number": 226,
+      "state": 2,
+      "symbolic_state": "BASKET-LOWERED",
+      "slug": "shaft-room-basket-down",
+      "asset_key": "room-226-state-2"
+    },
+    {
+      "room": "LOWER-SHAFT",
+      "room_number": 228,
+      "state": 1,
+      "symbolic_state": "INITIAL",
+      "slug": "lower-shaft-basket-up",
+      "asset_key": "room-228-state-1"
+    },
+    {
+      "room": "LOWER-SHAFT",
+      "room_number": 228,
+      "state": 2,
+      "symbolic_state": "BASKET-LOWERED",
+      "slug": "lower-shaft-basket-down",
+      "asset_key": "room-228-state-2"
+    },
+    {
+      "room": "SHAFT-ROOM",
+      "room_number": 226,
+      "state": 3,
+      "symbolic_state": "VISIBILITY-DARK",
+      "slug": "shaft-room-dark",
+      "asset_key": "room-226-state-3"
+    },
+    {
+      "room": "LOWER-SHAFT",
+      "room_number": 228,
+      "state": 3,
+      "symbolic_state": "VISIBILITY-DARK",
+      "slug": "lower-shaft-dark",
+      "asset_key": "room-228-state-3"
+    }
+  ],
+  "errors": [],
+  "artwork_hashes_preserved": true,
+  "new_image_calls": 0,
+  "packaged": false
+}

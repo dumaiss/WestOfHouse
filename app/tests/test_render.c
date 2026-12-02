@@ -6,7 +6,8 @@
 uint8_t fixture_hit(uint16_t x, uint16_t y);
 void fixture_menu(menu_t *menu);
 static uint8_t scene[40704], vram[512][256], saved[40704];
-static unsigned int upload_at, upload_calls, uploaded, closed, clock_closed, pointer_calls;
+static unsigned int upload_at, upload_end, upload_calls, uploaded, closed, clock_closed, pointer_calls, flips;
+static int shown_page = -1;
 static struct { unsigned int x,y; char text[64]; uint8_t fg,bg; } calls[32];
 static unsigned int texts;
 int gfx_open(void) { return 0; }
@@ -29,11 +30,13 @@ int gfx_copy_rect(uint16_t x,uint16_t y,uint16_t dx,uint16_t dy,uint16_t w,uint1
  for(row=0;row<h;++row) memmove(&vram[dy+row][dx],&vram[y+row][x],w);
  return 0;
 }
+/* Whole-row uploads only. */
 int gfx_upload_begin(uint16_t x,uint16_t y,uint16_t w,uint16_t h)
-{ assert(!x && !y && w==256 && h==159); upload_at=0; ++upload_calls; return 0; }
+{ assert(!x && w==256 && h && y+h<=512); upload_at=y*256u; upload_end=upload_at+h*256u; ++upload_calls; return 0; }
 int gfx_upload_write(const void *data,uint16_t length)
-{ memcpy((uint8_t *)vram+upload_at,data,length); upload_at+=length; uploaded+=length; return length; }
-int gfx_upload_end(void) { assert(upload_at==40704); return 0; }
+{ assert(upload_at+length<=upload_end); memcpy((uint8_t *)vram+upload_at,data,length); upload_at+=length; uploaded+=length; return length; }
+int gfx_upload_end(void) { assert(upload_at==upload_end); return 0; }
+int gfx_show_page(uint8_t page) { assert(page<2); shown_page=page; ++flips; return 0; }
 int gfx_text_n(uint16_t x,uint16_t y,const char *s,uint16_t n,const struct gfx_text_style *style)
 {
  unsigned int row,col; assert(style->fg<16 && style->bg<16); assert(x+n*6<=256 && y+8<=512);
@@ -57,12 +60,17 @@ int timer_open(void) { return 7; }
 int timer_now(int handle,uint32_t *now) { static uint32_t clock; assert(handle==7); *now=clock++; return 0; }
 uint32_t timer_us(uint32_t n) { return n; }
 int close(unsigned int handle) { assert(handle==7); ++clock_closed; return 0; }
-static unsigned int resource_offset;
+static unsigned int resource_offset, resource_size, steps;
 int resources_scene(uint16_t room,uint16_t state)
-{ resource_offset=0;return room==180 && state==1; }
-int resources_title(void) { return 0; }
-int resources_pixels(void *buffer,uint16_t n)
-{ assert(resource_offset+n<=sizeof(scene));memcpy(buffer,scene+resource_offset,n);resource_offset+=n;return n; }
+{ resource_offset=0; resource_size=40704; return room==180 && state==1; }
+int resources_title(void) { resource_offset=0; resource_size=0; return 0; }
+int resources_step(uint8_t *buffer,uint16_t max,const uint8_t **data)
+{
+ unsigned int n=resource_size-resource_offset; (void)buffer;
+ if(n>max)n=max;
+ *data=scene+resource_offset; resource_offset+=n; if(n)++steps; return (int)n;
+}
+void resources_step_done(void) {}
 static int saw(const char *s,unsigned int x,unsigned int y)
 {
  unsigned int i;
@@ -78,17 +86,40 @@ int main(int argc,char **argv)
  assert(argc==2); file=fopen(argv[1],"rb"); assert(file);
  assert(!fseek(file,16,SEEK_SET));
  assert(fread(scene,1,sizeof(scene),file)==sizeof(scene)); fclose(file);
- assert(render_open()==0 && render_game_screen()==0 && render_scene(180,1)==0);
- assert(upload_calls==1 && uploaded==40704);
- assert(!memcmp(scene,vram,sizeof(scene)));
- assert(render_scene(180,1)==0 && upload_calls==1);
- texts=0; assert(render_scene(79,0)==0 && upload_calls==1);
+ assert(render_open()==0 && render_game_screen()==0);
+ assert(render_present()==0 && !flips);
+ /* A new scene: 8-row steps on the hidden page; the shown page untouched
+  * until the flip, the UI on the target page. */
+ memcpy(saved,vram,sizeof(saved));
+ assert(render_scene(180,1)==0 && steps==20 && upload_calls==20 && uploaded==40704);
+ assert(!memcmp(scene,vram[256],sizeof(scene)) && !memcmp(saved,vram,sizeof(saved)) && !flips);
+ panel_init(&p); panel_begin(&p,0); panel_finish(&p);
+ texts=0; assert(render_panel(&p,0)==0 && render_prompt(&p,0)==0 && saw("> ",2,459));
+ assert(!memcmp(saved,vram,sizeof(saved)) && !flips);
+ assert(render_present()==0 && flips==1 && shown_page==1);
+ /* The same pair: no upload, no flip; the UI on the shown page. */
+ assert(render_scene(180,1)==0 && upload_calls==20);
+ texts=0; assert(render_prompt(&p,1)==0 && render_present()==0 && flips==1);
+ /* No artwork: the hidden page's scene is background; page 1 keeps 180/1. */
+ texts=0; assert(render_scene(79,0)==0 && upload_calls==20);
  for(a=0;a<sizeof(scene);++a) assert(((uint8_t *)vram)[a]==0x18);
+ assert(!memcmp(scene,vram[256],sizeof(scene)));
+ texts=0; assert(render_panel(&p,0)==0 && render_prompt(&p,0)==0 && saw("> ",2,203));
+ assert(render_present()==0 && flips==2 && shown_page==0);
  memcpy(saved,vram,sizeof(saved));
  assert(render_pointer(70,140,1)==0 && pointer_calls==1 && !memcmp(saved,vram,sizeof(saved)));
+ /* The menu: a save-under at page 0's (0, 212), restored on close; a
+  * hover redraw keeps it. */
  fixture_menu(&menu); texts=0; assert(render_menu(&menu)==0);
  assert(memcmp(saved,vram,sizeof(saved)));
+ menu.selected=1; assert(render_menu(&menu)==0);
  assert(render_menu_close(&menu)==0 && !memcmp(saved,vram,sizeof(saved)));
+ /* On page 1 too: the menu over the scene there, restored. */
+ assert(render_scene(180,1)==0 && render_present()==0 && shown_page==1 && upload_calls==40);
+ memcpy(saved,vram[256],sizeof(saved));
+ assert(render_menu(&menu)==0 && memcmp(saved,vram[256],sizeof(saved)));
+ assert(render_menu_close(&menu)==0 && !memcmp(saved,vram[256],sizeof(saved)));
+ assert(render_game_screen()==0);
  panel_init(&p); panel_begin(&p,0);
  for(a=0;a<PANEL_ROWS+1u;++a) { panel_byte(&p,'a'); panel_byte(&p,'\n'); }
  panel_finish(&p); texts=0;
@@ -98,7 +129,16 @@ int main(int argc,char **argv)
  for(a=0;a<40;++a) panel_insert(&p,'x');
  texts=0; assert(render_prompt(&p,1)==0);
  assert(!saw("(PgUp/PgDn)",158,203) && !saw("\037",242,203));
+ /* Incremental: a keystroke draws only the changed cells and the cursor,
+  * and the line equals a whole redraw. */
+ { static uint8_t line[10][256]; unsigned int r;
+   assert(panel_backspace(&p)); assert(panel_backspace(&p));
+   texts=0; assert(render_prompt(&p,1)==0);
+   assert(texts==1 && !saw("> ",2,203));
+   for(r=0;r<10;++r) memcpy(line[r],vram[202+r],256);
+   assert(render_game_screen()==0); texts=0; assert(render_prompt(&p,1)==0 && saw("> ",2,203));
+   for(r=0;r<10;++r) assert(!memcmp(line[r],vram[202+r],256)); }
  render_close(); assert(closed==1 && clock_closed==1);
- puts("render contract tests passed: KRES scene stream, missing scene, geometry, history, prompt, menu restoration");
+ puts("render contract tests passed: stepped scene on the hidden page, flip, missing scene, geometry, history, prompt (incremental), menu save-under on both pages");
  return 0;
 }

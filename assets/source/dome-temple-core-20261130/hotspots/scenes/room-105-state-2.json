@@ -1,0 +1,153 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 105,
+  "state": 2,
+  "room_name": "TORCH-ROOM",
+  "binding": "mapped",
+  "asset_key": "room-105-state-2",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/dome-temple-core-20261130/previews/rgb/room-105-state-2.png",
+    "sha256": "84276f66bb62e3b47f3e0fe50a1fc607d77c7462675512cadd550db830336f5f",
+    "original_path": "assets/source/dome-temple-core-20261130/originals/room-105-state-2.png",
+    "original_sha256": "12c4f967de1c1772e7cd3a3d20570eb48e41f46feca516c232d353f058563015",
+    "crop_box": [
+      0,
+      2,
+      1589,
+      988
+    ],
+    "coordinate_reference": "final RGB preview; no additional scaling transform"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "PEDESTAL",
+      "label": "Pedestal",
+      "rect": [
+        110,
+        101,
+        37,
+        52
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "White marble pedestal centered in the room.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine pedestal",
+          "source_refs": [
+            "SRC-OBJECT-PEDESTAL"
+          ],
+          "parser_source": {
+            "kind": "source_object_verb"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-PEDESTAL"
+        ]
+      }
+    },
+    {
+      "id": "h2",
+      "object_id": "TORCH",
+      "label": "Torch",
+      "rect": [
+        124,
+        82,
+        9,
+        21
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Small flaming ivory torch stands on the pedestal; clearly visible in the final crop.",
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine torch",
+          "source_refs": [
+            "SRC-OBJECT-TORCH"
+          ],
+          "parser_source": {
+            "kind": "source_object_verb"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "label": "Take",
+          "command": "take torch",
+          "source_refs": [
+            "SRC-OBJECT-TORCH"
+          ],
+          "parser_source": {
+            "kind": "source_object_verb"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/objects/1",
+        "source_refs": [
+          "SRC-OBJECT-TORCH"
+        ]
+      }
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-DOWN",
+      "label": "Down",
+      "rect": [
+        181,
+        68,
+        53,
+        82
+      ],
+      "confidence": "high",
+      "background": false,
+      "basis": "Prominent doorway and descending stair are visible on the right.",
+      "actions": [
+        {
+          "label": "Down",
+          "command": "down",
+          "source_refs": [
+            "SRC-ROOM-TORCH-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ],
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-TORCH-ROOM"
+        ]
+      }
+    }
+  ],
+  "unresolved": [],
+  "localization": {
+    "method": "Vision inspection of selected original and final 256x159 preview.",
+    "observations": "assets/source/dome-temple-core-20261130/hotspots/observations.json"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/torch-room.scene.json",
+    "scene_sha256": "65ea1e51b79270b4317187ce7834d30b3421bde5426f16e136f63a8972171b75",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7"
+    },
+    "phase1_specification": "assets/source/art-direction/rooms/TORCH-ROOM/states/2.json"
+  },
+  "overlap_policy": "smallest matching rectangle; authored order breaks equal-area ties; half-open edges"
+}

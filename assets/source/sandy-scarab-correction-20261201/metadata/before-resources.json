@@ -1,0 +1,6885 @@
+{
+  "schema": "woh_resources_v1",
+  "archive": "WOH.KPR",
+  "resources": [
+    {
+      "id": "zork1.z3",
+      "type": "story",
+      "path": "assets/runtime/story/zork1.z3",
+      "source": "libzvm/build/ZORK1.Z3",
+      "bindings": "libzvm/build/ZORK1.WOH"
+    },
+    {
+      "id": "room-180-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-180-state-1.img",
+      "room": 180,
+      "state": 1,
+      "hotspots": "room-180-state-1.wht",
+      "source": "assets/source/white-house/originals/room-180-state-1.png",
+      "specification": "assets/source/art-direction/rooms/WEST-OF-HOUSE/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1448,
+        899
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-180-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-180-state-1.wht",
+      "room": 180,
+      "state": 1,
+      "image": "room-180-state-1.img",
+      "source": "assets/source/hotspots/scenes/room-180-state-1.json"
+    },
+    {
+      "id": "room-180-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-180-state-2.img",
+      "room": 180,
+      "state": 2,
+      "hotspots": "room-180-state-2.wht",
+      "source": "assets/source/white-house/originals/room-180-state-2.png",
+      "specification": "assets/source/art-direction/rooms/WEST-OF-HOUSE/states/2.json",
+      "crop_box": [
+        0,
+        0,
+        1448,
+        899
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-180-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-180-state-2.wht",
+      "room": 180,
+      "state": 2,
+      "image": "room-180-state-2.img",
+      "source": "assets/source/hotspots/scenes/room-180-state-2.json"
+    },
+    {
+      "id": "room-81-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-81-state-1.img",
+      "room": 81,
+      "state": 1,
+      "hotspots": "room-81-state-1.wht",
+      "source": "assets/source/white-house/originals/room-81-state-1.png",
+      "specification": "assets/source/art-direction/rooms/NORTH-OF-HOUSE/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1448,
+        899
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-81-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-81-state-1.wht",
+      "room": 81,
+      "state": 1,
+      "image": "room-81-state-1.img",
+      "source": "assets/source/hotspots/scenes/room-81-state-1.json"
+    },
+    {
+      "id": "room-80-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-80-state-1.img",
+      "room": 80,
+      "state": 1,
+      "hotspots": "room-80-state-1.wht",
+      "source": "assets/source/white-house/originals/room-80-state-1.png",
+      "specification": "assets/source/art-direction/rooms/SOUTH-OF-HOUSE/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1448,
+        899
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-80-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-80-state-1.wht",
+      "room": 80,
+      "state": 1,
+      "image": "room-80-state-1.img",
+      "source": "assets/source/hotspots/scenes/room-80-state-1.json"
+    },
+    {
+      "id": "room-79-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-79-state-1.img",
+      "room": 79,
+      "state": 1,
+      "hotspots": "room-79-state-1.wht",
+      "source": "assets/source/white-house/originals/room-79-state-1.png",
+      "specification": "assets/source/art-direction/rooms/EAST-OF-HOUSE/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1448,
+        899
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-79-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-79-state-1.wht",
+      "room": 79,
+      "state": 1,
+      "image": "room-79-state-1.img",
+      "source": "assets/source/hotspots/scenes/room-79-state-1.json"
+    },
+    {
+      "id": "room-79-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-79-state-2.img",
+      "room": 79,
+      "state": 2,
+      "hotspots": "room-79-state-2.wht",
+      "source": "assets/source/white-house/originals/room-79-state-2.png",
+      "specification": "assets/source/art-direction/rooms/EAST-OF-HOUSE/states/2.json",
+      "crop_box": [
+        0,
+        0,
+        1448,
+        899
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-79-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-79-state-2.wht",
+      "room": 79,
+      "state": 2,
+      "image": "room-79-state-2.img",
+      "source": "assets/source/hotspots/scenes/room-79-state-2.json"
+    },
+    {
+      "id": "room-203-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-203-state-1.img",
+      "room": 203,
+      "state": 1,
+      "hotspots": "room-203-state-1.wht",
+      "source": "assets/source/white-house/originals/room-203-state-1.png",
+      "specification": "assets/source/art-direction/rooms/KITCHEN/states/1.json",
+      "crop_box": [
+        0,
+        3,
+        1586,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-203-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-203-state-1.wht",
+      "room": 203,
+      "state": 1,
+      "image": "room-203-state-1.img",
+      "source": "assets/source/hotspots/scenes/room-203-state-1.json"
+    },
+    {
+      "id": "room-203-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-203-state-2.img",
+      "room": 203,
+      "state": 2,
+      "hotspots": "room-203-state-2.wht",
+      "source": "assets/source/white-house/originals/room-203-state-2.png",
+      "specification": "assets/source/art-direction/rooms/KITCHEN/states/2.json",
+      "crop_box": [
+        0,
+        4,
+        1585,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-203-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-203-state-2.wht",
+      "room": 203,
+      "state": 2,
+      "image": "room-203-state-2.img",
+      "source": "assets/source/hotspots/scenes/room-203-state-2.json"
+    },
+    {
+      "id": "room-201-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-201-state-1.img",
+      "room": 201,
+      "state": 1,
+      "hotspots": "room-201-state-1.wht",
+      "source": "assets/source/white-house-completion/originals/room-201-state-1.png",
+      "specification": "assets/source/art-direction/rooms/ATTIC/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-201-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-201-state-1.wht",
+      "room": 201,
+      "state": 1,
+      "image": "room-201-state-1.img",
+      "source": "assets/source/hotspots/scenes/room-201-state-1.json"
+    },
+    {
+      "id": "room-201-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-201-state-2.img",
+      "room": 201,
+      "state": 2,
+      "hotspots": "room-201-state-2.wht",
+      "source": "assets/source/white-house-completion/originals/room-201-state-2.png",
+      "specification": "assets/source/art-direction/rooms/ATTIC/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-201-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-201-state-2.wht",
+      "room": 201,
+      "state": 2,
+      "image": "room-201-state-2.img",
+      "source": "assets/source/hotspots/scenes/room-201-state-2.json"
+    },
+    {
+      "id": "room-193-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-193-state-1.img",
+      "room": 193,
+      "state": 1,
+      "hotspots": "room-193-state-1.wht",
+      "source": "assets/source/house-interiors/originals/room-193-state-unbound.png",
+      "specification": "assets/source/art-direction/rooms/LIVING-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        145,
+        1448,
+        1044
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-193-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-193-state-1.wht",
+      "room": 193,
+      "state": 1,
+      "image": "room-193-state-1.img",
+      "source": "assets/source/hotspots/scenes/room-193-state-1.json"
+    },
+    {
+      "id": "room-193-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-193-state-2.img",
+      "room": 193,
+      "state": 2,
+      "hotspots": "room-193-state-2.wht",
+      "source": "assets/source/white-house-completion/originals/room-193-state-2.png",
+      "specification": "assets/source/art-direction/rooms/LIVING-ROOM/states/2.json",
+      "crop_box": [
+        0,
+        145,
+        1448,
+        1044
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-193-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-193-state-2.wht",
+      "room": 193,
+      "state": 2,
+      "image": "room-193-state-2.img",
+      "source": "assets/source/hotspots/scenes/room-193-state-2.json"
+    },
+    {
+      "id": "room-193-state-3.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-193-state-3.img",
+      "room": 193,
+      "state": 3,
+      "hotspots": "room-193-state-3.wht",
+      "source": "assets/source/white-house-completion/originals/room-193-state-3.png",
+      "specification": "assets/source/art-direction/rooms/LIVING-ROOM/states/3.json",
+      "crop_box": [
+        0,
+        145,
+        1448,
+        1044
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-193-state-3.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-193-state-3.wht",
+      "room": 193,
+      "state": 3,
+      "image": "room-193-state-3.img",
+      "source": "assets/source/hotspots/scenes/room-193-state-3.json"
+    },
+    {
+      "id": "room-193-state-4.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-193-state-4.img",
+      "room": 193,
+      "state": 4,
+      "hotspots": "room-193-state-4.wht",
+      "source": "assets/source/white-house-completion/originals/room-193-state-4.png",
+      "specification": "assets/source/art-direction/rooms/LIVING-ROOM/states/4.json",
+      "crop_box": [
+        0,
+        145,
+        1448,
+        1044
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-193-state-4.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-193-state-4.wht",
+      "room": 193,
+      "state": 4,
+      "image": "room-193-state-4.img",
+      "source": "assets/source/hotspots/scenes/room-193-state-4.json"
+    },
+    {
+      "id": "room-193-state-5.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-193-state-5.img",
+      "room": 193,
+      "state": 5,
+      "hotspots": "room-193-state-5.wht",
+      "source": "assets/source/white-house-completion/originals/room-193-state-5.png",
+      "specification": "assets/source/art-direction/rooms/LIVING-ROOM/states/5.json",
+      "crop_box": [
+        0,
+        145,
+        1448,
+        1044
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-193-state-5.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-193-state-5.wht",
+      "room": 193,
+      "state": 5,
+      "image": "room-193-state-5.img",
+      "source": "assets/source/hotspots/scenes/room-193-state-5.json"
+    },
+    {
+      "id": "room-193-state-6.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-193-state-6.img",
+      "room": 193,
+      "state": 6,
+      "hotspots": "room-193-state-6.wht",
+      "source": "assets/source/white-house-completion/originals/room-193-state-6.png",
+      "specification": "assets/source/art-direction/rooms/LIVING-ROOM/states/6.json",
+      "crop_box": [
+        0,
+        145,
+        1448,
+        1044
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-193-state-6.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-193-state-6.wht",
+      "room": 193,
+      "state": 6,
+      "image": "room-193-state-6.img",
+      "source": "assets/source/hotspots/scenes/room-193-state-6.json"
+    },
+    {
+      "id": "room-193-state-7.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-193-state-7.img",
+      "room": 193,
+      "state": 7,
+      "hotspots": "room-193-state-7.wht",
+      "source": "assets/source/white-house-completion/originals/room-193-state-7.png",
+      "specification": "assets/source/art-direction/rooms/LIVING-ROOM/states/7.json",
+      "crop_box": [
+        0,
+        145,
+        1448,
+        1044
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-193-state-7.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-193-state-7.wht",
+      "room": 193,
+      "state": 7,
+      "image": "room-193-state-7.img",
+      "source": "assets/source/hotspots/scenes/room-193-state-7.json"
+    },
+    {
+      "id": "room-193-state-8.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-193-state-8.img",
+      "room": 193,
+      "state": 8,
+      "hotspots": "room-193-state-8.wht",
+      "source": "assets/source/white-house-completion/originals/room-193-state-8.png",
+      "specification": "assets/source/art-direction/rooms/LIVING-ROOM/states/8.json",
+      "crop_box": [
+        0,
+        145,
+        1448,
+        1044
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-193-state-8.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-193-state-8.wht",
+      "room": 193,
+      "state": 8,
+      "image": "room-193-state-8.img",
+      "source": "assets/source/hotspots/scenes/room-193-state-8.json"
+    },
+    {
+      "id": "room-72-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-72-state-1.img",
+      "room": 72,
+      "state": 1,
+      "hotspots": "room-72-state-1.wht",
+      "source": "assets/source/house-interiors/originals/room-72-state-1.png",
+      "specification": "assets/source/art-direction/rooms/CELLAR/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-72-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-72-state-1.wht",
+      "room": 72,
+      "state": 1,
+      "image": "room-72-state-1.img",
+      "source": "assets/source/hotspots/scenes/room-72-state-1.json"
+    },
+    {
+      "id": "room-72-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-72-state-2.img",
+      "room": 72,
+      "state": 2,
+      "hotspots": "room-72-state-2.wht",
+      "source": "assets/source/white-house-completion/originals/room-72-state-2.png",
+      "specification": "assets/source/art-direction/rooms/CELLAR/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-72-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-72-state-2.wht",
+      "room": 72,
+      "state": 2,
+      "image": "room-72-state-2.img",
+      "source": "assets/source/hotspots/scenes/room-72-state-2.json"
+    },
+    {
+      "id": "WoHTitle.img",
+      "type": "ui",
+      "path": "assets/runtime/ui/WoHTitle.img",
+      "source": "assets/source/ui/WoHTitle.png",
+      "build": "preencoded; preserve bytes",
+      "role": "title"
+    },
+    {
+      "id": "advent4.pcm",
+      "type": "music",
+      "path": "assets/runtime/music/advent4.pcm",
+      "source": "assets/runtime/music/advent4.pcm",
+      "build": "pcmconv dpcm4; preserve bytes",
+      "role": "background"
+    },
+    {
+      "id": "room-15-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-15-state-1.img",
+      "room": 15,
+      "state": 1,
+      "hotspots": "room-15-state-1.wht",
+      "source": "assets/source/mine-entrance-set-20261130/originals/room-15-state-1.png",
+      "specification": "assets/source/art-direction/rooms/SLIDE-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        987
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-15-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-15-state-1.wht",
+      "room": 15,
+      "state": 1,
+      "image": "room-15-state-1.img",
+      "source": "assets/source/mine-entrance-set-20261130/hotspots/scenes/room-15-state-1.json"
+    },
+    {
+      "id": "room-16-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-16-state-1.img",
+      "room": 16,
+      "state": 1,
+      "hotspots": "room-16-state-1.wht",
+      "source": "assets/source/mine-ladder-20261130/originals/room-16-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MINE-4/states/1.json",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-16-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-16-state-1.wht",
+      "room": 16,
+      "state": 1,
+      "image": "room-16-state-1.img",
+      "source": "assets/source/mine-ladder-20261130/hotspots/scenes/room-16-state-1.json"
+    },
+    {
+      "id": "room-17-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-17-state-1.img",
+      "room": 17,
+      "state": 1,
+      "hotspots": "room-17-state-1.wht",
+      "source": "assets/source/mine-core-20261130/originals/room-17-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MINE-3/states/1.json",
+      "crop_box": [
+        0,
+        3,
+        1587,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-17-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-17-state-1.wht",
+      "room": 17,
+      "state": 1,
+      "image": "room-17-state-1.img",
+      "source": "assets/source/mine-core-20261130/hotspots/scenes/room-17-state-1.json"
+    },
+    {
+      "id": "room-18-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-18-state-1.img",
+      "room": 18,
+      "state": 1,
+      "hotspots": "room-18-state-1.wht",
+      "source": "assets/source/mine-core-20261130/originals/room-18-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MINE-2/states/1.json",
+      "crop_box": [
+        0,
+        3,
+        1587,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-18-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-18-state-1.wht",
+      "room": 18,
+      "state": 1,
+      "image": "room-18-state-1.img",
+      "source": "assets/source/mine-core-20261130/hotspots/scenes/room-18-state-1.json"
+    },
+    {
+      "id": "room-19-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-19-state-1.img",
+      "room": 19,
+      "state": 1,
+      "hotspots": "room-19-state-1.wht",
+      "source": "assets/source/mine-core-20261130/originals/room-19-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MINE-1/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-19-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-19-state-1.wht",
+      "room": 19,
+      "state": 1,
+      "image": "room-19-state-1.img",
+      "source": "assets/source/mine-core-20261130/hotspots/scenes/room-19-state-1.json"
+    },
+    {
+      "id": "room-20-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-20-state-1.img",
+      "room": 20,
+      "state": 1,
+      "hotspots": "room-20-state-1.wht",
+      "source": "assets/source/mine-ladder-20261130/originals/room-20-state-1.png",
+      "specification": "assets/source/art-direction/rooms/LADDER-BOTTOM/states/1.json",
+      "crop_box": [
+        0,
+        3,
+        1587,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-20-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-20-state-1.wht",
+      "room": 20,
+      "state": 1,
+      "image": "room-20-state-1.img",
+      "source": "assets/source/mine-ladder-20261130/hotspots/scenes/room-20-state-1.json"
+    },
+    {
+      "id": "room-21-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-21-state-1.img",
+      "room": 21,
+      "state": 1,
+      "hotspots": "room-21-state-1.wht",
+      "source": "assets/source/mine-ladder-20261130/originals/room-21-state-1.png",
+      "specification": "assets/source/art-direction/rooms/LADDER-TOP/states/1.json",
+      "crop_box": [
+        0,
+        3,
+        1587,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-21-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-21-state-1.wht",
+      "room": 21,
+      "state": 1,
+      "image": "room-21-state-1.img",
+      "source": "assets/source/mine-ladder-20261130/hotspots/scenes/room-21-state-1.json"
+    },
+    {
+      "id": "room-22-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-22-state-1.img",
+      "room": 22,
+      "state": 1,
+      "hotspots": "room-22-state-1.wht",
+      "source": "assets/source/mine-bat-gas-20261130/originals/room-22-state-1.png",
+      "specification": "assets/source/art-direction/rooms/SMELLY-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-22-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-22-state-1.wht",
+      "room": 22,
+      "state": 1,
+      "image": "room-22-state-1.img",
+      "source": "assets/source/mine-bat-gas-20261130/hotspots/scenes/room-22-state-1.json"
+    },
+    {
+      "id": "room-23-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-23-state-1.img",
+      "room": 23,
+      "state": 1,
+      "hotspots": "room-23-state-1.wht",
+      "source": "assets/source/mine-entrance-set-20261130/originals/room-23-state-1.png",
+      "specification": "assets/source/art-direction/rooms/SQUEEKY-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-23-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-23-state-1.wht",
+      "room": 23,
+      "state": 1,
+      "image": "room-23-state-1.img",
+      "source": "assets/source/mine-entrance-set-20261130/hotspots/scenes/room-23-state-1.json"
+    },
+    {
+      "id": "room-24-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-24-state-1.img",
+      "room": 24,
+      "state": 1,
+      "hotspots": "room-24-state-1.wht",
+      "source": "assets/source/mine-entrance-set-20261130/originals/room-24-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MINE-ENTRANCE/states/1.json",
+      "crop_box": [
+        0,
+        1,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-24-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-24-state-1.wht",
+      "room": 24,
+      "state": 1,
+      "image": "room-24-state-1.img",
+      "source": "assets/source/mine-entrance-set-20261130/hotspots/scenes/room-24-state-1.json"
+    },
+    {
+      "id": "room-28-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-28-state-1.img",
+      "room": 28,
+      "state": 1,
+      "hotspots": "room-28-state-1.wht",
+      "source": "assets/source/frigid-river-rainbow-20261129/originals/room-28-state-1.png",
+      "specification": "assets/source/art-direction/rooms/ON-RAINBOW/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-28-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-28-state-1.wht",
+      "room": 28,
+      "state": 1,
+      "image": "room-28-state-1.img",
+      "source": "assets/source/frigid-river-rainbow-20261129/hotspots/room-28-state-1.json"
+    },
+    {
+      "id": "room-29-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-29-state-1.img",
+      "room": 29,
+      "state": 1,
+      "hotspots": "room-29-state-1.wht",
+      "source": "assets/source/frigid-river-rainbow-20261129/originals/room-29-state-1.png",
+      "specification": "assets/source/art-direction/rooms/ARAGAIN-FALLS/states/1.json",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-29-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-29-state-1.wht",
+      "room": 29,
+      "state": 1,
+      "image": "room-29-state-1.img",
+      "source": "assets/source/frigid-river-rainbow-20261129/hotspots/room-29-state-1.json"
+    },
+    {
+      "id": "room-29-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-29-state-2.img",
+      "room": 29,
+      "state": 2,
+      "hotspots": "room-29-state-2.wht",
+      "source": "assets/source/frigid-river-rainbow-20261129/originals/room-29-state-2.png",
+      "specification": "assets/source/art-direction/rooms/ARAGAIN-FALLS/states/2.json",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-29-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-29-state-2.wht",
+      "room": 29,
+      "state": 2,
+      "image": "room-29-state-2.img",
+      "source": "assets/source/frigid-river-rainbow-20261129/hotspots/room-29-state-2.json"
+    },
+    {
+      "id": "room-30-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-30-state-1.img",
+      "room": 30,
+      "state": 1,
+      "hotspots": "room-30-state-1.wht",
+      "source": "assets/source/frigid-river-shores-20261129/originals/room-30-state-1.png",
+      "specification": "assets/source/art-direction/rooms/SHORE/states/1.json",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-30-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-30-state-1.wht",
+      "room": 30,
+      "state": 1,
+      "image": "room-30-state-1.img",
+      "source": "assets/source/frigid-river-shores-20261129/hotspots/room-30-state-1.json"
+    },
+    {
+      "id": "room-32-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-32-state-1.img",
+      "room": 32,
+      "state": 1,
+      "hotspots": "room-32-state-1.wht",
+      "source": "assets/source/white-cliffs-20261129/originals/room-32-state-1.png",
+      "specification": "assets/source/art-direction/rooms/WHITE-CLIFFS-SOUTH/states/1.json",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-32-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-32-state-1.wht",
+      "room": 32,
+      "state": 1,
+      "image": "room-32-state-1.img",
+      "source": "assets/source/white-cliffs-20261129/hotspots/scenes/room-32-state-1.json"
+    },
+    {
+      "id": "room-33-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-33-state-1.img",
+      "room": 33,
+      "state": 1,
+      "hotspots": "room-33-state-1.wht",
+      "source": "assets/source/white-cliffs-20261129/originals/room-33-state-1.png",
+      "specification": "assets/source/art-direction/rooms/WHITE-CLIFFS-NORTH/states/1.json",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-33-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-33-state-1.wht",
+      "room": 33,
+      "state": 1,
+      "image": "room-33-state-1.img",
+      "source": "assets/source/white-cliffs-20261129/hotspots/scenes/room-33-state-1.json"
+    },
+    {
+      "id": "room-34-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-34-state-1.img",
+      "room": 34,
+      "state": 1,
+      "hotspots": "room-34-state-1.wht",
+      "source": "assets/source/frigid-river-bend-20261129/originals/room-34-state-1.png",
+      "specification": "assets/source/art-direction/rooms/RIVER-3/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-34-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-34-state-1.wht",
+      "room": 34,
+      "state": 1,
+      "image": "room-34-state-1.img",
+      "source": "assets/source/frigid-river-bend-20261129/hotspots/json/room-34-state-1.json"
+    },
+    {
+      "id": "room-35-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-35-state-1.img",
+      "room": 35,
+      "state": 1,
+      "hotspots": "room-35-state-1.wht",
+      "source": "assets/source/frigid-river-bend-20261129/originals/room-35-state-1.png",
+      "specification": "assets/source/art-direction/rooms/RIVER-2/states/1.json",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-35-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-35-state-1.wht",
+      "room": 35,
+      "state": 1,
+      "image": "room-35-state-1.img",
+      "source": "assets/source/frigid-river-bend-20261129/hotspots/json/room-35-state-1.json"
+    },
+    {
+      "id": "room-37-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-37-state-1.img",
+      "room": 37,
+      "state": 1,
+      "hotspots": "room-37-state-1.wht",
+      "source": "assets/source/chasm-frigid-river-20261129/originals/room-37-state-1.png",
+      "specification": "assets/source/art-direction/rooms/CHASM-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-37-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-37-state-1.wht",
+      "room": 37,
+      "state": 1,
+      "image": "room-37-state-1.img",
+      "source": "assets/source/chasm-frigid-river-20261129/hotspots/scenes/room-37-state-1.json"
+    },
+    {
+      "id": "room-37-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-37-state-2.img",
+      "room": 37,
+      "state": 2,
+      "hotspots": "room-37-state-2.wht",
+      "source": "assets/source/chasm-frigid-river-20261129/originals/room-37-state-2.png",
+      "specification": "assets/source/art-direction/rooms/CHASM-ROOM/states/2.json",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-37-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-37-state-2.wht",
+      "room": 37,
+      "state": 2,
+      "image": "room-37-state-2.img",
+      "source": "assets/source/chasm-frigid-river-20261129/hotspots/scenes/room-37-state-2.json"
+    },
+    {
+      "id": "room-38-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-38-state-1.img",
+      "room": 38,
+      "state": 1,
+      "hotspots": "room-38-state-1.wht",
+      "source": "assets/source/caves-passages-20261129/originals/room-38-state-1.png",
+      "specification": "assets/source/art-direction/rooms/NS-PASSAGE/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-38-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-38-state-1.wht",
+      "room": 38,
+      "state": 1,
+      "image": "room-38-state-1.img",
+      "source": "assets/source/caves-passages-20261129/hotspots/scenes/room-38-state-1.json"
+    },
+    {
+      "id": "room-38-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-38-state-2.img",
+      "room": 38,
+      "state": 2,
+      "hotspots": "room-38-state-2.wht",
+      "source": "assets/source/caves-passages-20261129/originals/room-38-state-2.png",
+      "specification": "assets/source/art-direction/rooms/NS-PASSAGE/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-38-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-38-state-2.wht",
+      "room": 38,
+      "state": 2,
+      "image": "room-38-state-2.img",
+      "source": "assets/source/caves-passages-20261129/hotspots/scenes/room-38-state-2.json"
+    },
+    {
+      "id": "room-39-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-39-state-1.img",
+      "room": 39,
+      "state": 1,
+      "hotspots": "room-39-state-1.wht",
+      "source": "assets/source/caves-passages-20261129/originals/room-39-state-1.png",
+      "specification": "assets/source/art-direction/rooms/DAMP-CAVE/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-39-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-39-state-1.wht",
+      "room": 39,
+      "state": 1,
+      "image": "room-39-state-1.img",
+      "source": "assets/source/caves-passages-20261129/hotspots/scenes/room-39-state-1.json"
+    },
+    {
+      "id": "room-39-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-39-state-2.img",
+      "room": 39,
+      "state": 2,
+      "hotspots": "room-39-state-2.wht",
+      "source": "assets/source/caves-passages-20261129/originals/room-39-state-2.png",
+      "specification": "assets/source/art-direction/rooms/DAMP-CAVE/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-39-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-39-state-2.wht",
+      "room": 39,
+      "state": 2,
+      "image": "room-39-state-2.img",
+      "source": "assets/source/caves-passages-20261129/hotspots/scenes/room-39-state-2.json"
+    },
+    {
+      "id": "room-40-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-40-state-1.img",
+      "room": 40,
+      "state": 1,
+      "hotspots": "room-40-state-1.wht",
+      "source": "assets/source/dam-reservoir-upper-20261129/originals/room-40-state-1.png",
+      "specification": "assets/source/art-direction/rooms/DEEP-CANYON/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-40-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-40-state-1.wht",
+      "room": 40,
+      "state": 1,
+      "image": "room-40-state-1.img",
+      "source": "assets/source/dam-reservoir-upper-20261129/hotspots/scenes/room-40-state-1.json"
+    },
+    {
+      "id": "room-40-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-40-state-2.img",
+      "room": 40,
+      "state": 2,
+      "hotspots": "room-40-state-2.wht",
+      "source": "assets/source/dam-reservoir-upper-20261129/originals/room-40-state-2.png",
+      "specification": "assets/source/art-direction/rooms/DEEP-CANYON/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-40-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-40-state-2.wht",
+      "room": 40,
+      "state": 2,
+      "image": "room-40-state-2.img",
+      "source": "assets/source/dam-reservoir-upper-20261129/hotspots/scenes/room-40-state-2.json"
+    },
+    {
+      "id": "room-40-state-3.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-40-state-3.img",
+      "room": 40,
+      "state": 3,
+      "hotspots": "room-40-state-3.wht",
+      "source": "assets/source/dam-reservoir-upper-20261129/originals/room-40-state-3.png",
+      "specification": "assets/source/art-direction/rooms/DEEP-CANYON/states/3.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-40-state-3.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-40-state-3.wht",
+      "room": 40,
+      "state": 3,
+      "image": "room-40-state-3.img",
+      "source": "assets/source/dam-reservoir-upper-20261129/hotspots/scenes/room-40-state-3.json"
+    },
+    {
+      "id": "room-40-state-4.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-40-state-4.img",
+      "room": 40,
+      "state": 4,
+      "hotspots": "room-40-state-4.wht",
+      "source": "assets/source/dam-reservoir-upper-20261129/originals/room-40-state-4.png",
+      "specification": "assets/source/art-direction/rooms/DEEP-CANYON/states/4.json",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-40-state-4.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-40-state-4.wht",
+      "room": 40,
+      "state": 4,
+      "image": "room-40-state-4.img",
+      "source": "assets/source/dam-reservoir-upper-20261129/hotspots/scenes/room-40-state-4.json"
+    },
+    {
+      "id": "room-41-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-41-state-1.img",
+      "room": 41,
+      "state": 1,
+      "hotspots": "room-41-state-1.wht",
+      "source": "assets/source/caves-passages-20261129/originals/room-41-state-1.png",
+      "specification": "assets/source/art-direction/rooms/EW-PASSAGE/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-41-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-41-state-1.wht",
+      "room": 41,
+      "state": 1,
+      "image": "room-41-state-1.img",
+      "source": "assets/source/caves-passages-20261129/hotspots/scenes/room-41-state-1.json"
+    },
+    {
+      "id": "room-41-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-41-state-2.img",
+      "room": 41,
+      "state": 2,
+      "hotspots": "room-41-state-2.wht",
+      "source": "assets/source/caves-passages-20261129/originals/room-41-state-2.png",
+      "specification": "assets/source/art-direction/rooms/EW-PASSAGE/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-41-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-41-state-2.wht",
+      "room": 41,
+      "state": 2,
+      "image": "room-41-state-2.img",
+      "source": "assets/source/caves-passages-20261129/hotspots/scenes/room-41-state-2.json"
+    },
+    {
+      "id": "room-42-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-42-state-1.img",
+      "room": 42,
+      "state": 1,
+      "hotspots": "room-42-state-1.wht",
+      "source": "assets/source/caves-next-20261130/originals/room-42-state-1.png",
+      "specification": "assets/source/art-direction/rooms/TWISTING-PASSAGE/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-42-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-42-state-1.wht",
+      "room": 42,
+      "state": 1,
+      "image": "room-42-state-1.img",
+      "source": "assets/source/caves-next-20261130/hotspots/scenes/room-42-state-1.json"
+    },
+    {
+      "id": "room-43-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-43-state-1.img",
+      "room": 43,
+      "state": 1,
+      "hotspots": "room-43-state-1.wht",
+      "source": "assets/source/caves-underground-20261130/originals/room-43-state-1.png",
+      "specification": "assets/source/art-direction/rooms/WINDING-PASSAGE/states/1.json",
+      "crop_box": [
+        0,
+        1,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-43-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-43-state-1.wht",
+      "room": 43,
+      "state": 1,
+      "image": "room-43-state-1.img",
+      "source": "assets/source/caves-underground-20261130/hotspots/scenes/room-43-state-1.json"
+    },
+    {
+      "id": "room-44-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-44-state-1.img",
+      "room": 44,
+      "state": 1,
+      "hotspots": "room-44-state-1.wht",
+      "source": "assets/source/caves-cyclops-20261129/originals/room-44-state-1.png",
+      "specification": "assets/source/art-direction/rooms/NARROW-PASSAGE/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-44-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-44-state-1.wht",
+      "room": 44,
+      "state": 1,
+      "image": "room-44-state-1.img",
+      "source": "assets/source/caves-cyclops-20261129/hotspots/json/room-44-state-1.json"
+    },
+    {
+      "id": "room-45-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-45-state-1.img",
+      "room": 45,
+      "state": 1,
+      "hotspots": "room-45-state-1.wht",
+      "source": "assets/source/caves-next-20261130/originals/room-45-state-1.png",
+      "specification": "assets/source/art-direction/rooms/COLD-PASSAGE/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-45-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-45-state-1.wht",
+      "room": 45,
+      "state": 1,
+      "image": "room-45-state-1.img",
+      "source": "assets/source/caves-next-20261130/hotspots/scenes/room-45-state-1.json"
+    },
+    {
+      "id": "room-46-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-46-state-1.img",
+      "room": 46,
+      "state": 1,
+      "hotspots": "room-46-state-1.wht",
+      "source": "assets/source/caves-underground-20261130/originals/room-46-state-1.png",
+      "specification": "assets/source/art-direction/rooms/TINY-CAVE/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-46-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-46-state-1.wht",
+      "room": 46,
+      "state": 1,
+      "image": "room-46-state-1.img",
+      "source": "assets/source/caves-underground-20261130/hotspots/scenes/room-46-state-1.json"
+    },
+    {
+      "id": "room-47-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-47-state-1.img",
+      "room": 47,
+      "state": 1,
+      "hotspots": "room-47-state-1.wht",
+      "source": "assets/source/caves-next-20261130/originals/room-47-state-1.png",
+      "specification": "assets/source/art-direction/rooms/SMALL-CAVE/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-47-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-47-state-1.wht",
+      "room": 47,
+      "state": 1,
+      "image": "room-47-state-1.img",
+      "source": "assets/source/caves-next-20261130/hotspots/scenes/room-47-state-1.json"
+    },
+    {
+      "id": "room-48-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-48-state-1.img",
+      "room": 48,
+      "state": 1,
+      "hotspots": "room-48-state-1.wht",
+      "source": "assets/source/in-stream-20261130/originals/room-48-state-1.png",
+      "specification": "assets/source/art-direction/rooms/IN-STREAM/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-48-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-48-state-1.wht",
+      "room": 48,
+      "state": 1,
+      "image": "room-48-state-1.img",
+      "source": "assets/source/in-stream-20261130/hotspots/json/room-48-state-1.json"
+    },
+    {
+      "id": "room-50-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-50-state-1.img",
+      "room": 50,
+      "state": 1,
+      "hotspots": "room-50-state-1.wht",
+      "source": "assets/source/dam-reservoir-upper-20261129/originals/room-50-state-1.png",
+      "specification": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-50-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-50-state-1.wht",
+      "room": 50,
+      "state": 1,
+      "image": "room-50-state-1.img",
+      "source": "assets/source/dam-reservoir-upper-20261129/hotspots/scenes/room-50-state-1.json"
+    },
+    {
+      "id": "room-50-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-50-state-2.img",
+      "room": 50,
+      "state": 2,
+      "hotspots": "room-50-state-2.wht",
+      "source": "assets/source/dam-reservoir-upper-20261129/originals/room-50-state-2.png",
+      "specification": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-50-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-50-state-2.wht",
+      "room": 50,
+      "state": 2,
+      "image": "room-50-state-2.img",
+      "source": "assets/source/dam-reservoir-upper-20261129/hotspots/scenes/room-50-state-2.json"
+    },
+    {
+      "id": "room-50-state-3.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-50-state-3.img",
+      "room": 50,
+      "state": 3,
+      "hotspots": "room-50-state-3.wht",
+      "source": "assets/source/dam-reservoir-upper-20261129/originals/room-50-state-3.png",
+      "specification": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/states/3.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-50-state-3.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-50-state-3.wht",
+      "room": 50,
+      "state": 3,
+      "image": "room-50-state-3.img",
+      "source": "assets/source/dam-reservoir-upper-20261129/hotspots/scenes/room-50-state-3.json"
+    },
+    {
+      "id": "room-50-state-4.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-50-state-4.img",
+      "room": 50,
+      "state": 4,
+      "hotspots": "room-50-state-4.wht",
+      "source": "assets/source/dam-reservoir-upper-20261129/originals/room-50-state-4.png",
+      "specification": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/states/4.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-50-state-4.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-50-state-4.wht",
+      "room": 50,
+      "state": 4,
+      "image": "room-50-state-4.img",
+      "source": "assets/source/dam-reservoir-upper-20261129/hotspots/scenes/room-50-state-4.json"
+    },
+    {
+      "id": "room-50-state-5.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-50-state-5.img",
+      "room": 50,
+      "state": 5,
+      "hotspots": "room-50-state-5.wht",
+      "source": "assets/source/dam-reservoir-upper-20261129/originals/room-50-state-5.png",
+      "specification": "assets/source/art-direction/rooms/RESERVOIR-SOUTH/states/5.json",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-50-state-5.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-50-state-5.wht",
+      "room": 50,
+      "state": 5,
+      "image": "room-50-state-5.img",
+      "source": "assets/source/dam-reservoir-upper-20261129/hotspots/scenes/room-50-state-5.json"
+    },
+    {
+      "id": "room-51-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-51-state-1.img",
+      "room": 51,
+      "state": 1,
+      "hotspots": "room-51-state-1.wht",
+      "source": "assets/source/caves-cyclops-20261129/originals/room-51-state-1.png",
+      "specification": "assets/source/art-direction/rooms/STRANGE-PASSAGE/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-51-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-51-state-1.wht",
+      "room": 51,
+      "state": 1,
+      "image": "room-51-state-1.img",
+      "source": "assets/source/caves-cyclops-20261129/hotspots/json/room-51-state-1.json"
+    },
+    {
+      "id": "room-52-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-52-state-1.img",
+      "room": 52,
+      "state": 1,
+      "hotspots": "room-52-state-1.wht",
+      "source": "assets/source/maze-dark-trio-20261129/originals/room-52-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-15/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-52-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-52-state-1.wht",
+      "room": 52,
+      "state": 1,
+      "image": "room-52-state-1.img",
+      "source": "assets/source/maze-dark-trio-20261129/hotspots/scenes/room-52-state-1.json"
+    },
+    {
+      "id": "room-52-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-52-state-2.img",
+      "room": 52,
+      "state": 2,
+      "hotspots": "room-52-state-2.wht",
+      "source": "assets/source/maze-dark-trio-20261129/originals/room-52-state-2.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-15/states/2.json",
+      "crop_box": [
+        0,
+        3,
+        1440,
+        897
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-52-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-52-state-2.wht",
+      "room": 52,
+      "state": 2,
+      "image": "room-52-state-2.img",
+      "source": "assets/source/maze-dark-trio-20261129/hotspots/scenes/room-52-state-2.json"
+    },
+    {
+      "id": "room-53-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-53-state-1.img",
+      "room": 53,
+      "state": 1,
+      "hotspots": "room-53-state-1.wht",
+      "source": "assets/source/maze-dark-trio-20261129/originals/room-53-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-14/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-53-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-53-state-1.wht",
+      "room": 53,
+      "state": 1,
+      "image": "room-53-state-1.img",
+      "source": "assets/source/maze-dark-trio-20261129/hotspots/scenes/room-53-state-1.json"
+    },
+    {
+      "id": "room-53-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-53-state-2.img",
+      "room": 53,
+      "state": 2,
+      "hotspots": "room-53-state-2.wht",
+      "source": "assets/source/maze-dark-trio-20261129/originals/room-53-state-2.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-14/states/2.json",
+      "crop_box": [
+        0,
+        3,
+        1440,
+        897
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-53-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-53-state-2.wht",
+      "room": 53,
+      "state": 2,
+      "image": "room-53-state-2.img",
+      "source": "assets/source/maze-dark-trio-20261129/hotspots/scenes/room-53-state-2.json"
+    },
+    {
+      "id": "room-54-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-54-state-1.img",
+      "room": 54,
+      "state": 1,
+      "hotspots": "room-54-state-1.wht",
+      "source": "assets/source/maze-continuation-20261129/originals/room-54-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-13/states/1.json",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized",
+      "render_source": "assets/source/maze-continuation-20261129/previews/rgb/room-54-state-1.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ]
+    },
+    {
+      "id": "room-54-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-54-state-1.wht",
+      "room": 54,
+      "state": 1,
+      "image": "room-54-state-1.img",
+      "source": "assets/source/maze-continuation-20261129/hotspots/scenes/room-54-state-1.json"
+    },
+    {
+      "id": "room-54-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-54-state-2.img",
+      "room": 54,
+      "state": 2,
+      "hotspots": "room-54-state-2.wht",
+      "source": "assets/source/maze-continuation-20261129/originals/room-54-state-2.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-13/states/2.json",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-54-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-54-state-2.wht",
+      "room": 54,
+      "state": 2,
+      "image": "room-54-state-2.img",
+      "source": "assets/source/maze-continuation-20261129/hotspots/scenes/room-54-state-2.json"
+    },
+    {
+      "id": "room-55-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-55-state-1.img",
+      "room": 55,
+      "state": 1,
+      "hotspots": "room-55-state-1.wht",
+      "source": "assets/source/maze-continuation-20261129/originals/room-55-state-1.png",
+      "specification": "assets/source/art-direction/rooms/DEAD-END-4/states/1.json",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized",
+      "render_source": "assets/source/maze-continuation-20261129/previews/rgb/room-55-state-1.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ]
+    },
+    {
+      "id": "room-55-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-55-state-1.wht",
+      "room": 55,
+      "state": 1,
+      "image": "room-55-state-1.img",
+      "source": "assets/source/maze-continuation-20261129/hotspots/scenes/room-55-state-1.json"
+    },
+    {
+      "id": "room-55-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-55-state-2.img",
+      "room": 55,
+      "state": 2,
+      "hotspots": "room-55-state-2.wht",
+      "source": "assets/source/maze-continuation-20261129/originals/room-55-state-2.png",
+      "specification": "assets/source/art-direction/rooms/DEAD-END-4/states/2.json",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-55-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-55-state-2.wht",
+      "room": 55,
+      "state": 2,
+      "image": "room-55-state-2.img",
+      "source": "assets/source/maze-continuation-20261129/hotspots/scenes/room-55-state-2.json"
+    },
+    {
+      "id": "room-56-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-56-state-1.img",
+      "room": 56,
+      "state": 1,
+      "hotspots": "room-56-state-1.wht",
+      "source": "assets/source/maze-continuation-20261129/originals/room-56-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-12/states/1.json",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized",
+      "render_source": "assets/source/maze-continuation-20261129/previews/rgb/room-56-state-1.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ]
+    },
+    {
+      "id": "room-56-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-56-state-1.wht",
+      "room": 56,
+      "state": 1,
+      "image": "room-56-state-1.img",
+      "source": "assets/source/maze-continuation-20261129/hotspots/scenes/room-56-state-1.json"
+    },
+    {
+      "id": "room-56-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-56-state-2.img",
+      "room": 56,
+      "state": 2,
+      "hotspots": "room-56-state-2.wht",
+      "source": "assets/source/maze-continuation-20261129/originals/room-56-state-2.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-12/states/2.json",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-56-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-56-state-2.wht",
+      "room": 56,
+      "state": 2,
+      "image": "room-56-state-2.img",
+      "source": "assets/source/maze-continuation-20261129/hotspots/scenes/room-56-state-2.json"
+    },
+    {
+      "id": "room-58-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-58-state-1.img",
+      "room": 58,
+      "state": 1,
+      "hotspots": "room-58-state-1.wht",
+      "source": "assets/source/maze-twisty-passages-20261129/originals/room-58-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-11/states/1.json",
+      "crop_box": [
+        0,
+        1,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-58-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-58-state-1.wht",
+      "room": 58,
+      "state": 1,
+      "image": "room-58-state-1.img",
+      "source": "assets/source/maze-twisty-passages-20261129/hotspots/scenes/room-58-state-1.json"
+    },
+    {
+      "id": "room-58-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-58-state-2.img",
+      "room": 58,
+      "state": 2,
+      "hotspots": "room-58-state-2.wht",
+      "source": "assets/source/maze-twisty-passages-20261129/originals/room-58-state-2.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-11/states/2.json",
+      "crop_box": [
+        0,
+        1,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-58-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-58-state-2.wht",
+      "room": 58,
+      "state": 2,
+      "image": "room-58-state-2.img",
+      "source": "assets/source/maze-twisty-passages-20261129/hotspots/scenes/room-58-state-2.json"
+    },
+    {
+      "id": "room-59-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-59-state-1.img",
+      "room": 59,
+      "state": 1,
+      "hotspots": "room-59-state-1.wht",
+      "source": "assets/source/maze-twisty-passages-20261129/originals/room-59-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-10/states/1.json",
+      "crop_box": [
+        0,
+        1,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-59-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-59-state-1.wht",
+      "room": 59,
+      "state": 1,
+      "image": "room-59-state-1.img",
+      "source": "assets/source/maze-twisty-passages-20261129/hotspots/scenes/room-59-state-1.json"
+    },
+    {
+      "id": "room-59-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-59-state-2.img",
+      "room": 59,
+      "state": 2,
+      "hotspots": "room-59-state-2.wht",
+      "source": "assets/source/maze-twisty-passages-20261129/originals/room-59-state-2.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-10/states/2.json",
+      "crop_box": [
+        0,
+        1,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-59-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-59-state-2.wht",
+      "room": 59,
+      "state": 2,
+      "image": "room-59-state-2.img",
+      "source": "assets/source/maze-twisty-passages-20261129/hotspots/scenes/room-59-state-2.json"
+    },
+    {
+      "id": "room-60-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-60-state-1.img",
+      "room": 60,
+      "state": 1,
+      "hotspots": "room-60-state-1.wht",
+      "source": "assets/source/maze-twisty-passages-20261129/originals/room-60-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-9/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-60-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-60-state-1.wht",
+      "room": 60,
+      "state": 1,
+      "image": "room-60-state-1.img",
+      "source": "assets/source/maze-twisty-passages-20261129/hotspots/scenes/room-60-state-1.json"
+    },
+    {
+      "id": "room-60-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-60-state-2.img",
+      "room": 60,
+      "state": 2,
+      "hotspots": "room-60-state-2.wht",
+      "source": "assets/source/maze-twisty-passages-20261129/originals/room-60-state-2.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-9/states/2.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-60-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-60-state-2.wht",
+      "room": 60,
+      "state": 2,
+      "image": "room-60-state-2.img",
+      "source": "assets/source/maze-twisty-passages-20261129/hotspots/scenes/room-60-state-2.json"
+    },
+    {
+      "id": "room-61-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-61-state-1.img",
+      "room": 61,
+      "state": 1,
+      "hotspots": "room-61-state-1.wht",
+      "source": "assets/source/maze-dark-trio-20261129/originals/room-61-state-1.png",
+      "specification": "assets/source/art-direction/rooms/DEAD-END-3/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-61-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-61-state-1.wht",
+      "room": 61,
+      "state": 1,
+      "image": "room-61-state-1.img",
+      "source": "assets/source/maze-dark-trio-20261129/hotspots/scenes/room-61-state-1.json"
+    },
+    {
+      "id": "room-61-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-61-state-2.img",
+      "room": 61,
+      "state": 2,
+      "hotspots": "room-61-state-2.wht",
+      "source": "assets/source/maze-dark-trio-20261129/originals/room-61-state-2.png",
+      "specification": "assets/source/art-direction/rooms/DEAD-END-3/states/2.json",
+      "crop_box": [
+        0,
+        0,
+        1440,
+        894
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-61-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-61-state-2.wht",
+      "room": 61,
+      "state": 2,
+      "image": "room-61-state-2.img",
+      "source": "assets/source/maze-dark-trio-20261129/hotspots/scenes/room-61-state-2.json"
+    },
+    {
+      "id": "room-62-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-62-state-1.img",
+      "room": 62,
+      "state": 1,
+      "hotspots": "room-62-state-1.wht",
+      "source": "assets/source/maze-corridor-6-8-20261129/originals/room-62-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-8/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-62-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-62-state-1.wht",
+      "room": 62,
+      "state": 1,
+      "image": "room-62-state-1.img",
+      "source": "assets/source/maze-corridor-6-8-20261129/hotspots/room-62-state-1.json"
+    },
+    {
+      "id": "room-62-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-62-state-2.img",
+      "room": 62,
+      "state": 2,
+      "hotspots": "room-62-state-2.wht",
+      "source": "assets/source/maze-corridor-6-8-20261129/originals/room-62-state-2.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-8/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-62-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-62-state-2.wht",
+      "room": 62,
+      "state": 2,
+      "image": "room-62-state-2.img",
+      "source": "assets/source/maze-corridor-6-8-20261129/hotspots/room-62-state-2.json"
+    },
+    {
+      "id": "room-63-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-63-state-1.img",
+      "room": 63,
+      "state": 1,
+      "hotspots": "room-63-state-1.wht",
+      "source": "assets/source/maze-corridor-6-8-20261129/originals/room-63-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-7/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-63-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-63-state-1.wht",
+      "room": 63,
+      "state": 1,
+      "image": "room-63-state-1.img",
+      "source": "assets/source/maze-corridor-6-8-20261129/hotspots/room-63-state-1.json"
+    },
+    {
+      "id": "room-63-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-63-state-2.img",
+      "room": 63,
+      "state": 2,
+      "hotspots": "room-63-state-2.wht",
+      "source": "assets/source/maze-corridor-6-8-20261129/originals/room-63-state-2.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-7/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-63-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-63-state-2.wht",
+      "room": 63,
+      "state": 2,
+      "image": "room-63-state-2.img",
+      "source": "assets/source/maze-corridor-6-8-20261129/hotspots/room-63-state-2.json"
+    },
+    {
+      "id": "room-64-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-64-state-1.img",
+      "room": 64,
+      "state": 1,
+      "hotspots": "room-64-state-1.wht",
+      "source": "assets/source/maze-corridor-6-8-20261129/originals/room-64-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-6/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-64-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-64-state-1.wht",
+      "room": 64,
+      "state": 1,
+      "image": "room-64-state-1.img",
+      "source": "assets/source/maze-corridor-6-8-20261129/hotspots/room-64-state-1.json"
+    },
+    {
+      "id": "room-64-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-64-state-2.img",
+      "room": 64,
+      "state": 2,
+      "hotspots": "room-64-state-2.wht",
+      "source": "assets/source/maze-corridor-6-8-20261129/originals/room-64-state-2.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-6/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-64-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-64-state-2.wht",
+      "room": 64,
+      "state": 2,
+      "image": "room-64-state-2.img",
+      "source": "assets/source/maze-corridor-6-8-20261129/hotspots/room-64-state-2.json"
+    },
+    {
+      "id": "room-65-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-65-state-1.img",
+      "room": 65,
+      "state": 1,
+      "hotspots": "room-65-state-1.wht",
+      "source": "assets/source/maze-maze-next-20261129/originals/room-65-state-1.png",
+      "specification": "assets/source/art-direction/rooms/DEAD-END-2/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-65-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-65-state-1.wht",
+      "room": 65,
+      "state": 1,
+      "image": "room-65-state-1.img",
+      "source": "assets/source/maze-maze-next-20261129/hotspots/room-65-state-1.json"
+    },
+    {
+      "id": "room-65-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-65-state-2.img",
+      "room": 65,
+      "state": 2,
+      "hotspots": "room-65-state-2.wht",
+      "source": "assets/source/maze-maze-next-20261129/originals/room-65-state-2.png",
+      "specification": "assets/source/art-direction/rooms/DEAD-END-2/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-65-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-65-state-2.wht",
+      "room": 65,
+      "state": 2,
+      "image": "room-65-state-2.img",
+      "source": "assets/source/maze-maze-next-20261129/hotspots/room-65-state-2.json"
+    },
+    {
+      "id": "room-66-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-66-state-1.img",
+      "room": 66,
+      "state": 1,
+      "hotspots": "room-66-state-1.wht",
+      "source": "assets/source/maze-start-20261129/originals/room-66-state-1.png",
+      "specification": "assets/source/art-direction/rooms/DEAD-END-1/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-66-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-66-state-1.wht",
+      "room": 66,
+      "state": 1,
+      "image": "room-66-state-1.img",
+      "source": "assets/source/maze-start-20261129/hotspots/room-66-state-1.json"
+    },
+    {
+      "id": "room-66-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-66-state-2.img",
+      "room": 66,
+      "state": 2,
+      "hotspots": "room-66-state-2.wht",
+      "source": "assets/source/maze-start-20261129/originals/room-66-state-2.png",
+      "specification": "assets/source/art-direction/rooms/DEAD-END-1/states/2.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-66-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-66-state-2.wht",
+      "room": 66,
+      "state": 2,
+      "image": "room-66-state-2.img",
+      "source": "assets/source/maze-start-20261129/hotspots/room-66-state-2.json"
+    },
+    {
+      "id": "room-67-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-67-state-1.img",
+      "room": 67,
+      "state": 1,
+      "hotspots": "room-67-state-1.wht",
+      "source": "assets/source/maze-start-20261129/originals/room-67-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-4/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-67-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-67-state-1.wht",
+      "room": 67,
+      "state": 1,
+      "image": "room-67-state-1.img",
+      "source": "assets/source/maze-start-20261129/hotspots/room-67-state-1.json"
+    },
+    {
+      "id": "room-67-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-67-state-2.img",
+      "room": 67,
+      "state": 2,
+      "hotspots": "room-67-state-2.wht",
+      "source": "assets/source/maze-start-20261129/originals/room-67-state-2.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-4/states/2.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-67-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-67-state-2.wht",
+      "room": 67,
+      "state": 2,
+      "image": "room-67-state-2.img",
+      "source": "assets/source/maze-start-20261129/hotspots/room-67-state-2.json"
+    },
+    {
+      "id": "room-68-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-68-state-1.img",
+      "room": 68,
+      "state": 1,
+      "hotspots": "room-68-state-1.wht",
+      "source": "assets/source/maze-maze-next-20261129/originals/room-68-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-3/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-68-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-68-state-1.wht",
+      "room": 68,
+      "state": 1,
+      "image": "room-68-state-1.img",
+      "source": "assets/source/maze-maze-next-20261129/hotspots/room-68-state-1.json"
+    },
+    {
+      "id": "room-68-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-68-state-2.img",
+      "room": 68,
+      "state": 2,
+      "hotspots": "room-68-state-2.wht",
+      "source": "assets/source/maze-maze-next-20261129/originals/room-68-state-2.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-3/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-68-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-68-state-2.wht",
+      "room": 68,
+      "state": 2,
+      "image": "room-68-state-2.img",
+      "source": "assets/source/maze-maze-next-20261129/hotspots/room-68-state-2.json"
+    },
+    {
+      "id": "room-69-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-69-state-1.img",
+      "room": 69,
+      "state": 1,
+      "hotspots": "room-69-state-1.wht",
+      "source": "assets/source/maze2-20261129/originals/room-69-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-2/states/1.json",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized",
+      "render_source": "assets/source/maze2-20261129/previews/rgb/room-69-state-1.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ]
+    },
+    {
+      "id": "room-69-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-69-state-1.wht",
+      "room": 69,
+      "state": 1,
+      "image": "room-69-state-1.img",
+      "source": "assets/source/maze2-20261129/hotspots/scenes/room-69-state-1.json"
+    },
+    {
+      "id": "room-69-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-69-state-2.img",
+      "room": 69,
+      "state": 2,
+      "hotspots": "room-69-state-2.wht",
+      "source": "assets/source/maze2-20261129/originals/room-69-state-2.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-2/states/2.json",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-69-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-69-state-2.wht",
+      "room": 69,
+      "state": 2,
+      "image": "room-69-state-2.img",
+      "source": "assets/source/maze2-20261129/hotspots/scenes/room-69-state-2.json"
+    },
+    {
+      "id": "room-70-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-70-state-1.img",
+      "room": 70,
+      "state": 1,
+      "hotspots": "room-70-state-1.wht",
+      "source": "assets/source/maze-start-20261129/originals/room-70-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-1/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-70-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-70-state-1.wht",
+      "room": 70,
+      "state": 1,
+      "image": "room-70-state-1.img",
+      "source": "assets/source/maze-start-20261129/hotspots/room-70-state-1.json"
+    },
+    {
+      "id": "room-70-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-70-state-2.img",
+      "room": 70,
+      "state": 2,
+      "hotspots": "room-70-state-2.wht",
+      "source": "assets/source/maze-start-20261129/originals/room-70-state-2.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-1/states/2.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-70-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-70-state-2.wht",
+      "room": 70,
+      "state": 2,
+      "image": "room-70-state-2.img",
+      "source": "assets/source/maze-start-20261129/hotspots/room-70-state-2.json"
+    },
+    {
+      "id": "room-71-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-71-state-1.img",
+      "room": 71,
+      "state": 1,
+      "hotspots": "room-71-state-1.wht",
+      "source": "assets/source/caves-studio-chasm-20261129/originals/room-71-state-1.png",
+      "specification": "assets/source/art-direction/rooms/EAST-OF-CHASM/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-71-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-71-state-1.wht",
+      "room": 71,
+      "state": 1,
+      "image": "room-71-state-1.img",
+      "source": "assets/source/caves-studio-chasm-20261129/hotspots/room-71-state-1.json"
+    },
+    {
+      "id": "room-71-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-71-state-2.img",
+      "room": 71,
+      "state": 2,
+      "hotspots": "room-71-state-2.wht",
+      "source": "assets/source/caves-studio-chasm-20261129/originals/room-71-state-2.png",
+      "specification": "assets/source/art-direction/rooms/EAST-OF-CHASM/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-71-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-71-state-2.wht",
+      "room": 71,
+      "state": 2,
+      "image": "room-71-state-2.img",
+      "source": "assets/source/caves-studio-chasm-20261129/hotspots/room-71-state-2.json"
+    },
+    {
+      "id": "room-74-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-74-state-1.img",
+      "room": 74,
+      "state": 1,
+      "hotspots": "room-74-state-1.wht",
+      "source": "assets/source/forest-trails-20261128/originals/room-74-state-1.png",
+      "specification": "assets/source/art-direction/rooms/CLEARING/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-74-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-74-state-1.wht",
+      "room": 74,
+      "state": 1,
+      "image": "room-74-state-1.img",
+      "source": "assets/source/forest-trails-20261128/hotspots/room-74-state-1.json"
+    },
+    {
+      "id": "room-75-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-75-state-1.img",
+      "room": 75,
+      "state": 1,
+      "hotspots": "room-75-state-1.wht",
+      "source": "assets/source/forest-trails-20261128/originals/room-75-state-1.png",
+      "specification": "assets/source/art-direction/rooms/PATH/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-75-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-75-state-1.wht",
+      "room": 75,
+      "state": 1,
+      "image": "room-75-state-1.img",
+      "source": "assets/source/forest-trails-20261128/hotspots/room-75-state-1.json"
+    },
+    {
+      "id": "room-76-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-76-state-1.img",
+      "room": 76,
+      "state": 1,
+      "hotspots": "room-76-state-1.wht",
+      "source": "assets/source/forest-outskirts-20261128/originals/room-76-state-1.png",
+      "specification": "assets/source/art-direction/rooms/FOREST-3/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-76-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-76-state-1.wht",
+      "room": 76,
+      "state": 1,
+      "image": "room-76-state-1.img",
+      "source": "assets/source/forest-outskirts-20261128/hotspots/room-76-state-1.json"
+    },
+    {
+      "id": "room-77-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-77-state-1.img",
+      "room": 77,
+      "state": 1,
+      "hotspots": "room-77-state-1.wht",
+      "source": "assets/source/forest-outskirts-20261128/originals/room-77-state-1.png",
+      "specification": "assets/source/art-direction/rooms/FOREST-2/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-77-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-77-state-1.wht",
+      "room": 77,
+      "state": 1,
+      "image": "room-77-state-1.img",
+      "source": "assets/source/forest-outskirts-20261128/hotspots/room-77-state-1.json"
+    },
+    {
+      "id": "room-78-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-78-state-1.img",
+      "room": 78,
+      "state": 1,
+      "hotspots": "room-78-state-1.wht",
+      "source": "assets/source/forest-outskirts-20261128/originals/room-78-state-1.png",
+      "specification": "assets/source/art-direction/rooms/FOREST-1/states/1.json",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        987
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-78-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-78-state-1.wht",
+      "room": 78,
+      "state": 1,
+      "image": "room-78-state-1.img",
+      "source": "assets/source/forest-outskirts-20261128/hotspots/room-78-state-1.json"
+    },
+    {
+      "id": "room-94-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-94-state-1.img",
+      "room": 94,
+      "state": 1,
+      "hotspots": "room-94-state-1.wht",
+      "source": "assets/source/caves-studio-chasm-20261129/originals/room-94-state-1.png",
+      "specification": "assets/source/art-direction/rooms/STUDIO/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-94-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-94-state-1.wht",
+      "room": 94,
+      "state": 1,
+      "image": "room-94-state-1.img",
+      "source": "assets/source/caves-studio-chasm-20261129/hotspots/room-94-state-1.json"
+    },
+    {
+      "id": "room-94-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-94-state-2.img",
+      "room": 94,
+      "state": 2,
+      "hotspots": "room-94-state-2.wht",
+      "source": "assets/source/caves-studio-chasm-20261129/originals/room-94-state-2.png",
+      "specification": "assets/source/art-direction/rooms/STUDIO/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-94-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-94-state-2.wht",
+      "room": 94,
+      "state": 2,
+      "image": "room-94-state-2.img",
+      "source": "assets/source/caves-studio-chasm-20261129/hotspots/room-94-state-2.json"
+    },
+    {
+      "id": "room-96-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-96-state-1.img",
+      "room": 96,
+      "state": 1,
+      "hotspots": "room-96-state-1.wht",
+      "source": "assets/source/caves-underground-20261130/originals/room-96-state-1.png",
+      "specification": "assets/source/art-direction/rooms/ENGRAVINGS-CAVE/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-96-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-96-state-1.wht",
+      "room": 96,
+      "state": 1,
+      "image": "room-96-state-1.img",
+      "source": "assets/source/caves-underground-20261130/hotspots/scenes/room-96-state-1.json"
+    },
+    {
+      "id": "room-100-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-100-state-1.img",
+      "room": 100,
+      "state": 1,
+      "hotspots": "room-100-state-1.wht",
+      "source": "assets/source/dam-reservoir-levels-20261130/originals/room-100-state-1.png",
+      "specification": "assets/source/art-direction/rooms/RESERVOIR/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-100-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-100-state-1.wht",
+      "room": 100,
+      "state": 1,
+      "image": "room-100-state-1.img",
+      "source": "assets/source/dam-reservoir-levels-20261130/hotspots/scenes/room-100-state-1.json"
+    },
+    {
+      "id": "room-100-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-100-state-2.img",
+      "room": 100,
+      "state": 2,
+      "hotspots": "room-100-state-2.wht",
+      "source": "assets/source/dam-reservoir-levels-20261130/originals/room-100-state-2.png",
+      "specification": "assets/source/art-direction/rooms/RESERVOIR/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-100-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-100-state-2.wht",
+      "room": 100,
+      "state": 2,
+      "image": "room-100-state-2.img",
+      "source": "assets/source/dam-reservoir-levels-20261130/hotspots/scenes/room-100-state-2.json"
+    },
+    {
+      "id": "room-102-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-102-state-1.img",
+      "room": 102,
+      "state": 1,
+      "hotspots": "room-102-state-1.wht",
+      "source": "assets/source/caves-studio-chasm-20261129/originals/room-102-state-1.png",
+      "specification": "assets/source/art-direction/rooms/TROLL-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-102-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-102-state-1.wht",
+      "room": 102,
+      "state": 1,
+      "image": "room-102-state-1.img",
+      "source": "assets/source/caves-studio-chasm-20261129/hotspots/room-102-state-1.json"
+    },
+    {
+      "id": "room-102-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-102-state-2.img",
+      "room": 102,
+      "state": 2,
+      "hotspots": "room-102-state-2.wht",
+      "source": "assets/source/caves-studio-chasm-20261129/originals/room-102-state-2.png",
+      "specification": "assets/source/art-direction/rooms/TROLL-ROOM/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-102-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-102-state-2.wht",
+      "room": 102,
+      "state": 2,
+      "image": "room-102-state-2.img",
+      "source": "assets/source/caves-studio-chasm-20261129/hotspots/room-102-state-2.json"
+    },
+    {
+      "id": "room-105-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-105-state-1.img",
+      "room": 105,
+      "state": 1,
+      "hotspots": "room-105-state-1.wht",
+      "source": "assets/source/dome-temple-core-20261130/originals/room-105-state-1.png",
+      "specification": "assets/source/art-direction/rooms/TORCH-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-105-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-105-state-1.wht",
+      "room": 105,
+      "state": 1,
+      "image": "room-105-state-1.img",
+      "source": "assets/source/dome-temple-core-20261130/hotspots/scenes/room-105-state-1.json"
+    },
+    {
+      "id": "room-105-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-105-state-2.img",
+      "room": 105,
+      "state": 2,
+      "hotspots": "room-105-state-2.wht",
+      "source": "assets/source/dome-temple-core-20261130/originals/room-105-state-2.png",
+      "specification": "assets/source/art-direction/rooms/TORCH-ROOM/states/2.json",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-105-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-105-state-2.wht",
+      "room": 105,
+      "state": 2,
+      "image": "room-105-state-2.img",
+      "source": "assets/source/dome-temple-core-20261130/hotspots/scenes/room-105-state-2.json"
+    },
+    {
+      "id": "room-118-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-118-state-1.img",
+      "room": 118,
+      "state": 1,
+      "hotspots": "room-118-state-1.wht",
+      "source": "assets/source/mine-last-20261130/originals/room-118-state-1.png",
+      "specification": "assets/source/art-direction/rooms/DEAD-END-5/states/1.json",
+      "crop_box": [
+        0,
+        2,
+        1588,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-118-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-118-state-1.wht",
+      "room": 118,
+      "state": 1,
+      "image": "room-118-state-1.img",
+      "source": "assets/source/mine-last-20261130/hotspots/scenes/room-118-state-1.json"
+    },
+    {
+      "id": "room-120-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-120-state-1.img",
+      "room": 120,
+      "state": 1,
+      "hotspots": "room-120-state-1.wht",
+      "source": "assets/source/frigid-river-shores-20261129/originals/room-120-state-1.png",
+      "specification": "assets/source/art-direction/rooms/SANDY-BEACH/states/1.json",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-120-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-120-state-1.wht",
+      "room": 120,
+      "state": 1,
+      "image": "room-120-state-1.img",
+      "source": "assets/source/frigid-river-shores-20261129/hotspots/room-120-state-1.json"
+    },
+    {
+      "id": "room-124-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-124-state-1.img",
+      "room": 124,
+      "state": 1,
+      "hotspots": "room-124-state-1.wht",
+      "source": "assets/source/mine-bat-gas-20261130/originals/room-124-state-1.png",
+      "specification": "assets/source/art-direction/rooms/GAS-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-124-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-124-state-1.wht",
+      "room": 124,
+      "state": 1,
+      "image": "room-124-state-1.img",
+      "source": "assets/source/mine-bat-gas-20261130/hotspots/scenes/room-124-state-1.json"
+    },
+    {
+      "id": "room-130-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-130-state-1.img",
+      "room": 130,
+      "state": 1,
+      "hotspots": "room-130-state-1.wht",
+      "source": "assets/source/frigid-river-bend-20261129/originals/room-130-state-1.png",
+      "specification": "assets/source/art-direction/rooms/RIVER-4/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-130-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-130-state-1.wht",
+      "room": 130,
+      "state": 1,
+      "image": "room-130-state-1.img",
+      "source": "assets/source/frigid-river-bend-20261129/hotspots/json/room-130-state-1.json"
+    },
+    {
+      "id": "room-133-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-133-state-1.img",
+      "room": 133,
+      "state": 1,
+      "hotspots": "room-133-state-1.wht",
+      "source": "assets/source/dome-temple-core-20261130/originals/room-133-state-1.png",
+      "specification": "assets/source/art-direction/rooms/DOME-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-133-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-133-state-1.wht",
+      "room": 133,
+      "state": 1,
+      "image": "room-133-state-1.img",
+      "source": "assets/source/dome-temple-core-20261130/hotspots/scenes/room-133-state-1.json"
+    },
+    {
+      "id": "room-133-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-133-state-2.img",
+      "room": 133,
+      "state": 2,
+      "hotspots": "room-133-state-2.wht",
+      "source": "assets/source/dome-temple-core-20261130/originals/room-133-state-2.png",
+      "specification": "assets/source/art-direction/rooms/DOME-ROOM/states/2.json",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-133-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-133-state-2.wht",
+      "room": 133,
+      "state": 2,
+      "image": "room-133-state-2.img",
+      "source": "assets/source/dome-temple-core-20261130/hotspots/scenes/room-133-state-2.json"
+    },
+    {
+      "id": "room-136-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-136-state-1.img",
+      "room": 136,
+      "state": 1,
+      "hotspots": "room-136-state-1.wht",
+      "source": "assets/source/frigid-river-rainbow-20261129/originals/room-136-state-1.png",
+      "specification": "assets/source/art-direction/rooms/END-OF-RAINBOW/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-136-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-136-state-1.wht",
+      "room": 136,
+      "state": 1,
+      "image": "room-136-state-1.img",
+      "source": "assets/source/frigid-river-rainbow-20261129/hotspots/room-136-state-1.json"
+    },
+    {
+      "id": "room-138-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-138-state-1.img",
+      "room": 138,
+      "state": 1,
+      "hotspots": "room-138-state-1.wht",
+      "source": "assets/source/dam-reservoir-upper-20261129/originals/room-138-state-1.png",
+      "specification": "assets/source/art-direction/rooms/LOUD-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-138-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-138-state-1.wht",
+      "room": 138,
+      "state": 1,
+      "image": "room-138-state-1.img",
+      "source": "assets/source/dam-reservoir-upper-20261129/hotspots/scenes/room-138-state-1.json"
+    },
+    {
+      "id": "room-138-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-138-state-2.img",
+      "room": 138,
+      "state": 2,
+      "hotspots": "room-138-state-2.wht",
+      "source": "assets/source/dam-reservoir-upper-20261129/originals/room-138-state-2.png",
+      "specification": "assets/source/art-direction/rooms/LOUD-ROOM/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-138-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-138-state-2.wht",
+      "room": 138,
+      "state": 2,
+      "image": "room-138-state-2.img",
+      "source": "assets/source/dam-reservoir-upper-20261129/hotspots/scenes/room-138-state-2.json"
+    },
+    {
+      "id": "room-138-state-3.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-138-state-3.img",
+      "room": 138,
+      "state": 3,
+      "hotspots": "room-138-state-3.wht",
+      "source": "assets/source/dam-reservoir-upper-20261129/originals/room-138-state-3.png",
+      "specification": "assets/source/art-direction/rooms/LOUD-ROOM/states/3.json",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-138-state-3.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-138-state-3.wht",
+      "room": 138,
+      "state": 3,
+      "image": "room-138-state-3.img",
+      "source": "assets/source/dam-reservoir-upper-20261129/hotspots/scenes/room-138-state-3.json"
+    },
+    {
+      "id": "room-140-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-140-state-1.img",
+      "room": 140,
+      "state": 1,
+      "hotspots": "room-140-state-1.wht",
+      "source": "assets/source/frigid-river-dam-boat-20261129/originals/room-140-state-1.png",
+      "specification": "assets/source/art-direction/rooms/DAM-BASE/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-140-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-140-state-1.wht",
+      "room": 140,
+      "state": 1,
+      "image": "room-140-state-1.img",
+      "source": "assets/source/frigid-river-dam-boat-20261129/hotspots/room-140-state-1.json"
+    },
+    {
+      "id": "room-143-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-143-state-1.img",
+      "room": 143,
+      "state": 1,
+      "hotspots": "room-143-state-1.wht",
+      "source": "assets/source/forest-trails-20261128/originals/room-143-state-1.png",
+      "specification": "assets/source/art-direction/rooms/GRATING-CLEARING/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-143-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-143-state-1.wht",
+      "room": 143,
+      "state": 1,
+      "image": "room-143-state-1.img",
+      "source": "assets/source/forest-trails-20261128/hotspots/room-143-state-1.json"
+    },
+    {
+      "id": "room-143-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-143-state-2.img",
+      "room": 143,
+      "state": 2,
+      "hotspots": "room-143-state-2.wht",
+      "source": "assets/source/forest-trails-20261128/originals/room-143-state-2.png",
+      "specification": "assets/source/art-direction/rooms/GRATING-CLEARING/states/2.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-143-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-143-state-2.wht",
+      "room": 143,
+      "state": 2,
+      "image": "room-143-state-2.img",
+      "source": "assets/source/forest-trails-20261128/hotspots/room-143-state-2.json"
+    },
+    {
+      "id": "room-143-state-3.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-143-state-3.img",
+      "room": 143,
+      "state": 3,
+      "hotspots": "room-143-state-3.wht",
+      "source": "assets/source/forest-trails-20261128/originals/room-143-state-3.png",
+      "specification": "assets/source/art-direction/rooms/GRATING-CLEARING/states/3.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-143-state-3.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-143-state-3.wht",
+      "room": 143,
+      "state": 3,
+      "image": "room-143-state-3.img",
+      "source": "assets/source/forest-trails-20261128/hotspots/room-143-state-3.json"
+    },
+    {
+      "id": "room-148-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-148-state-1.img",
+      "room": 148,
+      "state": 1,
+      "hotspots": "room-148-state-1.wht",
+      "source": "assets/source/caves-gallery-20261129/originals/room-148-state-1.png",
+      "specification": "assets/source/art-direction/rooms/GALLERY/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-148-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-148-state-1.wht",
+      "room": 148,
+      "state": 1,
+      "image": "room-148-state-1.img",
+      "source": "assets/source/caves-gallery-20261129/hotspots/room-148-state-1.json"
+    },
+    {
+      "id": "room-150-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-150-state-1.img",
+      "room": 150,
+      "state": 1,
+      "hotspots": "room-150-state-1.wht",
+      "source": "assets/source/mirror-room-1-20261130/originals/room-150-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MIRROR-ROOM-1/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-150-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-150-state-1.wht",
+      "room": 150,
+      "state": 1,
+      "image": "room-150-state-1.img",
+      "source": "assets/source/mirror-room-1-20261130/hotspots/scenes/room-150-state-1.json"
+    },
+    {
+      "id": "room-150-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-150-state-2.img",
+      "room": 150,
+      "state": 2,
+      "hotspots": "room-150-state-2.wht",
+      "source": "assets/source/mirror-room-1-20261130/originals/room-150-state-2.png",
+      "specification": "assets/source/art-direction/rooms/MIRROR-ROOM-1/states/2.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-150-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-150-state-2.wht",
+      "room": 150,
+      "state": 2,
+      "image": "room-150-state-2.img",
+      "source": "assets/source/mirror-room-1-20261130/hotspots/scenes/room-150-state-2.json"
+    },
+    {
+      "id": "room-152-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-152-state-1.img",
+      "room": 152,
+      "state": 1,
+      "hotspots": "room-152-state-1.wht",
+      "source": "assets/source/mirror-room-2-20261129/originals/room-152-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MIRROR-ROOM-2/states/1.json",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-152-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-152-state-1.wht",
+      "room": 152,
+      "state": 1,
+      "image": "room-152-state-1.img",
+      "source": "assets/source/mirror-room-2-20261129/hotspots/json/room-152-state-1.json"
+    },
+    {
+      "id": "room-152-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-152-state-2.img",
+      "room": 152,
+      "state": 2,
+      "hotspots": "room-152-state-2.wht",
+      "source": "assets/source/mirror-room-2-20261129/originals/room-152-state-2.png",
+      "specification": "assets/source/art-direction/rooms/MIRROR-ROOM-2/states/2.json",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-152-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-152-state-2.wht",
+      "room": 152,
+      "state": 2,
+      "image": "room-152-state-2.img",
+      "source": "assets/source/mirror-room-2-20261129/hotspots/json/room-152-state-2.json"
+    },
+    {
+      "id": "room-167-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-167-state-1.img",
+      "room": 167,
+      "state": 1,
+      "hotspots": "room-167-state-1.wht",
+      "source": "assets/source/maze-maze-next-20261129/originals/room-167-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-5/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-167-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-167-state-1.wht",
+      "room": 167,
+      "state": 1,
+      "image": "room-167-state-1.img",
+      "source": "assets/source/maze-maze-next-20261129/hotspots/room-167-state-1.json"
+    },
+    {
+      "id": "room-167-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-167-state-2.img",
+      "room": 167,
+      "state": 2,
+      "hotspots": "room-167-state-2.wht",
+      "source": "assets/source/maze-maze-next-20261129/originals/room-167-state-2.png",
+      "specification": "assets/source/art-direction/rooms/MAZE-5/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-167-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-167-state-2.wht",
+      "room": 167,
+      "state": 2,
+      "image": "room-167-state-2.img",
+      "source": "assets/source/maze-maze-next-20261129/hotspots/room-167-state-2.json"
+    },
+    {
+      "id": "room-172-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-172-state-1.img",
+      "room": 172,
+      "state": 1,
+      "hotspots": "room-172-state-1.wht",
+      "source": "assets/source/dam-reservoir-levels-20261130/originals/room-172-state-1.png",
+      "specification": "assets/source/art-direction/rooms/RESERVOIR-NORTH/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-172-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-172-state-1.wht",
+      "room": 172,
+      "state": 1,
+      "image": "room-172-state-1.img",
+      "source": "assets/source/dam-reservoir-levels-20261130/hotspots/scenes/room-172-state-1.json"
+    },
+    {
+      "id": "room-172-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-172-state-2.img",
+      "room": 172,
+      "state": 2,
+      "hotspots": "room-172-state-2.wht",
+      "source": "assets/source/dam-reservoir-levels-20261130/originals/room-172-state-2.png",
+      "specification": "assets/source/art-direction/rooms/RESERVOIR-NORTH/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-172-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-172-state-2.wht",
+      "room": 172,
+      "state": 2,
+      "image": "room-172-state-2.img",
+      "source": "assets/source/dam-reservoir-levels-20261130/hotspots/scenes/room-172-state-2.json"
+    },
+    {
+      "id": "room-172-state-3.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-172-state-3.img",
+      "room": 172,
+      "state": 3,
+      "hotspots": "room-172-state-3.wht",
+      "source": "assets/source/dam-reservoir-levels-20261130/originals/room-172-state-3.png",
+      "specification": "assets/source/art-direction/rooms/RESERVOIR-NORTH/states/3.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-172-state-3.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-172-state-3.wht",
+      "room": 172,
+      "state": 3,
+      "image": "room-172-state-3.img",
+      "source": "assets/source/dam-reservoir-levels-20261130/hotspots/scenes/room-172-state-3.json"
+    },
+    {
+      "id": "room-172-state-4.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-172-state-4.img",
+      "room": 172,
+      "state": 4,
+      "hotspots": "room-172-state-4.wht",
+      "source": "assets/source/dam-reservoir-levels-20261130/originals/room-172-state-4.png",
+      "specification": "assets/source/art-direction/rooms/RESERVOIR-NORTH/states/4.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-172-state-4.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-172-state-4.wht",
+      "room": 172,
+      "state": 4,
+      "image": "room-172-state-4.img",
+      "source": "assets/source/dam-reservoir-levels-20261130/hotspots/scenes/room-172-state-4.json"
+    },
+    {
+      "id": "room-175-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-175-state-1.img",
+      "room": 175,
+      "state": 1,
+      "hotspots": "room-175-state-1.wht",
+      "source": "assets/source/dome-temple-core-20261130/originals/room-175-state-1.png",
+      "specification": "assets/source/art-direction/rooms/EGYPT-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-175-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-175-state-1.wht",
+      "room": 175,
+      "state": 1,
+      "image": "room-175-state-1.img",
+      "source": "assets/source/dome-temple-core-20261130/hotspots/scenes/room-175-state-1.json"
+    },
+    {
+      "id": "room-178-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-178-state-1.img",
+      "room": 178,
+      "state": 1,
+      "hotspots": "room-178-state-1.wht",
+      "source": "assets/source/stone-barrow-20261201/originals/room-178-state-1.png",
+      "specification": "assets/source/art-direction/rooms/STONE-BARROW/states/1.json",
+      "crop_box": [
+        0,
+        1,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-178-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-178-state-1.wht",
+      "room": 178,
+      "state": 1,
+      "image": "room-178-state-1.img",
+      "source": "assets/source/stone-barrow-20261201/hotspots/json/room-178-state-1.json"
+    },
+    {
+      "id": "room-187-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-187-state-1.img",
+      "room": 187,
+      "state": 1,
+      "hotspots": "room-187-state-1.wht",
+      "source": "assets/source/atlantis-room-20261130/originals/room-187-state-1.png",
+      "specification": "assets/source/art-direction/rooms/ATLANTIS-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-187-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-187-state-1.wht",
+      "room": 187,
+      "state": 1,
+      "image": "room-187-state-1.img",
+      "source": "assets/source/atlantis-room-20261130/hotspots/scenes/room-187-state-1.json"
+    },
+    {
+      "id": "room-190-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-190-state-1.img",
+      "room": 190,
+      "state": 1,
+      "hotspots": "room-190-state-1.wht",
+      "source": "assets/source/caves-cyclops-20261129/originals/room-190-state-1.png",
+      "specification": "assets/source/art-direction/rooms/TREASURE-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-190-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-190-state-1.wht",
+      "room": 190,
+      "state": 1,
+      "image": "room-190-state-1.img",
+      "source": "assets/source/caves-cyclops-20261129/hotspots/json/room-190-state-1.json"
+    },
+    {
+      "id": "room-206-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-206-state-1.img",
+      "room": 206,
+      "state": 1,
+      "hotspots": "room-206-state-1.wht",
+      "source": "assets/source/mine-last-20261130/originals/room-206-state-1.png",
+      "specification": "assets/source/art-direction/rooms/TIMBER-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        1,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-206-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-206-state-1.wht",
+      "room": 206,
+      "state": 1,
+      "image": "room-206-state-1.img",
+      "source": "assets/source/mine-last-20261130/hotspots/scenes/room-206-state-1.json"
+    },
+    {
+      "id": "room-215-state-3.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-215-state-3.img",
+      "room": 215,
+      "state": 3,
+      "hotspots": "room-215-state-3.wht",
+      "source": "assets/source/dam-low-crest-fix-20261129/originals/room-215-state-3.png",
+      "specification": "assets/source/art-direction/rooms/DAM-ROOM/states/3.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-215-state-3.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-215-state-3.wht",
+      "room": 215,
+      "state": 3,
+      "image": "room-215-state-3.img",
+      "source": "assets/source/dam-low-crest-fix-20261129/hotspots/room-215-state-3.json"
+    },
+    {
+      "id": "room-215-state-4.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-215-state-4.img",
+      "room": 215,
+      "state": 4,
+      "hotspots": "room-215-state-4.wht",
+      "source": "assets/source/dam-low-crest-fix-20261129/originals/room-215-state-4.png",
+      "specification": "assets/source/art-direction/rooms/DAM-ROOM/states/4.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-215-state-4.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-215-state-4.wht",
+      "room": 215,
+      "state": 4,
+      "image": "room-215-state-4.img",
+      "source": "assets/source/dam-low-crest-fix-20261129/hotspots/room-215-state-4.json"
+    },
+    {
+      "id": "room-215-state-5.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-215-state-5.img",
+      "room": 215,
+      "state": 5,
+      "hotspots": "room-215-state-5.wht",
+      "source": "assets/source/dam-low-crest-fix-20261129/originals/room-215-state-5.png",
+      "specification": "assets/source/art-direction/rooms/DAM-ROOM/states/5.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-215-state-5.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-215-state-5.wht",
+      "room": 215,
+      "state": 5,
+      "image": "room-215-state-5.img",
+      "source": "assets/source/dam-low-crest-fix-20261129/hotspots/room-215-state-5.json"
+    },
+    {
+      "id": "room-215-state-7.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-215-state-7.img",
+      "room": 215,
+      "state": 7,
+      "hotspots": "room-215-state-7.wht",
+      "source": "assets/source/dam-low-crest-fix-20261129/originals/room-215-state-7.png",
+      "specification": "assets/source/art-direction/rooms/DAM-ROOM/states/7.json",
+      "crop_box": [
+        0,
+        1,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-215-state-7.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-215-state-7.wht",
+      "room": 215,
+      "state": 7,
+      "image": "room-215-state-7.img",
+      "source": "assets/source/dam-low-crest-fix-20261129/hotspots/room-215-state-7.json"
+    },
+    {
+      "id": "room-220-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-220-state-1.img",
+      "room": 220,
+      "state": 1,
+      "hotspots": "room-220-state-1.wht",
+      "source": "assets/source/north-temple-20261130/originals/room-220-state-1.png",
+      "specification": "assets/source/art-direction/rooms/NORTH-TEMPLE/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-220-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-220-state-1.wht",
+      "room": 220,
+      "state": 1,
+      "image": "room-220-state-1.img",
+      "source": "assets/source/north-temple-20261130/hotspots/json/room-220-state-1.json"
+    },
+    {
+      "id": "room-222-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-222-state-1.img",
+      "room": 222,
+      "state": 1,
+      "hotspots": "room-222-state-1.wht",
+      "source": "assets/source/mine-bat-gas-20261130/originals/room-222-state-1.png",
+      "specification": "assets/source/art-direction/rooms/BAT-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        3,
+        1587,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-222-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-222-state-1.wht",
+      "room": 222,
+      "state": 1,
+      "image": "room-222-state-1.img",
+      "source": "assets/source/mine-bat-gas-20261130/hotspots/scenes/room-222-state-1.json"
+    },
+    {
+      "id": "room-230-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-230-state-1.img",
+      "room": 230,
+      "state": 1,
+      "hotspots": "room-230-state-1.wht",
+      "source": "assets/source/land-of-living-dead-20261130/originals/room-230-state-1.png",
+      "specification": "assets/source/art-direction/rooms/LAND-OF-LIVING-DEAD/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-230-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-230-state-1.wht",
+      "room": 230,
+      "state": 1,
+      "image": "room-230-state-1.img",
+      "source": "assets/source/land-of-living-dead-20261130/hotspots/json/room-230-state-1.json"
+    },
+    {
+      "id": "room-232-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-232-state-1.img",
+      "room": 232,
+      "state": 1,
+      "hotspots": "room-232-state-1.wht",
+      "source": "assets/source/dome-gateway-20261130/originals/room-232-state-1-v2.png",
+      "specification": "assets/source/art-direction/rooms/ENTRANCE-TO-HADES/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-232-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-232-state-1.wht",
+      "room": 232,
+      "state": 1,
+      "image": "room-232-state-1.img",
+      "source": "assets/source/dome-gateway-20261130/hotspots/json/room-232-state-1.json"
+    },
+    {
+      "id": "room-232-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-232-state-2.img",
+      "room": 232,
+      "state": 2,
+      "hotspots": "room-232-state-2.wht",
+      "source": "assets/source/dome-gateway-20261130/originals/room-232-state-2-v2.png",
+      "specification": "assets/source/art-direction/rooms/ENTRANCE-TO-HADES/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-232-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-232-state-2.wht",
+      "room": 232,
+      "state": 2,
+      "image": "room-232-state-2.img",
+      "source": "assets/source/dome-gateway-20261130/hotspots/json/room-232-state-2.json"
+    },
+    {
+      "id": "room-239-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-239-state-1.img",
+      "room": 239,
+      "state": 1,
+      "hotspots": "room-239-state-1.wht",
+      "source": "assets/source/mountains-20261129/originals/room-239-state-1.png",
+      "specification": "assets/source/art-direction/rooms/MOUNTAINS/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-239-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-239-state-1.wht",
+      "room": 239,
+      "state": 1,
+      "image": "room-239-state-1.img",
+      "source": "assets/source/mountains-20261129/hotspots/room-239-state-1.json"
+    },
+    {
+      "id": "room-49-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-49-state-1.img",
+      "room": 49,
+      "state": 1,
+      "hotspots": "room-49-state-1.wht",
+      "source": "assets/source/dam-stream-upper-20261129/originals/room-49-state-1.png",
+      "specification": "assets/source/art-direction/rooms/STREAM-VIEW/states/1.json",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-49-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-49-state-1.wht",
+      "room": 49,
+      "state": 1,
+      "image": "room-49-state-1.img",
+      "source": "assets/source/dam-stream-upper-20261129/hotspots/scenes/room-49-state-1.json"
+    },
+    {
+      "id": "room-215-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-215-state-1.img",
+      "room": 215,
+      "state": 1,
+      "hotspots": "room-215-state-1.wht",
+      "source": "assets/source/dam-stream-upper-20261129/originals/room-215-state-1.png",
+      "specification": "assets/source/art-direction/rooms/DAM-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-215-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-215-state-1.wht",
+      "room": 215,
+      "state": 1,
+      "image": "room-215-state-1.img",
+      "source": "assets/source/dam-stream-upper-20261129/hotspots/scenes/room-215-state-1.json"
+    },
+    {
+      "id": "room-215-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-215-state-2.img",
+      "room": 215,
+      "state": 2,
+      "hotspots": "room-215-state-2.wht",
+      "source": "assets/source/dam-stream-upper-20261129/originals/room-215-state-2.png",
+      "specification": "assets/source/art-direction/rooms/DAM-ROOM/states/2.json",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-215-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-215-state-2.wht",
+      "room": 215,
+      "state": 2,
+      "image": "room-215-state-2.img",
+      "source": "assets/source/dam-stream-upper-20261129/hotspots/scenes/room-215-state-2.json"
+    },
+    {
+      "id": "room-215-state-6.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-215-state-6.img",
+      "room": 215,
+      "state": 6,
+      "hotspots": "room-215-state-6.wht",
+      "source": "assets/source/dam-stream-upper-20261129/originals/room-215-state-6.png",
+      "specification": "assets/source/art-direction/rooms/DAM-ROOM/states/6.json",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-215-state-6.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-215-state-6.wht",
+      "room": 215,
+      "state": 6,
+      "image": "room-215-state-6.img",
+      "source": "assets/source/dam-stream-upper-20261129/hotspots/scenes/room-215-state-6.json"
+    },
+    {
+      "id": "room-215-state-8.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-215-state-8.img",
+      "room": 215,
+      "state": 8,
+      "hotspots": "room-215-state-8.wht",
+      "source": "assets/source/dam-stream-upper-20261129/originals/room-215-state-8.png",
+      "specification": "assets/source/art-direction/rooms/DAM-ROOM/states/8.json",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-215-state-8.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-215-state-8.wht",
+      "room": 215,
+      "state": 8,
+      "image": "room-215-state-8.img",
+      "source": "assets/source/dam-stream-upper-20261129/hotspots/scenes/room-215-state-8.json"
+    },
+    {
+      "id": "room-36-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-36-state-1.img",
+      "room": 36,
+      "state": 1,
+      "hotspots": "room-36-state-1.wht",
+      "source": "assets/source/frigid-river-dam-boat-20261129/originals/room-36-state-1.png",
+      "specification": "assets/source/art-direction/rooms/RIVER-1/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-36-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-36-state-1.wht",
+      "room": 36,
+      "state": 1,
+      "image": "room-36-state-1.img",
+      "source": "assets/source/frigid-river-dam-boat-20261129/hotspots/room-36-state-1.json"
+    },
+    {
+      "id": "room-31-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-31-state-1.img",
+      "room": 31,
+      "state": 1,
+      "hotspots": "room-31-state-1.wht",
+      "source": "assets/source/frigid-river-dam-boat-20261129/originals/room-31-state-1.png",
+      "specification": "assets/source/art-direction/rooms/RIVER-5/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-31-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-31-state-1.wht",
+      "room": 31,
+      "state": 1,
+      "image": "room-31-state-1.img",
+      "source": "assets/source/frigid-river-dam-boat-20261129/hotspots/room-31-state-1.json"
+    },
+    {
+      "id": "room-154-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-154-state-1.img",
+      "room": 154,
+      "state": 1,
+      "hotspots": "room-154-state-1.wht",
+      "source": "assets/source/dam-interiors-20261202/originals/dam-lobby.png",
+      "specification": "assets/source/art-direction/rooms/DAM-LOBBY/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "render_source": "assets/review/dam-interiors-20261202/rgb/dam-lobby-initial.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-154-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-154-state-1.wht",
+      "room": 154,
+      "state": 1,
+      "image": "room-154-state-1.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-154-state-1.json"
+    },
+    {
+      "id": "room-199-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-199-state-1.img",
+      "room": 199,
+      "state": 1,
+      "hotspots": "room-199-state-1.wht",
+      "source": "assets/source/dam-interiors-20261202/originals/maintenance-dry.png",
+      "specification": "assets/source/art-direction/rooms/MAINTENANCE-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "render_source": "assets/review/dam-interiors-20261202/rgb/maintenance-dry.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-199-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-199-state-1.wht",
+      "room": 199,
+      "state": 1,
+      "image": "room-199-state-1.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-199-state-1.json"
+    },
+    {
+      "id": "room-199-state-3.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-199-state-3.img",
+      "room": 199,
+      "state": 3,
+      "hotspots": "room-199-state-3.wht",
+      "source": "assets/source/dam-interiors-20261202/originals/maintenance-dark.png",
+      "specification": "assets/source/art-direction/rooms/MAINTENANCE-ROOM/states/3.json",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "render_source": "assets/review/dam-interiors-20261202/rgb/maintenance-dark.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-199-state-3.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-199-state-3.wht",
+      "room": 199,
+      "state": 3,
+      "image": "room-199-state-3.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-199-state-3.json"
+    },
+    {
+      "id": "room-57-state-3.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-57-state-3.img",
+      "room": 57,
+      "state": 3,
+      "hotspots": "room-57-state-3.wht",
+      "source": "assets/source/maze-scenes-followup-20261202/originals/grating-open.png",
+      "specification": "assets/source/art-direction/rooms/GRATING-ROOM/states/3.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "render_source": "assets/review/maze-scenes-followup-20261202/rgb/grating-open.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-57-state-3.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-57-state-3.wht",
+      "room": 57,
+      "state": 3,
+      "image": "room-57-state-3.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-57-state-3.json"
+    },
+    {
+      "id": "room-57-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-57-state-2.img",
+      "room": 57,
+      "state": 2,
+      "hotspots": "room-57-state-2.wht",
+      "source": "assets/source/maze-scenes-followup-20261202/originals/grating-closed-unlocked.png",
+      "specification": "assets/source/art-direction/rooms/GRATING-ROOM/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "render_source": "assets/review/maze-scenes-followup-20261202/rgb/grating-closed-unlocked.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-57-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-57-state-2.wht",
+      "room": 57,
+      "state": 2,
+      "image": "room-57-state-2.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-57-state-2.json"
+    },
+    {
+      "id": "room-57-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-57-state-1.img",
+      "room": 57,
+      "state": 1,
+      "hotspots": "room-57-state-1.wht",
+      "source": "assets/source/maze-scenes-followup-20261202/originals/grating-closed-locked.png",
+      "specification": "assets/source/art-direction/rooms/GRATING-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "render_source": "assets/review/maze-scenes-followup-20261202/rgb/grating-closed-locked.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-57-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-57-state-1.wht",
+      "room": 57,
+      "state": 1,
+      "image": "room-57-state-1.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-57-state-1.json"
+    },
+    {
+      "id": "room-57-state-4.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-57-state-4.img",
+      "room": 57,
+      "state": 4,
+      "hotspots": "room-57-state-4.wht",
+      "source": "assets/source/maze-scenes-followup-20261202/originals/grating-dark.png",
+      "specification": "assets/source/art-direction/rooms/GRATING-ROOM/states/4.json",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "render_source": "assets/review/maze-scenes-followup-20261202/rgb/grating-dark.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-57-state-4.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-57-state-4.wht",
+      "room": 57,
+      "state": 4,
+      "image": "room-57-state-4.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-57-state-4.json"
+    },
+    {
+      "id": "room-185-state-5.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-185-state-5.img",
+      "room": 185,
+      "state": 5,
+      "hotspots": "room-185-state-5.wht",
+      "source": "assets/source/maze-scenes-followup-20261202/originals/cyclops-sleeping-one-eye.png",
+      "specification": "assets/source/art-direction/rooms/CYCLOPS-ROOM/states/5.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "render_source": "assets/review/maze-scenes-followup-20261202/rgb/cyclops-sleeping.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-185-state-5.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-185-state-5.wht",
+      "room": 185,
+      "state": 5,
+      "image": "room-185-state-5.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-185-state-5.json"
+    },
+    {
+      "id": "room-185-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-185-state-1.img",
+      "room": 185,
+      "state": 1,
+      "hotspots": "room-185-state-1.wht",
+      "source": "assets/source/maze-scenes-followup-20261202/originals/cyclops-gone-opening.png",
+      "specification": "assets/source/art-direction/rooms/CYCLOPS-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "render_source": "assets/review/maze-scenes-followup-20261202/rgb/cyclops-gone-opening.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-185-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-185-state-1.wht",
+      "room": 185,
+      "state": 1,
+      "image": "room-185-state-1.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-185-state-1.json"
+    },
+    {
+      "id": "room-185-state-3.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-185-state-3.img",
+      "room": 185,
+      "state": 3,
+      "hotspots": "room-185-state-3.wht",
+      "source": "assets/source/maze-scenes-followup-20261202/originals/cyclops-blocking-one-eye.png",
+      "specification": "assets/source/art-direction/rooms/CYCLOPS-ROOM/states/3.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "render_source": "assets/review/maze-scenes-followup-20261202/rgb/cyclops-blocking.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-185-state-3.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-185-state-3.wht",
+      "room": 185,
+      "state": 3,
+      "image": "room-185-state-3.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-185-state-3.json"
+    },
+    {
+      "id": "room-185-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-185-state-2.img",
+      "room": 185,
+      "state": 2,
+      "hotspots": "room-185-state-2.wht",
+      "source": "assets/source/maze-scenes-followup-20261202/originals/cyclops-hungry-one-eye.png",
+      "specification": "assets/source/art-direction/rooms/CYCLOPS-ROOM/states/2.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "render_source": "assets/review/maze-scenes-followup-20261202/rgb/cyclops-hungry.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-185-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-185-state-2.wht",
+      "room": 185,
+      "state": 2,
+      "image": "room-185-state-2.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-185-state-2.json"
+    },
+    {
+      "id": "room-185-state-4.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-185-state-4.img",
+      "room": 185,
+      "state": 4,
+      "hotspots": "room-185-state-4.wht",
+      "source": "assets/source/maze-scenes-followup-20261202/originals/cyclops-gasping-one-eye.png",
+      "specification": "assets/source/art-direction/rooms/CYCLOPS-ROOM/states/4.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "render_source": "assets/review/maze-scenes-followup-20261202/rgb/cyclops-gasping.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-185-state-4.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-185-state-4.wht",
+      "room": 185,
+      "state": 4,
+      "image": "room-185-state-4.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-185-state-4.json"
+    },
+    {
+      "id": "room-185-state-6.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-185-state-6.img",
+      "room": 185,
+      "state": 6,
+      "hotspots": "room-185-state-6.wht",
+      "source": "assets/source/maze-scenes-followup-20261202/originals/cyclops-dark.png",
+      "specification": "assets/source/art-direction/rooms/CYCLOPS-ROOM/states/6.json",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "render_source": "assets/review/maze-scenes-followup-20261202/rgb/cyclops-dark.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-185-state-6.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-185-state-6.wht",
+      "room": 185,
+      "state": 6,
+      "image": "room-185-state-6.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-185-state-6.json"
+    },
+    {
+      "id": "room-107-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-107-state-1.img",
+      "room": 107,
+      "state": 1,
+      "hotspots": "room-107-state-1.wht",
+      "source": "assets/source/maze-scenes-followup-20261202/originals/round-room-lit.png",
+      "specification": "assets/source/art-direction/rooms/ROUND-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "render_source": "assets/review/maze-scenes-followup-20261202/rgb/round-room-lit.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-107-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-107-state-1.wht",
+      "room": 107,
+      "state": 1,
+      "image": "room-107-state-1.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-107-state-1.json"
+    },
+    {
+      "id": "room-107-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-107-state-2.img",
+      "room": 107,
+      "state": 2,
+      "hotspots": "room-107-state-2.wht",
+      "source": "assets/source/maze-scenes-followup-20261202/originals/round-room-dark.png",
+      "specification": "assets/source/art-direction/rooms/ROUND-ROOM/states/2.json",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "render_source": "assets/review/maze-scenes-followup-20261202/rgb/round-room-dark.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-107-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-107-state-2.wht",
+      "room": 107,
+      "state": 2,
+      "image": "room-107-state-2.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-107-state-2.json"
+    },
+    {
+      "id": "room-126-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-126-state-1.img",
+      "room": 126,
+      "state": 1,
+      "hotspots": "room-126-state-1.wht",
+      "source": "assets/source/sandy-scarab-20261201/originals/undug-scarab.png",
+      "specification": "assets/source/art-direction/rooms/SANDY-CAVE/states/1.json",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "render_source": "assets/review/sandy-scarab-20261201/room-126-state-1-rgb.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-126-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-126-state-1.wht",
+      "room": 126,
+      "state": 1,
+      "image": "room-126-state-1.img",
+      "source": "assets/source/sandy-scarab-20261201/hotspots/room-126-state-1.json"
+    },
+    {
+      "id": "room-126-state-4.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-126-state-4.img",
+      "room": 126,
+      "state": 4,
+      "hotspots": "room-126-state-4.wht",
+      "source": "assets/source/frigid-sandy-cave-20261202/originals/shallow-hole.png",
+      "specification": "assets/source/art-direction/rooms/SANDY-CAVE/states/4.json",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "render_source": "assets/review/frigid-sandy-cave-20261202/rgb/shallow-hole.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-126-state-4.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-126-state-4.wht",
+      "room": 126,
+      "state": 4,
+      "image": "room-126-state-4.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-126-state-4.json"
+    },
+    {
+      "id": "room-126-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-126-state-2.img",
+      "room": 126,
+      "state": 2,
+      "hotspots": "room-126-state-2.wht",
+      "source": "assets/source/frigid-sandy-cave-20261202/originals/deeper-hole.png",
+      "specification": "assets/source/art-direction/rooms/SANDY-CAVE/states/2.json",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "render_source": "assets/review/frigid-sandy-cave-20261202/rgb/deeper-hole.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-126-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-126-state-2.wht",
+      "room": 126,
+      "state": 2,
+      "image": "room-126-state-2.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-126-state-2.json"
+    },
+    {
+      "id": "room-126-state-3.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-126-state-3.img",
+      "room": 126,
+      "state": 3,
+      "hotspots": "room-126-state-3.wht",
+      "source": "assets/source/frigid-sandy-cave-20261202/originals/deepest-hole.png",
+      "specification": "assets/source/art-direction/rooms/SANDY-CAVE/states/3.json",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "render_source": "assets/review/frigid-sandy-cave-20261202/rgb/deepest-hole.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-126-state-3.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-126-state-3.wht",
+      "room": 126,
+      "state": 3,
+      "image": "room-126-state-3.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-126-state-3.json"
+    },
+    {
+      "id": "room-126-state-5.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-126-state-5.img",
+      "room": 126,
+      "state": 5,
+      "hotspots": "room-126-state-5.wht",
+      "source": "assets/source/frigid-sandy-cave-20261202/originals/visibility-dark.png",
+      "specification": "assets/source/art-direction/rooms/SANDY-CAVE/states/5.json",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "render_source": "assets/review/frigid-sandy-cave-20261202/rgb/visibility-dark.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-126-state-5.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-126-state-5.wht",
+      "room": 126,
+      "state": 5,
+      "image": "room-126-state-5.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-126-state-5.json"
+    },
+    {
+      "id": "room-157-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-157-state-1.img",
+      "room": 157,
+      "state": 1,
+      "hotspots": "room-157-state-1.wht",
+      "source": "assets/source/machine-room-20261202/originals/machine-closed.png",
+      "specification": "assets/source/art-direction/rooms/MACHINE-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "render_source": "assets/review/machine-room-20261202/rgb/machine-closed.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-157-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-157-state-1.wht",
+      "room": 157,
+      "state": 1,
+      "image": "room-157-state-1.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-157-state-1.json"
+    },
+    {
+      "id": "room-157-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-157-state-2.img",
+      "room": 157,
+      "state": 2,
+      "hotspots": "room-157-state-2.wht",
+      "source": "assets/source/machine-room-20261202/originals/machine-open.png",
+      "specification": "assets/source/art-direction/rooms/MACHINE-ROOM/states/2.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "render_source": "assets/review/machine-room-20261202/rgb/machine-open.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-157-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-157-state-2.wht",
+      "room": 157,
+      "state": 2,
+      "image": "room-157-state-2.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-157-state-2.json"
+    },
+    {
+      "id": "room-157-state-3.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-157-state-3.img",
+      "room": 157,
+      "state": 3,
+      "hotspots": "room-157-state-3.wht",
+      "source": "assets/source/machine-room-20261202/originals/machine-dark.png",
+      "specification": "assets/source/art-direction/rooms/MACHINE-ROOM/states/3.json",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "render_source": "assets/review/machine-room-20261202/rgb/machine-dark.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-157-state-3.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-157-state-3.wht",
+      "room": 157,
+      "state": 3,
+      "image": "room-157-state-3.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-157-state-3.json"
+    },
+    {
+      "id": "room-212-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-212-state-1.img",
+      "room": 212,
+      "state": 1,
+      "hotspots": "room-212-state-1.wht",
+      "source": "assets/source/south-temple-20261202/originals/south-temple-initial.png",
+      "specification": "assets/source/art-direction/rooms/SOUTH-TEMPLE/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "render_source": "assets/review/south-temple-20261202/rgb/south-temple-initial.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-212-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-212-state-1.wht",
+      "room": 212,
+      "state": 1,
+      "image": "room-212-state-1.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-212-state-1.json"
+    },
+    {
+      "id": "room-199-state-4.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-199-state-4.img",
+      "room": 199,
+      "state": 4,
+      "hotspots": "room-199-state-4.wht",
+      "source": "assets/source/maintenance-water-bands-20261202/originals/water-ankles.png",
+      "specification": "assets/source/art-direction/rooms/MAINTENANCE-ROOM/states/4.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "render_source": "assets/review/maintenance-water-bands-20261202/rgb/maintenance-water-ankles.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-199-state-4.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-199-state-4.wht",
+      "room": 199,
+      "state": 4,
+      "image": "room-199-state-4.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-199-state-4.json"
+    },
+    {
+      "id": "room-199-state-9.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-199-state-9.img",
+      "room": 199,
+      "state": 9,
+      "hotspots": "room-199-state-9.wht",
+      "source": "assets/source/maintenance-water-bands-20261202/originals/water-shin.png",
+      "specification": "assets/source/art-direction/rooms/MAINTENANCE-ROOM/states/9.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "render_source": "assets/review/maintenance-water-bands-20261202/rgb/maintenance-water-shin.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-199-state-9.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-199-state-9.wht",
+      "room": 199,
+      "state": 9,
+      "image": "room-199-state-9.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-199-state-9.json"
+    },
+    {
+      "id": "room-199-state-7.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-199-state-7.img",
+      "room": 199,
+      "state": 7,
+      "hotspots": "room-199-state-7.wht",
+      "source": "assets/source/maintenance-water-bands-20261202/originals/water-knees.png",
+      "specification": "assets/source/art-direction/rooms/MAINTENANCE-ROOM/states/7.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "render_source": "assets/review/maintenance-water-bands-20261202/rgb/maintenance-water-knees.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-199-state-7.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-199-state-7.wht",
+      "room": 199,
+      "state": 7,
+      "image": "room-199-state-7.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-199-state-7.json"
+    },
+    {
+      "id": "room-199-state-6.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-199-state-6.img",
+      "room": 199,
+      "state": 6,
+      "hotspots": "room-199-state-6.wht",
+      "source": "assets/source/maintenance-water-bands-20261202/originals/water-hips.png",
+      "specification": "assets/source/art-direction/rooms/MAINTENANCE-ROOM/states/6.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "render_source": "assets/review/maintenance-water-bands-20261202/rgb/maintenance-water-hips.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-199-state-6.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-199-state-6.wht",
+      "room": 199,
+      "state": 6,
+      "image": "room-199-state-6.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-199-state-6.json"
+    },
+    {
+      "id": "room-199-state-10.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-199-state-10.img",
+      "room": 199,
+      "state": 10,
+      "hotspots": "room-199-state-10.wht",
+      "source": "assets/source/maintenance-water-bands-20261202/originals/water-waist.png",
+      "specification": "assets/source/art-direction/rooms/MAINTENANCE-ROOM/states/10.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "render_source": "assets/review/maintenance-water-bands-20261202/rgb/maintenance-water-waist.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-199-state-10.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-199-state-10.wht",
+      "room": 199,
+      "state": 10,
+      "image": "room-199-state-10.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-199-state-10.json"
+    },
+    {
+      "id": "room-199-state-5.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-199-state-5.img",
+      "room": 199,
+      "state": 5,
+      "hotspots": "room-199-state-5.wht",
+      "source": "assets/source/maintenance-water-bands-20261202/originals/water-chest.png",
+      "specification": "assets/source/art-direction/rooms/MAINTENANCE-ROOM/states/5.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "render_source": "assets/review/maintenance-water-bands-20261202/rgb/maintenance-water-chest.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-199-state-5.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-199-state-5.wht",
+      "room": 199,
+      "state": 5,
+      "image": "room-199-state-5.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-199-state-5.json"
+    },
+    {
+      "id": "room-199-state-8.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-199-state-8.img",
+      "room": 199,
+      "state": 8,
+      "hotspots": "room-199-state-8.wht",
+      "source": "assets/source/maintenance-water-bands-20261202/originals/water-neck.png",
+      "specification": "assets/source/art-direction/rooms/MAINTENANCE-ROOM/states/8.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "render_source": "assets/review/maintenance-water-bands-20261202/rgb/maintenance-water-neck.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-199-state-8.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-199-state-8.wht",
+      "room": 199,
+      "state": 8,
+      "image": "room-199-state-8.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-199-state-8.json"
+    },
+    {
+      "id": "room-199-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-199-state-2.img",
+      "room": 199,
+      "state": 2,
+      "hotspots": "room-199-state-2.wht",
+      "source": "assets/source/maintenance-water-bands-20261202/originals/water-plugged-retained.png",
+      "specification": "assets/source/art-direction/rooms/MAINTENANCE-ROOM/states/2.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "render_source": "assets/review/maintenance-water-bands-20261202/rgb/maintenance-water-plugged-retained.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-199-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-199-state-2.wht",
+      "room": 199,
+      "state": 2,
+      "image": "room-199-state-2.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-199-state-2.json"
+    },
+    {
+      "id": "room-226-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-226-state-1.img",
+      "room": 226,
+      "state": 1,
+      "hotspots": "room-226-state-1.wht",
+      "source": "assets/source/shaft-endpoints-20261202/originals/shaft-room-basket-up.png",
+      "specification": "assets/source/art-direction/rooms/SHAFT-ROOM/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "render_source": "assets/review/shaft-endpoints-20261202/rgb/shaft-room-basket-up.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-226-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-226-state-1.wht",
+      "room": 226,
+      "state": 1,
+      "image": "room-226-state-1.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-226-state-1.json"
+    },
+    {
+      "id": "room-226-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-226-state-2.img",
+      "room": 226,
+      "state": 2,
+      "hotspots": "room-226-state-2.wht",
+      "source": "assets/source/shaft-endpoints-20261202/originals/shaft-room-basket-down.png",
+      "specification": "assets/source/art-direction/rooms/SHAFT-ROOM/states/2.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "render_source": "assets/review/shaft-endpoints-20261202/rgb/shaft-room-basket-down.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-226-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-226-state-2.wht",
+      "room": 226,
+      "state": 2,
+      "image": "room-226-state-2.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-226-state-2.json"
+    },
+    {
+      "id": "room-228-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-228-state-1.img",
+      "room": 228,
+      "state": 1,
+      "hotspots": "room-228-state-1.wht",
+      "source": "assets/source/shaft-endpoints-20261202/originals/lower-shaft-basket-up.png",
+      "specification": "assets/source/art-direction/rooms/LOWER-SHAFT/states/1.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "render_source": "assets/review/shaft-endpoints-20261202/rgb/lower-shaft-basket-up.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-228-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-228-state-1.wht",
+      "room": 228,
+      "state": 1,
+      "image": "room-228-state-1.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-228-state-1.json"
+    },
+    {
+      "id": "room-228-state-2.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-228-state-2.img",
+      "room": 228,
+      "state": 2,
+      "hotspots": "room-228-state-2.wht",
+      "source": "assets/source/shaft-endpoints-20261202/originals/lower-shaft-basket-down.png",
+      "specification": "assets/source/art-direction/rooms/LOWER-SHAFT/states/2.json",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ],
+      "render_source": "assets/review/shaft-endpoints-20261202/rgb/lower-shaft-basket-down.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-228-state-2.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-228-state-2.wht",
+      "room": 228,
+      "state": 2,
+      "image": "room-228-state-2.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-228-state-2.json"
+    },
+    {
+      "id": "room-226-state-3.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-226-state-3.img",
+      "room": 226,
+      "state": 3,
+      "hotspots": "room-226-state-3.wht",
+      "source": "assets/source/shaft-endpoints-20261202/originals/shaft-room-dark.png",
+      "specification": "assets/source/art-direction/rooms/SHAFT-ROOM/states/3.json",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "render_source": "assets/review/shaft-endpoints-20261202/rgb/shaft-room-dark.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-226-state-3.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-226-state-3.wht",
+      "room": 226,
+      "state": 3,
+      "image": "room-226-state-3.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-226-state-3.json"
+    },
+    {
+      "id": "room-228-state-3.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-228-state-3.img",
+      "room": 228,
+      "state": 3,
+      "hotspots": "room-228-state-3.wht",
+      "source": "assets/source/shaft-endpoints-20261202/originals/lower-shaft-dark.png",
+      "specification": "assets/source/art-direction/rooms/LOWER-SHAFT/states/3.json",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "render_source": "assets/review/shaft-endpoints-20261202/rgb/lower-shaft-dark.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-228-state-3.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-228-state-3.wht",
+      "room": 228,
+      "state": 3,
+      "image": "room-228-state-3.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-228-state-3.json"
+    },
+    {
+      "id": "room-88-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-88-state-1.img",
+      "room": 88,
+      "state": 1,
+      "hotspots": "room-88-state-1.wht",
+      "source": "assets/source/blocked-rooms-art-20261201/originals/up-a-tree-initial.png",
+      "specification": "assets/source/art-direction/rooms/UP-A-TREE/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "render_source": "assets/review/blocked-rooms-art-20261201/rgb/up-a-tree-initial.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-88-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-88-state-1.wht",
+      "room": 88,
+      "state": 1,
+      "image": "room-88-state-1.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-88-state-1.json"
+    },
+    {
+      "id": "room-25-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-25-state-1.img",
+      "room": 25,
+      "state": 1,
+      "hotspots": "room-25-state-1.wht",
+      "source": "assets/source/frigid-river-north-20261128/originals/room-25-state-1.png",
+      "specification": "assets/source/art-direction/rooms/CANYON-VIEW/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "render_source": "assets/review/frigid-river-north-20261128/rgb/room-25-state-1.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-25-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-25-state-1.wht",
+      "room": 25,
+      "state": 1,
+      "image": "room-25-state-1.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-25-state-1.json"
+    },
+    {
+      "id": "room-26-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-26-state-1.img",
+      "room": 26,
+      "state": 1,
+      "hotspots": "room-26-state-1.wht",
+      "source": "assets/source/frigid-river-north-20261128/originals/room-26-state-1.png",
+      "specification": "assets/source/art-direction/rooms/CLIFF-MIDDLE/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "render_source": "assets/review/frigid-river-north-20261128/rgb/room-26-state-1.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-26-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-26-state-1.wht",
+      "room": 26,
+      "state": 1,
+      "image": "room-26-state-1.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-26-state-1.json"
+    },
+    {
+      "id": "room-27-state-1.img",
+      "type": "scene",
+      "path": "assets/runtime/scenes/room-27-state-1.img",
+      "room": 27,
+      "state": 1,
+      "hotspots": "room-27-state-1.wht",
+      "source": "assets/source/frigid-river-north-20261128/originals/room-27-state-1.png",
+      "specification": "assets/source/art-direction/rooms/CANYON-BOTTOM/states/1.json",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ],
+      "render_source": "assets/review/frigid-river-north-20261128/rgb/room-27-state-1.png",
+      "render_crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "mode": "yae",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    {
+      "id": "room-27-state-1.wht",
+      "type": "hotspots",
+      "path": "assets/runtime/hotspots/room-27-state-1.wht",
+      "room": 27,
+      "state": 1,
+      "image": "room-27-state-1.img",
+      "source": "assets/source/artwork-completion-20261201/hotspots/scenes/room-27-state-1.json"
+    }
+  ],
+  "unbound_concepts": [],
+  "scene_collection": "assets/source/white-house-completion/manifest.json",
+  "additional_scene_collections": [
+    "assets/source/completed-scenes-package-20261201/manifest.json",
+    "assets/source/artwork-completion-20261201/manifest.json"
+  ]
+}

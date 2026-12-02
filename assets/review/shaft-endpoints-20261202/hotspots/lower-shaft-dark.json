@@ -1,0 +1,43 @@
+{
+  "schema": "scene_hotspots_v1",
+  "room": 228,
+  "state": 3,
+  "room_name": "LOWER-SHAFT",
+  "binding": "mapped",
+  "asset_key": "room-228-state-3",
+  "image_size": [
+    256,
+    159
+  ],
+  "image": {
+    "path": "assets/review/shaft-endpoints-20261202/rgb/lower-shaft-dark.png",
+    "sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "original_path": "assets/source/shaft-endpoints-20261202/originals/lower-shaft-dark.png",
+    "original_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "crop_box": [
+      0,
+      0,
+      256,
+      159
+    ],
+    "coordinate_reference": "final 256x159 RGB preview; no additional scaling transform"
+  },
+  "hotspots": [],
+  "unresolved": [],
+  "localization": {
+    "method": "Visual inspection of final 256x159 crops. Directions follow source destination and the established authored camera layout. Basket positions follow CAGE-TOP and the source-reviewed resolution handoff.",
+    "observations": "assets/source/shaft-endpoints-20261202/metadata/visual-observations.json",
+    "observations_sha256": "f4a5204b69ca31f6855f5f7e415be339456835fad3e096ac8e982a48c4b5cfcb"
+  },
+  "provenance": {
+    "scene_file": "assets/source/scene-facts/lower-shaft.scene.json",
+    "scene_sha256": "e3a4cba00c5017e40cffebe3f20ae48f8a1222cc16dc9d12c6a2ad3637ddec30",
+    "phase1_specification": "assets/source/art-direction/rooms/LOWER-SHAFT/states/3.json",
+    "pilot_manifest": "assets/source/shaft-endpoints-20261202/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7"
+    }
+  },
+  "overlap_policy": "Smallest rectangle wins."
+}

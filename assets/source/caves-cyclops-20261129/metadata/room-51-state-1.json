@@ -1,0 +1,27 @@
+{
+  "schema": "scene_image_generation_metadata_v1",
+  "asset_key": "room-51-state-1",
+  "tool": "image_gen.imagegen",
+  "generation_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-f69577f4-9cc5-4463-81ef-fd0a17d0baa4.png",
+  "original_path": "assets/source/caves-cyclops-20261129/originals/room-51-state-1.png",
+  "original_sha256": "8a2b08c3b20832fcf68ba11393cfa4d7981c1311521c0c8f13002f4a6cb79a8d",
+  "original_dimensions": [
+    1448,
+    1086
+  ],
+  "prompt_path": "assets/source/caves-cyclops-20261129/prompts/room-51-state-1.md",
+  "prompt_sha256": "b10fd9755842e286dd37e75add182c9c0aae7de8179996543c6391ec35180fa1",
+  "reference": {
+    "path": "assets/source/caves-studio-chasm-20261129/originals/room-71-state-1.png",
+    "sha256": "46f936fc67cfa4966c74ebb5e08a6ef24aecfce08d8ec7048194faed9e883ae5",
+    "role": "approved CAVES geology/material and painterly style only"
+  },
+  "input_specification": "assets/source/art-direction/rooms/STRANGE-PASSAGE/states/1.json",
+  "runtime_pair": {
+    "room": 51,
+    "state": 1,
+    "symbolic_state": "INITIAL"
+  },
+  "generated_at": "2026-11-29",
+  "call_index": 2
+}

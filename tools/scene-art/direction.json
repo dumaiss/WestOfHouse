@@ -2012,6 +2012,226 @@
         "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
         "omit_source_dressing": []
       }
+    },
+    "SHAFT-ROOM": {
+      "INITIAL": {
+        "visual_treatment": "Show the basket at the upper landing below the metal framework. Keep the selected room geometry and camera. Do not depict contents or introduce a second basket.",
+        "omit_source_dressing": []
+      },
+      "BASKET-LOWERED": {
+        "visual_treatment": "Show the chain descending into the shaft, with the basket lowered below the upper landing. Keep the selected room geometry and camera. Do not depict contents or introduce a second basket.",
+        "omit_source_dressing": [
+          "RAISED-BASKET"
+        ]
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pure black: no visible geometry, chain, basket, eyes, silhouettes, highlights or hotspots.",
+        "omit_source_dressing": [
+          "RAISED-BASKET",
+          "PSEUDO-CHAIN"
+        ]
+      }
+    },
+    "LOWER-SHAFT": {
+      "INITIAL": {
+        "visual_treatment": "Show the basket high above at the upper end of the shaft, with the chain extending upward; no basket at the lower landing. Keep the selected room geometry and camera. Do not depict contents or introduce a second basket.",
+        "omit_source_dressing": [
+          "LOWERED-BASKET"
+        ]
+      },
+      "BASKET-LOWERED": {
+        "visual_treatment": "Show the basket at the lower landing beneath the shaft, attached to the same heavy chain. Keep the selected room geometry and camera. Do not depict contents or introduce a second basket.",
+        "omit_source_dressing": [
+          "LOWERED-BASKET"
+        ]
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pure black: no visible geometry, chain, basket, eyes, silhouettes, highlights or hotspots.",
+        "omit_source_dressing": [
+          "LOWERED-BASKET",
+          "PSEUDO-CHAIN"
+        ]
+      }
+    },
+    "UP-A-TREE": {
+      "INITIAL": {
+        "visual_treatment": "Use the approved tree-branch view, without the dynamic inventory list on the path below.",
+        "omit_source_dressing": []
+      }
+    },
+    "DAM-LOBBY": {
+      "INITIAL": {
+        "visual_treatment": "Use the approved dam waiting-room view; room is inherently lit. Portable matchbook handling does not change its background.",
+        "omit_source_dressing": []
+      }
+    },
+    "SOUTH-TEMPLE": {
+      "INITIAL": {
+        "visual_treatment": "Use the approved altar-room view; room is inherently lit. Candle handling and coffin passage restrictions do not add backgrounds.",
+        "omit_source_dressing": []
+      }
+    },
+    "ROUND-ROOM": {
+      "INITIAL": {
+        "visual_treatment": "Use the approved circular stone cave and blocked passages. Roaming thief and combat replies do not change the environment.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pure black: no visible room, objects, characters, eyes, silhouettes or hotspots.",
+        "omit_source_dressing": [
+          "THIEF",
+          "LARGE-BAG",
+          "STILETTO"
+        ]
+      }
+    },
+    "SANDY-CAVE": {
+      "INITIAL": {
+        "visual_treatment": "Use the approved smooth undug sand floor. The scarab is concealed beneath the sand and must not be visible.",
+        "omit_source_dressing": []
+      },
+      "DIG-DEEPER": {
+        "visual_treatment": "Use the approved deeper hole.",
+        "omit_source_dressing": []
+      },
+      "DIG-DEEPEST": {
+        "visual_treatment": "Use the approved deepest hole and surrounding walls of sand. No visible scarab: it has not yet been revealed, is hidden, or has been taken away.",
+        "omit_source_dressing": []
+      },
+      "DIG-SHALLOW": {
+        "visual_treatment": "Use the approved shallow hole.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pure black: no visible room, objects, characters, eyes, silhouettes or hotspots.",
+        "omit_source_dressing": [
+          "SAND",
+          "SCARAB"
+        ]
+      },
+      "VISIBLE-SCARAB": {
+        "visual_treatment": "Use the same approved deepest-hole cave and camera. One beautiful carved jeweled scarab has been unearthed and is visible on the sand at the bottom of the excavation. Preserve the deep hole, sand banks, exit, lighting and composition. This view is selected only after discovery while the visible scarab remains in this room.",
+        "omit_source_dressing": []
+      }
+    },
+    "MAINTENANCE-ROOM": {
+      "INITIAL": {
+        "visual_treatment": "Use the approved dry room.",
+        "omit_source_dressing": []
+      },
+      "LEAK-STOPPED": {
+        "visual_treatment": "Use the approved sealed leak and generalized retained water; do not claim a precise previous height or a drained room.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pure black: no visible room, objects, characters, eyes, silhouettes or hotspots.",
+        "omit_source_dressing": [
+          "TOOL-CHEST",
+          "YELLOW-BUTTON",
+          "BROWN-BUTTON",
+          "RED-BUTTON",
+          "BLUE-BUTTON",
+          "LEAK",
+          "SCREWDRIVER",
+          "TUBE",
+          "PUTTY",
+          "WRENCH"
+        ]
+      },
+      "WATER-ANKLES": {
+        "visual_treatment": "Use the approved active-leak water-ankles image. Maintain the exact room camera, controls and doors.",
+        "omit_source_dressing": []
+      },
+      "WATER-CHEST": {
+        "visual_treatment": "Use the approved active-leak water-chest image. Maintain the exact room camera, controls and doors.",
+        "omit_source_dressing": []
+      },
+      "WATER-HIPS": {
+        "visual_treatment": "Use the approved active-leak water-hips image. Maintain the exact room camera, controls and doors.",
+        "omit_source_dressing": []
+      },
+      "WATER-KNEES": {
+        "visual_treatment": "Use the approved active-leak water-knees image. Maintain the exact room camera, controls and doors.",
+        "omit_source_dressing": []
+      },
+      "WATER-NECK": {
+        "visual_treatment": "Use the approved active-leak water-neck image. Maintain the exact room camera, controls and doors.",
+        "omit_source_dressing": []
+      },
+      "WATER-SHIN": {
+        "visual_treatment": "Use the approved active-leak water-shin image. Maintain the exact room camera, controls and doors.",
+        "omit_source_dressing": []
+      },
+      "WATER-WAIST": {
+        "visual_treatment": "Use the approved active-leak water-waist image. Maintain the exact room camera, controls and doors.",
+        "omit_source_dressing": []
+      }
+    },
+    "GRATING-ROOM": {
+      "LOOK-48644D1B8C55": {
+        "visual_treatment": "Use the approved closed locked grating and skull-and-crossbones lock.",
+        "omit_source_dressing": []
+      },
+      "LOOK-74E22E4B6FB2": {
+        "visual_treatment": "Use the approved closed unlocked grating.",
+        "omit_source_dressing": []
+      },
+      "LOOK-C32D4D702045": {
+        "visual_treatment": "Use the approved open grating with light from above.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pure black: no visible room, objects, characters, eyes, silhouettes or hotspots.",
+        "omit_source_dressing": [
+          "GRATE"
+        ]
+      }
+    },
+    "MACHINE-ROOM": {
+      "LOOK-12B047283F82": {
+        "visual_treatment": "Use the approved machine with its lid closed.",
+        "omit_source_dressing": []
+      },
+      "LOOK-1AFCCD72346D": {
+        "visual_treatment": "Use the approved machine with its lid open. Do not depict changing contents or the transient operating light show.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pure black: no visible room, objects, characters, eyes, silhouettes or hotspots.",
+        "omit_source_dressing": [
+          "MACHINE",
+          "MACHINE-SWITCH"
+        ]
+      }
+    },
+    "CYCLOPS-ROOM": {
+      "LOOK-17F32AC71B89": {
+        "visual_treatment": "Use the approved empty Cyclops room and opening in the east wall.",
+        "omit_source_dressing": []
+      },
+      "LOOK-A11C7D9CBE1F": {
+        "visual_treatment": "Use the approved single-eyed hungry Cyclops in the corner.",
+        "omit_source_dressing": []
+      },
+      "LOOK-A26551CDC4AB": {
+        "visual_treatment": "Use the approved single-eyed Cyclops blocking the staircase.",
+        "omit_source_dressing": []
+      },
+      "LOOK-BE4F24828756": {
+        "visual_treatment": "Use the approved single-eyed gasping Cyclops after hot peppers.",
+        "omit_source_dressing": []
+      },
+      "LOOK-D32002B7C603": {
+        "visual_treatment": "Use the approved sleeping Cyclops with one centered eye.",
+        "omit_source_dressing": []
+      },
+      "VISIBILITY-DARK": {
+        "visual_treatment": "Pure black: no visible room, objects, characters, eyes, silhouettes or hotspots.",
+        "omit_source_dressing": [
+          "CYCLOPS",
+          "STAIRS"
+        ]
+      }
     }
   }
 }

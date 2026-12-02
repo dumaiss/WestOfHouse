@@ -1,0 +1,17 @@
+{
+  "schema": "woh_scene_image_job_v1",
+  "batch": "mine-core-20261130",
+  "room": "MINE-1",
+  "runtime_room": 19,
+  "state": 1,
+  "symbolic_state": "INITIAL",
+  "asset_key": "room-19-state-1",
+  "status": "approved",
+  "image_call": 1,
+  "selected_original": "assets/source/mine-core-20261130/originals/room-19-state-1.png",
+  "prompt_file": "assets/source/mine-core-20261130/prompts/room-19-state-1.md",
+  "phase1_specification": "assets/source/art-direction/rooms/MINE-1/states/1.json",
+  "hotspot_json": "assets/source/mine-core-20261130/hotspots/scenes/room-19-state-1.json",
+  "hotspot_binary": "assets/source/mine-core-20261130/hotspots/binary/room-19-state-1.wht",
+  "approval": "user scope: generated images in this goal are approved"
+}

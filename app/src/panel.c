@@ -85,7 +85,15 @@ void panel_begin(panel_t *p, const char *echo)
     p->color = COLOR_TEXT;
 }
 
-void panel_byte(panel_t *p, uint8_t byte)
+#if defined(__SDCC)
+/* panel_byte's C path: every byte the assembly fast path does not take. */
+#define PANEL_BYTE_C panel_byte_c
+void panel_byte_c(panel_t *p, uint8_t byte);
+#else
+#define PANEL_BYTE_C panel_byte
+#endif
+
+void PANEL_BYTE_C(panel_t *p, uint8_t byte)
 {
     if (byte == '\r') byte = '\n';
     if (byte == '\n') {
@@ -101,6 +109,62 @@ void panel_byte(panel_t *p, uint8_t byte)
     p->pending[p->length++] = (char)byte;
     if (p->length > PANEL_COLS) wrap(p, 0, 0);
 }
+
+#if defined(__SDCC)
+typedef char pending_at_1784[__builtin_offsetof(panel_t, pending) == 1784 ? 1 : -1];
+typedef char length_at_1828[__builtin_offsetof(panel_t, length) == 1828 ? 1 : -1];
+typedef char newline_at_1829[__builtin_offsetof(panel_t, newline) == 1829 ? 1 : -1];
+typedef char cols_is_42[PANEL_COLS == 42u ? 1 : -1];
+/* The fast path of the narrative's bytes: a printable byte that fits the
+ * current line (no newline pending, fewer than PANEL_COLS bytes) is
+ * stored; every other byte goes to panel_byte_c.  panel_byte:
+ * sdcccall(1), HL = the panel, the byte on the stack (removed here);
+ * panel_put: HL = the panel, A = the byte. */
+void panel_byte(panel_t *p, uint8_t byte) __naked
+{
+    (void)p; (void)byte;
+    // clang-format off
+    __asm
+    pop bc
+    dec sp
+    pop af                  ; A = the byte
+    push bc
+_panel_put::
+    cp  #32
+    jr  c,00590$
+    ld  b,a
+    ld  de,#1829
+    add hl,de
+    ld  a,(hl)              ; newline
+    or  a
+    jr  nz,00591$
+    dec hl
+    ld  a,(hl)              ; length
+    cp  #42
+    jr  nc,00592$
+    inc (hl)
+    sub a,#44
+    ld  e,a
+    ld  d,#0xFF
+    add hl,de               ; pending + length
+    ld  (hl),b
+    ret
+00592$:
+    inc hl
+00591$:
+    ld  de,#-1829
+    add hl,de
+    ld  a,b
+00590$:
+    pop de
+    push af
+    inc sp
+    push de
+    jp  _panel_byte_c
+    __endasm;
+    // clang-format on
+}
+#endif
 
 void panel_finish(panel_t *p)
 {

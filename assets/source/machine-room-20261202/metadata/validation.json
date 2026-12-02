@@ -1,0 +1,14 @@
+{
+  "schema": "woh_batch_artifact_validation_v1",
+  "records": 3,
+  "image_generation_calls": 2,
+  "limit": 12,
+  "errors": [],
+  "checks": [
+    "original/RGB/KIMG/decoded-YAE SHA-256 recorded",
+    "256x159 previews and KIMG yae mode=3, 40720 bytes",
+    "hotspot JSON schema validation",
+    "WHT1 decode identity/state/hotspot count",
+    "pure-black unlit image"
+  ]
+}

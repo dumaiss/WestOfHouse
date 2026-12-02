@@ -1,0 +1,37 @@
+{
+  "asset_key": "room-126-state-1",
+  "room": 126,
+  "room_name": "SANDY-CAVE",
+  "state": 1,
+  "symbolic_state": "INITIAL",
+  "approval": "approved",
+  "source": "assets/source/frigid-sandy-cave-20261202/originals/undug.png",
+  "source_sha256": "679568617684fbaa23224a5c8c5b8bf9e877f5b8277a39b955da4143bf96aa0d",
+  "crop_box": [
+    0,
+    2,
+    1589,
+    988
+  ],
+  "specification": "assets/source/art-direction/rooms/SANDY-CAVE/states/1.json",
+  "specification_sha256": "92bd380cd32c7d87fd92d6c4e1ce485799c67a4569b88ef02926f2cd33d90c44",
+  "rgb_preview": "assets/review/frigid-sandy-cave-20261202/rgb/undug.png",
+  "rgb_preview_sha256": "fb58cb6290e18813d377d32653ba5524077f5458ce99541f14ab34d08654001d",
+  "render_source": "assets/review/frigid-sandy-cave-20261202/rgb/undug.png",
+  "render_source_sha256": "fb58cb6290e18813d377d32653ba5524077f5458ce99541f14ab34d08654001d",
+  "render_crop_box": [
+    0,
+    0,
+    256,
+    159
+  ],
+  "expected_native_source": "assets/review/frigid-sandy-cave-20261202/yae/undug.kimg",
+  "expected_native_sha256": "ffb6dee4dee75ff1b68556d3acb75fc55b78ed6a60751bfa8f6b35ee524ce2ae",
+  "hotspot_json": "assets/source/artwork-completion-20261201/hotspots/scenes/room-126-state-1.json",
+  "observation_mode": "saved_observations",
+  "observations": "assets/source/artwork-completion-20261201/observations.json",
+  "origin_manifest": "assets/source/frigid-sandy-cave-20261202/manifest.json",
+  "origin_hotspot": "assets/review/frigid-sandy-cave-20261202/hotspots/undug.json",
+  "hotspot_sha256": "f61ad92b864ad98744db053432e05e01a9e48e75a832a9b8af361d79512515c2",
+  "observations_sha256": "5d817406ee3f7e199cbea0aa81c14855a33457a5f058dfed3b4f378396ab718d"
+}

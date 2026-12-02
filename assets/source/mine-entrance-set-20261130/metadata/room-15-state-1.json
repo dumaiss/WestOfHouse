@@ -1,0 +1,63 @@
+{
+  "asset_key": "room-15-state-1",
+  "room": "SLIDE-ROOM",
+  "runtime_room": 15,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "tool": "imagegen.imagegen",
+  "operation": "generate",
+  "image_call": 1,
+  "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-e4e4227f-a740-4140-895f-e1b236b441ea.png",
+  "selected_original": "assets/source/mine-entrance-set-20261130/originals/room-15-state-1.png",
+  "original_sha256": "e82df4a273370e985bbe4211fb3dfac4c413e0ba4d040ea76a21c23cf0df0727",
+  "original_dimensions": [
+    1589,
+    989
+  ],
+  "prompt_file": "assets/source/mine-entrance-set-20261130/prompts/room-15-state-1.md",
+  "prompt_sha256": "57bc61c6e76a884fb98b56a5436461ea9f6b0c14601a64439d1d82c1198c53d0",
+  "source_spec": "assets/source/art-direction/rooms/SLIDE-ROOM/states/1.json",
+  "source_spec_sha256": "d7405aada8dac8dd4666a28ad257ea870c805435435f6f3da1139940937430f8",
+  "room_specification": "assets/source/art-direction/rooms/SLIDE-ROOM/room.json",
+  "room_specification_sha256": "2138e4a54afdf624c8ca8ab1a4de293eabfdfdc5eb6ef0e240c4f3f9fa5518d9",
+  "scene_facts": "assets/source/scene-facts/slide-room.scene.json",
+  "scene_facts_sha256": "d19be6906807a9c0986521c0108983ea7d5dfdd35b03653123aa2b6142919ae6",
+  "crop_box": [
+    0,
+    1,
+    1589,
+    987
+  ],
+  "rgb_preview_path": "assets/review/mine-entrance-set-20261130/previews/rgb/room-15-state-1.png",
+  "rgb_preview_sha256": "e25721c4c8e077327bce9aef9448d5bbd401372d472abe9cc990b5f671de263e",
+  "rgb_preview_dimensions": [
+    256,
+    159
+  ],
+  "yjk_path": "assets/source/mine-entrance-set-20261130/kimg-yjk/room-15-state-1.img",
+  "yjk_sha256": "0fb1aba78f3376ec6a1467602d899dd33ac4b1ed8b2e3f583ee9d419bc10c170",
+  "yjk_preview_path": "assets/review/mine-entrance-set-20261130/previews/yjk/room-15-state-1.png",
+  "yjk_preview_sha256": "8743177259326eb3ed6e2fa4571a0650d7d45a21743968365fee495d2551ff93",
+  "yae_path": "assets/source/mine-entrance-set-20261130/kimg-yae/room-15-state-1.img",
+  "yae_sha256": "fde482a208c5253e6c6bbcf0b57bc387e35bd4ff8b7c13cdf6a5899593d1dd07",
+  "yae_preview_path": "assets/review/mine-entrance-set-20261130/previews/yae/room-15-state-1.png",
+  "yae_preview_sha256": "06dafacbd51720ac570a979bf5542a4a566053e6a4fe069d9dafb69450d82410",
+  "encoder": "/home/kitamura/Documents/ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "encoder_options": {
+    "mode": [
+      "yjk",
+      "yae"
+    ],
+    "size": [
+      256,
+      159
+    ],
+    "resample": "box",
+    "yjk_quality": "optimized"
+  },
+  "status": "approved",
+  "hotspot_json": "assets/source/mine-entrance-set-20261130/hotspots/scenes/room-15-state-1.json",
+  "hotspot_binary": "assets/source/mine-entrance-set-20261130/hotspots/binary/room-15-state-1.wht",
+  "hotspot_sha256": "1226aaacd4747bb430cf607df4449c4248b9c77c2a1369f9d76010a678bdf5a4"
+}

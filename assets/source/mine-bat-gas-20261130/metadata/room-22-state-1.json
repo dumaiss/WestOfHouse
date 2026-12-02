@@ -1,0 +1,63 @@
+{
+  "asset_key": "room-22-state-1",
+  "room": "SMELLY-ROOM",
+  "runtime_room": 22,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "tool": "imagegen.imagegen",
+  "operation": "generate",
+  "image_call": 2,
+  "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-f0708bcb-1765-487b-b3e8-52da7ef14776.png",
+  "selected_original": "assets/source/mine-bat-gas-20261130/originals/room-22-state-1.png",
+  "original_sha256": "2530de9c4665e310be166f946f68c3d1bb91ead624bea5cfe8c696265f5e50ce",
+  "original_dimensions": [
+    1591,
+    988
+  ],
+  "prompt_file": "assets/source/mine-bat-gas-20261130/prompts/room-22-state-1.md",
+  "prompt_sha256": "140daf47671024af89307ae3866a4163e0421b67b39d69e5ea54c6763856b5e0",
+  "source_spec": "assets/source/art-direction/rooms/SMELLY-ROOM/states/1.json",
+  "source_spec_sha256": "a74bcaaa7344a2e50ad3ffec96f2d3528852216438f6a5c0210bf27e6cbf5b17",
+  "room_specification": "assets/source/art-direction/rooms/SMELLY-ROOM/room.json",
+  "room_specification_sha256": "01f17f8e779177d966cc9262edf0b7a1a34068df0b3f516c5786a6b5e30065bf",
+  "scene_facts": "assets/source/scene-facts/smelly-room.scene.json",
+  "scene_facts_sha256": "28f594f78909322dc548b677c4c1974d7ac922213228d30d78349691ffa4f1cb",
+  "crop_box": [
+    0,
+    0,
+    1590,
+    988
+  ],
+  "rgb_preview_path": "assets/review/mine-bat-gas-20261130/previews/rgb/room-22-state-1.png",
+  "rgb_preview_sha256": "fa5b2c1f7159a2a8f88c49251e305ccbecc980aab3a1763ad40f17b8c4a53e81",
+  "rgb_preview_dimensions": [
+    256,
+    159
+  ],
+  "yjk_path": "assets/source/mine-bat-gas-20261130/kimg-yjk/room-22-state-1.img",
+  "yjk_sha256": "9166775e9f7272e1e302ab3279ac0f388734964ee9f6ad9476c831d891121ab6",
+  "yjk_preview_path": "assets/review/mine-bat-gas-20261130/previews/yjk/room-22-state-1.png",
+  "yjk_preview_sha256": "a3fb2f245394092ad2f58153692698ed412eaf812c2883c071f057cad0243d43",
+  "yae_path": "assets/source/mine-bat-gas-20261130/kimg-yae/room-22-state-1.img",
+  "yae_sha256": "cd8f5f85f99dd6600b7b6cde196193c1735277e0b35ee3136a84c140110a5405",
+  "yae_preview_path": "assets/review/mine-bat-gas-20261130/previews/yae/room-22-state-1.png",
+  "yae_preview_sha256": "8705866e400a36b2e5e48452a7e211734567a1461d909b111f8b577603ea8953",
+  "encoder": "/home/kitamura/Documents/ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2/tools/kimg.py",
+  "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+  "encoder_options": {
+    "mode": [
+      "yjk",
+      "yae"
+    ],
+    "size": [
+      256,
+      159
+    ],
+    "resample": "box",
+    "yjk_quality": "optimized"
+  },
+  "status": "approved",
+  "hotspot_json": "assets/source/mine-bat-gas-20261130/hotspots/scenes/room-22-state-1.json",
+  "hotspot_binary": "assets/source/mine-bat-gas-20261130/hotspots/binary/room-22-state-1.wht",
+  "hotspot_sha256": "3a92bcd41c284582f5fb413f8ff159b5d9d1b5a8af88e924e35a1ed009571dad"
+}

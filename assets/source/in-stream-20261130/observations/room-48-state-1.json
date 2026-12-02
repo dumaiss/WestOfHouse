@@ -1,0 +1,66 @@
+{
+  "schema": "woh_hotspot_visual_observations_v1",
+  "method": "Vision inspection of final RGB 256x159 preview. Rectangles estimated directly in final preview.",
+  "scenes": {
+    "room-48-state-1": {
+      "image_sha256": "a71dcf03922cec957cdcad485fad05484ee51b8ca90d169327f14a8052ac1902",
+      "hotspots": [
+        {
+          "id": "h1",
+          "object_id": "EXIT-LAND",
+          "label": "Land",
+          "rect": [
+            205,
+            92,
+            49,
+            49
+          ],
+          "confidence": "high",
+          "background": false,
+          "basis": "The narrow sandy beach is visible on the right edge; source explicitly names it as the landing place."
+        },
+        {
+          "id": "h2",
+          "object_id": "GLOBAL-WATER",
+          "label": "Water",
+          "rect": [
+            0,
+            78,
+            256,
+            81
+          ],
+          "confidence": "medium",
+          "background": false,
+          "basis": "The channel water fills the foreground; source describes the room as being on a gently flowing stream. This broad region intentionally includes the beach; the smaller Land target wins overlap."
+        }
+      ],
+      "unresolved": [
+        {
+          "id": "EXIT-DOWN",
+          "status": "unseen",
+          "note": "The downstream route is explicitly invisible behind twisting walls."
+        },
+        {
+          "id": "EXIT-EAST",
+          "status": "unseen",
+          "note": "Source maps this route to RESERVOIR, but the downstream continuation is hidden."
+        },
+        {
+          "id": "EXIT-UP",
+          "status": "blocked",
+          "note": "The channel is too narrow; no navigation hotspot."
+        },
+        {
+          "id": "EXIT-WEST",
+          "status": "blocked",
+          "note": "The channel is too narrow; no navigation hotspot."
+        },
+        {
+          "id": "PSEUDO-STREAM",
+          "status": "not_localized",
+          "note": "No separate feature distinct from the water is identifiable."
+        }
+      ]
+    }
+  }
+}

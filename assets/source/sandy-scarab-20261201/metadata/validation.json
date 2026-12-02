@@ -1,0 +1,23 @@
+{
+  "schema": "woh_scarab_revision_validation_v1",
+  "runtime_pair": [
+    126,
+    1
+  ],
+  "image_generation_calls": 1,
+  "preserved_original": "assets/source/frigid-sandy-cave-20261202/originals/undug.png",
+  "preserved_original_sha256": "679568617684fbaa23224a5c8c5b8bf9e877f5b8277a39b955da4143bf96aa0d",
+  "crop_box": [
+    0,
+    2,
+    1589,
+    988
+  ],
+  "rgb_size": [
+    256,
+    159
+  ],
+  "native_sha256": "97ed7f99527d979e4ea8bb966f0869b9be129e239eb8f84aa3c64ee2cf39594f",
+  "hotspot_roundtrip": true,
+  "errors": []
+}

@@ -30,6 +30,10 @@ typedef struct {
 void panel_init(panel_t *p);
 void panel_begin(panel_t *p, const char *echo);
 void panel_byte(panel_t *p, uint8_t byte);
+#if defined(__SDCC)
+/* panel_byte with HL = the panel and A = the byte (game_output's call). */
+void panel_put(void);
+#endif
 void panel_finish(panel_t *p);
 const panel_page_t *panel_visible(const panel_t *p);
 uint8_t panel_page_up(panel_t *p);

@@ -235,6 +235,32 @@ int main(void)
 	CHECK(in[96] == 0 && in[97] == 0 && in[98] == 1 && in[99] == 5);
 	CHECK(in[100] == 0 && in[101] == 0 && in[102] == 3 && in[103] == 6);
 	CHECK(zvm_run(&input_vm, 1) == ZVM_FINISHED);
+	/* A2 punctuation keys: '.' and ',' look up their own entries. */
+	fixture(in, sizeof(in));
+	in[0x0e] = 0;
+	in[0x0f] = 192;
+	put16(in + 8, 320);
+	in[320] = 2;
+	in[321] = '.';
+	in[322] = ',';
+	in[323] = 4;
+	put16(in + 324, 2);
+	put16(in + 326, 0x1645); /* '.' : 5, 18, then 5s */
+	put16(in + 328, 0x94a5);
+	put16(in + 330, 0x1665); /* ',' : 5, 19, then 5s */
+	put16(in + 332, 0x94a5);
+	in[90] = 3;
+	in[110] = 4;
+	in[64] = 0xe4;
+	in[65] = 0x5f;
+	in[66] = 110;
+	in[67] = 90;
+	in[68] = 0xba;
+	CHECK(zvm_init(&input_vm, in, sizeof(in)) == ZVM_OK);
+	CHECK(zvm_run(&input_vm, 1) == ZVM_NEED_INPUT);
+	CHECK(zvm_submit_input(&input_vm, ".,") == ZVM_OK);
+	CHECK(in[91] == 2 && in[92] == 1 && in[93] == 70 && in[94] == 1 && in[95] == 1);
+	CHECK(in[96] == 1 && in[97] == 74 && in[98] == 1 && in[99] == 2);
 	zvm_release(&vm);
 	CHECK(zvm_status(&vm) == ZVM_FAULT);
 	if (failures) {

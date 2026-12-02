@@ -130,8 +130,33 @@
     },
     {
       "room": "CYCLOPS-ROOM",
-      "status": "incomplete",
-      "states": []
+      "status": "ready",
+      "states": [
+        {
+          "value": 1,
+          "id": "LOOK-17F32AC71B89"
+        },
+        {
+          "value": 2,
+          "id": "LOOK-A11C7D9CBE1F"
+        },
+        {
+          "value": 3,
+          "id": "LOOK-A26551CDC4AB"
+        },
+        {
+          "value": 4,
+          "id": "LOOK-BE4F24828756"
+        },
+        {
+          "value": 5,
+          "id": "LOOK-D32002B7C603"
+        },
+        {
+          "value": 6,
+          "id": "VISIBILITY-DARK"
+        }
+      ]
     },
     {
       "room": "DAM-BASE",
@@ -145,8 +170,13 @@
     },
     {
       "room": "DAM-LOBBY",
-      "status": "incomplete",
-      "states": []
+      "status": "ready",
+      "states": [
+        {
+          "value": 1,
+          "id": "INITIAL"
+        }
+      ]
     },
     {
       "room": "DAM-ROOM",
@@ -458,8 +488,25 @@
     },
     {
       "room": "GRATING-ROOM",
-      "status": "incomplete",
-      "states": []
+      "status": "ready",
+      "states": [
+        {
+          "value": 1,
+          "id": "LOOK-48644D1B8C55"
+        },
+        {
+          "value": 2,
+          "id": "LOOK-74E22E4B6FB2"
+        },
+        {
+          "value": 3,
+          "id": "LOOK-C32D4D702045"
+        },
+        {
+          "value": 4,
+          "id": "VISIBILITY-DARK"
+        }
+      ]
     },
     {
       "room": "IN-STREAM",
@@ -578,18 +625,80 @@
         {
           "value": 1,
           "id": "INITIAL"
+        },
+        {
+          "value": 2,
+          "id": "BASKET-LOWERED"
+        },
+        {
+          "value": 3,
+          "id": "VISIBILITY-DARK"
         }
       ]
     },
     {
       "room": "MACHINE-ROOM",
-      "status": "incomplete",
-      "states": []
+      "status": "ready",
+      "states": [
+        {
+          "value": 1,
+          "id": "LOOK-12B047283F82"
+        },
+        {
+          "value": 2,
+          "id": "LOOK-1AFCCD72346D"
+        },
+        {
+          "value": 3,
+          "id": "VISIBILITY-DARK"
+        }
+      ]
     },
     {
       "room": "MAINTENANCE-ROOM",
-      "status": "incomplete",
-      "states": []
+      "status": "ready",
+      "states": [
+        {
+          "value": 1,
+          "id": "INITIAL"
+        },
+        {
+          "value": 2,
+          "id": "LEAK-STOPPED"
+        },
+        {
+          "value": 3,
+          "id": "VISIBILITY-DARK"
+        },
+        {
+          "value": 4,
+          "id": "WATER-ANKLES"
+        },
+        {
+          "value": 5,
+          "id": "WATER-CHEST"
+        },
+        {
+          "value": 6,
+          "id": "WATER-HIPS"
+        },
+        {
+          "value": 7,
+          "id": "WATER-KNEES"
+        },
+        {
+          "value": 8,
+          "id": "WATER-NECK"
+        },
+        {
+          "value": 9,
+          "id": "WATER-SHIN"
+        },
+        {
+          "value": 10,
+          "id": "WATER-WAIST"
+        }
+      ]
     },
     {
       "room": "MAZE-1",
@@ -1067,8 +1176,17 @@
     },
     {
       "room": "ROUND-ROOM",
-      "status": "incomplete",
-      "states": []
+      "status": "ready",
+      "states": [
+        {
+          "value": 1,
+          "id": "INITIAL"
+        },
+        {
+          "value": 2,
+          "id": "VISIBILITY-DARK"
+        }
+      ]
     },
     {
       "room": "SANDY-BEACH",
@@ -1082,8 +1200,33 @@
     },
     {
       "room": "SANDY-CAVE",
-      "status": "incomplete",
-      "states": []
+      "status": "ready",
+      "states": [
+        {
+          "value": 1,
+          "id": "INITIAL"
+        },
+        {
+          "value": 2,
+          "id": "DIG-DEEPER"
+        },
+        {
+          "value": 3,
+          "id": "DIG-DEEPEST"
+        },
+        {
+          "value": 4,
+          "id": "DIG-SHALLOW"
+        },
+        {
+          "value": 5,
+          "id": "VISIBILITY-DARK"
+        },
+        {
+          "value": 6,
+          "id": "VISIBLE-SCARAB"
+        }
+      ]
     },
     {
       "room": "SHAFT-ROOM",
@@ -1092,6 +1235,14 @@
         {
           "value": 1,
           "id": "INITIAL"
+        },
+        {
+          "value": 2,
+          "id": "BASKET-LOWERED"
+        },
+        {
+          "value": 3,
+          "id": "VISIBILITY-DARK"
         }
       ]
     },
@@ -1147,8 +1298,13 @@
     },
     {
       "room": "SOUTH-TEMPLE",
-      "status": "incomplete",
-      "states": []
+      "status": "ready",
+      "states": [
+        {
+          "value": 1,
+          "id": "INITIAL"
+        }
+      ]
     },
     {
       "room": "SQUEEKY-ROOM",
@@ -1274,8 +1430,13 @@
     },
     {
       "room": "UP-A-TREE",
-      "status": "incomplete",
-      "states": []
+      "status": "ready",
+      "states": [
+        {
+          "value": 1,
+          "id": "INITIAL"
+        }
+      ]
     },
     {
       "room": "WEST-OF-HOUSE",

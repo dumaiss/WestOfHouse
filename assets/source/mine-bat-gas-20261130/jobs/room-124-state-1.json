@@ -1,0 +1,17 @@
+{
+  "schema": "woh_scene_image_job_v1",
+  "batch": "mine-bat-gas-20261130",
+  "room": "GAS-ROOM",
+  "runtime_room": 124,
+  "state": 1,
+  "symbolic_state": "INITIAL",
+  "asset_key": "room-124-state-1",
+  "status": "approved",
+  "image_call": 3,
+  "selected_original": "assets/source/mine-bat-gas-20261130/originals/room-124-state-1.png",
+  "prompt_file": "assets/source/mine-bat-gas-20261130/prompts/room-124-state-1.md",
+  "phase1_specification": "assets/source/art-direction/rooms/GAS-ROOM/states/1.json",
+  "hotspot_json": "assets/source/mine-bat-gas-20261130/hotspots/scenes/room-124-state-1.json",
+  "hotspot_binary": "assets/source/mine-bat-gas-20261130/hotspots/binary/room-124-state-1.wht",
+  "approval": "user scope: generated images in this goal are approved"
+}

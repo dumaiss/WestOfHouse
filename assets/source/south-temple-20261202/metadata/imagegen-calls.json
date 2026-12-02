@@ -1,0 +1,17 @@
+{
+  "schema": "imagegen_call_ledger_v1",
+  "batch_limit": 12,
+  "calls_used": 1,
+  "calls": [
+    {
+      "call_id": "exec-7c8d0140-4e4c-4b6b-b80b-45bb07ce1bfc.png",
+      "slug": "south-temple-initial",
+      "prompt_path": "assets/source/south-temple-20261202/prompts/south-temple-initial.md",
+      "prompt_sha256": "19a415ad181ea7603e672afcd528976dbe6be5501f0c73d84cfb58a8f3fff4c2",
+      "reference_path": "assets/source/north-temple-20261130/originals/room-220-state-1.png",
+      "reference_sha256": "d57622e17ace1c6a611f45bdb14365e9ebb681ac9050480e21eac3433471474a",
+      "output": "assets/source/south-temple-20261202/originals/south-temple-initial.png",
+      "output_sha256": "3a2840e17a5dead152763b19b4e320b1338e779a4ed55e1c74905dc439a74915"
+    }
+  ]
+}

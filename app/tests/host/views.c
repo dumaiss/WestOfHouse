@@ -7,14 +7,20 @@
  * the replaced view on top; RELEASE of an open view is EBUSY.  The zone
  * shows the top view's object page, else the program's own page; the
  * model copies the shown page in and out.  Not modelled: timing, IRQs,
- * other zones, generations of stale ids. */
+ * other zones, generations of stale ids.  The data-only segment zdyn is
+ * host_zdyn (handle 2, CODE view HOST_ZDYN_VIEW); its ENTER is the VM's
+ * and is not modelled (the host's C core reads the story through the
+ * byte callbacks). */
 #include <assert.h>
 #include <stdint.h>
 #include <string.h>
 #include "kos.h"
+#include "zones.h"
+#include "zvm.h"
 #include "views.h"
 
 unsigned char host_zone[8192];
+unsigned char host_zdyn[16384];
 unsigned char host_own[8192];
 unsigned char host_pages[HOST_OBJECT_PAGES][8192];
 unsigned int host_object_pages, host_objects, host_maps, host_prepares;
@@ -57,8 +63,34 @@ int xfree(unsigned int h)
 	return 0;
 }
 
+int seginfo(unsigned int segment, struct kos_seg_info *out)
+{
+	assert(segment == SEG_ZDYN && out);
+	memset(out, 0, sizeof(*out));
+	out->size = sizeof(host_zdyn);
+	out->kind = KOS_SEG_KIND_CODE;
+	out->handle = 2;
+	out->zone = ZONE_EXEC;
+	out->view = HOST_ZDYN_VIEW;
+	out->base = ZONE_EXEC_BASE;
+	return 0;
+}
+
+/* The target core's binding (zvm.h); the host's C core has none. */
+zvm_error_t zvm_set_resident(zvm_t *vm, uint8_t view, uint8_t *base, uint16_t length)
+{
+	assert(vm && view == HOST_ZDYN_VIEW && (uintptr_t)base == ZONE_EXEC_BASE &&
+	       length && length <= sizeof(host_zdyn));
+	return ZVM_OK;
+}
+
 int xwrite(unsigned int h, unsigned long offset, const void *data, unsigned int n)
 {
+	if (h == 2) {
+		assert(offset + n <= sizeof(host_zdyn));
+		memcpy(host_zdyn + offset, data, n);
+		return (int)n;
+	}
 	assert(h == 1 && host_objects && offset + n <= host_object_pages * 8192ul);
 	assert(!depth);
 	memcpy(host_pages[offset / 8192] + (offset & 8191), data, n);

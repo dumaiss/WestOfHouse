@@ -199,6 +199,35 @@
                 }
               ]
             }
+          },
+          "recognition_domain": {
+            "type": "object",
+            "properties": {
+              "condition": {
+                "$ref": "#/$defs/condition"
+              },
+              "source_proof": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_hashes": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              },
+              "outside_domain": {
+                "const": "unknown_state_0"
+              }
+            },
+            "required": [
+              "condition",
+              "source_proof",
+              "source_hashes",
+              "outside_domain"
+            ],
+            "additionalProperties": false
           }
         },
         "required": [

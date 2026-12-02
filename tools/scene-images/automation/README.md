@@ -49,14 +49,22 @@ selected images. This pack does not configure an external scheduler or API runne
 | `03-hotspots.md` | Visual localization, parser actions and WHT1 output |
 | `04-review.md` | Image/continuity/conversion review and validation evidence |
 | `05-integrate.md` | Separate, explicitly requested packaging stage |
+| `blocked-room-resolutions.md` | Source-reviewed plan and implementation checklist for the remaining blocked rooms |
+| `blocked-room-resolutions.json` | Per-room observations, proposed presentations, evidence hashes and remaining dependencies |
 | `job-template.json` | Worker handoff shape; null fields require planning |
 | `queue.json` | Pinned inventory of remaining rooms and current state bindings |
 
-The current inventory has **118 unillustrated state pairs across 93 rooms**.
-It excludes the 20 packaged White House pairs and lists nine incomplete rooms
-separately. These are planning counts, not a certification that every shared
-presentation effect has been extracted. Every job starts with preflight.
-Recalculate from authoritative inputs when the recorded hashes change.
+The completed 2026-12-01 package contains **205 scene/state pairs across all
+110 rooms**, including Sandy Cave room 126 and the source-gated unearthed-scarab
+revision. No room remains extraction-blocked or awaiting a state binding.
+`queue.json` is now the complete packaged inventory: coding agents should consume
+its `/preload` section. It provides exact numeric pairs, resource names, image
+hashes, room and state priorities, explicit possible-neighbor lists, a complete
+seeded geographic walk, and deduplication groups. It requires no story parsing.
+The walk excludes the impossible Kitchen-to-Studio descent and includes startup
+rooms that the old artwork queue omitted. It is a prefetch planning route, not
+an executable gameplay walkthrough. Runtime prefetching always gives the actual
+story-reported pair precedence over speculative neighbors.
 
 ## Repository contracts and infrastructure limits
 
@@ -86,3 +94,15 @@ batch or disable validation to get another collection through it.
 This is a prompt pack and inventory, not an unattended image-service scheduler.
 It does not create tasks, call paid APIs, regenerate art, run tests or rebuild
 an archive by itself.
+
+## Neighbour prefetch contract
+
+Each room's `asset_order` lists its own states. Prioritize the actual current
+state, then the room's remaining states within the available cache budget.
+`prefetch_asset_order` is a separate list of **neighbouring rooms only**: one
+initial presentation per destination, no current-room assets or neighbouring
+alternate states, and endgame destinations last. Use the neighbour's recorded
+`preferred_state`; an initial presentation does not necessarily have numeric
+state ID 1. The actual story-reported state after arrival remains authoritative.
+For room 180, neighbour prefetch is rooms **78, 81, 80, 178**; room 180's own
+states remain in its separate `asset_order`.
