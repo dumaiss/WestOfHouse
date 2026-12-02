@@ -35,29 +35,26 @@ int main(int argc,char **argv)
 {
  static const uint16_t pairs[8][2]={{180,1},{180,2},{81,1},{80,1},{79,1},{79,2},{203,1},{203,2}};
  unsigned int i; char path[512],*base;
- kos_reader_t reader; menu_t menu; uint8_t header[64],again[64];char command[81];
+ kos_reader_t reader; uint8_t header[64],again[64];
  assert(argc==4);
  assert(resources_cache()<0 && resources_catalog()<0); /* the host has no XMEM */
  assert(resources_open(argv[1])==0 && resources_story(&reader)==0);
  assert(kos_reader_read_full(&reader,0,header,64)==64 && header[0]==3);
  assert(resources_title()==0);match_pixels(argv[3],54272);
- assert(resources_scene(180,1)==1);match_pixels(argv[2],40704);
- assert(resources_menu(&menu,165,100)==1 && menu.count==2); /* door inside house */
- menu_command(&menu,1,command);assert(!strcmp(command,"open door"));
- assert(resources_menu(&menu,20,20)==0);
- assert(resources_scene(79,2)==1 && resources_menu(&menu,0,158)==0);
- assert(resources_scene(201,0)==0 && resources_menu(&menu,100,100)==0);
- assert(resources_scene(180,65535)==0);
+ assert(resources_scene(180,1,0x2000ul)==1);match_pixels(argv[2],40704);
+ assert(resources_hotspots(180,1,0x1800u)<0); /* the record goes to the cache */
+ assert(resources_scene(201,0,0x2000ul)==0);
+ assert(resources_scene(180,65535,0x2000ul)==0);
  /* Another logical resource's reads never corrupt the absolute story view. */
  assert(kos_reader_read_full(&reader,0,again,64)==64 && !memcmp(header,again,64));
  for(i=0;i<8;++i) {
-  assert(resources_scene(pairs[i][0],pairs[i][1])==1);
+  assert(resources_scene(pairs[i][0],pairs[i][1],0x2000ul)==1);
   snprintf(path,sizeof(path),"%s",argv[2]);base=strrchr(path,'/');assert(base);
   snprintf(base+1,sizeof(path)-(unsigned int)(base+1-path),"room-%u-state-%u.img",pairs[i][0],pairs[i][1]);
   match_pixels(path,40704);
  }
  resources_close();assert(opens==1 && closes==1);
  assert(resources_open("/no/such/archive")==-KOS_ENOENT);resources_close();
- puts("resources passed: real SDK KRES, title/scene bytes, pair lookup, nested hotspot/actions, unbound exclusion, shared story cursor, single file, cleanup");
+ puts("resources passed: real SDK KRES, title/scene bytes, pair lookup, shared story cursor, single file, cleanup");
  return 0;
 }

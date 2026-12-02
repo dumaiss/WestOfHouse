@@ -57,6 +57,7 @@ static int game_load(game_t *g, panel_t *panel)
         zvm_set_resident(&g->vm, (uint8_t)zdyn.view, (uint8_t *)ZONE_EXEC_BASE,
                          g->reader.size < 0x4000ul ? (uint16_t)g->reader.size : 0x4000u) != ZVM_OK)
         return -8;
+    mapped_story_drop_resident(&g->mapped);
     if (zvm_set_page_access(&g->vm, mapped_story_page, &g->mapped.held_slot) != ZVM_OK)
         return -8;
     if (zvm_set_story_checksum(&g->vm, checksum) != ZVM_OK ||

@@ -15,7 +15,5 @@ int render_menu(const menu_t *menu);
 int render_menu_close(const menu_t *menu);
 int render_pointer(int x, int y, uint8_t visible);
 void render_performance(void);
-#if WOH_MUSIC_THROUGH
-void woh_music_feed(void);     /* main.c: the measurement build's feed */
-#endif
+void woh_music_feed(void);     /* main.c: feeds the music between load steps */
 #endif

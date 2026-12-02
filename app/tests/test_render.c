@@ -2,6 +2,7 @@
 #include "kos/gfx.h"
 #include "kos/timer.h"
 #include "render.h"
+#include "scene_cache.h"
 #include <assert.h>
 uint8_t fixture_hit(uint16_t x, uint16_t y);
 void fixture_menu(menu_t *menu);
@@ -37,13 +38,22 @@ int gfx_upload_write(const void *data,uint16_t length)
 { assert(upload_at+length<=upload_end); memcpy((uint8_t *)vram+upload_at,data,length); upload_at+=length; uploaded+=length; return length; }
 int gfx_upload_end(void) { assert(upload_at==upload_end); return 0; }
 int gfx_show_page(uint8_t page) { assert(page<2); shown_page=page; ++flips; return 0; }
+/* The glyph pattern depends on the character, so an erased column shows.
+ * In YJK+YAE opaque text writes whole bytes: the cell is widened to its
+ * outer four-pixel group edges, the widening in the background colour,
+ * except with GFX_TEXT_CELL (the glyph cells only). */
 int gfx_text_n(uint16_t x,uint16_t y,const char *s,uint16_t n,const struct gfx_text_style *style)
 {
- unsigned int row,col; assert(style->fg<16 && style->bg<16); assert(x+n*6<=256 && y+8<=512);
+ unsigned int row,col,end=x+n*6u,cell=style->flags&GFX_TEXT_CELL,left=cell?x:x&~3u,right=cell?end:(end+3u)&~3u;
+ assert(style->fg<16 && style->bg<16); assert(end<=256 && y+8<=512);
  assert(texts<32); calls[texts].x=x; calls[texts].y=y;
  memcpy(calls[texts].text,s,n); calls[texts].text[n]=0;
  calls[texts].fg=style->fg; calls[texts].bg=style->bg; ++texts;
- for(row=y;row<y+8u;++row) for(col=x;col<x+n*6u;++col) vram[row][col]=(uint8_t)((((col&1)?style->fg:style->bg)<<4)|8);
+ for(row=y;row<y+8u;++row) for(col=left;col<right;++col) {
+  uint8_t on=0;
+  if(col>=x && col<end) { unsigned int k=(col-x)/6u,j=(col-x)%6u; uint8_t ch=(uint8_t)s[k]; on=ch!=' ' && (((ch>>(j%3u))^(row-y+j))&1u); }
+  vram[row][col]=(uint8_t)(((on?style->fg:style->bg)<<4)|8);
+ }
  return 0;
 }
 int gfx_text(uint16_t x,uint16_t y,const char *s,const struct gfx_text_style *style)
@@ -61,8 +71,15 @@ int timer_now(int handle,uint32_t *now) { static uint32_t clock; assert(handle==
 uint32_t timer_us(uint32_t n) { return n; }
 int close(unsigned int handle) { assert(handle==7); ++clock_closed; return 0; }
 static unsigned int resource_offset, resource_size, steps;
-int resources_scene(uint16_t room,uint16_t state)
-{ resource_offset=0; resource_size=40704; return room==180 && state==1; }
+static unsigned int feeds;
+/* The music's feed (main.c), called after each upload step. */
+void woh_music_feed(void) { ++feeds; }
+/* The scene cache: every new pair is read (scene_change's cold path). */
+static unsigned int scene_flips;
+int scene_change(uint16_t room,uint16_t state,uint16_t base)
+{ (void)base; resource_offset=0; resource_size=40704; return room==180 && state==1 ? SCENE_COLD : SCENE_NONE; }
+void scene_cold_done(uint8_t complete) { assert(complete); }
+void scene_flip(void) { ++scene_flips; }
 int resources_title(void) { resource_offset=0; resource_size=0; return 0; }
 int resources_step(uint8_t *buffer,uint16_t max,const uint8_t **data)
 {
@@ -76,6 +93,16 @@ static int saw(const char *s,unsigned int x,unsigned int y)
  unsigned int i;
  for(i=0;i<texts;++i) if(!strcmp(calls[i].text,s) && calls[i].x==x && calls[i].y==y) return 1;
  return 0;
+}
+/* The prompt line after a render_prompt, against a whole redraw of the
+ * same state: every row of the line equal, pixel for pixel. */
+static void same_as_whole(const panel_t *p,uint8_t active)
+{
+ static uint8_t line[10][256]; unsigned int r;
+ texts=0; assert(render_prompt(p,active)==0);
+ for(r=0;r<10;++r) memcpy(line[r],vram[202+r],256);
+ assert(render_game_screen()==0 && render_prompt(p,active)==0);
+ for(r=0;r<10;++r) assert(!memcmp(line[r],vram[202+r],256));
 }
 int main(int argc,char **argv)
 {
@@ -91,12 +118,12 @@ int main(int argc,char **argv)
  /* A new scene: 8-row steps on the hidden page; the shown page untouched
   * until the flip, the UI on the target page. */
  memcpy(saved,vram,sizeof(saved));
- assert(render_scene(180,1)==0 && steps==20 && upload_calls==20 && uploaded==40704);
+ assert(render_scene(180,1)==0 && steps==20 && upload_calls==20 && uploaded==40704 && feeds==20);
  assert(!memcmp(scene,vram[256],sizeof(scene)) && !memcmp(saved,vram,sizeof(saved)) && !flips);
  panel_init(&p); panel_begin(&p,0); panel_finish(&p);
  texts=0; assert(render_panel(&p,0)==0 && render_prompt(&p,0)==0 && saw("> ",2,459));
  assert(!memcmp(saved,vram,sizeof(saved)) && !flips);
- assert(render_present()==0 && flips==1 && shown_page==1);
+ assert(render_present()==0 && flips==1 && shown_page==1 && scene_flips==1);
  /* The same pair: no upload, no flip; the UI on the shown page. */
  assert(render_scene(180,1)==0 && upload_calls==20);
  texts=0; assert(render_prompt(&p,1)==0 && render_present()==0 && flips==1);
@@ -138,6 +165,35 @@ int main(int argc,char **argv)
    for(r=0;r<10;++r) memcpy(line[r],vram[202+r],256);
    assert(render_game_screen()==0); texts=0; assert(render_prompt(&p,1)==0 && saw("> ",2,203));
    for(r=0;r<10;++r) assert(!memcmp(line[r],vram[202+r],256)); }
+ /* Typing and editing a command one key at a time: after every key the
+  * line equals a whole redraw (each run writes its own cells), with
+  * the hint (24 cells), the arrows (36: none, down, both, up) and a
+  * scrolled line (40). */
+ { unsigned int v,i,n;
+   for(v=0;v<4;++v) { const char *typed="open mailbox then take all from the sack and read the leaflet carefully now ok";
+   const char *edit="mw";
+   p.count=v==0 ? 1 : 3; p.view=v==3 ? 2 : v==2 ? 1 : 0; p.hint=v!=1;
+   while(panel_backspace(&p)) {}
+   while(panel_delete(&p)) {}
+   assert(render_game_screen()==0 && render_prompt(&p,1)==0);
+   for(i=0;typed[i];++i) { assert(panel_insert(&p,(uint8_t)typed[i])); same_as_whole(&p,1); }
+   for(n=0;n<45;++n) { --p.cursor; same_as_whole(&p,1); }
+   for(i=0;edit[i];++i) { assert(panel_insert(&p,(uint8_t)edit[i])); same_as_whole(&p,1); }
+   for(n=0;n<5;++n) { assert(panel_backspace(&p)); same_as_whole(&p,1); }
+   for(n=0;n<5;++n) { assert(panel_delete(&p)); same_as_whole(&p,1); }
+   same_as_whole(&p,0); same_as_whole(&p,1);
+   for(p.cursor=0,n=0;n<p.command_length;++n) { ++p.cursor; same_as_whole(&p,1); }
+   while(panel_backspace(&p)) same_as_whole(&p,1); }
+   /* A cell changed away from the cursor, even and odd. */
+   while(panel_backspace(&p)) {}
+   for(i=0;i<20;++i) assert(panel_insert(&p,'a'));
+   same_as_whole(&p,1);
+   for(i=2;i<10;++i) { p.command[i]='Z'; same_as_whole(&p,1); }
+   while(panel_backspace(&p)) {}
+   /* The arrows change under a cursor at the line's last cells. */
+   p.hint=0; assert(render_game_screen()==0 && render_prompt(&p,1)==0);
+   for(i=0;i<35;++i) assert(panel_insert(&p,'a'));
+   for(p.cursor=35;p.cursor>32;--p.cursor) for(n=0;n<5;++n) { p.view=(uint8_t)("\0\2\1\0\2"[n]); same_as_whole(&p,1); } }
  render_close(); assert(closed==1 && clock_closed==1);
  puts("render contract tests passed: stepped scene on the hidden page, flip, missing scene, geometry, history, prompt (incremental), menu save-under on both pages");
  return 0;

@@ -6,6 +6,7 @@
 #include "render.h"
 #include "probe.h"
 #include "resources.h"
+#include "scene_cache.h"
 #if WOH_PROFILE
 #include "kos/timer.h"
 #include "kos/fs.h"
@@ -78,11 +79,11 @@ static uint8_t waiting, finished, suppress_lf;
  * card for it.  Optional: without the resource, a sound card or the
  * real-time interrupt the game runs silent.
  *
- * It plays while the game waits for input, fed on every interrupt, and
- * pauses while the game works on a command: the RT clock's lane holds
- * would halve the speed of the story reads and scene loads of a turn,
- * which would then outlast the player's buffering.  Each pause and resume
- * glides the DAC, so a turn is a short fade. */
+ * It plays through the title wait, every VM slice, every scene-load step
+ * and the turn's end, fed on every interrupt of an input wait and
+ * between those steps (music_service); only the load of the game screen
+ * and story after the title pauses it, and the first slice resumes it.
+ * Each pause and resume glides the DAC. */
 #if WOH_PROFILE
 static uint8_t music_stage[1];   /* the profile build runs silent */
 #else
@@ -108,13 +109,13 @@ static void music_stop(void)
     music_on = 0;
 }
 
-/* The game is working on a command: no RT clock while it does. */
+/* The game screen and story load next: no RT clock while they do. */
 static void music_pause(void)
 {
     if (music_on) (void)snd_pcm_pause();
 }
 
-/* The game waits for input: feed the music, resuming it after a turn. */
+/* Feed the music, resuming it after a pause. */
 static void music_service(void)
 {
     if (!music_on) return;
@@ -122,21 +123,20 @@ static void music_service(void)
         music_stop();          /* a stream that cannot resume ends */
 }
 
-#if WOH_MUSIC_THROUGH
-/* The measurement build plays through turns: the scene loader feeds the
- * music between its steps (render.c). */
+/* The scene loader feeds the music between its steps (render.c). */
 void woh_music_feed(void)
 {
     music_service();
 }
-#endif
 
-/* An empty input wait: while music plays, feed it on every interrupt (the
- * ring holds 192 ms, the staging one read) and poll the keyboard every
- * eighth; otherwise the SDK's input pacing. */
+/* An empty input wait: one step of the scene cache's loader and a feed
+ * when it has work; else, while music plays, feed it on every interrupt
+ * (the ring holds 192 ms, the staging one read) and poll the keyboard
+ * every eighth; otherwise the SDK's input pacing. */
 static void input_wait(void)
 {
     uint8_t i;
+    if (scene_step()) { music_service(); return; }
     if (!music_on) { idle_input(); return; }
     for (i = 0; i < 8u; ++i) {
         idle();
@@ -164,11 +164,6 @@ static int close_menu(void)
 /* Keyboard and menu actions both enter here, including parser confirmations. */
 static int submit(const char *text)
 {
-    /* The turn's work starts here (the panel redraw included): pause
-     * first, so the music fades rather than starves. */
-#if !WOH_MUSIC_THROUGH
-    music_pause();
-#endif
     if (close_menu() < 0) return -1;
     panel_begin(&panel,text);
     /* Show acceptance before input tokenization and story execution. The
@@ -221,7 +216,7 @@ static int mouse_event(void)
         } else if (mouse.y >= 202 && panel_prompt_cells(&panel) != 40u) {
             if (mouse.x >= 232 && mouse.x <= 243) { if (page(0) < 0) return -1; }
             else if (mouse.x >= 244) { if (page(1) < 0) return -1; }
-        } else if (!finished && resources_menu(&menu,(uint16_t)mouse.x,(uint16_t)mouse.y)) {
+        } else if (!finished && scene_menu(&menu,(uint16_t)mouse.x,(uint16_t)mouse.y)) {
             (void)menu_hover(&menu,(uint16_t)mouse.x,(uint16_t)mouse.y);
             if (render_menu(&menu) < 0) return -1;
         }
@@ -295,11 +290,12 @@ int main(int argc, char **argv)
     woh_probe.magic[0] = 'W'; woh_probe.magic[1] = 'O';
     woh_probe.magic[2] = 'H'; woh_probe.magic[3] = '0';
     /* The scene cache before the title (its reads go through it); the
-     * catalog cache and the scene table while the title shows.  Without
-     * them the game reads as without a cache. */
-    (void)resources_cache();
+     * catalog cache and the scene table while the title shows, then the
+     * title wait fills the cache's slots.  Without them the game reads as
+     * without a cache. */
+    handle = resources_cache();
     if (render_title() < 0) { error = "title resource display failed"; goto done; }
-    (void)resources_catalog();
+    if (resources_catalog() == 0 && scene_open(handle) == 0) scene_title();
     music_start();
     woh_probe.title = 1;
     for (;;) {
@@ -341,9 +337,6 @@ int main(int argc, char **argv)
     woh_probe.magic[2] = 'H'; woh_probe.magic[3] = '0';
     for (;;) {
         if (!waiting) {
-#if !WOH_MUSIC_THROUGH
-            music_pause();
-#endif
             {
                 PROF_START(t0);
                 status = game_step(&game);
@@ -382,13 +375,8 @@ int main(int argc, char **argv)
         }
         /* Empty input waits use SDK pacing. Each bounded VM slice returns
          * here too, so pointer movement and the music's feed do not wait
-         * for the whole turn; the music is fed only while the game waits
-         * (at every slice in the measurement build). */
-#if WOH_MUSIC_THROUGH
+         * for the whole turn; the music is fed at every slice. */
         music_service();
-#else
-        if (waiting) music_service();
-#endif
         if (mouse_event() < 0) { error = "mouse rendering failed"; break; }
         probe();
         if (waiting) {

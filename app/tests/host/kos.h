@@ -19,8 +19,9 @@ int xwrite(unsigned int, unsigned long, const void *, unsigned int);
 int xalloc(unsigned int, unsigned int);
 int xfree(unsigned int);
 int seginfo(unsigned int segment, struct kos_seg_info *out);
-/* The SDK's views (user/sdk/include/kos/xmem.h), modelled by
- * tests/host/views.c. */
+/* The SDK's views (user/sdk/include/kos/xmem.h, whose guard this
+ * model takes), modelled by tests/host/views.c. */
+#define KOS_SDK_XMEM_H
 struct kview {
 	unsigned char id;
 	unsigned char zone;

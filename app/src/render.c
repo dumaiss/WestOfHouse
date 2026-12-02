@@ -5,11 +5,14 @@
 #include "render.h"
 #include "layout.h"
 #include "resources.h"
+#include "scene_cache.h"
 
 #define BG 0x01u
 static const struct gfx_text_style narrative = {COLOR_TEXT, BG, 0, 0};
 static const struct gfx_text_style amber = {COLOR_COMMAND, BG, 0, 0};
-static const struct gfx_text_style hint = {6u, BG, 0, 0};
+static const struct gfx_text_style command = {COLOR_COMMAND, BG, GFX_TEXT_CELL, 0};
+static const struct gfx_text_style cursor = {BG, COLOR_COMMAND, GFX_TEXT_CELL, 0};
+static const struct gfx_text_style hint = {6u, BG, GFX_TEXT_CELL, 0};
 static const struct gfx_text_style menu_normal = {COLOR_TEXT, 2u, 0, 0};
 static const struct gfx_text_style menu_selected = {BG, COLOR_COMMAND, 0, 0};
 /* Palette indices belong to UI pixels (A set); scene pixels use YJK.
@@ -41,8 +44,10 @@ static uint16_t ui_y;
 static uint8_t upload_buffer[256];
 /* The prompt line as drawn: its command cells' characters, the inverse
  * (cursor) cell or 0xFF, the cell count and the page arrows.  A redraw
- * draws only the cells that differ and the arrows that changed; a new cell
- * count, or anything else drawn over the line, redraws it whole. */
+ * draws only the span of cells that differ (with the cursor's old cell),
+ * the cursor and the arrows that changed; a new cell count, or anything else drawn over
+ * the line, redraws it whole.  The line's text is GFX_TEXT_CELL: each
+ * glyph writes its own cell only, so a run never touches a neighbour. */
 static uint8_t prompt_drawn, prompt_cells, prompt_inverse, prompt_arrows;
 static char prompt_line[40];
 
@@ -101,9 +106,7 @@ static int upload_image(uint16_t y, uint16_t max)
         }
         resources_step_done();
         y += (uint16_t)n >> 8;
-#if WOH_MUSIC_THROUGH
         woh_music_feed();
-#endif
     }
 }
 
@@ -118,9 +121,10 @@ int render_title(void)
     return gfx_display_enable(1);
 }
 
-/* A new pair: its scene in steps of 8 rows on the hidden page, which the
- * turn end's UI draws and render_present then show.  The same pair: the
- * shown page stays. */
+/* A new pair on the hidden page (scene_change: staged already, uploaded
+ * from the cache, or read here in steps of 8 rows), which the turn end's
+ * UI draws and render_present then show.  The same pair: the shown page
+ * stays. */
 int render_scene(uint16_t room, uint16_t state)
 {
     uint32_t before;
@@ -129,11 +133,13 @@ int render_scene(uint16_t room, uint16_t state)
     if (scene_loaded && room == last_room && state == last_state) return 0;
     before = start();
     base = shown ? 0u : 256u;
-    result = resources_scene(room,state);
+    result = scene_change(room,state,base);
     if (result < 0) return -1;
-    if (result) {
-        if (upload_image(base,2048u) < 0) return -3;
-    } else if (gfx_fill_rect(0,base,256,SCENE_HEIGHT,BG,GFX_OP_COPY) < 0) return -4;
+    if (result == SCENE_COLD) {
+        result = upload_image(base,2048u);
+        scene_cold_done(result == 0);
+        if (result < 0) return -3;
+    } else if (result == SCENE_NONE && gfx_fill_rect(0,base,256,SCENE_HEIGHT,BG,GFX_OP_COPY) < 0) return -4;
     /* Missing/unbound artwork has no borrowed scene or hotspots. */
     scene_loaded = 1; last_room = room; last_state = state;
     staged = 1; ui_y = base; prompt_drawn = 0;
@@ -147,6 +153,7 @@ int render_present(void)
 {
     if (!staged) return 0;
     staged = 0; shown ^= 1u; ui_y = shown ? 256u : 0u;
+    scene_flip();
     if (gfx_show_page(shown) < 0) return -1;
     return gfx_display_enable(1);
 }
@@ -181,11 +188,10 @@ static int prompt_cell_run(uint8_t first, uint8_t n, const struct gfx_text_style
 int render_prompt(const panel_t *p, uint8_t active)
 {
     uint32_t before = start();
-    uint8_t cells = panel_prompt_cells(p), offset = 0, amount, i, first, last,
+    uint8_t cells = panel_prompt_cells(p), offset = 0, amount, i, first = 0, last = 0,
             arrows = 0, inverse = 0xFFu, drawn;
-    const char *c;
-    char *s;
-    struct gfx_text_style inv;
+    const char *c = p->command;
+    char *s = prompt_line;
     if (p->cursor >= cells) offset = p->cursor - cells + 1u;
     amount = p->command_length - offset;
     if (amount > cells) amount = cells;
@@ -195,63 +201,46 @@ int render_prompt(const panel_t *p, uint8_t active)
         if (p->view + 1u < p->count) arrows |= 2u;
     }
     drawn = prompt_drawn && cells == prompt_cells;
-    /* The cells that differ from the line as drawn span first..last-1,
-     * the old cursor cell among them; then the line is the new one. */
-    c = p->command + offset;
-    if (!drawn) {
-        memcpy(prompt_line,c,amount);
-        memset(prompt_line + amount,' ',cells - amount);
-        first = last = 0;
-    } else {
-        first = cells; last = 0;
-        s = prompt_line;
-        for (i = 0; i < amount; ++i, ++s, ++c)
-            if (*s != *c) {
-                if (first == cells) first = i;
-                last = i + 1u;
-                *s = *c;
-            }
-        for (; i < cells; ++i, ++s)
-            if (*s != ' ') {
-                if (first == cells) first = i;
-                last = i + 1u;
-                *s = ' ';
-            }
-        if (prompt_inverse < cells) {
-            if (prompt_inverse < first) first = prompt_inverse;
-            if (prompt_inverse >= last) last = prompt_inverse + 1u;
+    /* The cells that differ from the line as drawn span first..last-1
+     * (blank past the command); then the line is the new one. */
+    c += offset;
+    if (drawn) first = cells;
+    for (i = 0; i < cells; ++i, ++s) {
+        char want = i < amount ? *c++ : ' ';
+        if (*s != want) {
+            if (first > i) first = i;
+            last = i + 1u;
+            *s = want;
         }
-        if (first > last) first = last;
     }
     if (!drawn) {
-        if (gfx_fill_rect(0,ui_y + 202,256,10,BG,GFX_OP_COPY) < 0 || gfx_text(2,ui_y + 203,"> ",&amber) < 0 ||
-            prompt_cell_run(0,amount,&amber) < 0) return -1;
+        if (gfx_fill_rect(0,ui_y + 202,256,10,BG,GFX_OP_COPY) < 0 || gfx_text(2,ui_y + 203,"> ",&command) < 0 ||
+            prompt_cell_run(0,amount,&command) < 0) return -1;
         if (p->hint && cells == 24u && gfx_text(158,ui_y + 203,"(PgUp/PgDn)",&hint) < 0) return -1;
-        if ((arrows & 1u) && gfx_text(230,ui_y + 203,"\036",&amber) < 0) return -1;
-        if ((arrows & 2u) && gfx_text(242,ui_y + 203,"\037",&amber) < 0) return -1;
+        prompt_arrows = 0; prompt_inverse = 0xFFu;
         prompt_drawn = 1; prompt_cells = cells;
     } else {
-        if (first < last) {
-            /* The command's cells as text; past it the line is background,
-             * as a whole redraw leaves it. */
-            if (first < amount &&
-                prompt_cell_run(first,(last < amount ? last : amount) - first,&amber) < 0) return -1;
-            if (last > amount) {
-                uint16_t x = first > amount ? first : amount, w = last - x;
-                if (gfx_fill_rect(14u + (x << 2) + (x << 1),ui_y + 203,(w << 2) + (w << 1),8,BG,GFX_OP_COPY) < 0)
-                    return -1;
-            }
+        /* The span takes the cursor's old cell; its command cells are
+         * text, the blank cells past the command a fill. */
+        if (prompt_inverse < cells && prompt_inverse != inverse) {
+            if (first > prompt_inverse) first = prompt_inverse;
+            if (last <= prompt_inverse) last = prompt_inverse + 1u;
         }
-        if ((arrows ^ prompt_arrows) & 1u &&
-            gfx_text(230,ui_y + 203,(arrows & 1u) ? "\036" : " ",&amber) < 0) return -1;
-        if ((arrows ^ prompt_arrows) & 2u &&
-            gfx_text(242,ui_y + 203,(arrows & 2u) ? "\037" : " ",&amber) < 0) return -1;
+        i = last < amount ? last : amount;
+        if (first < i && prompt_cell_run(first,i - first,&command) < 0) return -1;
+        if (i < first) i = first;
+        if (i < last) {
+            uint16_t x = i, w = last - i;
+            if (gfx_fill_rect(14u + (x << 2) + (x << 1),ui_y + 203,(w << 2) + (w << 1),8,BG,GFX_OP_COPY) < 0)
+                return -1;
+        }
     }
-    if (inverse != 0xFFu &&
-        !(drawn && inverse == prompt_inverse && (inverse < first || inverse >= last))) {
-        inv.fg = BG; inv.bg = COLOR_COMMAND; inv.flags = inv.font = 0;
-        if (prompt_cell_run(inverse,1,&inv) < 0) return -1;
-    }
+    if ((arrows ^ prompt_arrows) & 1u &&
+        gfx_text(230,ui_y + 203,(arrows & 1u) ? "\036" : " ",&command) < 0) return -1;
+    if ((arrows ^ prompt_arrows) & 2u &&
+        gfx_text(242,ui_y + 203,(arrows & 2u) ? "\037" : " ",&command) < 0) return -1;
+    if (inverse != 0xFFu && (inverse != prompt_inverse || (inverse >= first && inverse < last)) &&
+        prompt_cell_run(inverse,1,&cursor) < 0) return -1;
     prompt_inverse = inverse; prompt_arrows = arrows;
     (void)gfx_wait(); stop(PERF_PROMPT,before); return 0;
 }

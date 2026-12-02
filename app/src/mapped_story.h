@@ -45,5 +45,6 @@ extern uint8_t ms_shown_vid;
 zvm_status_t mapped_story_run(mapped_story_t *mapped, zvm_t *vm, uint16_t budget);
 void mapped_story_release(mapped_story_t *mapped);
 void mapped_story_close(mapped_story_t *mapped);
+void mapped_story_drop_resident(mapped_story_t *mapped);
 
 #endif

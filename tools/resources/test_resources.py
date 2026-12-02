@@ -18,8 +18,10 @@ class ResourceTests(unittest.TestCase):
 
     def test_mapping_and_explicit_selection(self):
         pairs=build.declaration(self.manifest)
-        self.assertEqual(len(pairs['scene']),20)
-        self.assertEqual(len(self.manifest['resources']),43)
+        scenes=[r for r in self.manifest['resources'] if r['type']=='scene']
+        self.assertEqual(len(pairs['scene']),len(scenes))
+        # Each scene with its hotspot table, plus the story, the title and the music.
+        self.assertEqual(len(self.manifest['resources']),2*len(scenes)+3)
         self.assertNotIn((201,0),pairs['scene'])
         self.assertIn('WoHTitle.img',[r['id'] for r in self.manifest['resources']])
 
@@ -47,7 +49,7 @@ class ResourceTests(unittest.TestCase):
         music=[r for r in self.manifest['resources'] if r['type']=='music']
         self.assertEqual([r['id'] for r in music],['advent4.pcm'])
         codec,rate,samples=build.pcm_header(build.local(music[0]['path']))
-        self.assertEqual((codec,rate),(1,16000))
+        self.assertEqual((codec,rate),(1,11025))
         self.assertGreater(samples,0)
         # A second stream, or a music row that is not a .pcm, is refused.
         self.rejects(lambda m:m['resources'].append(dict(music[0],id='second.pcm')))

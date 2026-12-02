@@ -5,7 +5,6 @@
 #include "kos/gfx.h"
 #include "resources.h"
 #include "resource_names.h"
-#include "consumer.h"
 
 #include "resources_handles.h"
 /* The caches are the target's (Zephyr-80 Mk2 XMEM and views); the host
@@ -15,31 +14,29 @@
 #include "zones.h"
 #endif
 
-/* Read only by this source's code (PRIVATE=resources.c). The generated
- * bound is the largest declared WHT1 payload. */
+/* Read only by this source's code (PRIVATE=resources.c). */
 static kres_resource image;
 static const char *archive_path;
-static whs_table_t hotspots;
-static uint8_t hotspot_bytes[WOH_HOTSPOT_BYTES];
 /* The image read in steps (resources_step): its first byte past the KIMG
  * header, the bytes left. */
 static uint32_t step_left;
 
 #if WOH_CACHE
 /* The scene cache: one XMEM object of CACHE_UNITS 8 KiB pages, page 0 the
- * archive's scene table (WST1, tools/resources/build.py scene_table), then
- * slots of 5 pages.  A load reaches it through one view of the story zone
- * (kres_xload), opened and closed inside each step, so the zone shows
- * nothing of it between steps.  The catalog cache is an object of its
- * own.  Without either the reads are 256-byte kres_reads (the caller's
- * buffer) and the lookups binary searches of the catalog. */
+ * archive's scene table (WST1, tools/resources/build.py scene_table) and
+ * the hotspot areas, then the slots (scene_cache.c).  A load reaches it
+ * through one view of the story zone (kres_xload), shown only while a
+ * step's bytes are read, so the zone shows nothing of it between steps;
+ * the table and a hotspot record are whole loads (kres_xget).  The
+ * catalog cache is an object of its own, built in place through the
+ * story zone.  Without either the reads are 256-byte kres_reads (the
+ * caller's buffer) and the lookups binary searches of the catalog. */
 #define CACHE_UNITS 11u
-#define SLOT_AT 0x2000ul
-#define TABLE_HEADER 8u
+#define TABLE_AT_MOST 0x1800u
 static int cache, catalog;
 static struct kres_xload load;
 static struct kres_xspan catalog_span;
-static uint8_t loading, scenes, rooms;
+static uint8_t loading;
 #endif
 
 /* KRES permits short logical reads. Keep every borrowed buffer resident and
@@ -93,11 +90,10 @@ void resources_close(void)
     (void)kres_rclose(&resources_music_res);
     if (resources_music_archive.opened) (void)kres_close(&resources_music_archive);
     if (resources_archive.opened) (void)kres_close(&resources_archive);
-    memset(&hotspots, 0, sizeof(hotspots));
 #if WOH_CACHE
     if (cache > 0) (void)xfree((unsigned int)cache);
     if (catalog > 0) (void)xfree((unsigned int)catalog);
-    cache = catalog = 0; scenes = 0;
+    cache = catalog = 0;
 #endif
 }
 
@@ -105,7 +101,7 @@ int resources_cache(void)
 {
 #if WOH_CACHE
     cache = xalloc(CACHE_UNITS, KOS_XMEM_FLAG_UNITS);
-    return cache > 0 ? 0 : -1;
+    return cache > 0 ? cache : -1;
 #else
     return -1;
 #endif
@@ -115,27 +111,17 @@ int resources_catalog(void)
 {
 #if WOH_CACHE
     uint32_t bytes;
-    uint8_t header[TABLE_HEADER];
-    kres_resource table;
-    int result;
+    uint8_t magic[4];
     if (kres_catalog_bytes(&resources_archive, &bytes) < 0) return -1;
     catalog = xalloc((unsigned int)((bytes + 0x1FFFul) >> 13), KOS_XMEM_FLAG_UNITS);
     if (catalog < 1) { catalog = 0; return -1; }
-    catalog_span.handle = (unsigned int)catalog; catalog_span.base = 0;
-    if (kres_cache_catalog(&resources_archive, &kres_span_xmem, &catalog_span) < 0) return -1;
-    /* The scene table: one direct read into the cache's page 0. */
-    if (cache < 1 || kres_get(&resources_archive, WOH_SCENE_TABLE_RESOURCE, &table, KRES_OPEN_READ) < 0)
-        return -1;
-    result = table.used_bytes > SLOT_AT ? -1 :
-             kres_xload_begin(&load, &table, 0, table.used_bytes, (unsigned int)cache, 0,
-                              ZONE_STORY, 0);
-    if (result == 0) result = kres_load_step(&load.load, (uint16_t)table.used_bytes);
-    (void)kres_rclose(&table);
-    if (result != (int)table.used_bytes ||
-        xread((unsigned int)cache, 0, header, TABLE_HEADER) != TABLE_HEADER ||
-        memcmp(header, "WST1", 4u) ||
-        (uint16_t)(TABLE_HEADER + 3u * header[4] + 6u * header[5]) > table.used_bytes) return -1;
-    scenes = header[4]; rooms = header[5];
+    catalog_span.handle = (unsigned int)catalog; catalog_span.zone = ZONE_STORY;
+    if (kres_cache_catalog(&resources_archive, &kres_span_xview, &catalog_span) < 0) return -1;
+    /* The scene table: one load into the cache's page 0. */
+    if (cache < 1 ||
+        kres_xget(&resources_archive, WOH_SCENE_TABLE_RESOURCE, (unsigned int)cache, 0,
+                  TABLE_AT_MOST, ZONE_STORY) < 4 ||
+        xread((unsigned int)cache, 0, magic, 4) != 4 || memcmp(magic, "WST1", 4u)) return -1;
     return 0;
 #else
     return -1;
@@ -164,91 +150,72 @@ int resources_music(kos_reader_t *reader)
 #endif
 }
 
-/* 1 when the scene table lists (room, state), 0 when it does not, -1
- * without a table. */
-static int table_lists(uint16_t room, uint16_t state)
-{
-#if WOH_CACHE
-    uint8_t row[6], lo = 0, hi, mid, i;
-    if (!scenes) return -1;
-    if (room > 255u || state > 255u) return 0;
-    hi = rooms;
-    while (lo < hi) {
-        mid = (uint8_t)((lo + hi) >> 1);
-        if (xread((unsigned int)cache, (uint16_t)(TABLE_HEADER + 3u * scenes + 6u * mid), row, 6) != 6) return -1;
-        if (row[0] == room) {
-            for (i = 0; i < row[2]; ++i) {
-                uint8_t s[3];
-                if (xread((unsigned int)cache, (uint16_t)(TABLE_HEADER + 3u * (uint8_t)(row[1] + i)), s, 3) != 3)
-                    return -1;
-                if (s[1] == state) return 1;
-            }
-            return 0;
-        }
-        if (row[0] < room) lo = (uint8_t)(mid + 1u); else hi = mid;
-    }
-    return 0;
-#else
-    (void)room; (void)state;
-    return -1;
-#endif
-}
-
 /* The image's pixels follow in resources_step: from `at` in the cache
- * when there is one. */
-static void step_begin(uint32_t length, uint32_t at)
+ * when there is one.  1, or -1 when the cache's load cannot begin. */
+static int step_begin(uint32_t length, uint32_t at)
 {
     step_left = length;
 #if WOH_CACHE
     loading = cache > 0 &&
               kres_xload_begin(&load, &image, KIMG_HEADER_SIZE, length, (unsigned int)cache, at,
                                ZONE_STORY, KRES_XLOAD_KEEP) == 0;
+    if (cache > 0 && !loading) { step_left = 0; return -1; }
 #else
     (void)at;
 #endif
+    return 1;
 }
 
-int resources_scene(uint16_t room, uint16_t state)
+/* The pair's resource name with the extension `ext` ("img", "wht"). */
+static void scene_name(char *name, uint16_t room, uint16_t state, const char *ext)
 {
-    uint8_t name_length;
+    memcpy(name, "room-", 5u); name += 5u;
+    name = append_u16(name, room);
+    memcpy(name, "-state-", 7u); name += 7u;
+    name = append_u16(name, state);
+    *name++ = '.';
+    memcpy(name, ext, 4u);
+}
+
+int resources_scene(uint16_t room, uint16_t state, uint32_t at)
+{
     char resource_name[32];
-    char *name_end;
     struct kimg_header header;
-    kres_resource table;
-    int listed = table_lists(room, state), result;
+    int result;
     step_end();
-    memset(&hotspots, 0, sizeof(hotspots));
     (void)kres_rclose(&image);
-    if (!listed) return 0;
-    name_end = resource_name;
-    memcpy(name_end, "room-", 5u); name_end += 5u;
-    name_end = append_u16(name_end, room);
-    memcpy(name_end, "-state-", 7u); name_end += 7u;
-    name_end = append_u16(name_end, state);
-    memcpy(name_end, ".img", 5u);
+    scene_name(resource_name, room, state, "img");
     result = kres_get(&resources_archive, resource_name, &image, KRES_OPEN_READ);
-    if (result == -KOS_ENOENT && listed < 0) return 0;
+    if (result == -KOS_ENOENT) return 0;
     if (result < 0 ||
         read_full(&image, &header, KIMG_HEADER_SIZE) != KIMG_HEADER_SIZE ||
         memcmp(header.magic, "KIMG", 4u) || header.version != 1u ||
         header.mode != GFX_MODE_256x212_YJK_YAE || header.flags || header.palette_count ||
         header.width != 256u || header.height != 159u || header.payload_size != 40704ul ||
         image.used_bytes != 40720ul) return -1;
-    /* A missing or malformed optional interaction table disables hotspots;
-     * the image and normal keyboard/parser path remain available. */
-    /* The manifest enforces matching .img/.wht base names. */
-    name_length = (uint8_t)(name_end - resource_name + 4u);
-    memcpy(resource_name + name_length - 3u, "wht", 4u);
-    if (kres_get(&resources_archive, resource_name, &table, KRES_OPEN_READ) == 0) {
-        if (table.used_bytes <= sizeof(hotspot_bytes) &&
-            read_full(&table, hotspot_bytes, (uint16_t)table.used_bytes) == (int)table.used_bytes &&
-            whs_open(&hotspots, hotspot_bytes, (uint16_t)table.used_bytes) &&
-            !whs_matches(&hotspots, room, state))
-            memset(&hotspots, 0, sizeof(hotspots));
-        (void)kres_rclose(&table);
-    }
-    step_begin(40704ul, 0x2000ul);
-    return 1;
+    return step_begin(40704ul, at);
+}
+
+int resources_hotspots(uint16_t room, uint16_t state, uint16_t at)
+{
+#if WOH_CACHE
+    char resource_name[32];
+    int size;
+    if (cache < 1) return -1;
+    scene_name(resource_name, room, state, "wht");
+    size = kres_xget(&resources_archive, resource_name, (unsigned int)cache, at + 2u,
+                     WOH_HOTSPOT_BYTES, ZONE_STORY);
+    if (size < 0) size = 0;
+    return xwrite((unsigned int)cache, at, &size, 2) == 2 ? 0 : -1;
+#else
+    (void)room; (void)state; (void)at;
+    return -1;
+#endif
+}
+
+void resources_cancel(void)
+{
+    step_end();
 }
 
 int resources_title(void)
@@ -261,8 +228,7 @@ int resources_title(void)
         header.mode != GFX_MODE_256x212_YJK || header.flags || header.palette_count ||
         header.width != 256u || header.height != 212u || header.payload_size != 54272ul ||
         image.used_bytes != 54288ul) return -1;
-    step_begin(54272ul, 0x2000ul);
-    return 0;
+    return step_begin(54272ul, 0x2000ul) < 0 ? -1 : 0;
 }
 
 int resources_step(uint8_t *buffer, uint16_t max, const uint8_t **data)
@@ -272,9 +238,8 @@ int resources_step(uint8_t *buffer, uint16_t max, const uint8_t **data)
     if (!step_left) { step_end(); return 0; }
 #if WOH_CACHE
     if (loading) {
-        result = kres_load_step(&load.load, max);
-        if (result <= 0 || vopen(&load.view) < 0) { step_end(); return result < 0 ? result : -KOS_EIO; }
-        *data = load.load.dst - result;
+        result = kres_xload_show(&load, max, data);
+        if (result <= 0) { step_end(); return result < 0 ? result : -KOS_EIO; }
         step_left -= (uint16_t)result;
         return result;
     }
@@ -296,19 +261,4 @@ void resources_step_done(void)
         if (!step_left) step_end();
     }
 #endif
-}
-
-int resources_menu(menu_t *menu, uint16_t x, uint16_t y)
-{
-    whs_region_t region;
-    uint8_t i;
-    if (!whs_hit(&hotspots, x, y, &region)) return 0;
-    menu_open(menu, x, y, 0, menu->action_labels[0], menu->action_labels[1], menu->action_labels[2]);
-    menu->count = region.action_count;
-    for (i = 0; i < region.action_count; ++i) {
-        if (!whs_action(&hotspots, &region, i, menu->action_labels[i], 9u, menu->commands[i], 81u)) {
-            menu->open = 0; return 0;
-        }
-    }
-    return 1;
 }
