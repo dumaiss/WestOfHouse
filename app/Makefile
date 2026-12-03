@@ -2,6 +2,15 @@
 .DEFAULT_GOAL := all
 KOS_SDK_ROOT ?= ../../ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2
 KOS_BOARD ?= mk2
+ifneq ($(KOS_BOARD),mk2)
+$(error WestOfHouse requires KOS_BOARD=mk2)
+endif
+ifneq ($(shell cat "$(KOS_SDK_ROOT)/VERSION" 2>/dev/null),0.2.0 abi 1)
+$(error WestOfHouse requires KonaOS SDK 0.2.0 ABI 1)
+endif
+ifeq ($(shell sed -n '/^S kos_seg_start Ref/p' "$(KOS_SDK_ROOT)/lib/crt0.rel"),)
+$(error WestOfHouse requires the Mk2 SDK crt0)
+endif
 KOS_BUILD := build/target
 EXE_LIB_DIR := build/lib
 STORY ?= ../libzvm/build/ZORK1.Z3
@@ -14,15 +23,6 @@ KOS_READER_FULL_SOURCE ?= ../../ZephyrOS/user/sdk/src/reader_full.c
 # The VM's hot core calls the story and output callbacks through pointers.
 KOS_POINTER_MEMBERS_zvm :=
 include $(KOS_SDK_ROOT)/mk/kos.mk
-# Diagnostic builds: WOH_PROFILE=1 times each turn and records page-window
-# counts (PROF.BIN); ZVM_PROFILE=1 adds VM counters from libzvm.
-ifeq ($(WOH_PROFILE),1)
-EXE_CFLAGS += -DWOH_PROFILE=1
-endif
-ifeq ($(ZVM_PROFILE),1)
-EXE_CFLAGS += -DZVM_PROFILE=1
-endif
-VM_BUILD := build/optimized$(if $(filter 1,$(ZVM_PROFILE)),-profile,)
 VPATH := src:../libzvm/tests:../tools/scene-hotspots
 
 SOURCES := src/main.c src/game.c src/mapped_story.c src/mapped_story_page.asm src/mapped_story_run.c src/mapped_story_setup.c src/game_output.c src/render.c src/panel.c src/panel_edit.c src/menu.c src/resources.c src/resources_handles.c src/scene_cache.c ../tools/scene-hotspots/consumer.c src/zdyn.asm
@@ -54,9 +54,9 @@ build/assets/inputs.json build/assets/woh_bindings.h &: tools/prepare.py $(STORY
 $(woh_COBJS): Makefile $(wildcard src/*.h) gfx/gfx_border.h build/assets/woh_bindings.h ../build/assets/resource_names.h
 
 build/lib/libzvm.lib: FORCE
-	$(MAKE) -C ../libzvm library ZVM_BUILD=$(VM_BUILD) KOS_BOARD=$(KOS_BOARD) KOS_SDK_ROOT=$(abspath $(KOS_SDK_ROOT))
+	$(MAKE) -C ../libzvm library KOS_BOARD=$(KOS_BOARD) KOS_SDK_ROOT=$(abspath $(KOS_SDK_ROOT))
 	mkdir -p $(@D)
-	cp ../libzvm/$(VM_BUILD)/lib/libzvm.lib $@
+	cp ../libzvm/build/lib/libzvm.lib $@
 build/lib/libkres.lib: $(KOS_SDK_ROOT)/lib/libkres.lib
 	mkdir -p $(@D)
 	cp $< $@

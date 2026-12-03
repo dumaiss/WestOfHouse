@@ -67,23 +67,20 @@ C stack reservation and the VM's evaluation stack are separate resources.
 
 ## Build outputs
 
-Use `make` for the accepted optimized configuration or `make release` to force
-its settings explicitly. Deliver `build/ZVMTEST.EXE` and `build/libzvm.lib`;
-`build/SHA256SUMS` records their identity. Development variants selected with
-`make zvmtest ZVM_PROFILE=1` (or other configuration overrides) stay under
-`build/variants/` and cannot replace those artifacts. See `make help` and the
-[README](README.md) for configuration details.
+Use `make` or `make library` to build the Mk2 assembly archive at
+`build/lib/libzvm.lib`; its objects live under `build/target/libzvm/`.
+Host fixtures live under `build/host/`. `KOS_SDK_ROOT` selects an installation
+of SDK 0.2.0 ABI 1 for Mk2. See `make help` and the [README](README.md).
 
 ## Verification for implementation changes
 
 Use the commands in [README](README.md) to select the affected layer:
 
 1. `make test-cache` exercises cache boundaries, eviction and backend failures.
-2. `make test` exercises synthetic VM fixtures, builds the SDCC archive/application
-   and validates executable packing.
-3. `make test ZVM_PROFILE=1` covers the diagnostic configuration.
-4. Target story scripts and keyboard play check actual integration. Use the
-   existing SDK MAME runner, allowing for its startup prompt.
+2. `make test` exercises synthetic VM fixtures and builds the target archive.
+3. `make test-compact` compares the C execution paths and checks Z80 fetch.
+4. `make test-state-reporting` checks compiled-story state reporting.
+5. The [application checks](../app/README.md#checks) exercise target integration.
 
 For changes to packing, callbacks, assembly or stack usage, inspect the placement
 report, veneers, stack/BSS reservation and XMEM/bank resources after loading.

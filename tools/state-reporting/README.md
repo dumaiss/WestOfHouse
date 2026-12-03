@@ -1,8 +1,8 @@
 # ZIL state reporting
 
 The story computes its own `(HERE, WOH-STATE)` pair before normal command input.
-ZVMTest reads the two globals with the existing public `zvm_global()` API and
-prints numbers. The VM core has no dictionary, symbol lookup or reporting hook.
+The application reads the two globals with the public `zvm_global()` API
+and selects the matching scene. The VM core has no dictionary, symbol lookup or reporting hook.
 
 ## Build and play
 
@@ -11,23 +11,21 @@ and `tools/zapf`, and the existing exported KonaOS SDK:
 
 ```sh
 make -C libzvm story
-make -C libzvm run-state-zork
+make -C app
 ```
 
 The delivery bundle is:
 
 | File under `libzvm/build/` | Purpose |
 | --- | --- |
-| `ZVMTEST.EXE` | Accepted optimized test application |
-| `ZORK1.Z3` | Instrumented V3 story |
-| `ZORK1.WOH` | Matching compiled global bindings; deploy beside the story |
+| `ZORK1.Z3` | V3 story with room/state reporting |
+| `ZORK1.WOH` | Matching compiled global bindings |
 | `ZORK1.bindings.json` | Build-time indices and SHA256 identities |
-| `STATE-SHA256SUMS` | Checksums for the three runtime files |
+| `STATE-SHA256SUMS` | Checksums for the story and sidecar |
 
-`story` forces the accepted optimized application settings. Normal `make`
-still builds the library/application; `run-zork` still selects the original
-Infocom compiled fixture. Reporting and original runs use separate persistent
-SDK card directories so a reporting sidecar cannot leak into an original run.
+The application packages the story in `app/build/WestOfHouse/WOH.KPR`;
+`app/tools/prepare.py` validates the sidecar and generates binding headers.
+The deployment executable is `app/build/WestOfHouse/woh.exe`.
 
 `build_story.py` stages source copies under `build/state-reporting/`, runs the
 existing ZILf/ZAPF tools, and fixes the assembler serial for reproducibility.
@@ -62,8 +60,8 @@ normal command read in `gparser.zil` and Loud Room's separate command loop in
 `1actions.zil` call this shared routine. The latter change was explicitly
 approved. Ordinary turns finish gameplay and scheduled events before reaching
 the next parser read. Clarification reads that return through PARSER use the
-same path. Separate yes/no and end-of-game reads are unchanged: ZVMTest may
-print the cached pair there, but no resolver runs at those confirmation reads.
+same path. Separate yes/no and end-of-game reads use the cached pair; no resolver runs
+at those confirmation reads.
 
 `WOH-STATE` is appended after the game's globals, preserving the first three
 V3 status globals. The generated resolver writes only `WOH-STATE`, produces
@@ -73,36 +71,25 @@ no text and invokes no gameplay actions.
 
 `bindings.py` reads ZILf's actual `zork1_data.zap` `.GVAR` declaration order.
 ZAP allocates machine variables from 16; the public VM API takes their zero-based
-global-table indices. Neither index is guessed or embedded in ZVMTest.
+global-table indices. Neither index is guessed or embedded in application source.
 Recompiling regenerates bindings, including when global allocation changes.
 
 The 70-byte sidecar contains `WOH1`, one byte for each index, and the exact
-64-byte immutable story header. ZVMTest checks this header before VM startup
-can modify it, rejects invalid/truncated/oversized metadata, and reads both
-values only through the public API. Missing metadata permits ordinary stories;
-a present mismatched sidecar is a load error. Header matching detects mismatched
-bundles; it is not a full-story cryptographic check. The JSON/SHA256 manifests
-identify the complete files for deployment.
-
-The host adapter uses the existing immutable `kos_reader_t` source and resident
-buffers. It adds no function pointers, writable static initializers, native
-multiplication, mapper operations, XMEM objects or banking mechanism. Numeric
-printing occurs after the existing benchmark timer stops; reading the globals
-can affect caches used by the following command.
+64-byte immutable story header. `app/tools/prepare.py` rejects missing,
+invalid or mismatched metadata before generating the application's bindings.
+The JSON/SHA256 manifests identify the complete generated files.
 
 ## Verification
 
 ```sh
 make -C libzvm test-state-reporting
 make -C libzvm test
-python3 tools/state-reporting/run_target.py
+python3 app/tools/run_target.py --mode all
 ```
 
-The target runner uses the existing SDK/MAME executable and plugin. Its default
-paths match the sibling repositories; see `--help` for overrides. It runs a
-keyboard window-state sequence and paired baseline/instrumented ten-command
-benchmarks, recording traces under `build/state-reporting/`. `--no-build` reuses
-an already matching acceptance bundle. MAME may require its startup key.
+The application's target runner uses the SDK/MAME executable and plugin to
+exercise the packaged game. Its paths and prerequisites are documented in the
+[application guide](../../app/README.md#checks).
 
 The host tests compile real stories and run the unchanged C VM. Global-dependent
 and Dam combinations use controlled fixtures via public memory writes, including

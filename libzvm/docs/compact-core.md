@@ -26,10 +26,10 @@ make library KOS_SDK_ROOT=/path/to/mk2-sdk
 make test-compact KOS_SDK_ROOT=/path/to/mk2-sdk
 ```
 
-`library` builds the production archive; ordinary `make` also builds and
-publishes ZVMTEST. There is no execution-core selector. `ZVM_BUILD` can select
-an explicit output directory. `test-compact` links the test-only regression
-oracle and production core in one host process and compares them after each
+`library` and ordinary `make` build the Mk2 assembly archive at
+`build/lib/libzvm.lib`, with objects under `build/target/libzvm/`.
+`test-compact` links the C streaming core and test-only regression
+oracle under `build/host/` and compares them after each
 50-instruction slice, including
 PC, output, story bytes and stack/frame depths. It includes signed edge cases
 and a separate instruction-fetch assembly check. `ZORK_STORY` selects a story.
