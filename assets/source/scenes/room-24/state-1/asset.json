@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 24,
+  "state": 1,
+  "room_name": "MINE-ENTRANCE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "d6d0f1b1596605bb3301529362e67c86ac7fd0bc5fbe518a0c42e18f8ee089d3",
+      "reference": "d6d0f1b1596605bb3301529362e67c86ac7fd0bc5fbe518a0c42e18f8ee089d3",
+      "original": "0863731c9f204e5793ee7cc7962351080626bc43602ed40865e5c5c4c6ad9d21",
+      "hotspots": "9fa06bddbf74a3431bc543f6bd92e0587dfd206cb6d39f13674a90a41babf9ba",
+      "specification": "cb20b3d21cb5c79a5c70d3237f05ce2112c7379338162c332c0e5ce14321afaa",
+      "brief": "b31b5e4345751b3c40bba3842d4cae0ce89b755db91905b642e48db8726d8dba",
+      "provenance": "1c38ec5ad4cdec64226d283e8b262ff3ec05cf35be347a8ec332873a90a178ec"
+    }
+  }
+}

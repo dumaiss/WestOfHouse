@@ -1,0 +1,78 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "BAR",
+      "label": "Platinum",
+      "rect": [
+        36,
+        120,
+        75,
+        35
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine bar"
+        },
+        {
+          "label": "Take",
+          "command": "take bar"
+        }
+      ]
+    },
+    {
+      "object_id": "STAIRS",
+      "label": "Stairs",
+      "rect": [
+        104,
+        31,
+        97,
+        91
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine stairs"
+        },
+        {
+          "label": "Go up",
+          "command": "up"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "label": "W",
+      "rect": [
+        0,
+        74,
+        44,
+        45
+      ],
+      "actions": [
+        {
+          "label": "W",
+          "command": "west"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "label": "E",
+      "rect": [
+        212,
+        73,
+        44,
+        47
+      ],
+      "actions": [
+        {
+          "label": "E",
+          "command": "east"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

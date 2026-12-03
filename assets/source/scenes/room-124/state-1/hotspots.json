@@ -1,0 +1,68 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "STAIRS",
+      "label": "Stairs",
+      "rect": [
+        0,
+        21,
+        67,
+        103
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine stairs"
+        },
+        {
+          "label": "Up",
+          "command": "up"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "label": "East",
+      "rect": [
+        174,
+        21,
+        82,
+        117
+      ],
+      "actions": [
+        {
+          "label": "East",
+          "command": "east"
+        }
+      ]
+    },
+    {
+      "object_id": "BRACELET",
+      "label": "Bracelet",
+      "rect": [
+        84,
+        124,
+        45,
+        27
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine bracelet"
+        },
+        {
+          "label": "Take",
+          "command": "take bracelet"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-UP",
+      "status": "unseen",
+      "detail": "Source exit up to SMELLY-ROOM is not separately visible in this image."
+    }
+  ]
+}

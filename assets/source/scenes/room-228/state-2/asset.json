@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 228,
+  "state": 2,
+  "room_name": "LOWER-SHAFT",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "7c331128a41d867fe640d41bbc8f919abafa4940c61444251053f85a6fa46afd",
+      "reference": "7c331128a41d867fe640d41bbc8f919abafa4940c61444251053f85a6fa46afd",
+      "original": "553ee83e16b8087fe27c8c423e5aa00956834b5ad73c2dd271c00cf0976a0804",
+      "hotspots": "3896b3bfc75e0c5c72c108dce450ef0055adbb74218cd3381b0137bdef8e7621",
+      "specification": "b8764a072946ced5ff8a5bc8a16d16d9c1c1b0e2b03623d1fa05c5c65afb0a67",
+      "brief": "56d1a6b438ff380751765f0b0381e6af5683a95337c979d535af1aa2b31beebf",
+      "provenance": "16729eca8ca36019ce51c3b9439835891b40a84e945e5ad6686261e035335aad"
+    }
+  }
+}

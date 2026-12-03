@@ -1,0 +1,70 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "South passage",
+      "rect": [
+        0,
+        52,
+        58,
+        68
+      ],
+      "actions": [
+        {
+          "label": "SOUTH",
+          "command": "south"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "label": "Narrow east passage",
+      "rect": [
+        203,
+        43,
+        39,
+        74
+      ],
+      "actions": [
+        {
+          "label": "EAST",
+          "command": "east"
+        }
+      ]
+    },
+    {
+      "object_id": "SHAFT",
+      "label": "Shaft above",
+      "rect": [
+        103,
+        0,
+        52,
+        50
+      ],
+      "actions": [
+        {
+          "label": "LOOK UP",
+          "command": "look up"
+        }
+      ]
+    },
+    {
+      "object_id": "RAISED-BASKET",
+      "label": "Basket",
+      "rect": [
+        122,
+        0,
+        16,
+        35
+      ],
+      "actions": [
+        {
+          "label": "LOOK AT ",
+          "command": "look at basket"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

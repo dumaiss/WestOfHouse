@@ -1,0 +1,67 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "South path",
+      "rect": [
+        92,
+        26,
+        78,
+        50
+      ],
+      "actions": [
+        {
+          "label": "Go south",
+          "command": "south"
+        }
+      ]
+    },
+    {
+      "object_id": "LEAVES",
+      "label": "Leaves",
+      "rect": [
+        47,
+        84,
+        195,
+        65
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine leaves"
+        },
+        {
+          "label": "Look",
+          "command": "look under leaves"
+        },
+        {
+          "label": "Take",
+          "command": "take leaves"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "GRATE",
+      "status": "concealed",
+      "detail": "This state has leaf-covered ground and no visible grating or descent."
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "status": "uncertain",
+      "detail": "The image establishes a forest clearing but does not visually distinguish the east and west destinations."
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "status": "uncertain",
+      "detail": "The image establishes a forest clearing but does not visually distinguish the east and west destinations."
+    },
+    {
+      "object_id": "WHITE-HOUSE",
+      "status": "not_visible",
+      "detail": "The white house is not visible from this forest clearing."
+    }
+  ]
+}

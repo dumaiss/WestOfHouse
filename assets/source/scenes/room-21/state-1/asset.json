@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 21,
+  "state": 1,
+  "room_name": "LADDER-TOP",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "38040392d171ecb0edc3ea90d695ff86d888c532929e3c4a6c071cb46f01b705",
+      "reference": "38040392d171ecb0edc3ea90d695ff86d888c532929e3c4a6c071cb46f01b705",
+      "original": "342ccbc72fc1dd625b0e5a6ef43d6c4e07ac92de1ade7feaccf242c4b3cd94a7",
+      "hotspots": "39f89ac94c1a9cd1fee10e771ac9d71aa0dd9b7e5594445b070e356a15fa57d1",
+      "specification": "559d31bea3af2df9f6ad0c29dcb8b27bdd48d77f2f2337542c44575d1799e0ac",
+      "brief": "adca6e6bb2ad9bec18afe50319fc308c0c1828a7b972a3f3a1673153a71ecc48",
+      "provenance": "80ca84df64acead29e843b1a84cfffdbb0f71fe04b119c1a7aba23c6a720ed8b"
+    }
+  }
+}

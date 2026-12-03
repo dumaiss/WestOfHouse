@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 88,
+  "state": 1,
+  "room_name": "UP-A-TREE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "4fcde3dcea0c1773be586e59a46076e4348f6fc7915b581c3ff78f326da73701",
+      "reference": "4fcde3dcea0c1773be586e59a46076e4348f6fc7915b581c3ff78f326da73701",
+      "original": "bd8cdd543a8f850dcb167b632ca2d2b1a4a51e19dac0657f563c6257a91510d0",
+      "hotspots": "1a237e714688412d927e6a0751d0f2d867301397b7a4947fae1c59c2611851ee",
+      "specification": "5b67da4c9d5f2ad0ae83f72cf14acff165d3fcb4fdf46ed77cbd15ae7952248d",
+      "brief": "d8d83248b87ef1da19bd74907467cf15f1fe3705a4e78c3df0c95ac70b6cbf33",
+      "provenance": "0103bce64d2eabb3f588de3268cd1025192be816bde078341d7c812bf8bdbe35"
+    }
+  }
+}

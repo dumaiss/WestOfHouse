@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 26,
+  "state": 1,
+  "room_name": "CLIFF-MIDDLE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "ea1c28534a18057499130081b8f818de72e834ffcc6e4dd020aeec10be35c4f3",
+      "reference": "ea1c28534a18057499130081b8f818de72e834ffcc6e4dd020aeec10be35c4f3",
+      "original": "d40448ecd801b49bd87fcc2ea52e29b66132b9c88b61140bea65574ad7b13124",
+      "hotspots": "efaebe4e8bfa528b728f1588b94f20f9742e08727721cde71ffbceeb01597bd4",
+      "specification": "9eb28ba364a5dbb57c8f38fa84da8d3804d1303cf39bf059ad0c47dede328c7e",
+      "brief": "086835ce49e5fc39cba400a4d00cc73eef7cadb3162054d62b19af31f4565600",
+      "provenance": "aba8ec44e91402017c2305cdb7b262f6f7228d5dd00ae61107f6f0072f79c32d"
+    }
+  }
+}

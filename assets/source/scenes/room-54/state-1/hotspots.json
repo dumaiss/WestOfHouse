@@ -1,0 +1,26 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [],
+  "unresolved": [
+    {
+      "object_id": "EXIT-EAST",
+      "status": "uncertain",
+      "detail": "Source defines exit east to MAZE-9, but no camera-facing location is established by the art; no directional hotspot is assigned."
+    },
+    {
+      "object_id": "EXIT-DOWN",
+      "status": "uncertain",
+      "detail": "Source defines exit down to MAZE-12, but no camera-facing location is established by the art; no directional hotspot is assigned."
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "status": "uncertain",
+      "detail": "Source defines exit south to MAZE-10, but no camera-facing location is established by the art; no directional hotspot is assigned."
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "status": "uncertain",
+      "detail": "Source defines exit west to MAZE-11, but no camera-facing location is established by the art; no directional hotspot is assigned."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/maze-scenes-followup-20261202/originals/round-room-lit.png",
+      "sha256": "ead80a22326d912c6d68c09d4a24d15df76020cc5d4193a5abf172c448cbc75a",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/artwork-completion-20261201/hotspots/scenes/room-107-state-1.json",
+    "sha256": "9857341ab58032f2af3bd8d1e718f747ce38b688a0c5064b6a2632547d563903"
+  },
+  "grounding": {
+    "scene_file": "vendor/infocom-zork1/1dungeon.zil",
+    "scene_sha256": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/ROUND-ROOM/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766"
+    }
+  },
+  "localization": {
+    "method": "Reuse the approved final-crop geometry and saved observations; bind positive compiled IDs. The only command correction is PUTTY -> supported GUNK.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/observations.json",
+    "observations_sha256": "5d817406ee3f7e199cbea0aa81c14855a33457a5f058dfed3b4f378396ab718d"
+  },
+  "hotspots": [],
+  "observations": {
+    "image_sha256": "5c99acc2194bffae81c0374a7da713c5bbe829cc982725f4a25d0cb568048ed3",
+    "hotspots": [],
+    "unresolved": [],
+    "reused_from": "git:woh-pre-asset-cleanup:assets/review/maze-scenes-followup-20261202/hotspots/round-room-lit.json",
+    "reused_source_sha256": "2e19faf67b4780bc253f03f03b25e631abb1d6637f538df473e14f51187e4322"
+  }
+}

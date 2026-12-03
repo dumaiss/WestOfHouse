@@ -1,0 +1,238 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/dome-temple-core-20261130/originals/room-105-state-2.png",
+      "sha256": "12c4f967de1c1772e7cd3a3d20570eb48e41f46feca516c232d353f058563015",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/dome-temple-core-20261130/hotspots/scenes/room-105-state-2.json",
+    "sha256": "a2855b91c0738becbd87a30b02face1997df797181b3e368652084f4b9030474"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/torch-room.scene.json",
+    "scene_sha256": "65ea1e51b79270b4317187ce7834d30b3421bde5426f16e136f63a8972171b75",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/TORCH-ROOM/states/2.json"
+  },
+  "localization": {
+    "method": "Vision inspection of selected original and final 256x159 preview.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/hotspots/observations.json"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "PEDESTAL",
+      "confidence": "high",
+      "background": false,
+      "basis": "White marble pedestal centered in the room.",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-PEDESTAL"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-PEDESTAL"
+          ],
+          "parser_source": {
+            "kind": "source_object_verb"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "TORCH",
+      "confidence": "high",
+      "background": false,
+      "basis": "Small flaming ivory torch stands on the pedestal; clearly visible in the final crop.",
+      "provenance": {
+        "pointer": "/scene/objects/1",
+        "source_refs": [
+          "SRC-OBJECT-TORCH"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-TORCH"
+          ],
+          "parser_source": {
+            "kind": "source_object_verb"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-TORCH"
+          ],
+          "parser_source": {
+            "kind": "source_object_verb"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-DOWN",
+      "confidence": "high",
+      "background": false,
+      "basis": "Prominent doorway and descending stair are visible on the right.",
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-TORCH-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-TORCH-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "84276f66bb62e3b47f3e0fe50a1fc607d77c7462675512cadd550db830336f5f",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "PEDESTAL",
+        "label": "Pedestal",
+        "rect": [
+          110,
+          101,
+          37,
+          52
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "White marble pedestal centered in the room."
+      },
+      {
+        "id": "h2",
+        "object_id": "TORCH",
+        "label": "Torch",
+        "rect": [
+          124,
+          82,
+          9,
+          21
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Small flaming ivory torch stands on the pedestal; clearly visible in the final crop."
+      },
+      {
+        "id": "h3",
+        "object_id": "EXIT-DOWN",
+        "label": "Down",
+        "rect": [
+          181,
+          68,
+          53,
+          82
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Prominent doorway and descending stair are visible on the right."
+      }
+    ]
+  },
+  "generation": {
+    "asset_key": "room-105-state-2",
+    "room": "TORCH-ROOM",
+    "runtime_room": 105,
+    "runtime_state": 2,
+    "symbolic_state": "LOOK-4703A4F94993",
+    "operation": "precise-object-edit",
+    "image_call": 10,
+    "tool": "imagegen.imagegen",
+    "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-a71aff85-e9e9-45d0-8496-9f9b728640b7.png",
+    "selected_original": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/originals/room-105-state-2.png",
+    "original_sha256": "12c4f967de1c1772e7cd3a3d20570eb48e41f46feca516c232d353f058563015",
+    "prompt_file": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/prompts/room-105-state-2.md",
+    "prompt_sha256": "2a2751c9edafa6da028108b0825e2df3e56661f6f616650a68bb0dbbb15c0878",
+    "source_spec": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/TORCH-ROOM/states/2.json",
+    "source_phase1_prompt": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/TORCH-ROOM/prompts/2.md",
+    "reference_roles": [
+      {
+        "path": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/originals/room-105-state-1.png",
+        "role": "edit target; remove rope only"
+      }
+    ],
+    "edit_target": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/originals/room-105-state-1.png",
+    "status": "approved",
+    "original_dimensions": [
+      1589,
+      990
+    ],
+    "crop_box": [
+      0,
+      2,
+      1589,
+      988
+    ],
+    "rgb_preview_path": "git:woh-pre-asset-cleanup:assets/review/dome-temple-core-20261130/previews/rgb/room-105-state-2.png",
+    "rgb_preview_sha256": "84276f66bb62e3b47f3e0fe50a1fc607d77c7462675512cadd550db830336f5f",
+    "rgb_preview_dimensions": [
+      256,
+      159
+    ],
+    "yjk_path": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/kimg-yjk/room-105-state-2.img",
+    "yjk_sha256": "db753e53147329f648759b1c51f1fdf7ac3523b6f6ed6200b4654170b7ab4f0e",
+    "yjk_preview_path": "git:woh-pre-asset-cleanup:assets/review/dome-temple-core-20261130/previews/yjk/room-105-state-2.png",
+    "yjk_preview_sha256": "0376f50adb03d94bd355ac1d559cbf6a7b330e6f80f17f584dae66700bbbf082",
+    "yae_path": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/kimg-yae/room-105-state-2.img",
+    "yae_sha256": "f8823815372d2e42dcf83fda50f92678822b219e7ba5a354f196615d710b3401",
+    "yae_preview_path": "git:woh-pre-asset-cleanup:assets/review/dome-temple-core-20261130/previews/yae/room-105-state-2.png",
+    "yae_preview_sha256": "eb57e9089dd2b3930cb3cfd538295b90805ab5331df2b25dbd1a8f10d07019cc",
+    "encoder": "ZephyrOS tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_options": {
+      "size": "256x159",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    "generation_history": [
+      {
+        "call": 9,
+        "output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-4b30fa1b-e093-4249-b060-6145a378973f.png",
+        "prompt": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/prompts/attempts/room-105-state-2-call-4.md",
+        "disposition": "revised; omitted the source-described flaming ivory TORCH on the pedestal"
+      },
+      {
+        "call": 10,
+        "output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-a71aff85-e9e9-45d0-8496-9f9b728640b7.png",
+        "prompt": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/prompts/room-105-state-2.md",
+        "disposition": "selected; canonical flaming ivory torch is present"
+      }
+    ],
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/hotspots/scenes/room-105-state-2.json",
+    "hotspot_sha256": "a2855b91c0738becbd87a30b02face1997df797181b3e368652084f4b9030474",
+    "hotspot_binary": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/hotspots/binary/room-105-state-2.wht",
+    "hotspot_binary_sha256": "829fd648324f7640948bfd28af42ed9dba9b088d0d2ea74ba5c13c84f381102c"
+  }
+}

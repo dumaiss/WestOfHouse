@@ -1,3 +1,0 @@
-Use case: precise-object-edit
-Asset type: derived state of the same Dam Room illustration.
-Image 1 is the selected closed-gates high-water anchor, room-215-state-8. Change only: Lower the reservoir to a visibly low level, showing exposed wet rock/structure at the banks and that the water is rising from low. Turn the green bubble off. Keep the sluice gates closed and preserve overflow over the crest. Preserve the exact camera, crop, dam silhouette, reservoir outline, sluice locations, control panel, bolt, bubble position, paths, scramble, materials, lighting direction and overall palette. No text, invented machinery, added props, or collage. Return one complete independent illustration with all changed features readable at the 256x159 crop.

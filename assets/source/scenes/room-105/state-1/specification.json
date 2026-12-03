@@ -1,0 +1,116 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "TORCH-ROOM",
+  "title": "Torch Room",
+  "runtime_room": 105,
+  "runtime_state": 1,
+  "symbolic_state": "LOOK-42D6C3BB6AB5",
+  "condition": {
+    "ref": "DOME-FLAG",
+    "ne": false
+  },
+  "extracted_states": [
+    {
+      "id": "LOOK-STATE-1",
+      "condition": {
+        "op": "source_expression",
+        "expression": ",DOME-FLAG"
+      },
+      "source_refs": [
+        "SRC-ROOM-TORCH-ROOM",
+        "SRC-ROUTINE-TORCH-ROOM-FCN"
+      ],
+      "method": "equivalent_static_predicate_and_matching_presentation_text"
+    }
+  ],
+  "description_ids": [
+    "M-LOOK-1"
+  ],
+  "canonical": [
+    {
+      "text": "This is a large room with a prominent doorway leading to a down\nstaircase. Above you is a large dome. Up around the edge of the\ndome (20 feet up) is a wooden railing. In the center of the room\nsits a white marble pedestal.",
+      "pointer": "/scene/descriptions/0/text/0",
+      "source_refs": [
+        "SRC-ROOM-TORCH-ROOM",
+        "SRC-ROUTINE-TORCH-ROOM-FCN"
+      ]
+    },
+    {
+      "text": "A piece of rope descends from the railing above, ending some\nfive feet above your head.",
+      "pointer": "/scene/descriptions/0/text/1",
+      "source_refs": [
+        "SRC-ROOM-TORCH-ROOM",
+        "SRC-ROUTINE-TORCH-ROOM-FCN"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "This is a large room with a prominent doorway leading to a down\nstaircase. Above you is a large dome. Up around the edge of the\ndome (20 feet up) is a wooden railing. In the center of the room\nsits a white marble pedestal.",
+    "A piece of rope descends from the railing above, ending some\nfive feet above your head."
+  ],
+  "required_visible_objects": [
+    "PEDESTAL"
+  ],
+  "artistic": {
+    "continuity": [
+      "DOME-TEMPLE"
+    ],
+    "camera": "Stand near the lower doorway looking up enough to include the dome railing.",
+    "composition": "Center the white marble pedestal within the large room and align upper wood railing with the dome view, 20 feet overhead; handle rope variants explicitly.",
+    "lighting_palette": "Low cool stone fill, ivory pedestal and source-supported torch glow only.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "A rope from the upper railing ends about five feet above the viewer; preserve the torch-room architecture.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [
+      "This is a large room with a prominent doorway leading to a down\nstaircase. Above you is a large dome. Up around the edge of the\ndome (20 feet up) is a wooden railing. In the center of the room\nsits a white marble pedestal."
+    ],
+    "artistic": {
+      "continuity": [
+        "DOME-TEMPLE"
+      ],
+      "camera": "Stand near the lower doorway looking up enough to include the dome railing.",
+      "composition": "Center the white marble pedestal within the large room and align upper wood railing with the dome view, 20 feet overhead; handle rope variants explicitly.",
+      "lighting_palette": "Low cool stone fill, ivory pedestal and source-supported torch glow only.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [
+    "A piece of rope descends from the railing above, ending some\nfive feet above your head."
+  ],
+  "reference": null,
+  "asset_key": "room-105-state-1",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/torch-room.scene.json",
+    "scene_sha256": "65ea1e51b79270b4317187ce7834d30b3421bde5426f16e136f63a8972171b75",
+    "runtime_source": {
+      "file": "1actions.zil",
+      "line": 1019,
+      "expression": "(<EQUAL? .RARG ,M-LOOK> <TELL \"This is a large room with a prominent doorway leading to a down\\nstaircase. Above you is a large dome. Up around the edge of the\\ndome (20 feet up) is a wooden railing. In the center of the room\\nsits a white marble pedestal.\" CR> <COND (,DOME-FLAG <TELL \"A piece of rope descends from the railing above, ending some\\nfive feet above your head.\" CR>)>)"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+  },
+  "unresolved": []
+}

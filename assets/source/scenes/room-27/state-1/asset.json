@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 27,
+  "state": 1,
+  "room_name": "CANYON-BOTTOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "16a50b7ae54cd5a99166f1a16114deb171331db6346b81657de26d9dec33b6b5",
+      "reference": "16a50b7ae54cd5a99166f1a16114deb171331db6346b81657de26d9dec33b6b5",
+      "original": "828dfe29d65c17ee907418e5d0264e4b5d080b7d8bd4ee273741dd647209c2c5",
+      "hotspots": "4247ff05886cb4edf49962331e56b37a35161875666981f427ebaecb7bfa6d00",
+      "specification": "d54b2f0203819d2ed3edc0b4e1635de9ffc573aac1382f09c422a6af767ac618",
+      "brief": "a46d2028c55c88375382cbb6247b5f1d2bd15e7b351fa9932300d4d6a676cfb0",
+      "provenance": "295619b1c0b444a4d7caae61813d270e1722bc7456bd73c53a1ad9815b45d88a"
+    }
+  }
+}

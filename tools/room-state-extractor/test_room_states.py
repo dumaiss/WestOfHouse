@@ -284,7 +284,7 @@ class CorpusTests(unittest.TestCase):
         cls.source = Source(ROOT / 'vendor/infocom-zork1')
 
     def test_sandy_cave_acceptance_and_asset_mapping(self):
-        dictionary, report, mapping = build(self.source, ['SANDY-CAVE'], ROOT / 'assets/source/scene-facts')
+        dictionary, report, mapping = build(self.source, ['SANDY-CAVE'], ROOT / 'build/assets/facts')
         room = dictionary['rooms'][0]
         self.assertEqual('ready', room['status'])
         self.assertIn('source_proof', room['recognition_domain'])
@@ -300,7 +300,7 @@ class CorpusTests(unittest.TestCase):
         self.assertTrue(report['rooms'][0]['validation']['ready'])
 
     def test_real_single_state_and_conditional_description(self):
-        dictionary, report, _ = build(self.source, ['ATLANTIS-ROOM', 'DAM-ROOM'], ROOT / 'assets/source/scene-facts')
+        dictionary, report, _ = build(self.source, ['ATLANTIS-ROOM', 'DAM-ROOM'], ROOT / 'build/assets/facts')
         single = next(r for r in dictionary['rooms'] if r['id'] == 'ATLANTIS-ROOM')
         self.assertEqual([], single['observe'])
         self.assertEqual('ready', single['status'])
@@ -378,7 +378,7 @@ class CorpusTests(unittest.TestCase):
 
     def test_optional_legacy_comparison_cannot_affect_recognition(self):
         plain = build(self.source, ['SANDY-CAVE', 'ATLANTIS-ROOM'])
-        legacy = build(self.source, ['SANDY-CAVE', 'ATLANTIS-ROOM'], ROOT / 'assets/source/scene-facts')
+        legacy = build(self.source, ['SANDY-CAVE', 'ATLANTIS-ROOM'], ROOT / 'build/assets/facts')
         self.assertEqual(plain[:2], legacy[:2])
         self.assertIsNone(plain[2])
         self.assertTrue(any(r['issues'] for r in legacy[2]['rooms']))
@@ -404,8 +404,8 @@ class CorpusTests(unittest.TestCase):
     def test_full_corpus_is_deterministic(self):
         rooms = sorted(self.source.index['ROOM'])
         self.assertEqual(110, len(rooms))
-        a = build(self.source, rooms, ROOT / 'assets/source/scene-facts')
-        b = build(self.source, list(reversed(rooms)), ROOT / 'assets/source/scene-facts')
+        a = build(self.source, rooms, ROOT / 'build/assets/facts')
+        b = build(self.source, list(reversed(rooms)), ROOT / 'build/assets/facts')
         self.assertEqual(a, b)
         self.assertEqual(110, a[1]['summary']['rooms_processed'])
         self.assertEqual(a[1]['summary']['rooms_not_ready'], 0)

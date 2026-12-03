@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 107,
+  "state": 2,
+  "room_name": "ROUND-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "../../../shared/darkness.png",
+    "reference": "../../../shared/darkness.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "reference": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "original": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "hotspots": "73d4822cdfde28be03a66f393f662ee750edfb1584315cc365ea71bfce8dd28d",
+      "specification": "331870d8c9fb013a405cc1695fbf14e6dbdd5296ac61a3763e880ba33545fbd1",
+      "brief": "83d0bc362f579b9d23b352717c8985abf0c8cd33694ee8f3b0ecaf3dedecb508",
+      "provenance": "12db3653218a23db2323873f12d7fc46daa89036669938cb35d98c59f510dc05"
+    }
+  }
+}

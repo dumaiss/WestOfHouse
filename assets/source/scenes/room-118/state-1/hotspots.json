@@ -1,0 +1,32 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "COAL",
+      "label": "Coal",
+      "rect": [
+        95,
+        111,
+        62,
+        24
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine coal"
+        },
+        {
+          "label": "Take",
+          "command": "take coal"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-NORTH",
+      "status": "unseen",
+      "detail": "The source north exit to LADDER-BOTTOM lies behind the camera or is concealed by the dead-end framing."
+    }
+  ]
+}

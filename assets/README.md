@@ -1,171 +1,159 @@
-# West of House assets
+# Assets
 
-`manifests/resources.json` is the authoritative package selection. KRES uses
-flat, case-sensitive, opaque names, not directories. The build stages only
-these declared names before calling the SDK's `kres pack`.
+The game selects 205 scene/state pairs across 110 rooms. Each pair has an image
+and a hotspot table; story, title and background music complete the 413-resource
+selection. The archive also contains the generated `scenes.tbl` lookup table.
+
+## Ownership
 
 ```
 assets/
-  manifests/resources.json       Package names, types, pairs and dependencies
+  catalog/
+    game.json                 Explicit scene IDs and title/music/story records
+    recipes.json              Shared image encoding and native-copy recipes
+    preload.json              Room/state order, prefetch and endgame policy
   source/
-    scene-facts/                 Rebuildable scene_facts_v1 extraction
-    art-direction/               Phase 1 world/room/state specs and prompts
-    white-house/                 Original pilot selections and provenance
-    white-house-completion/      Approved 20-state selection and generation records
-    hotspots/scenes/             Editable Phase 2B rectangular annotations
-    ui/WoHTitle.png              Original title source
-  runtime/
-    story/zork1.z3               Exact instrumented story bytes
-    scenes/room-*-state-*.img     205 complete 256×159 YJK+YAE KIMG scenes
-    hotspots/room-*-state-*.wht   Twenty WHT1 action/hit tables
-    ui/WoHTitle.img              Existing 256×212 YJK title (unchanged)
-  review/
-    art-direction/               Phase 1 validation and readiness review
-    white-house/                 RGB/YJK previews, sheets, conversion reports
-    hotspots/                    Overlays, sheets and acceptance evidence
-    migration.json               Move inventory and binary preservation hashes
+    scenes/room-R/
+      room.json               Shared room description and artistic context
+      state-S/
+        asset.json            Identity, inputs, recipe and reviewed input hashes
+        image.png             Exact RGB 256x159 conversion input
+        original.png          Selected original illustration
+        reference.png         Annotated PNG, only when distinct from image.png
+        hotspots.json         Editable rectangles, labels and parser commands
+        specification.json    State presentation and artistic constraints
+        brief.md              Editable illustration brief
+        provenance.json       Origin, source grounding and localization rationale
+    shared/                   Inputs explicitly shared by scene records
+    style/                    World style guide and continuity constraints
+    ui/title/                 Original PNG and authoritative native title IMG
+    music/background/         Authoritative playback PCM and 16 kHz master
+    story/asset.json           References to the existing story build
 ```
 
-The original White House runtime collection is selected by
-`source/white-house-completion/manifest.json`: 20 room/state pairs covering the
-house exterior, Kitchen, Attic, Living Room and Cellar. Attic and Cellar each
-have state 1 lit and state 2 pitch black, with empty dark-state hotspot tables.
-The eight Living Room variants preserve the underlying environment. All source
-PNGs, exact prompts and reference relationships remain in their named source
-collections. The package also includes the title, matching story and background
-music. An additional 142 approved scene/state pairs are selected in `source/completed-scenes-package-20261201/manifest.json`, for 162 pairs total. The seven goal-generated pairs formerly awaiting review were approved under the user’s explicit assumption; unresolved rooms remain outside the pack. Historical unbound concept files remain generation provenance only.
-The earlier `docs/west_of_house_256x144.g7` is a historical G0 fixture, retained
-for its earlier acceptance records; the current build does not consume it.
+`asset.json` paths are relative to its folder and must stay inside
+`assets/source`. Shared inputs use explicit relative paths. Shared images never
+merge scene identities or hotspot tables. KRES keys remain flat and
+case-sensitive: `room-R-state-S.img` and `.wht`.
 
-## Build, inspect and deploy
+The story owns room/state IDs. `generated-room-states/room-states.yaml`, its
+state-reporting generator and the compiled ZIL object symbols establish those
+identities; asset metadata cannot invent another state or assign state zero.
 
-From the repository root:
+`game.json` owns selection only. Scene records own input paths and review;
+`hotspots.json` owns geometry and menus; the specification and brief describe
+the intended appearance; provenance explains origin and source grounding.
+Preload policy owns order and deferred scenes. Native hashes, sizes, aliases,
+archive declarations and validation reports are generated under `build/assets`.
+
+## Build and inspect
+
+Use Python 3.10+, Pillow, jsonschema, the ZILf/ZAPF tools and the current Mk2 SDK:
 
 ```sh
+python3 -m pip install -r tools/assets/requirements.txt
+make -C ../ZephyrOS sdk BOARD=mk2
+make -C libzvm story
+python3 tools/assets/asset.py list --json
+python3 tools/assets/asset.py inspect room-180-state-1
+python3 tools/assets/asset.py validate
 make -C app
-../ZephyrOS/build/kos-sdk-0.2.0/tools/kres list app/build/WestOfHouse/WOH.KPR
-../ZephyrOS/build/kos-sdk-0.2.0/tools/kres verify app/build/WestOfHouse/WOH.KPR
-make -C app test
-python3 -m unittest discover -s tools/resources -p 'test_*.py'
+python3 tools/assets/asset.py review room-180-state-1
 ```
 
-Use only `app/build/WestOfHouse/woh.exe` and `WOH.KPR` for deployment.
-Put the executable in `/bin`; put the archive in the game/document directory.
-`cd /games/kona` then `woh` opens `WOH.KPR` in that CWD. Alternatively pass
-an archive pathname: `woh /games/kona/WOH.KPR`. No loose `.z3`, `.WOH`, scene
-or hotspot files are needed on the target. Names inside KRES are not 8.3 paths;
-the physical archive name is 8.3.
+`build/assets/runtime` contains generated native scenes, hotspots, story, title
+and music. Previews, resource declarations, fingerprints and validation reports
+are beside it. Application binding headers stay in `app/build/assets`. The
+complete deployment is `app/build/WestOfHouse/{woh.exe,WOH.KPR,SHA256SUMS}`.
 
-The title waits for a key, then WOH starts the archived story. Exact room/state
-pairs select images and their tables. Unsupported pairs show a blank scene
-and have no hotspots. Missing/bad hotspot tables disable mouse actions but
-leave the image and keyboard usable. No state fallback or invented mapping
-is applied. Smallest containing rectangle wins, with authored order breaking
-ties; menu actions submit their full command to the normal story parser.
+Normal builds never generate illustrations, regenerate annotations or overwrite
+authored inputs. They compile the reviewed RGB pixels using the shared BOX /
+optimized YJK+YAE recipe, serialize annotations and verify every extracted KRES
+payload. A second unchanged build preserves output bytes and modification times.
 
-## Rebuild without generating artwork
+The title's `title.img` and music's `playback-11025.pcm` are authoritative native
+inputs. Their exact original conversion recipes are not established. Preserve
+both the title PNG and music master; changing those alone does not rebuild the
+native input. Native replacement requires conversion, playback review and
+updated approval hashes. The master is not an orphan playback resource.
+
+## Add an asset
+
+1. Establish the room/state in the story's existing recognition dictionary and
+   rebuild the story. Use its compiled room number and assigned local state.
+2. Create the corresponding `source/scenes/room-R/state-S` folder, following the
+   scene and hotspot schemas under `schemas/`. Supply the selected original,
+   final RGB 256x159 input, current brief/specification and provenance. Record
+   uncertainty explicitly; do not fabricate invisible objects or rectangles.
+3. Author hotspots against the final pixels. Add the scene ID to `game.json`
+   and the room/state and prefetch references to `preload.json`. The validator
+   requires complete coverage of the story's assigned states.
+4. Inspect the image and annotated review preview, confirm parser commands in
+   normal play, and record review with `approve` as described below. Build and
+   test the complete archive before deployment.
+
+## Modify an asset
+
+Edit the local image, original, brief, specification or annotations. A change to
+any reviewed input makes validation fail until reviewed again. If pixels change,
+review every rectangle and action against the new image. Set `reference` to the
+new coordinate PNG in the scene record; normally both `image` and `reference`
+name `image.png`. A separate reference preserves the exact annotated PNG hash
+embedded in WHT1 when image conversion and reviewed PNG files differ.
 
 ```sh
-python3 tools/resources/build.py --rebuild-images
-python3 tools/scene-images/build_previews.py
-python3 tools/scene-images/verify_pilot.py
-python3 tools/scene-hotspots/validate.py
+python3 tools/assets/asset.py review room-180-state-1
+python3 tools/assets/asset.py approve room-180-state-1 --reviewer 'Name' --note 'Image, rectangles and commands inspected'
+python3 tools/assets/asset.py validate
+make -C app
 ```
 
-The normal build hashes each source, recipe, Pillow version and SDK encoder.
-Only missing/stale scene conversions are rebuilt. Hotspot binaries are
-compiled from the editable source manifests, not regenerated annotations.
-The recorded crop and BOX resize are reused; the encoder is unchanged.
-Review previews/contact sheets are explicit developer commands, not game
-build outputs. `--rebuild-images` rebuilds YJK+YAE payloads, not illustrations.
-The YJK review command uses the sibling encoder/decoder retained from Phase 2.
+`approve` records supplied human/agent review; it does not perform visual review.
+Do not use it merely to suppress a hash failure. All authored input hashes belong
+in the record's approval, rather than in a second immutable collection manifest.
+Use the aliases `title` and `music` with `inspect`, `review` and `approve` for
+native inputs; approval records the same explicit review and input hashes. The
+`story` alias is inspected through its build references. Style and shared room guidance are authored context, not generated data.
 
-Generated C names in `app/build/assets/resource_names.h` come from the same
-manifest; there is no second manually maintained ID registry. Reports and
-catalog listings are in `app/build/assets`. Package verification unpacks the
-archive with the SDK tool and compares every payload to its declared file.
+Rectangles are `[x,y,width,height]`, half-open, in final 256x159 coordinates.
+The smallest region wins; authored order breaks equal-area ties. Multiple
+rectangles may refer to the same parser object. Labels/actions obey WHT1 bounds:
+at most 12 regions, 1–3 actions, 8-byte action labels, 80-byte lowercase commands.
+Commands are ordinary parser input; the asset pipeline does not implement game
+logic. Dark scenes can have empty hotspot arrays.
 
-## Add or update a scene/state
+## Remove an asset
 
-1. Establish the existing runtime room/state mapping first; do not make image
-   states for movable props or micro-details. Rebuild source facts with
-   `python3 tools/scene-extractor/extract_scenes.py --validate`, then Phase 1
-   with `python3 tools/scene-art/generate.py` when its inputs change.
-2. Keep source artwork, original prompt/request and generation/reference hashes
-   under `source/white-house` (or another named collection). Never overwrite
-   a source PNG during conversion. Update the selected image manifest and crop.
-3. Review final 256×159 geometry. Edit `source/hotspots/scenes/<key>.json` and
-   the corresponding reviewed vision observations in the selected collection
-   (`source/white-house-completion/observations.json` for the current set). Image/provenance hashes must match;
-   changed artwork requires a new localization review. Rectangles are integer
-   `[x,y,width,height]`, half-open, one rectangle per object. Empty tables work.
-4. `python3 tools/scene-images/build_white_house_completion.py` rebuilds the
-   current review collection without AI calls. After a localization change,
-   copy its approved JSON into `source/hotspots/scenes/` for packaging.
-   `python3 tools/scene-hotspots/generate.py` explicitly regenerates the original pilot
-   annotations/actions from source facts and reviewed observations, plus
-   overlays. It overwrites editable annotations; use normal `make -C app`
-   to compile edits without replacing them. Validate with `validate.py`.
-5. Add the scene and hotspot entries to `manifests/resources.json`, preserving
-   `room-N-state-S.img` / `.wht` keys and mutual associations. Include source
-   paths, the Phase 1 specification and approved crop. Run build and tests.
+```sh
+python3 tools/assets/asset.py remove room-180-state-1 --dry-run
+```
 
-The title IMG is preencoded: it is copied byte for byte, not automatically
-rebuilt from its PNG. Replace it deliberately with a valid full-screen YJK
-KIMG when changing the title, then rebuild the package.
+The report identifies story/state, catalog, preload and shared-input dependencies.
+Resolve those first; remove the scene folder only when the story no longer
+assigns that state. Remove incoming prefetch references and selection together.
+Do not delete shared inputs while another record uses them. Run `make -C app
+clean` before rebuilding a reduced selection so stale generated files cannot
+mask omissions. No command automatically changes story logic or deletes sources.
 
-## Version control and rebuildable files
+## Checks and cleaning
 
-Commit source PNGs, prompts, provenance, art/state specs, editable hotspots,
-the resource manifest and preencoded title IMG. Runtime story/YJK+YAE/WHT files
-are deterministic generated payloads retained here for inspection; they can
-be rebuilt by the resource builder (story input comes from the existing ZIL
-build). Review sheets, previews and existing reports are retained for review,
-not deployment. `scene-facts/`, Python caches and `app/build/` are ignored;
-rebuild facts before a clean asset build. Historical acceptance reports retain
-their generation-time hashes; `review/migration.json` explains moved paths.
+```sh
+make -C app test test-mapped-story
+python3 -m unittest discover -s tools/assets -v
+python3 -m unittest discover -s tools/scene-hotspots -v
+python3 tools/scene-hotspots/check_parser.py
+python3 -m unittest discover -s tools/state-reporting -v
+make -C app clean
+```
 
-## SDK requirement
+`app clean` removes app output and `build/assets`; `asset.py clean` removes only
+`build/assets`. `libzvm clean` removes library/story delivery output. Rebuild the
+story before a fresh application build. Source-facts analysis is optional:
+`python3 tools/scene-extractor/extract_scenes.py --output-dir build/assets/facts`.
+It never overwrites the authored asset records.
 
-Use the installed SDK with `tools/kres`, split KRES streaming/state members,
-`kres_reader` declared resident, the data-only placement fix, and the
-keyboard key decoder `kos/key.h` (in libkos), which the graphics app reads keys
-through without linking libtui. They change
-no OS kernel, driver, KRES format or VM behavior. Rebuild that SDK with
-`make sdk` in the sibling ZephyrOS repository if needed.
-
-## YJK+YAE gameplay graphics
-
-The runtime scene recipe is now `mode: yae`, `yjk_quality: optimized`.
-The application uses `GFX_MODE_256x212_YJK_YAE` and a seven-entry UI palette.
-Palette drawing uses indices 0–6; the hardware sprite pointer retains its fixed
-colours. Menu positions and save-under copies align to four-pixel J/K groups.
-The original White House completion collection contains 20 runtime room/state pairs with
-matching crop-bound hotspot/action tables and the darkness-aware story. The current
-resource pack contains 162 pairs.
-
-Earlier G7 IMG comparisons are in `review/white-house/kimg-g7/`; YJK and
-YJK+YAE comparisons remain in `kimg/` and `kimg-yae/`. The title stays pure YJK
-until the first key, then WOH switches to YJK+YAE for gameplay. Rebuild the SDK
-with its YAE drawing support before building the application.
-
-## Current resource pack
-
-The 2026-12-01 package contains 155 scene/state pairs (327 KRES resources including story, title and music). Selection provenance is in `source/completed-scenes-package-20261201/manifest.json`; build and validation evidence is in `review/package-20261201/validation.json`. The SDK archive catalog has 328 slots, with 1 remaining. Deploy `app/build/WestOfHouse/woh.exe` together with `app/build/WestOfHouse/WOH.KPR`.
-
-## Complete artwork and preload inventory
-
-The current package contains 205 scene/state pairs for all 110 rooms. The
-additional selection in `source/artwork-completion-20261201/manifest.json`
-completes the earlier 162-pair pack. All nine remaining extraction partitions
-are implemented and all 11 handoff rooms are packaged. Room 126 has six
-numbered scene/hotspot pairs. Its undug state 1 conceals the scarab; state 6 shows
-it after discovery while visible and still in the room. The corrected artwork
-is in `source/sandy-scarab-correction-20261201/`.
-
-Coding agents can consume `/preload` in
-`../tools/scene-images/automation/queue.json`: exact numeric keys, resource names,
-native hashes, state priorities, possible-neighbor lists, complete seeded walk,
-and shared image-payload groups are explicit. No story interpretation is needed.
-The current reported room/state always takes precedence over speculative reads.
-Deploy the matching `app/build/WestOfHouse/woh.exe` and `WOH.KPR` together.
+For archived origin paths in provenance, `git:TAG:path` denotes source history,
+not a live filesystem dependency. The complete pre-maintenance source and asset
+snapshot is `woh-pre-asset-cleanup`; use `git show TAG:path` to recover any origin
+record or selected/rejected illustration. Current builds use only this tree's
+catalog and source inputs.

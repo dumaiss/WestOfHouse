@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 54,
+  "state": 1,
+  "room_name": "MAZE-13",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "241c836239e34f0e0e4b31cc87007e472327bff3eb7830e7b2931059f0b67840",
+      "reference": "241c836239e34f0e0e4b31cc87007e472327bff3eb7830e7b2931059f0b67840",
+      "original": "1e80590c081435fb4d9ebcf4b8881c82d3747a4a87b88cc389244d8ba00a0866",
+      "hotspots": "b25213de6051690a78195f2b2df1b4b39619abb571785ec2d311f14c6e64bca9",
+      "specification": "493258ccccb809a5736a74002aa51748520e84602929b2a9a4f4b62ed0d04857",
+      "brief": "943df1bd764c0298ff0567bd65192cd2ad07c71fdc850bb39098b0ef3e0163e3",
+      "provenance": "0dd25e86fa54e278327e2fab5ee6fd6aac0548e2572e7c962fa39d1100f386bf"
+    }
+  }
+}

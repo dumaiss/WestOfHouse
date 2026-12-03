@@ -34,7 +34,7 @@ def project_reviewed_room(d):
     handler = source.index['ROUTINE'].get(zil.symbol(action[0])) if action else None
     base = tuple(zil.strings_in(source.property_values(room, 'LDESC')))
     d.reviewed_projection = {
-        'handoff': 'tools/scene-images/automation/blocked-room-resolutions.json',
+        'handoff': 'tools/room-state-extractor/reviewed_rooms.py',
         'source_hashes': SOURCE_HASHES,
         'supporting_context': ['Portable contents and transient action replies do not add room backgrounds.',
                                'Fixed mechanisms and source LOOK branches remain explicit presentations.']}

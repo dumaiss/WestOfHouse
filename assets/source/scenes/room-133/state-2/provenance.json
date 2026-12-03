@@ -1,0 +1,176 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/dome-temple-core-20261130/originals/room-133-state-2.png",
+      "sha256": "3576c6d39ebf1766b920059fe8a7f3b710dc8d3aa6341a1eb6e22904ee79f3b2",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/dome-temple-core-20261130/hotspots/scenes/room-133-state-2.json",
+    "sha256": "f4eacec94e516d695ceb567077dc2f567fd686f05b252254648757416d416635"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/dome-room.scene.json",
+    "scene_sha256": "538599aac14ecc29c83f427fe8b9111ee603af358b9bb9390103ea4192ac7ca7",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/DOME-ROOM/states/2.json"
+  },
+  "localization": {
+    "method": "Vision inspection of selected original and final 256x159 preview.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/hotspots/observations.json"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "RAILING",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Curved wooden railing visibly surrounds the dome edge.",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-RAILING"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-RAILING"
+          ],
+          "parser_source": {
+            "kind": "source_object_verb"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-DOWN",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The lower room floor lies visibly below the railing in the center of the dome; the mapped down exit descends to Torch Room.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-DOME-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-DOME-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "3c27f4585a04ed326bfa36f5efe7418ba800621a7b399b380982a7feb36f5fcc",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "RAILING",
+        "label": "Railing",
+        "rect": [
+          0,
+          47,
+          256,
+          105
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "Curved wooden railing visibly surrounds the dome edge."
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-DOWN",
+        "label": "Down",
+        "rect": [
+          74,
+          68,
+          112,
+          53
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The lower room floor lies visibly below the railing in the center of the dome; the mapped down exit descends to Torch Room."
+      }
+    ]
+  },
+  "generation": {
+    "asset_key": "room-133-state-2",
+    "room": "DOME-ROOM",
+    "runtime_room": 133,
+    "runtime_state": 2,
+    "symbolic_state": "LOOK-CDF246C6FE2A",
+    "operation": "precise-object-edit",
+    "image_call": 2,
+    "tool": "imagegen.imagegen",
+    "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-c7fe25bf-502e-4259-83b4-0d56aeed3f3b.png",
+    "selected_original": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/originals/room-133-state-2.png",
+    "original_sha256": "3576c6d39ebf1766b920059fe8a7f3b710dc8d3aa6341a1eb6e22904ee79f3b2",
+    "prompt_file": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/prompts/room-133-state-2.md",
+    "prompt_sha256": "571d8371f5b7ffbf551bb7c86c7fb7f970e9848e3be86015dbf61cdccf48e880",
+    "source_spec": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/DOME-ROOM/states/2.json",
+    "source_phase1_prompt": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/DOME-ROOM/prompts/2.md",
+    "reference_roles": [
+      {
+        "path": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/originals/room-133-state-1.png",
+        "role": "edit target; preserve all except rope removal"
+      }
+    ],
+    "edit_target": "room-133-state-1",
+    "status": "approved",
+    "original_dimensions": [
+      1589,
+      990
+    ],
+    "crop_box": [
+      0,
+      2,
+      1589,
+      988
+    ],
+    "rgb_preview_path": "git:woh-pre-asset-cleanup:assets/review/dome-temple-core-20261130/previews/rgb/room-133-state-2.png",
+    "rgb_preview_sha256": "3c27f4585a04ed326bfa36f5efe7418ba800621a7b399b380982a7feb36f5fcc",
+    "rgb_preview_dimensions": [
+      256,
+      159
+    ],
+    "yjk_path": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/kimg-yjk/room-133-state-2.img",
+    "yjk_sha256": "77dc0315d61536b204d278082507e93537a75abb840c12ebd19c5bb22b8c9a6f",
+    "yjk_preview_path": "git:woh-pre-asset-cleanup:assets/review/dome-temple-core-20261130/previews/yjk/room-133-state-2.png",
+    "yjk_preview_sha256": "198604ea8aa70b7cebe455376957e81f7fe7abec87f834fce4e59969e4d1d238",
+    "yae_path": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/kimg-yae/room-133-state-2.img",
+    "yae_sha256": "4fcdf1beb0a6ee7597872d9fe709e112a592ded38969cbe64835e5841ea1e3b3",
+    "yae_preview_path": "git:woh-pre-asset-cleanup:assets/review/dome-temple-core-20261130/previews/yae/room-133-state-2.png",
+    "yae_preview_sha256": "20903e5e6116d865570f9c0ee53b326a4fecfd1a6338ea5a0bcb08e0c12077ca",
+    "encoder": "ZephyrOS tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_options": {
+      "size": "256x159",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/hotspots/scenes/room-133-state-2.json",
+    "hotspot_sha256": "f4eacec94e516d695ceb567077dc2f567fd686f05b252254648757416d416635",
+    "hotspot_binary": "git:woh-pre-asset-cleanup:assets/source/dome-temple-core-20261130/hotspots/binary/room-133-state-2.wht",
+    "hotspot_binary_sha256": "3126cc5723450f9acda70cfc56c3c6e1b48fd468308a0dc20ad4958847061829"
+  }
+}

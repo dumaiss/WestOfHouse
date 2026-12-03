@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 94,
+  "state": 1,
+  "room_name": "STUDIO",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "97f18882dcb8efb9bf547ee7226de2a9652e505a6fb6f0a0ba64db25a8a62179",
+      "reference": "97f18882dcb8efb9bf547ee7226de2a9652e505a6fb6f0a0ba64db25a8a62179",
+      "original": "d3f8bc65732f331f3822542d942ab55adcfa17b8ed41b5bdb312b142cac96f64",
+      "hotspots": "e1854af2df95b83c949b68c6166ba511bd3377561e17b1a0fb57ce7cf240241e",
+      "specification": "54acd223ed73c386a4761a2645173b1b42720ce663fc525c9394c18afa46b27e",
+      "brief": "a0f5bd9580411fbed47a566a4c244a184f8ec6563f9094f0dbe26c3479fa16ac",
+      "provenance": "f830e7ac327ba9838a6bbb4000322ea977e12cfbed7d2c0f781b399d5009e06a"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 22,
+  "state": 1,
+  "room_name": "SMELLY-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "fa5b2c1f7159a2a8f88c49251e305ccbecc980aab3a1763ad40f17b8c4a53e81",
+      "reference": "fa5b2c1f7159a2a8f88c49251e305ccbecc980aab3a1763ad40f17b8c4a53e81",
+      "original": "2530de9c4665e310be166f946f68c3d1bb91ead624bea5cfe8c696265f5e50ce",
+      "hotspots": "33b7c5445f6f233accbdf3bdbfc9cb2d63d7b5c3345fcc763f7d8f6e00a1b229",
+      "specification": "b56467adf9f0df2d85e7c2ae17f3630ddd1d09d8ae87e41d1a13da07e42578e6",
+      "brief": "63252d07828bfc1ea997243bc7c4104822627299aa50f0f9805e0af36893ac32",
+      "provenance": "1a81dce6323644a8ad30dec780fc7e5c9706dcdca1853caad64f9fe5a38cbb0a"
+    }
+  }
+}

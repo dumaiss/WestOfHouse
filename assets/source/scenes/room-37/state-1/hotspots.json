@@ -1,0 +1,114 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-NE",
+      "label": "NE",
+      "rect": [
+        135,
+        55,
+        24,
+        22
+      ],
+      "actions": [
+        {
+          "label": "NE",
+          "command": "ne"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-SW",
+      "label": "SW",
+      "rect": [
+        102,
+        126,
+        42,
+        30
+      ],
+      "actions": [
+        {
+          "label": "SW",
+          "command": "southwest"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-UP",
+      "label": "UP",
+      "rect": [
+        166,
+        47,
+        57,
+        69
+      ],
+      "actions": [
+        {
+          "label": "UP",
+          "command": "up"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "S",
+      "rect": [
+        216,
+        78,
+        35,
+        50
+      ],
+      "actions": [
+        {
+          "label": "S",
+          "command": "south"
+        }
+      ]
+    },
+    {
+      "object_id": "STAIRS",
+      "label": "Stairs",
+      "rect": [
+        170,
+        50,
+        49,
+        63
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine stairs"
+        },
+        {
+          "label": "Go up",
+          "command": "up"
+        },
+        {
+          "label": "Go sw",
+          "command": "sw"
+        }
+      ]
+    },
+    {
+      "object_id": "CRACK",
+      "label": "Crack",
+      "rect": [
+        220,
+        82,
+        26,
+        43
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine crack"
+        },
+        {
+          "label": "Through",
+          "command": "climb through crack"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

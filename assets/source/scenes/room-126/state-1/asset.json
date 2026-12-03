@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 126,
+  "state": 1,
+  "room_name": "SANDY-CAVE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "fb58cb6290e18813d377d32653ba5524077f5458ce99541f14ab34d08654001d",
+      "reference": "fb58cb6290e18813d377d32653ba5524077f5458ce99541f14ab34d08654001d",
+      "original": "679568617684fbaa23224a5c8c5b8bf9e877f5b8277a39b955da4143bf96aa0d",
+      "hotspots": "26ba83012c9a75d059eb2195040aeaac3286c54f75c16bb537e7d6a1255a3bfd",
+      "specification": "359668f1924378733e237312cd9c37f85a7921b38bc959be40ef388a04b4e08f",
+      "brief": "4bb2c6d7fb1b6adb3e33bc8a510cf04523b9e6f3fd8a41e7b2e5546aff501799",
+      "provenance": "d06cef5ac5fb2606966ade79fa3f660db6a98cb4a21e3e437d468dc01308ca7a"
+    }
+  }
+}

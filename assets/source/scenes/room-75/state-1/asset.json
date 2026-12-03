@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 75,
+  "state": 1,
+  "room_name": "PATH",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "2aac7fb2ea6e721e71398013cef072029de3e0ac0503dcef52a60c46a7a71292",
+      "reference": "2aac7fb2ea6e721e71398013cef072029de3e0ac0503dcef52a60c46a7a71292",
+      "original": "4cef315d7c58ebd3407c467d9fa078c532919ffb051bdc1d50c15595680402eb",
+      "hotspots": "c4a7fde66b015bfd6c73710b88c97db665b133ff6e05e3682ba4ba66ba26aa8c",
+      "specification": "7bc72339342fd24220a5c01c2ee56fe6104b4a0e0c06ebeb22dc739cef955c1d",
+      "brief": "9a6d36e186095ee7e898c5053059bb024692d24877d505cd3f21b060474dc811",
+      "provenance": "233dace3c7674a66cb34827b46e943b965e92ba5d317d085ecaef8a8fdd3908d"
+    }
+  }
+}

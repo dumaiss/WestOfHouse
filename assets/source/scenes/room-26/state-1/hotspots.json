@@ -1,0 +1,60 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-UP",
+      "label": "Upper cliff route",
+      "rect": [
+        155,
+        0,
+        101,
+        51
+      ],
+      "actions": [
+        {
+          "label": "Go up",
+          "command": "up"
+        }
+      ]
+    },
+    {
+      "object_id": "RIVER",
+      "label": "River",
+      "rect": [
+        33,
+        20,
+        94,
+        99
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine river"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-DOWN",
+      "label": "Canyon below",
+      "rect": [
+        0,
+        102,
+        74,
+        57
+      ],
+      "actions": [
+        {
+          "label": "Go down",
+          "command": "down"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-IN",
+      "status": "not_visible",
+      "detail": "The source has an IN exit without a destination; no corresponding feature is visible."
+    }
+  ]
+}

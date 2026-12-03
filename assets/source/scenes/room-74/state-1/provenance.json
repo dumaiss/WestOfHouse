@@ -1,0 +1,163 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/forest-trails-20261128/originals/room-74-state-1.png",
+      "sha256": "cf6b50a55870a9222fc54ce49c4d47c1513d438099ce7e6af97a630cf93d7de9",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/forest-trails-20261128/hotspots/room-74-state-1.json",
+    "sha256": "00e39324509db7e37dc34cfb54d68d88087a4b7ef82c93f0b41376820c012870"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/clearing.scene.json",
+    "scene_sha256": "e4a72780bd3713ab6d8e07710e7c3c96b959a0fb09d1469ad9f3e228315a1882",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/CLEARING/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/forest-trails-20261128/hotspots/pilot/manifest.json"
+  },
+  "localization": {
+    "method": "Vision inspection of each final 256x159 RGB preview and YJK+YAE contact sheet. Rectangles estimated directly in final RGB pixels. Directional exits are localized only where the Phase 1 camera and visible passage support the mapping. No keyword/template localization.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/forest-trails-20261128/hotspots/observations.json",
+    "observations_sha256": "02c4216b1bb1ce9bb4de2930af9b2ac50d61f8ecba3b646242d5f33ff5b15e4d"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "FOREST",
+      "confidence": "high",
+      "background": true,
+      "basis": "The upper surrounding trunks and canopy visibly establish the forest around the small clearing.",
+      "provenance": {
+        "pointer": "/scene/objects/3",
+        "source_refs": [
+          "SRC-OBJECT-FOREST"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-FOREST"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "b5bd72aa05d56c2e2e8737a0dd944f56cfafd7bc1e99abd946258c34e25ecaf4",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "FOREST",
+        "label": "Forest",
+        "rect": [
+          0,
+          0,
+          256,
+          84
+        ],
+        "confidence": "high",
+        "background": true,
+        "basis": "The upper surrounding trunks and canopy visibly establish the forest around the small clearing."
+      }
+    ],
+    "unresolved": [
+      {
+        "object_id": "EXIT-EAST",
+        "status": "uncertain",
+        "detail": "The two path mouths are visible but the image does not establish which side is east."
+      },
+      {
+        "object_id": "EXIT-WEST",
+        "status": "uncertain",
+        "detail": "The two path mouths are visible but the image does not establish which side is west."
+      },
+      {
+        "object_id": "EXIT-NORTH",
+        "status": "uncertain",
+        "detail": "No separate north passage is identifiable among the surrounding trees."
+      },
+      {
+        "object_id": "EXIT-SOUTH",
+        "status": "uncertain",
+        "detail": "No separate south passage is identifiable among the surrounding trees."
+      },
+      {
+        "object_id": "SONGBIRD",
+        "status": "not_visible",
+        "detail": "The nearby songbird is a source sound, not a visible bird in this illustration."
+      },
+      {
+        "object_id": "WHITE-HOUSE",
+        "status": "not_visible",
+        "detail": "The white house is not visible in this forest clearing."
+      }
+    ]
+  },
+  "generation": {
+    "schema": "woh_image_generation_metadata_v1",
+    "batch": "forest-trails-20261128",
+    "asset_key": "room-74-state-1",
+    "call_index": 4,
+    "tool": "built-in imagegen",
+    "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-6887e4a0-19fc-42f1-9e37-b19abe4a2e2f.png",
+    "original_path": "git:woh-pre-asset-cleanup:assets/source/forest-trails-20261128/originals/room-74-state-1.png",
+    "original_sha256": "cf6b50a55870a9222fc54ce49c4d47c1513d438099ce7e6af97a630cf93d7de9",
+    "prompt_path": "git:woh-pre-asset-cleanup:assets/source/forest-trails-20261128/prompts/room-74-state-1.md",
+    "prompt_sha256": "070762ef90441ca1cd332d6b6880677ab9bd3b5090c20d94f89deed05567fdd9",
+    "tool_reference_images": [],
+    "reference_policy": "Approved FOREST art was consulted as textual palette/material continuity only; no image file was attached.",
+    "reference_hashes": {
+      "assets/source/forest-outskirts-20261128/originals/room-78-state-1.png": "61a3dc765f378b9089240a32fd326631d5250f64f241a7f498bb3a7ced096ab4"
+    },
+    "dimensions": [
+      1591,
+      989
+    ],
+    "mode": "RGB",
+    "seed": null,
+    "model_metadata": "Not exposed by tool result.",
+    "crop_box": [
+      0,
+      0,
+      1591,
+      988
+    ],
+    "rgb_preview": "git:woh-pre-asset-cleanup:assets/review/forest-trails-20261128/rgb/room-74-state-1.png",
+    "rgb_sha256": "b5bd72aa05d56c2e2e8737a0dd944f56cfafd7bc1e99abd946258c34e25ecaf4",
+    "kimg": "git:woh-pre-asset-cleanup:assets/review/forest-trails-20261128/kimg/room-74-state-1.img",
+    "kimg_sha256": "58ad81c1919756ab93e8cadf55ac006ecff6866162673b7f5e1e01dec02a1e54",
+    "yae_preview": "git:woh-pre-asset-cleanup:assets/review/forest-trails-20261128/yae/room-74-state-1.png",
+    "yae_preview_sha256": "f68ceef30b093fae54d09f51f61fbf30b10c08652f314a6aeb4fa23a86cfd1cb",
+    "encoder_path": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_mode": "yae",
+    "encoder_quality": "optimized",
+    "resampling": "Pillow BOX to 256x159 after crop"
+  }
+}

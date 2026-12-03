@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 29,
+  "state": 1,
+  "room_name": "ARAGAIN-FALLS",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "7d0682ceb1ad28f7e3f62a2d936e66b82c7257b3cd463bd973de3b6e9c9b7929",
+      "reference": "7d0682ceb1ad28f7e3f62a2d936e66b82c7257b3cd463bd973de3b6e9c9b7929",
+      "original": "0476f4b93fd64c8083f5923a68594d7d9028a5ca9f6565a93c3d92b6d20b964b",
+      "hotspots": "0637c97b993e8c530b6418c84cc8d3ed913e6afb10dc2fc348df49b04aed9ac0",
+      "specification": "6777cfe8c5e41e0890db07003f86c91c1a05c947d84b0a36c6cd5e458363169c",
+      "brief": "567171776b00050ab65e0c96ab0530153faecac9e0c56299f22cb9a589cf95dd",
+      "provenance": "fb60c64ed8918ae9af353d2e02b287590144ecdeff6e865f6c2e6dd05d583649"
+    }
+  }
+}

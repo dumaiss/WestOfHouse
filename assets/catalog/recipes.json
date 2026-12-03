@@ -1,0 +1,15 @@
+{
+  "schema": "woh_asset_recipes_v1",
+  "scene": {
+    "mode": "yae",
+    "size": [
+      256,
+      159
+    ],
+    "resample": "box",
+    "yjk_quality": "optimized"
+  },
+  "native": {
+    "operation": "copy"
+  }
+}

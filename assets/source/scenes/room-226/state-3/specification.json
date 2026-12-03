@@ -1,0 +1,85 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "SHAFT-ROOM",
+  "title": "Shaft Room",
+  "runtime_room": 226,
+  "runtime_state": 3,
+  "symbolic_state": "VISIBILITY-DARK",
+  "condition": {
+    "ref": "LIT",
+    "eq": 0
+  },
+  "extracted_states": [],
+  "description_ids": [],
+  "canonical": [],
+  "required_environmental_features": [],
+  "required_visible_objects": [],
+  "artistic": {
+    "continuity": [
+      "MINE"
+    ],
+    "camera": "Stand back from the central shaft looking across the metal frame.",
+    "composition": "Keep the heavy chain vertically aligned with the lower-shaft view, plus west/north exits; basket placement follows the canonical room presentation.",
+    "lighting_palette": "Dark iron, umber rock and low cool fill.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Pure black: no visible geometry, chain, basket, eyes, silhouettes, highlights or hotspots.",
+    "omit_source_dressing": [
+      "RAISED-BASKET",
+      "PSEUDO-CHAIN"
+    ]
+  },
+  "invariants": {
+    "canonical_text": [],
+    "artistic": {
+      "continuity": [
+        "MINE"
+      ],
+      "camera": "Stand back from the central shaft looking across the metal frame.",
+      "composition": "Keep the heavy chain vertically aligned with the lower-shaft view, plus west/north exits; basket placement follows the canonical room presentation.",
+      "lighting_palette": "Dark iron, umber rock and low cool fill.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [],
+  "reference": {
+    "room": "SHAFT-ROOM",
+    "runtime_room": 226,
+    "runtime_state": 1,
+    "asset_key": "room-226-state-1",
+    "status": "preferred future Phase 2 reference; no illustration exists yet"
+  },
+  "asset_key": "room-226-state-3",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/shaft-room.scene.json",
+    "scene_sha256": "a47ae416d17900918391a2738be6018c37796d428a4a44d4258813ba8f6d8f87",
+    "runtime_source": {
+      "file": "gverbs.zil",
+      "line": 1637,
+      "expression": "(<NOT ,LIT> <TELL \"It is pitch black.\"> <COND (<NOT ,SPRAYED?> <TELL \" You are likely to be eaten by a grue.\">)> <CRLF> % <COND (<==? ,ZORK-NUMBER 3> ' <COND (<EQUAL? ,HERE ,DARK-2> <TELL \"The ground continues to slope upwards away from the lake. You can barely\\ndetect a dim light from the east.\" CR>)>) (T ' <NULL-F>)> <RFALSE>)",
+      "description": "It is pitch black."
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "ae79725de78dadfc8b98121c824ed6745ffeb15b40b3d383ced7d761956e88ed",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "86c06e0bdd56f5df9f944bbde4ea7c352692dd3e4ce7adf1081b5b1ac64a10b6",
+    "story_sha256": "98e7aff0c85780b1d1d9d568b48f93a826a795775b7e8cc001b42929d134661c"
+  },
+  "unresolved": []
+}

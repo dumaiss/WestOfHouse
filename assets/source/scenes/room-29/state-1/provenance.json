@@ -1,0 +1,188 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/frigid-river-rainbow-20261129/originals/room-29-state-1.png",
+      "sha256": "0476f4b93fd64c8083f5923a68594d7d9028a5ca9f6565a93c3d92b6d20b964b",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/frigid-river-rainbow-20261129/hotspots/room-29-state-1.json",
+    "sha256": "3288540d2567a9f7168813d1a4807693487d0300d8d99cbe3f0a73482acd17ca"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/aragain-falls.scene.json",
+    "scene_sha256": "9016ef28f06a3e42d35f817d9dbc87ab14ae4bc931d985dda4ba5ff647af4055",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/ARAGAIN-FALLS/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/frigid-river-rainbow-20261129/hotspots/pilot/manifest.json"
+  },
+  "localization": {
+    "method": "Visual inspection of each final 256x159 RGB preview; rectangles were estimated directly in final-pixel coordinates.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/frigid-river-rainbow-20261129/hotspots/observations.json",
+    "observations_sha256": "17c42b635ce849f425310d0192f7e4ba9514d16db58bca8ecda0271e314ccacd"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "RAINBOW",
+      "confidence": "high",
+      "background": false,
+      "basis": "The ordinary translucent rainbow arches over the Falls to the west in this source-mapped state.",
+      "provenance": {
+        "pointer": "/scene/objects/2",
+        "source_refs": [
+          "SRC-OBJECT-RAINBOW"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-RAINBOW"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-RAINBOW"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 297,
+            "expression": "<SYNTAX LOOK = V-LOOK>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-NORTH",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The only visible path lies on the upper-right cliff edge and serves as the source-described north-end path; screen side to compass direction is an art interpretation.",
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-ARAGAIN-FALLS"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-ARAGAIN-FALLS"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "7d0682ceb1ad28f7e3f62a2d936e66b82c7257b3cd463bd973de3b6e9c9b7929",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "RAINBOW",
+        "label": "Rainbow",
+        "rect": [
+          0,
+          24,
+          126,
+          65
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The ordinary translucent rainbow arches over the Falls to the west in this source-mapped state."
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-NORTH",
+        "label": "Path",
+        "rect": [
+          188,
+          0,
+          68,
+          57
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The only visible path lies on the upper-right cliff edge and serves as the source-described north-end path; screen side to compass direction is an art interpretation."
+      }
+    ],
+    "unresolved": []
+  },
+  "generation": {
+    "schema": "woh_image_generation_metadata_v1",
+    "batch": "frigid-river-rainbow-20261129",
+    "asset_key": "room-29-state-1",
+    "tool": "built-in imagegen",
+    "selected_original_path": "git:woh-pre-asset-cleanup:assets/source/frigid-river-rainbow-20261129/originals/room-29-state-1.png",
+    "selected_original_sha256": "0476f4b93fd64c8083f5923a68594d7d9028a5ca9f6565a93c3d92b6d20b964b",
+    "selected_dimensions": [
+      1589,
+      990
+    ],
+    "mode": "RGB",
+    "calls": [
+      {
+        "call_index": 3,
+        "operation": "generate",
+        "tool": "built-in imagegen",
+        "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-21d8b6d6-9683-4445-a932-fc348e06166f.png",
+        "output_sha256": "0476f4b93fd64c8083f5923a68594d7d9028a5ca9f6565a93c3d92b6d20b964b",
+        "dimensions": [
+          1589,
+          990
+        ],
+        "mode": "RGB",
+        "prompt_path": "git:woh-pre-asset-cleanup:assets/source/frigid-river-rainbow-20261129/prompts/room-29-state-1-call-1.md",
+        "prompt_sha256": "c747310468b562891fa7576df0d27922e8f71eb6879f52f7a6bb48d47cccce30",
+        "selected": true,
+        "review": "Translucent rainbow anchor accepted as state 1.",
+        "seed": null,
+        "model_metadata": "Not exposed by tool result.",
+        "tool_reference_images": []
+      }
+    ],
+    "continuity_references": [
+      {
+        "path": "git:woh-pre-asset-cleanup:assets/source/frigid-river-north-20261128/originals/room-25-state-1.png",
+        "sha256": "763917e44c71bee1e148d9678a0c0d9542cbe07ce381497867651dffe8a01333",
+        "role": "approved river canyon / waterfall palette and distant watercourse"
+      },
+      {
+        "path": "git:woh-pre-asset-cleanup:assets/source/frigid-river-north-20261128/originals/room-27-state-1.png",
+        "sha256": "828dfe29d65c17ee907418e5d0264e4b5d080b7d8bd4ee273741dd647209c2c5",
+        "role": "approved pale cliff material, rocky ledges and dark teal river"
+      }
+    ],
+    "reference_policy": "New anchors use approved CANYON-VIEW and CANYON-BOTTOM as textual geology/material guides only; no reference images were attached. Rainbow state 2 edit targets the selected state 1 image."
+  }
+}

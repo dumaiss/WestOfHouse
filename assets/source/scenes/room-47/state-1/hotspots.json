@@ -1,0 +1,60 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-WEST",
+      "label": "West",
+      "rect": [
+        0,
+        21,
+        61,
+        91
+      ],
+      "actions": [
+        {
+          "label": "West",
+          "command": "west"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-NORTH",
+      "label": "North",
+      "rect": [
+        111,
+        16,
+        67,
+        83
+      ],
+      "actions": [
+        {
+          "label": "North",
+          "command": "north"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-DOWN",
+      "label": "Down",
+      "rect": [
+        151,
+        89,
+        99,
+        70
+      ],
+      "actions": [
+        {
+          "label": "Down",
+          "command": "down"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-SOUTH",
+      "status": "unseen",
+      "detail": "Source exit south leads to ATLANTIS-ROOM, but the final crop does not identify a separate view for it."
+    }
+  ]
+}

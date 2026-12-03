@@ -22,11 +22,8 @@ images, prompts, audio, or hotspots.
   command-line program.
 - `schemas/scene-facts-v1.schema.json`: fixed schema for extracted facts.
 - `tools/scene-extractor/test_extract_scenes.py`: extraction and validation tests.
-- `docs/scene-asset-pipeline-prompt.md`: downstream image, audio, and hotspot prompt,
-  including the Zephyr-80 UI specifications.
-- `schemas/v9958-g7-palette.json`: exact 256-entry V9958 G7 `GGGRRRBB` palette,
-  including byte codes and canonical RGB previews for offline image tools.
-- `assets/source/scene-facts/`: default output directory; ignored by Git.
+- `assets/README.md`: current asset ownership, review and build workflow.
+- `build/assets/facts/`: default output directory; ignored by Git.
 
 ## Python setup
 
@@ -57,7 +54,7 @@ Extract and validate every room:
 
 ```powershell
 .\.venv\Scripts\python.exe tools\scene-extractor\extract_scenes.py `
-  --output-dir assets/source/scene-facts `
+  --output-dir build/assets/facts `
   --validate
 ```
 
@@ -66,7 +63,7 @@ Extract one room:
 ```powershell
 .\.venv\Scripts\python.exe tools\scene-extractor\extract_scenes.py `
   --room SANDY-CAVE `
-  --output-dir assets/source/scene-facts `
+  --output-dir build/assets/facts `
   --validate
 ```
 
@@ -77,7 +74,7 @@ Extract several selected rooms by repeating `--room`:
   --room SANDY-CAVE `
   --room MAINTENANCE-ROOM `
   --room DAM-ROOM `
-  --output-dir assets/source/scene-facts `
+  --output-dir build/assets/facts `
   --validate
 ```
 
@@ -87,7 +84,7 @@ Override source and schema paths:
 .\.venv\Scripts\python.exe tools\scene-extractor\extract_scenes.py `
   --source-root vendor\infocom-zork1 `
   --schema schemas\scene-facts-v1.schema.json `
-  --output-dir assets/source/scene-facts `
+  --output-dir build/assets/facts `
   --validate
 ```
 
@@ -95,7 +92,7 @@ Room IDs are exact ZIL identifiers such as `WEST-OF-HOUSE` and
 `MAINTENANCE-ROOM`. Output filenames are lowercase:
 
 ```text
-assets/source/scene-facts/maintenance-room.scene.json
+build/assets/facts/maintenance-room.scene.json
 ```
 
 The command overwrites selected output files. It does not delete unrelated
@@ -236,30 +233,7 @@ of arbitrary ZIL.
 
 ## Downstream generation
 
-After extraction, use `docs/scene-asset-pipeline-prompt.md`. It contains:
-
-- UI constraints extracted from the supplied Zephyr-80 PDF;
-- the exact 256-color V9958 G7 `GGGRRRBB` lookup table and quantization rules;
-- the reusable multi-state pipeline prompt;
-- the composition and environmental-sound enrichment schema;
-- the image and sound-prompt schema;
-- the rectangular hotspot schema;
-- cross-document validation rules.
-
-The pipeline is offline. Runtime play uses pre-generated 256×159 images whose
-pixels are exact V9958 G7 bytes, pre-generated 8-bit PCM environmental clips no
-longer than one second, and hotspot metadata. No generative model runs on the
-Z80.
-
-## Extending the extractor
-
-When adding support for another ZIL pattern:
-
-1. Preserve its original expression and source reference.
-2. Normalize only behavior deterministic from the source.
-3. Keep output compatible with `schemas/scene-facts-v1.schema.json`.
-4. Add a focused test under `tools/scene-extractor/`.
-5. Run the entire test suite and all-room validation.
-
-Creative or compositional fields do not belong in the scene-facts schema. Add
-them only in the downstream enrichment documents.
+After extraction, consult [asset maintenance](../assets/README.md). Facts are
+analysis output; approved scene images, annotations and briefs are edited in
+identity-based source folders. Image conversion uses the shared asset recipe,
+and the original story parser validates every suggested command.

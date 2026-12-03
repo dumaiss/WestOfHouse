@@ -1,0 +1,28 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "South",
+      "rect": [
+        137,
+        23,
+        74,
+        91
+      ],
+      "actions": [
+        {
+          "label": "South",
+          "command": "south"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-WEST",
+      "status": "unseen",
+      "detail": "Source exit west leads to SLIDE-ROOM, but the final crop does not identify a separate view for it."
+    }
+  ]
+}

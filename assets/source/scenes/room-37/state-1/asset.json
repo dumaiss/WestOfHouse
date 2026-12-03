@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 37,
+  "state": 1,
+  "room_name": "CHASM-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "19377a8f1cdcf4117a19ec43baebf8c244c4d735c7b1582055f64f1520074b39",
+      "reference": "19377a8f1cdcf4117a19ec43baebf8c244c4d735c7b1582055f64f1520074b39",
+      "original": "cbeca464b0758151ded7e58b6bb8c874fa53d003b2bc20e2e9830a8540f59286",
+      "hotspots": "3df90e192599be95372817594facea819e808b7071877d67f13058471c86ec2b",
+      "specification": "9ac220e32218d0c65c4e5d6fca7f58c797b8c357a3eefd9ec9f13ab6388c2d8d",
+      "brief": "d4e201b9d4f58bf8f90c851a72a618e47c7d25b808769c3d9e108827c850c469",
+      "provenance": "f4123466646bce3bf8eebd368d59c1d313d50b2840b001a5bd9bcadd5fdb9137"
+    }
+  }
+}

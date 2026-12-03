@@ -1,0 +1,62 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "STAIRS",
+      "label": "Stairs",
+      "rect": [
+        98,
+        5,
+        60,
+        103
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine stairs"
+        },
+        {
+          "label": "Go down",
+          "command": "down"
+        },
+        {
+          "label": "Go north",
+          "command": "north"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "label": "West",
+      "rect": [
+        0,
+        42,
+        43,
+        68
+      ],
+      "actions": [
+        {
+          "label": "W",
+          "command": "west"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "label": "East",
+      "rect": [
+        213,
+        38,
+        43,
+        70
+      ],
+      "actions": [
+        {
+          "label": "E",
+          "command": "east"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

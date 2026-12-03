@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 20,
+  "state": 1,
+  "room_name": "LADDER-BOTTOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "a4c92a8686c716f04efb2ea8151974159630e22dac76fb1029138d07086c63d6",
+      "reference": "a4c92a8686c716f04efb2ea8151974159630e22dac76fb1029138d07086c63d6",
+      "original": "8aba9c559a4bd6ba8c63c514d6769823edc6d3845cc78fe21e37a19ebea977da",
+      "hotspots": "ae51cda16c7b6166baab7bb48cd631cde60914eadd7d01ae063e3c0431814db1",
+      "specification": "061ea6473cc0ac856818b23c5b96816b7be5b9765a7445eab158102e5024867d",
+      "brief": "2d40b4ca99ab4baa9c484c33f49891ec0e0b321026867a5ecb0ea48e98405d35",
+      "provenance": "75dc6b9a951efc8346230eb963a88d319fa3c29c976313e6e2ad016077df870a"
+    }
+  }
+}

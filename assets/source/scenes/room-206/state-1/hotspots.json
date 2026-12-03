@@ -1,0 +1,37 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "TIMBERS",
+      "label": "Timbers",
+      "rect": [
+        22,
+        88,
+        217,
+        56
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine timbers"
+        },
+        {
+          "label": "Take",
+          "command": "take timbers"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-EAST",
+      "status": "unseen",
+      "detail": "The source east exit to LADDER-BOTTOM lies behind the camera or is concealed by the dead-end framing."
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "status": "unseen",
+      "detail": "The source west exit to LOWER-SHAFT lies behind the camera or is concealed by the dead-end framing."
+    }
+  ]
+}

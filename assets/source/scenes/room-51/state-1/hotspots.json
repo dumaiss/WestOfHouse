@@ -1,0 +1,33 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-EAST",
+      "label": "East",
+      "rect": [
+        158,
+        31,
+        57,
+        69
+      ],
+      "actions": [
+        {
+          "label": "E",
+          "command": "east"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-WEST",
+      "status": "not_visible",
+      "detail": "The west entrance is behind the camera at the near edge of the composition. The source also gives an IN synonym to the Cyclops Room; it shares the unseen entrance, so no separate visible region is assigned."
+    },
+    {
+      "object_id": "EXIT-IN",
+      "status": "not_visible",
+      "detail": "The IN route duplicates the west-side Cyclops Room entry, which is behind the camera."
+    }
+  ]
+}

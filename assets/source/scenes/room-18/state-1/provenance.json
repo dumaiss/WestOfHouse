@@ -1,0 +1,219 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/mine-core-20261130/originals/room-18-state-1.png",
+      "sha256": "08ff79d79306acf8c5d3075d528b097dbdc559f6ed6569fa8a5ce26f56071fa6",
+      "crop_box": [
+        0,
+        3,
+        1587,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/mine-core-20261130/hotspots/scenes/room-18-state-1.json",
+    "sha256": "fbbba7adabedf1dcdef3d103fc474992b1e3b2696554fa7d6311e62ec16a8e4d"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/mine-2.scene.json",
+    "scene_sha256": "6b424f431a21ad0c51b8532f586f174dccbbc66dcca0f99b650e921c355dd404",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/MINE-2/states/1.json",
+    "phase1_specification_sha256": "6bb707907024ded47da5174d6fd2caab1335fffa85742ff05237a64a7ba80957"
+  },
+  "localization": {
+    "method": "Vision inspection of exact final 256x159 RGB previews; the three visible passage regions were estimated directly in each crop and assigned to the source-defined exit directions by the saved creative brief.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/mine-core-20261130/hotspots/observations.json",
+    "observations_sha256": "2b5b7c09eb3e6dad40c78e3c4365613442357d05c3266e1c50039330c481a656"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible mine passage assigned to the source-defined north exit; there are no landmark objects in this nondescript room.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-MINE-2"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-MINE-2"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is source-defined; parser result was not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-SOUTH",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible mine passage assigned to the source-defined south exit; there are no landmark objects in this nondescript room.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-MINE-2"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-MINE-2"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is source-defined; parser result was not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-SE",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible mine passage assigned to the source-defined southeast exit; there are no landmark objects in this nondescript room.",
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-MINE-2"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-MINE-2"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is source-defined; parser result was not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "5f3c93c1b765e722f0e30093037c5c214079b72aabc9f9807d1ecf6a37afb3be",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-NORTH",
+        "label": "N",
+        "rect": [
+          0,
+          47,
+          60,
+          77
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visible mine passage assigned to the source-defined north exit; there are no landmark objects in this nondescript room."
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-SOUTH",
+        "label": "S",
+        "rect": [
+          72,
+          34,
+          90,
+          85
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visible mine passage assigned to the source-defined south exit; there are no landmark objects in this nondescript room."
+      },
+      {
+        "id": "h3",
+        "object_id": "EXIT-SE",
+        "label": "SE",
+        "rect": [
+          184,
+          39,
+          72,
+          99
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visible mine passage assigned to the source-defined southeast exit; there are no landmark objects in this nondescript room."
+      }
+    ],
+    "unresolved": []
+  },
+  "generation": {
+    "asset_key": "room-18-state-1",
+    "room": "MINE-2",
+    "runtime_room": 18,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "tool": "imagegen.imagegen",
+    "operation": "generate",
+    "image_call": 2,
+    "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-488a14d1-ad51-4db8-8e9b-5ec438d29811.png",
+    "selected_original": "git:woh-pre-asset-cleanup:assets/source/mine-core-20261130/originals/room-18-state-1.png",
+    "original_sha256": "08ff79d79306acf8c5d3075d528b097dbdc559f6ed6569fa8a5ce26f56071fa6",
+    "original_dimensions": [
+      1587,
+      991
+    ],
+    "prompt_file": "git:woh-pre-asset-cleanup:assets/source/mine-core-20261130/prompts/room-18-state-1.md",
+    "prompt_sha256": "678ec6fec7e0e6f4c19d3ccb72ac1e06dc83764743ffc3f58b3141b0a1e0960e",
+    "source_spec": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/MINE-2/states/1.json",
+    "source_spec_sha256": "6bb707907024ded47da5174d6fd2caab1335fffa85742ff05237a64a7ba80957",
+    "room_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/MINE-2/room.json",
+    "room_specification_sha256": "5559782a0c818c6e989600710aa2fe1158cab2a1a6277ace2e7ac96a1b1ee589",
+    "scene_facts": "git:woh-pre-asset-cleanup:assets/source/scene-facts/mine-2.scene.json",
+    "scene_facts_sha256": "6b424f431a21ad0c51b8532f586f174dccbbc66dcca0f99b650e921c355dd404",
+    "crop_box": [
+      0,
+      3,
+      1587,
+      988
+    ],
+    "rgb_preview_path": "git:woh-pre-asset-cleanup:assets/review/mine-core-20261130/previews/rgb/room-18-state-1.png",
+    "rgb_preview_sha256": "5f3c93c1b765e722f0e30093037c5c214079b72aabc9f9807d1ecf6a37afb3be",
+    "rgb_preview_dimensions": [
+      256,
+      159
+    ],
+    "yjk_path": "git:woh-pre-asset-cleanup:assets/source/mine-core-20261130/kimg-yjk/room-18-state-1.img",
+    "yjk_sha256": "c260f30afd9996072e7e2924f160e9cef6ab01d38ee947a1f313b914f068c003",
+    "yjk_preview_path": "git:woh-pre-asset-cleanup:assets/review/mine-core-20261130/previews/yjk/room-18-state-1.png",
+    "yjk_preview_sha256": "b243e29e0eaa82c030a2578c8613b56ea896eff22b03625e7bd6d4d22c6e8f92",
+    "yae_path": "git:woh-pre-asset-cleanup:assets/source/mine-core-20261130/kimg-yae/room-18-state-1.img",
+    "yae_sha256": "26e7b49d29f865b5d6c17dfe20a568cb6fce3724bb7669907721b928ce49c30a",
+    "yae_preview_path": "git:woh-pre-asset-cleanup:assets/review/mine-core-20261130/previews/yae/room-18-state-1.png",
+    "yae_preview_sha256": "b0024aaa927f5c0055959fc3662057fa622b4d702278249f391a6a6530716bcc",
+    "encoder": "/home/kitamura/Documents/ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_options": {
+      "mode": [
+        "yjk",
+        "yae"
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    "status": "approved",
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/mine-core-20261130/hotspots/scenes/room-18-state-1.json",
+    "hotspot_binary": "git:woh-pre-asset-cleanup:assets/source/mine-core-20261130/hotspots/binary/room-18-state-1.wht",
+    "hotspot_sha256": "cf41c875236245713df409f28ecd41f561388f1da36c85a3d6c9173b0049c870"
+  }
+}

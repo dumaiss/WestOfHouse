@@ -32,7 +32,19 @@ The leaflet has been updated. The rest of the empire is under construction.
 
 ## Building for Zephyr-80 Mk2
 
-Run `make -C app` using the sibling ZephyrOS Mk2 SDK. The complete deployment
+From a source checkout, install the Python asset dependencies and build the
+sibling Mk2 SDK, reporting story and application:
+
+```sh
+python3 -m pip install -r tools/assets/requirements.txt
+make -C ../ZephyrOS sdk BOARD=mk2
+make -C libzvm story
+make -C app
+```
+
+See [asset maintenance](assets/README.md) for add/edit/remove workflows and
+[developer documentation](docs/README.md) for source analysis.
+The complete deployment
 bundle is `app/build/WestOfHouse/`: `woh.exe`, `WOH.KPR` and `SHA256SUMS`.
 The interpreter executes from permanent RAM and accesses the preloaded story
 through mapped RAM. See [application build and deployment](app/README.md).

@@ -1,0 +1,38 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-NORTH",
+      "label": "North passage",
+      "rect": [
+        74,
+        19,
+        105,
+        74
+      ],
+      "actions": [
+        {
+          "label": "NORTH",
+          "command": "north"
+        }
+      ]
+    },
+    {
+      "object_id": "MACHINE",
+      "label": "Dryer-like machine",
+      "rect": [
+        179,
+        60,
+        57,
+        60
+      ],
+      "actions": [
+        {
+          "label": "LOOK",
+          "command": "look at machine"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

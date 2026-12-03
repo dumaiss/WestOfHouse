@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 44,
+  "state": 1,
+  "room_name": "NARROW-PASSAGE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "380624e6595c2f3d510a0fbd3bbab27ac8ba0c280f83a8e216f95831b194388b",
+      "reference": "380624e6595c2f3d510a0fbd3bbab27ac8ba0c280f83a8e216f95831b194388b",
+      "original": "ff67681f1ac5cd4a73164d5dab0781fe584b3bd0d7c6b54163a944b7090f680f",
+      "hotspots": "8dd13f78bdd371d6702856790951b60a3bf237f224484754aa440cf35f88ff62",
+      "specification": "243c9d62776931d76d66b8c4c2f9c6ef83d1e8ac80d120e5aa1700c983f03952",
+      "brief": "3a52e8d590f1f9fc3a40b647cb9bb3095c582eb0066e44c0f8cf910e929179e7",
+      "provenance": "498232a1c93916ce2b34f41fafa14c92b02df15dbc94c73672f5b4c1ac2c5608"
+    }
+  }
+}

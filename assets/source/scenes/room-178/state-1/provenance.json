@@ -1,0 +1,171 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/stone-barrow-20261201/originals/room-178-state-1.png",
+      "sha256": "e8b7d3561ac4ad30bdf47efa947266e4907af5ba339085972def438787962c4c",
+      "crop_box": [
+        0,
+        1,
+        1590,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/stone-barrow-20261201/hotspots/json/room-178-state-1.json",
+    "sha256": "46683566f49eff9fbee9613eabbbc1a784cf0ab72b36de93f716d6b437f3f07a"
+  },
+  "grounding": {},
+  "localization": {},
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "BARROW-DOOR",
+      "confidence": "high",
+      "background": false,
+      "basis": "The dark entrance and open heavy stone door slabs are centered in the eastern face; the opening stays black, concealing the tomb interior.",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-BARROW-DOOR",
+          "SRC-ROUTINE-BARROW-DOOR-FCN"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-BARROW-DOOR"
+          ],
+          "parser_source": {
+            "kind": "generic_parser_syntax",
+            "note": "Source-grounded ordinary command; parser outcome not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-BARROW-DOOR",
+            "SRC-ROUTINE-BARROW-DOOR-FCN"
+          ],
+          "parser_source": {
+            "kind": "source_action_handler",
+            "note": "The source handler responds that the door is too heavy; parser outcome not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "BARROW",
+      "confidence": "high",
+      "background": false,
+      "basis": "Weathered stones making up the massive mound fill the surrounding area around the entrance.",
+      "provenance": {
+        "pointer": "/scene/objects/1",
+        "source_refs": [
+          "SRC-OBJECT-BARROW",
+          "SRC-ROUTINE-BARROW-FCN",
+          "SRC-ROUTINE-STONE-BARROW-FCN"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-BARROW"
+          ],
+          "parser_source": {
+            "kind": "generic_parser_syntax",
+            "note": "Source-grounded ordinary command; parser outcome not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-BARROW",
+            "SRC-ROUTINE-BARROW-FCN",
+            "SRC-ROUTINE-STONE-BARROW-FCN"
+          ],
+          "parser_source": {
+            "kind": "source_action_handler",
+            "note": "The source handles THROUGH BARROW by walking west, then enters the endgame sequence; parser outcome not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "generation": {
+    "asset_key": "room-178-state-1",
+    "room": "STONE-BARROW",
+    "runtime_room": 178,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "tool": "imagegen.imagegen",
+    "operation": "generate",
+    "image_call": 1,
+    "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-4a915163-1bb2-48d8-b5d6-6fc569cf5dbd.png",
+    "selected_original": "git:woh-pre-asset-cleanup:assets/source/stone-barrow-20261201/originals/room-178-state-1.png",
+    "original_sha256": "e8b7d3561ac4ad30bdf47efa947266e4907af5ba339085972def438787962c4c",
+    "original_dimensions": [
+      1590,
+      989
+    ],
+    "prompt_file": "git:woh-pre-asset-cleanup:assets/source/stone-barrow-20261201/prompts/room-178-state-1.md",
+    "prompt_sha256": "fc846f10b8c5ae967dbc91ca1bee392881cf8b94b590cd48a97a97f99054cba6",
+    "source_spec": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/STONE-BARROW/states/1.json",
+    "source_spec_sha256": "16ffbc59cd0eab2876da87906269aa842757110d74986b757ed1cc01507310b1",
+    "room_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/STONE-BARROW/room.json",
+    "room_specification_sha256": "fc908d439c6c66aedd2a90806b12db151062ec29317d8af6ea7fdd54d8c2541b",
+    "scene_facts": "git:woh-pre-asset-cleanup:assets/source/scene-facts/stone-barrow.scene.json",
+    "scene_facts_sha256": "e0ebc96775d8f61a63a12f1d450f04968858de2244e7ef69c267a9c5cc2a61e7",
+    "crop_box": [
+      0,
+      1,
+      1590,
+      988
+    ],
+    "rgb_preview_path": "git:woh-pre-asset-cleanup:assets/review/stone-barrow-20261201/previews/rgb/room-178-state-1.png",
+    "rgb_preview_sha256": "d4479d8cc37d6a74bed8bff5a3d2138a005bf30ba7adaa0288a4e079e7c9ef4c",
+    "rgb_preview_dimensions": [
+      256,
+      159
+    ],
+    "yjk_path": "git:woh-pre-asset-cleanup:assets/source/stone-barrow-20261201/kimg-yjk/room-178-state-1.img",
+    "yjk_sha256": "c423c991594e90dc6a3e95c9622235e051d9521b431de232f40e12d71a8e60a4",
+    "yjk_preview_path": "git:woh-pre-asset-cleanup:assets/review/stone-barrow-20261201/previews/yjk/room-178-state-1.png",
+    "yjk_preview_sha256": "ceb5650d13794b08b441d62a0e27a4089608e27df1f7a726461a4a826ebfed69",
+    "yae_path": "git:woh-pre-asset-cleanup:assets/source/stone-barrow-20261201/kimg-yae/room-178-state-1.img",
+    "yae_sha256": "0c65a4a9945646613898b0f94dbceb9c6d3c23be7374d42363d5469158474bfc",
+    "yae_preview_path": "git:woh-pre-asset-cleanup:assets/review/stone-barrow-20261201/previews/yae/room-178-state-1.png",
+    "yae_preview_sha256": "183358f855e43a7a20f658e7a6e0b673e5094eb4709d5c9e069286d8b84aaf38",
+    "encoder": "/home/kitamura/Documents/ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_options": {
+      "mode": [
+        "yjk",
+        "yae"
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    "queue_inputs_sha256": {
+      "assets/source/art-direction/manifest.json": "81bb26383d39452af5431cc28c09761814127af2b20ca57fc63345e03338705c",
+      "generated-zil/woh-state-ids.json": "e6b546fb14124b66bf68df606b9941bb91d41afcd270d63225461cfa9588a613",
+      "generated-room-states/room-states.yaml": "9cb08be8f4f1e34b894009165a281fb386fa1c2a67a5d9606f4272c45dc01023",
+      "assets/manifests/resources.json": "901374a3451d8ce334daaf7df92c9492824252f084c687afdf494542afc80071",
+      "tools/scene-art/direction.json": "6695111255ea4d9e6e967370736828120e0b537191870c9815a3ecb45ded4390",
+      "tools/scene-art/runtime-room-ids.json": "1395f366a85c714dfe98cf39277c8732c17afea4082566d37843269fa7c06bd9"
+    },
+    "status": "validated",
+    "hotspots_json": "git:woh-pre-asset-cleanup:assets/source/stone-barrow-20261201/hotspots/json/room-178-state-1.json",
+    "hotspots_wht": "git:woh-pre-asset-cleanup:assets/source/stone-barrow-20261201/hotspots/binary/room-178-state-1.wht",
+    "hotspots_sha256": "321efc6e7c8980d0a303a9fecf2b0c85087c7e3936c0a62d9d4f9bc5591fc5eb"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "MIRROR-1",
+      "label": "Mirror",
+      "rect": [
+        62,
+        36,
+        134,
+        83
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine mirror"
+        },
+        {
+          "label": "Take",
+          "command": "take mirror"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "label": "East",
+      "rect": [
+        0,
+        53,
+        32,
+        94
+      ],
+      "actions": [
+        {
+          "label": "East",
+          "command": "east"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "label": "West",
+      "rect": [
+        223,
+        53,
+        33,
+        94
+      ],
+      "actions": [
+        {
+          "label": "West",
+          "command": "west"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-NORTH",
+      "status": "unseen",
+      "detail": "The north exit is behind the camera in this south-facing view; ordinary north movement remains available."
+    }
+  ]
+}

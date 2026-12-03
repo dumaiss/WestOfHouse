@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 230,
+  "state": 1,
+  "room_name": "LAND-OF-LIVING-DEAD",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "bfb73556fbcaa8b8825e6c07757986a4e723698ae365d06358105ac6eaa916e9",
+      "reference": "bfb73556fbcaa8b8825e6c07757986a4e723698ae365d06358105ac6eaa916e9",
+      "original": "19b5b5067ef4cfdc7ddb931a1877340be4a60ef70620c83512258d6040819c43",
+      "hotspots": "a7f1e68334c1f7b8aeda72d50ff29e5ef7fd2ddd991ff1944df0190fba84bb2e",
+      "specification": "66ff0f1edfe1404bf22c23bfb264fd3482ac059898340d95f4780517ebadda06",
+      "brief": "75b100d6672e79364efd4532bf597d75006e23404e237d0c64809948bd1dd83f",
+      "provenance": "0743d60e5959c7039027f28f2adf973c12bb3b3654c9992b089559aab5bf22b9"
+    }
+  }
+}

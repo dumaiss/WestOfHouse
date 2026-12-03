@@ -1,0 +1,112 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "KITCHEN-TABLE",
+      "label": "Table",
+      "rect": [
+        88,
+        89,
+        130,
+        70
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine table"
+        }
+      ]
+    },
+    {
+      "object_id": "KITCHEN-WINDOW",
+      "label": "Window",
+      "rect": [
+        208,
+        30,
+        39,
+        66
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine window"
+        },
+        {
+          "label": "Close",
+          "command": "close window"
+        },
+        {
+          "label": "Go out",
+          "command": "enter window"
+        }
+      ]
+    },
+    {
+      "object_id": "STAIRS",
+      "label": "Stairs",
+      "rect": [
+        5,
+        17,
+        48,
+        141
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine stairs"
+        },
+        {
+          "label": "Go up",
+          "command": "up"
+        }
+      ]
+    },
+    {
+      "object_id": "CHIMNEY",
+      "label": "Chimney",
+      "rect": [
+        81,
+        57,
+        77,
+        42
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine chimney"
+        },
+        {
+          "label": "Climb",
+          "command": "climb down chimney"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "SANDWICH-BAG",
+      "status": "not_visible",
+      "detail": "Source sack on table is not identifiable in the illustration."
+    },
+    {
+      "object_id": "BOTTLE",
+      "status": "not_visible",
+      "detail": "Source glass bottle is not identifiable; the painted brown jug is not a reliable match."
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "status": "not_visible",
+      "detail": "No independently identifiable west passage is shown."
+    },
+    {
+      "object_id": "GARLIC",
+      "status": "concealed",
+      "detail": "Garlic is in the source sack; painted onions are not identified as it."
+    },
+    {
+      "object_id": "LUNCH",
+      "status": "concealed",
+      "detail": "Source sack contents are not shown."
+    }
+  ]
+}

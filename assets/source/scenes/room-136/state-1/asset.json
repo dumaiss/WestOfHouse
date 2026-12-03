@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 136,
+  "state": 1,
+  "room_name": "END-OF-RAINBOW",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "2bd2402b47a0862719b8d4bbe5c030a486b0d93e3fc21e11b574eb97ae03e860",
+      "reference": "2bd2402b47a0862719b8d4bbe5c030a486b0d93e3fc21e11b574eb97ae03e860",
+      "original": "fe20c6d3bb404b14b9e1ea1ea7eed08a7fffd82c4b1e1e6714f1a2d2677d2698",
+      "hotspots": "91673c3eac907aa1e57c3c06a02895b49362cc6d4e3709cf35a3558f83e3727b",
+      "specification": "696b15812662f9f23ab016585ff6b42d4fecfd8377b3342bfc5cef7eaee1c0ab",
+      "brief": "e62a0fa83ac614b746b6609df96fa5f1338174381522d1f981ee3cb8338ac0bc",
+      "provenance": "1981c7a82e7cd7c66e19654f1d482d2d2dbdca7a588a0348308d6aab3aee009a"
+    }
+  }
+}

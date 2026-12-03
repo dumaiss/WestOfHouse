@@ -1,0 +1,54 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-SW",
+      "label": "SW",
+      "rect": [
+        0,
+        46,
+        57,
+        76
+      ],
+      "actions": [
+        {
+          "label": "SW",
+          "command": "southwest"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "S",
+      "rect": [
+        77,
+        30,
+        94,
+        99
+      ],
+      "actions": [
+        {
+          "label": "S",
+          "command": "south"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "label": "E",
+      "rect": [
+        190,
+        38,
+        66,
+        96
+      ],
+      "actions": [
+        {
+          "label": "E",
+          "command": "east"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

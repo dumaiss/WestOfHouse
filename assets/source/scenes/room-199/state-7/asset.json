@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 199,
+  "state": 7,
+  "room_name": "MAINTENANCE-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "4914b11dc3af265120bd8101a013fc72eb7ef83f995db6f1c1fed9bf346acbc3",
+      "reference": "4914b11dc3af265120bd8101a013fc72eb7ef83f995db6f1c1fed9bf346acbc3",
+      "original": "3fa6adfc0a79b3bdc89495123cceaf0438510c2c38ae8fcd36ae1a81ad7dc9a7",
+      "hotspots": "9b2a37018e1e47cd1493aa5bdcee5a1423b2773e3f852fa06d752a235f508b52",
+      "specification": "f4821cc5e918ac796df93166d05b3735e52efbb0703b055d31220396859a2af5",
+      "brief": "a9a7adab4e58d122dd6186a7c1cdb3fce45bcab85442b19351f34a014eaf0e0e",
+      "provenance": "5563004cc4334ba67722d3576d1a3728a62cffadb32fa982f11844d6384a5dc0"
+    }
+  }
+}

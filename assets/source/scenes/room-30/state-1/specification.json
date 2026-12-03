@@ -1,0 +1,92 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "SHORE",
+  "title": "Shore",
+  "runtime_room": 30,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "condition": true,
+  "extracted_states": [],
+  "description_ids": [
+    "LDESC"
+  ],
+  "canonical": [
+    {
+      "text": "You are on the east shore of the river. The water here seems somewhat\ntreacherous. A path travels from north to south here, the south end\nquickly turning around a sharp corner.",
+      "pointer": "/scene/descriptions/0/text/0",
+      "source_refs": [
+        "SRC-ROOM-SHORE"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "You are on the east shore of the river. The water here seems somewhat\ntreacherous. A path travels from north to south here, the south end\nquickly turning around a sharp corner."
+  ],
+  "required_visible_objects": [],
+  "artistic": {
+    "continuity": [
+      "FRIGID-RIVER"
+    ],
+    "camera": "Stand on the eastern riverbank looking toward the sharp southern bend.",
+    "composition": "Keep the north-south path separate from the treacherous water, with the southern route quickly hidden around its turn.",
+    "lighting_palette": "Shared daylight, dark teal water and gray bank stone.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Depict the complete room presentation described above.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [
+      "You are on the east shore of the river. The water here seems somewhat\ntreacherous. A path travels from north to south here, the south end\nquickly turning around a sharp corner."
+    ],
+    "artistic": {
+      "continuity": [
+        "FRIGID-RIVER"
+      ],
+      "camera": "Stand on the eastern riverbank looking toward the sharp southern bend.",
+      "composition": "Keep the north-south path separate from the treacherous water, with the southern route quickly hidden around its turn.",
+      "lighting_palette": "Shared daylight, dark teal water and gray bank stone.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [],
+  "reference": null,
+  "asset_key": "room-30-state-1",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/shore.scene.json",
+    "scene_sha256": "4b51a20ffc06d3ab131f3cae7d97a99a915f518c4c87a2fb24afbe5c1040e1e1",
+    "runtime_source": {
+      "file": "1dungeon.zil",
+      "line": 2286,
+      "expression": "<ROOM SHORE (IN ROOMS) (LDESC \"You are on the east shore of the river. The water here seems somewhat\\ntreacherous. A path travels from north to south here, the south end\\nquickly turning around a sharp corner.\") (DESC \"Shore\") (NORTH TO SANDY-BEACH) (SOUTH TO ARAGAIN-FALLS) (FLAGS RLANDBIT SACREDBIT ONBIT) (GLOBAL GLOBAL-WATER RIVER)>"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+  },
+  "unresolved": [
+    {
+      "kind": "legacy_state_relationship_unresolved",
+      "state": "INITIAL",
+      "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+    }
+  ]
+}

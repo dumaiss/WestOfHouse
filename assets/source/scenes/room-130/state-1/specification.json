@@ -1,0 +1,94 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "RIVER-4",
+  "title": "Frigid River",
+  "runtime_room": 130,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "condition": true,
+  "extracted_states": [],
+  "description_ids": [
+    "LDESC"
+  ],
+  "canonical": [
+    {
+      "text": "The river is running faster here and the sound ahead appears to be\nthat of rushing water. On the east shore is a sandy beach. A small\narea of beach can also be seen below the cliffs on the west shore.",
+      "pointer": "/scene/descriptions/0/text/0",
+      "source_refs": [
+        "SRC-ROOM-RIVER-4"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "The river is running faster here and the sound ahead appears to be\nthat of rushing water. On the east shore is a sandy beach. A small\narea of beach can also be seen below the cliffs on the west shore."
+  ],
+  "required_visible_objects": [
+    "BUOY"
+  ],
+  "artistic": {
+    "continuity": [
+      "FRIGID-RIVER"
+    ],
+    "camera": "Low water-level view along the faster reach.",
+    "composition": "Keep east sandy beach and small west cliff-foot beach distinct; emphasize current in broad water shapes, with the source-listed red buoy as a coarse room prop.",
+    "lighting_palette": "Shared daylight with stronger whitewater highlights.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Depict the complete room presentation described above.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [
+      "The river is running faster here and the sound ahead appears to be\nthat of rushing water. On the east shore is a sandy beach. A small\narea of beach can also be seen below the cliffs on the west shore."
+    ],
+    "artistic": {
+      "continuity": [
+        "FRIGID-RIVER"
+      ],
+      "camera": "Low water-level view along the faster reach.",
+      "composition": "Keep east sandy beach and small west cliff-foot beach distinct; emphasize current in broad water shapes, with the source-listed red buoy as a coarse room prop.",
+      "lighting_palette": "Shared daylight with stronger whitewater highlights.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [],
+  "reference": null,
+  "asset_key": "room-130-state-1",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/river-4.scene.json",
+    "scene_sha256": "33dcc10baf6b12cf2264b45482d71a94b9079dd03e5d8ccaa0cdcbf839617838",
+    "runtime_source": {
+      "file": "1dungeon.zil",
+      "line": 2258,
+      "expression": "<ROOM RIVER-4 (IN ROOMS) (LDESC \"The river is running faster here and the sound ahead appears to be\\nthat of rushing water. On the east shore is a sandy beach. A small\\narea of beach can also be seen below the cliffs on the west shore.\") (DESC \"Frigid River\") (UP \"You cannot go upstream due to strong currents.\") (DOWN TO RIVER-5) (LAND \"You can land either to the east or the west.\") (WEST TO WHITE-CLIFFS-SOUTH) (EAST TO SANDY-BEACH) (ACTION RIVR4-ROOM) (FLAGS NONLANDBIT SACREDBIT) (GLOBAL GLOBAL-WATER RIVER)>"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+  },
+  "unresolved": [
+    {
+      "kind": "legacy_state_relationship_unresolved",
+      "state": "INITIAL",
+      "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+    }
+  ]
+}

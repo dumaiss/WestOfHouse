@@ -1,0 +1,102 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "BLUE-BUTTON",
+      "label": "Blue button",
+      "rect": [
+        119,
+        65,
+        8,
+        10
+      ],
+      "actions": [
+        {
+          "label": "PUSH",
+          "command": "push blue button"
+        }
+      ]
+    },
+    {
+      "object_id": "YELLOW-BUTTON",
+      "label": "Yellow button",
+      "rect": [
+        126,
+        65,
+        8,
+        10
+      ],
+      "actions": [
+        {
+          "label": "PUSH",
+          "command": "push yellow button"
+        }
+      ]
+    },
+    {
+      "object_id": "BROWN-BUTTON",
+      "label": "Brown button",
+      "rect": [
+        134,
+        65,
+        8,
+        10
+      ],
+      "actions": [
+        {
+          "label": "PUSH",
+          "command": "push brown button"
+        }
+      ]
+    },
+    {
+      "object_id": "RED-BUTTON",
+      "label": "Red button",
+      "rect": [
+        142,
+        65,
+        8,
+        10
+      ],
+      "actions": [
+        {
+          "label": "PUSH",
+          "command": "push red button"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "label": "West door",
+      "rect": [
+        9,
+        45,
+        34,
+        67
+      ],
+      "actions": [
+        {
+          "label": "WEST",
+          "command": "west"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "South door",
+      "rect": [
+        216,
+        45,
+        31,
+        67
+      ],
+      "actions": [
+        {
+          "label": "SOUTH",
+          "command": "south"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

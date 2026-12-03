@@ -1,0 +1,242 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/mirror-room-1-20261130/originals/room-150-state-2.png",
+      "sha256": "f01d393254f1873f2c203da6546873de87c315744303d3090d2cf9fcb9795b12",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/mirror-room-1-20261130/hotspots/scenes/room-150-state-2.json",
+    "sha256": "0f82de693e0e0540233cf495bcf15de869a4cdeaa5fc1d5996ef990e5cee4cc3"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/mirror-room-1.scene.json",
+    "scene_sha256": "195e311b5f87c9282811b65e1478dcf5b62e641c9db47d4432078b1554b009f4",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/MIRROR-ROOM-1/states/2.json",
+    "phase1_specification_sha256": "2c25d175b8637f256bf2380c5b830e531f12112056959f93a29cc704dce4026a"
+  },
+  "localization": {
+    "method": "Vision inspection of each exact final 256x159 RGB preview; rectangles estimated directly in those pixels. Left/right exit IDs follow the source room orientation with the view facing south.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/mirror-room-1-20261130/hotspots/observations.json",
+    "observations_sha256": "51e2730ad67267987e940db76675b97e5eaaa22ee227e900a7ad7564f9db7e99"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "MIRROR-1",
+      "confidence": "high",
+      "background": false,
+      "basis": "The whole wall mirror and both side arches are clearly visible in this crop.",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-MIRROR-1"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-MIRROR-1"
+          ],
+          "parser_source": {
+            "kind": "source_object_synonyms",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-MIRROR-1"
+          ],
+          "parser_source": {
+            "kind": "generic parser refusal supported by object action",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-EAST",
+      "confidence": "high",
+      "background": false,
+      "basis": "The whole wall mirror and both side arches are clearly visible in this crop.",
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-MIRROR-ROOM-1"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-MIRROR-ROOM-1"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-WEST",
+      "confidence": "high",
+      "background": false,
+      "basis": "The whole wall mirror and both side arches are clearly visible in this crop.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-MIRROR-ROOM-1"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-MIRROR-ROOM-1"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "2a867fa66342f20173d7866ef3611dd83968403fc9fe9d5cd293295d46bbd145",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "MIRROR-1",
+        "label": "Mirror",
+        "rect": [
+          62,
+          36,
+          134,
+          83
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The whole wall mirror and both side arches are clearly visible in this crop."
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-EAST",
+        "label": "East",
+        "rect": [
+          0,
+          53,
+          32,
+          94
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The whole wall mirror and both side arches are clearly visible in this crop."
+      },
+      {
+        "id": "h3",
+        "object_id": "EXIT-WEST",
+        "label": "West",
+        "rect": [
+          223,
+          53,
+          33,
+          94
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The whole wall mirror and both side arches are clearly visible in this crop."
+      }
+    ],
+    "unresolved": [
+      {
+        "object_id": "EXIT-NORTH",
+        "status": "unseen",
+        "detail": "The north exit is behind the camera in this south-facing view; ordinary north movement remains available."
+      }
+    ]
+  },
+  "generation": {
+    "asset_key": "room-150-state-2",
+    "room": "MIRROR-ROOM-1",
+    "runtime_room": 150,
+    "runtime_state": 2,
+    "symbolic_state": "LOOK-0FB4A68B2D6C",
+    "tool": "imagegen.imagegen",
+    "operation": "edit",
+    "image_call": 2,
+    "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-73d48360-815e-4553-bac3-e039b1c88fd2.png",
+    "selected_original": "git:woh-pre-asset-cleanup:assets/source/mirror-room-1-20261130/originals/room-150-state-2.png",
+    "original_sha256": "f01d393254f1873f2c203da6546873de87c315744303d3090d2cf9fcb9795b12",
+    "original_dimensions": [
+      1591,
+      989
+    ],
+    "prompt_file": "git:woh-pre-asset-cleanup:assets/source/mirror-room-1-20261130/prompts/room-150-state-2.md",
+    "prompt_sha256": "4366c82a528595319f51bd13117775e801ce6a79a8d9051b7d1547daf4abfc56",
+    "source_spec": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/MIRROR-ROOM-1/states/2.json",
+    "source_spec_sha256": "2c25d175b8637f256bf2380c5b830e531f12112056959f93a29cc704dce4026a",
+    "room_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/MIRROR-ROOM-1/room.json",
+    "room_specification_sha256": "549b18c4f119bccfcee79526720d20cc26bbc776ed2f6db4ede4bc18490100dc",
+    "scene_facts": "git:woh-pre-asset-cleanup:assets/source/scene-facts/mirror-room-1.scene.json",
+    "scene_facts_sha256": "195e311b5f87c9282811b65e1478dcf5b62e641c9db47d4432078b1554b009f4",
+    "reference_roles": [
+      {
+        "path": "git:woh-pre-asset-cleanup:assets/source/mirror-room-1-20261130/originals/room-150-state-1.png",
+        "sha256": "296b4a707642cd50d10c6c897cf225012dd210e314d398572fbe7763f1975a14",
+        "role": "edit target; establishes room camera, architecture, mirror-frame placement, exits and palette"
+      }
+    ],
+    "crop_box": [
+      0,
+      0,
+      1591,
+      988
+    ],
+    "rgb_preview_path": "git:woh-pre-asset-cleanup:assets/review/mirror-room-1-20261130/previews/rgb/room-150-state-2.png",
+    "rgb_preview_sha256": "2a867fa66342f20173d7866ef3611dd83968403fc9fe9d5cd293295d46bbd145",
+    "rgb_preview_dimensions": [
+      256,
+      159
+    ],
+    "yjk_path": "git:woh-pre-asset-cleanup:assets/source/mirror-room-1-20261130/kimg-yjk/room-150-state-2.img",
+    "yjk_sha256": "14121aaf235aba8e7590053c57b8ba2691594cc7bfa6c0d3a749d5d32dce480e",
+    "yjk_preview_path": "git:woh-pre-asset-cleanup:assets/review/mirror-room-1-20261130/previews/yjk/room-150-state-2.png",
+    "yjk_preview_sha256": "b3114843b51d277e6530a7ba446a2f4bc1d6ffbbd03454c9ea0ffc421665a06c",
+    "yae_path": "git:woh-pre-asset-cleanup:assets/source/mirror-room-1-20261130/kimg-yae/room-150-state-2.img",
+    "yae_sha256": "39ad89fa13879e4d4c5b023fa2d9ef3e0b307c3b16ac2f717a08e82de9b89e38",
+    "yae_preview_path": "git:woh-pre-asset-cleanup:assets/review/mirror-room-1-20261130/previews/yae/room-150-state-2.png",
+    "yae_preview_sha256": "741d48bfb4ae6b462f03c988352e2ec55fe25e39d7f8945ac05925ab925a31cd",
+    "encoder": "/home/kitamura/Documents/ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_options": {
+      "mode": [
+        "yjk",
+        "yae"
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    "status": "approved",
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/mirror-room-1-20261130/hotspots/scenes/room-150-state-2.json",
+    "hotspot_binary": "git:woh-pre-asset-cleanup:assets/source/mirror-room-1-20261130/hotspots/binary/room-150-state-2.wht",
+    "hotspot_sha256": "4886f3b46df400cd2574a0f6b5634863f6bf44cd3ea33eee81df8ecfff6c9b51"
+  }
+}

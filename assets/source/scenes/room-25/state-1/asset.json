@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 25,
+  "state": 1,
+  "room_name": "CANYON-VIEW",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "224bf0f73fafc98af36ca176831a323ab92657f26025a9b8b6490abf067d37b7",
+      "reference": "224bf0f73fafc98af36ca176831a323ab92657f26025a9b8b6490abf067d37b7",
+      "original": "763917e44c71bee1e148d9678a0c0d9542cbe07ce381497867651dffe8a01333",
+      "hotspots": "4146827518718b866fcda767b56a6d40fa6fb41a2cc3761e797927fdd2486e0d",
+      "specification": "6e2f411e16e0fce03cc8f8ca9f10b0c0b0e4dbc2a4010506e341d13b722dd53f",
+      "brief": "075a4786477b9ca7ba232a5650f7547c9309b22ef7402ba2e8e6855eece21d09",
+      "provenance": "38fa3d8cba7331c764b6fa4506f04d3fddb4a7da49f0e490306f6db64efe3538"
+    }
+  }
+}

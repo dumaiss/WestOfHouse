@@ -1,0 +1,156 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/forest-outskirts-20261128/originals/room-76-state-1.png",
+      "sha256": "73af568a911896150f8e8b54740b2ad36d5e7af6092451d804cb608b9808fce2",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/forest-outskirts-20261128/hotspots/room-76-state-1.json",
+    "sha256": "c6df48c9efcc9d631f59d45b7e326ea7cc88d25f8be67f837977ac2bfa301d2e"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/forest-3.scene.json",
+    "scene_sha256": "77dc721767e72d4dc0a4e201d4539bec6398655bd0f3dfdefca71bb606912e30",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/FOREST-3/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/forest-outskirts-20261128/hotspots/pilot/manifest.json"
+  },
+  "localization": {
+    "method": "Vision inspection of final 256x159 RGB previews and YJK+YAE contact sheet; target rectangles estimated directly in final RGB pixels. Exits remain unresolved where the image does not establish a compass bearing; no keyword/template localization.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/forest-outskirts-20261128/hotspots/observations.json",
+    "observations_sha256": "f661247d2f38c8c73a2ea88939269ac86c1cd56df7e25f072c14c0242e042a20"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "FOREST",
+      "confidence": "high",
+      "background": true,
+      "basis": "A broad area of trunks, canopy and forest floor is visibly identifiable as the surrounding forest; rectangle avoids assigning any corridor a compass direction.",
+      "provenance": {
+        "pointer": "/scene/objects/3",
+        "source_refs": [
+          "SRC-OBJECT-FOREST"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-FOREST"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "1cf0f56e2d630217934dc576c4d808ea78d028e71ba50cc7e4154349d42deae5",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "FOREST",
+        "label": "Forest",
+        "rect": [
+          52,
+          12,
+          158,
+          104
+        ],
+        "confidence": "high",
+        "background": true,
+        "basis": "A broad area of trunks, canopy and forest floor is visibly identifiable as the surrounding forest; rectangle avoids assigning any corridor a compass direction."
+      }
+    ],
+    "unresolved": [
+      {
+        "object_id": "EXIT-NORTH",
+        "status": "uncertain",
+        "detail": "A forest corridor is visible, but the final image does not establish which visible opening corresponds to this compass direction."
+      },
+      {
+        "object_id": "EXIT-WEST",
+        "status": "uncertain",
+        "detail": "A forest corridor is visible, but the final image does not establish which visible opening corresponds to this compass direction."
+      },
+      {
+        "object_id": "EXIT-NW",
+        "status": "uncertain",
+        "detail": "A forest corridor is visible, but the final image does not establish which visible opening corresponds to this compass direction."
+      },
+      {
+        "object_id": "SONGBIRD",
+        "status": "not_visible",
+        "detail": "The source songbird is a nearby sound and is not visibly depicted."
+      },
+      {
+        "object_id": "WHITE-HOUSE",
+        "status": "not_visible",
+        "detail": "The white house is not visible in this forest view."
+      }
+    ]
+  },
+  "generation": {
+    "schema": "woh_image_generation_metadata_v1",
+    "asset_key": "room-76-state-1",
+    "batch": "forest-outskirts-20261128",
+    "tool": "image_gen.imagegen",
+    "call_index": 3,
+    "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-ed7ec52b-9ea6-4e6e-9f8e-782991dee66e.png",
+    "selected_original": "git:woh-pre-asset-cleanup:assets/source/forest-outskirts-20261128/originals/room-76-state-1.png",
+    "prompt": "git:woh-pre-asset-cleanup:assets/source/forest-outskirts-20261128/prompts/room-76-state-1.md",
+    "prompt_sha256": "e0a864ed3c49303c0188459dada11c7f8761a4279c1500b0a558caf131fc3a58",
+    "reference_roles": [
+      "tools/scene-art/direction.json (text only)",
+      "git:woh-pre-asset-cleanup:assets/source/art-direction/world/continuity.json (text only)"
+    ],
+    "reference_images": [],
+    "tool_model_seed_metadata": "not exposed by image-generation tool",
+    "width": 1591,
+    "height": 989,
+    "mode": "RGB",
+    "original_sha256": "73af568a911896150f8e8b54740b2ad36d5e7af6092451d804cb608b9808fce2",
+    "review_notes": "Dense dim canopy matches FOREST material continuity; fallen storm-tossed trunks and heavy undergrowth indicate blocked south/east boundaries while the available route remains visually legible.",
+    "crop_box": [
+      0,
+      0,
+      1591,
+      988
+    ],
+    "rgb_preview": "git:woh-pre-asset-cleanup:assets/review/forest-outskirts-20261128/rgb/room-76-state-1.png",
+    "rgb_sha256": "1cf0f56e2d630217934dc576c4d808ea78d028e71ba50cc7e4154349d42deae5",
+    "yae_kimg": "git:woh-pre-asset-cleanup:assets/review/forest-outskirts-20261128/kimg/room-76-state-1.img",
+    "yae_kimg_sha256": "857dd892cfd0a5227f68172bba55ed5200c21f7efb4f8b1b5d0256b87254d16e",
+    "yae_preview": "git:woh-pre-asset-cleanup:assets/review/forest-outskirts-20261128/yae/room-76-state-1.png",
+    "yae_preview_sha256": "136e2ceb9b25e61f68940e0735c0e32878e97ddc66678bb637bd1be506a29728",
+    "encoder_path": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_mode": "yae",
+    "yjk_quality": "optimized",
+    "resampling": "center crop then Pillow BOX to 256x159; SDK encoder was given already sized input"
+  }
+}

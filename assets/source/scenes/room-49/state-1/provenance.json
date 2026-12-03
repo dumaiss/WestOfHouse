@@ -1,0 +1,156 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/dam-stream-upper-20261129/originals/room-49-state-1.png",
+      "sha256": "60470732687637d2b197f25261dcfe4d29f6f76739b5641962a8cf7f07073f4e",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/dam-stream-upper-20261129/hotspots/scenes/room-49-state-1.json",
+    "sha256": "a96dd5d54089f91f746838026c6cb6a32402294a2ccc6c61f9849c506376dbf8"
+  },
+  "grounding": {},
+  "localization": {},
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-EAST",
+      "confidence": "high",
+      "background": false,
+      "basis": "The stream visibly continues to the right; source maps east to RESERVOIR-SOUTH.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-STREAM-VIEW"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-STREAM-VIEW"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction and destination come from the source room exit."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "STREAM",
+      "confidence": "high",
+      "background": false,
+      "basis": "The flowing water is the source-named stream pseudo-object. Cross and swim commands invoke its source-defined responses.",
+      "provenance": {
+        "pointer": "/scene/pseudo/STREAM",
+        "source_refs": [
+          "SRC-ROOM-STREAM-VIEW",
+          "SRC-ROUTINE-STREAM-PSEUDO"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-STREAM-VIEW",
+            "SRC-ROUTINE-STREAM-PSEUDO"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 146,
+            "expression": "<SYNTAX CROSS OBJECT = V-CROSS>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-ROOM-STREAM-VIEW",
+            "SRC-ROUTINE-STREAM-PSEUDO"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 460,
+            "expression": "<SYNTAX SWIM IN OBJECT = V-SWIM>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "generation": {
+    "schema": "woh_scene_image_generation_metadata_v1",
+    "asset_key": "room-49-state-1",
+    "runtime_room": 49,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "tool": "built-in image_gen.imagegen",
+    "tool_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-96e6d905-3c60-4013-90cf-319fd74cec18.png",
+    "selected": true,
+    "generation_call_num": 12,
+    "crop_box": [
+      0,
+      2,
+      1589,
+      988
+    ],
+    "source_dimensions": [
+      1589,
+      990
+    ],
+    "rgb_dimensions": [
+      256,
+      159
+    ],
+    "generation_prompt": "git:woh-pre-asset-cleanup:assets/source/dam-stream-upper-20261129/prompts/room-49-state-1.md",
+    "generation_prompt_sha256": "b1e780dac645ee69a5d94e912a54cc838ce966e5018f2276f165465cd67e0ac1",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/STREAM-VIEW/states/1.json",
+    "phase1_specification_sha256": "220ae8679dc09711b319e02aac65c9549c10220fa30a359c97f561259479a7bf",
+    "phase1_prompt": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/STREAM-VIEW/prompts/1.md",
+    "phase1_prompt_sha256": "b684f0a2a833fa58f4bda1ebcf44382b7d9a211cd4297330bf6d8a0fa269306f",
+    "reference_roles": [
+      {
+        "path": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-upper-20261129/originals/room-50-state-1.png",
+        "sha256": "1e094d216859eb4a319e8e7a7d70b41215bc08a6bf26b28ccfa8922c9f3ec38a",
+        "role": "approved Reservoir South water and wet-rock palette only; no composition/scale copied"
+      }
+    ],
+    "original_sha256": "60470732687637d2b197f25261dcfe4d29f6f76739b5641962a8cf7f07073f4e",
+    "settings": {
+      "target": [
+        256,
+        159
+      ],
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "resample": "BOX",
+      "yjk_quality": "optimized",
+      "yjk_mode": 2,
+      "yae_mode": 3
+    },
+    "rgb_preview": "git:woh-pre-asset-cleanup:assets/review/dam-stream-upper-20261129/previews/rgb/room-49-state-1.png",
+    "rgb_sha256": "21c779561ce447babc817ab216c9b58aaed12f324feca1dd9ff7e7cb23270c5e",
+    "yjk": "git:woh-pre-asset-cleanup:assets/source/dam-stream-upper-20261129/kimg/room-49-state-1.img",
+    "yjk_sha256": "2f4c9ca3a7afa38b8c57032533800b9c8a97e758535a0f39e7c9f9b892c67a35",
+    "yjk_preview": "git:woh-pre-asset-cleanup:assets/review/dam-stream-upper-20261129/previews/yjk/room-49-state-1.png",
+    "yjk_preview_sha256": "fef8ad40f2600d86bd462d235eb30b8776ac02d3d8a02a603269d3161f403548",
+    "yae_img": "git:woh-pre-asset-cleanup:assets/source/dam-stream-upper-20261129/kimg-yae/room-49-state-1.img",
+    "yae_img_sha256": "291456126da81f0f1f43dc48b68c584b190c970c4114637228eb90931e5b947e",
+    "yae_preview": "git:woh-pre-asset-cleanup:assets/review/dam-stream-upper-20261129/previews/yae/room-49-state-1.png",
+    "yae_preview_sha256": "47d6fa27de9c5983e3bd11853e3368515e78de76a49ab3d58d447f48664deb15",
+    "encoder": "../ZephyrOS/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189"
+  }
+}

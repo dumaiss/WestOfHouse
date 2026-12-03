@@ -1,0 +1,82 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "STAIRS",
+      "label": "Stairs",
+      "rect": [
+        0,
+        75,
+        94,
+        84
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine stairs"
+        },
+        {
+          "label": "Go down",
+          "command": "down"
+        }
+      ]
+    },
+    {
+      "object_id": "ATTIC-TABLE",
+      "label": "Table",
+      "rect": [
+        154,
+        98,
+        102,
+        61
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine table"
+        }
+      ]
+    },
+    {
+      "object_id": "KNIFE",
+      "label": "Knife",
+      "rect": [
+        189,
+        107,
+        49,
+        19
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine knife"
+        },
+        {
+          "label": "Take",
+          "command": "take knife"
+        }
+      ]
+    },
+    {
+      "object_id": "ROPE",
+      "label": "Rope",
+      "rect": [
+        205,
+        70,
+        51,
+        35
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine rope"
+        },
+        {
+          "label": "Take",
+          "command": "take rope"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

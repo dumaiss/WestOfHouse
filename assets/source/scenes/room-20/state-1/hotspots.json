@@ -1,0 +1,58 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "LADDER",
+      "label": "Ladder",
+      "rect": [
+        189,
+        0,
+        46,
+        101
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine ladder"
+        },
+        {
+          "label": "Go up",
+          "command": "up"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "label": "West",
+      "rect": [
+        0,
+        29,
+        63,
+        97
+      ],
+      "actions": [
+        {
+          "label": "West",
+          "command": "west"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "South",
+      "rect": [
+        82,
+        106,
+        80,
+        53
+      ],
+      "actions": [
+        {
+          "label": "South",
+          "command": "south"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

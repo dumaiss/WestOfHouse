@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 150,
+  "state": 1,
+  "room_name": "MIRROR-ROOM-1",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "6a363ec8a96630ef99277049e0e4581e06e9af7f0aa8d4317e73fc7f0e7cf368",
+      "reference": "6a363ec8a96630ef99277049e0e4581e06e9af7f0aa8d4317e73fc7f0e7cf368",
+      "original": "296b4a707642cd50d10c6c897cf225012dd210e314d398572fbe7763f1975a14",
+      "hotspots": "91a894da226ec7e395c2529e95f82877251fe16edbcff4c35e8b57eabc4453fa",
+      "specification": "28e770c0690467e45ad76782acdeb1d0e8c9c94bfedf3c85f6716774c422bc29",
+      "brief": "526381f95895662c74234db11b5b4a761e621fba4545438a3cce3c95722a3979",
+      "provenance": "faf608647d44150f0833f6f057e0724b57d9d53e4853e2a7e0b42e06fe883bb7"
+    }
+  }
+}

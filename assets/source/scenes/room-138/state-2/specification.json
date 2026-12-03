@@ -1,0 +1,140 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "LOUD-ROOM",
+  "title": "Loud Room",
+  "runtime_room": 138,
+  "runtime_state": 2,
+  "symbolic_state": "LOOK-DB173A7B909D",
+  "condition": {
+    "all": [
+      {
+        "ref": "LIT",
+        "ne": 0
+      },
+      {
+        "not": {
+          "any": [
+            {
+              "all": [
+                {
+                  "ref": "GATES-OPEN",
+                  "eq": false
+                },
+                {
+                  "ref": "LOW-TIDE",
+                  "ne": false
+                }
+              ]
+            },
+            {
+              "ref": "LOUD-FLAG",
+              "ne": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "extracted_states": [],
+  "description_ids": [
+    "M-LOOK-2"
+  ],
+  "canonical": [
+    {
+      "text": "This is a large room with a ceiling which cannot be detected from\nthe ground. There is a narrow passage from east to west and a stone\nstairway leading upward.",
+      "pointer": "/scene/descriptions/1/text/0",
+      "source_refs": [
+        "SRC-ROOM-LOUD-ROOM",
+        "SRC-ROUTINE-LOUD-ROOM-FCN"
+      ]
+    },
+    {
+      "text": " The room is deafeningly loud with an\nundetermined rushing sound. The sound seems to reverberate from all\nof the walls, making it difficult even to think.",
+      "pointer": "/scene/descriptions/1/text/1",
+      "source_refs": [
+        "SRC-ROOM-LOUD-ROOM",
+        "SRC-ROUTINE-LOUD-ROOM-FCN"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "This is a large room with a ceiling which cannot be detected from\nthe ground. There is a narrow passage from east to west and a stone\nstairway leading upward.",
+    " The room is deafeningly loud with an\nundetermined rushing sound. The sound seems to reverberate from all\nof the walls, making it difficult even to think."
+  ],
+  "required_visible_objects": [
+    "BAR"
+  ],
+  "artistic": {
+    "continuity": [
+      "DAM-RESERVOIR"
+    ],
+    "camera": "Low human viewpoint with a slight upward angle into the unseen ceiling.",
+    "composition": "Emphasize vast vertical darkness, the east-west passage and stone up-stair. Do not draw visible sound waves for noise variants.",
+    "lighting_palette": "Sparse cool fill and a high ceiling lost in dark value.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "The deafening sound does not imply a visible source, motion effect or altered architecture. Retain the same complete scene.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [],
+    "artistic": {
+      "continuity": [
+        "DAM-RESERVOIR"
+      ],
+      "camera": "Low human viewpoint with a slight upward angle into the unseen ceiling.",
+      "composition": "Emphasize vast vertical darkness, the east-west passage and stone up-stair. Do not draw visible sound waves for noise variants.",
+      "lighting_palette": "Sparse cool fill and a high ceiling lost in dark value.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [
+    "This is a large room with a ceiling which cannot be detected from\nthe ground. There is a narrow passage from east to west and a stone\nstairway leading upward.",
+    " The room is deafeningly loud with an\nundetermined rushing sound. The sound seems to reverberate from all\nof the walls, making it difficult even to think."
+  ],
+  "reference": {
+    "room": "LOUD-ROOM",
+    "runtime_room": 138,
+    "runtime_state": 1,
+    "asset_key": "room-138-state-1",
+    "status": "preferred future Phase 2 reference; no illustration exists yet"
+  },
+  "asset_key": "room-138-state-2",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/loud-room.scene.json",
+    "scene_sha256": "536c43e1e657914023cd9af36ce8400ead4e47087d414df3c155908b7e57a4fb",
+    "runtime_source": {
+      "file": "1actions.zil",
+      "line": 1661,
+      "expression": "(<EQUAL? .RARG ,M-LOOK> <TELL \"This is a large room with a ceiling which cannot be detected from\\nthe ground. There is a narrow passage from east to west and a stone\\nstairway leading upward.\"> <COND (<OR ,LOUD-FLAG <AND <NOT ,GATES-OPEN> ,LOW-TIDE>> <TELL \" The room is eerie in its quietness.\">) (T <TELL \" The room is deafeningly loud with an\\nundetermined rushing sound. The sound seems to reverberate from all\\nof the walls, making it difficult even to think.\">)> <CRLF>)"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "4f057df23065166358cc76a3bf8980893fae3efe31eacadcbb1feb1cb565016d",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "5f7c8c70be6fda738e32d254e1173880fde3795d3cd7d32defd08e807fe6f0e4",
+    "story_sha256": "a2d9c861c2ce15dd3520e9997e39b80c05119f3dd6537f9bf28d932919e9b246"
+  },
+  "unresolved": [
+    {
+      "kind": "legacy_state_relationship_unresolved",
+      "state": "LOOK-DB173A7B909D",
+      "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+    }
+  ]
+}

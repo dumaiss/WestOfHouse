@@ -1,0 +1,18 @@
+{
+  "schema": "woh_native_asset_v1",
+  "type": "music",
+  "resource": "advent4.pcm",
+  "inputs": {
+    "native": "playback-11025.pcm",
+    "master": "master-16k.pcm"
+  },
+  "recipe": "native",
+  "notes": "Native playback bytes are authoritative. Preserve the original/master; an exact conversion recipe is not established.",
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "native": "e8b7ab8385aaeab3b139235856b08c64a1bcac780c53c9c3fb50f770e0159fa4",
+      "master": "60d872a2bcc4937ca8bd3846a021130081662c101a9bff9a4ea3e1caa1e47bfc"
+    }
+  }
+}

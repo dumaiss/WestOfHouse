@@ -1,0 +1,342 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/dam-stream-upper-20261129/originals/room-215-state-2.png",
+      "sha256": "33d96a8b8a1d13351cec305e6c41ab337c38454a19df6b0024c7c3b113f327b7",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/dam-stream-upper-20261129/hotspots/scenes/room-215-state-2.json",
+    "sha256": "6bc89fbdf489f4651eb429cb8319c9f7bfeba18c4a5ef6b91041399464c19b88"
+  },
+  "grounding": {},
+  "localization": {},
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "confidence": "low",
+      "background": false,
+      "basis": "A far continuation at the upper edge of the dam scene is used for the north path; the oblique art does not independently label compass directions.",
+      "provenance": {
+        "pointer": "/scene/exits/4",
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-DAM-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit; screen placement follows the chosen oblique composition."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-SOUTH",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The near end of the walkable dam-top route reaches the lower edge of the view.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-DAM-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit; screen placement follows the chosen oblique composition."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-WEST",
+      "confidence": "low",
+      "background": false,
+      "basis": "The left-side continuation beside the dam is used for the west path; compass placement is interpretive.",
+      "provenance": {
+        "pointer": "/scene/exits/5",
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-DAM-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit; screen placement follows the chosen oblique composition."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h4",
+      "object_id": "EXIT-DOWN",
+      "confidence": "low",
+      "background": false,
+      "basis": "The rough lower-left slope is the most plausible visible scramble down, though no distinct stair is depicted.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-DAM-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit; screen placement follows the chosen oblique composition."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h5",
+      "object_id": "EXIT-EAST",
+      "confidence": "low",
+      "background": false,
+      "basis": "The curved walkway at the right edge is used for the east route; compass placement is interpretive.",
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-DAM-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit; screen placement follows the chosen oblique composition."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h6",
+      "object_id": "DAM",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Concrete crest and sluice structure fill this region.",
+      "provenance": {
+        "pointer": "/scene/objects/2",
+        "source_refs": [
+          "SRC-OBJECT-DAM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-DAM"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h7",
+      "object_id": "CONTROL-PANEL",
+      "confidence": "high",
+      "background": false,
+      "basis": "The control panel is clearly visible on the right side of the dam top.",
+      "provenance": {
+        "pointer": "/scene/objects/3",
+        "source_refs": [
+          "SRC-OBJECT-CONTROL-PANEL"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-CONTROL-PANEL"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h8",
+      "object_id": "BOLT",
+      "confidence": "high",
+      "background": false,
+      "basis": "The large metal bolt is mounted at the center of the panel. Taking it returns the source-defined integral-part refusal.",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-BOLT"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-BOLT"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-BOLT"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 469,
+            "expression": "<SYNTAX TAKE OBJECT (FIND TAKEBIT) (ON-GROUND IN-ROOM MANY) = V-TAKE PRE-TAKE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h9",
+      "object_id": "BUBBLE",
+      "confidence": "high",
+      "background": false,
+      "basis": "The small bubble is visible above the bolt; its glow changes with state while its position remains fixed. Taking it returns the source-defined integral-part refusal.",
+      "provenance": {
+        "pointer": "/scene/objects/1",
+        "source_refs": [
+          "SRC-OBJECT-BUBBLE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-BUBBLE"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-BUBBLE"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 469,
+            "expression": "<SYNTAX TAKE OBJECT (FIND TAKEBIT) (ON-GROUND IN-ROOM MANY) = V-TAKE PRE-TAKE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "generation": {
+    "schema": "woh_scene_image_generation_metadata_v1",
+    "asset_key": "room-215-state-2",
+    "runtime_room": 215,
+    "runtime_state": 2,
+    "symbolic_state": "LOOK-25CF5EFFF46F",
+    "tool": "built-in image_gen.imagegen",
+    "tool_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-bb09abc5-fbc2-4473-b090-6078a15de295.png",
+    "selected": true,
+    "generation_call_num": 5,
+    "crop_box": [
+      0,
+      0,
+      1590,
+      988
+    ],
+    "source_dimensions": [
+      1591,
+      989
+    ],
+    "rgb_dimensions": [
+      256,
+      159
+    ],
+    "generation_prompt": "git:woh-pre-asset-cleanup:assets/source/dam-stream-upper-20261129/prompts/room-215-state-2.md",
+    "generation_prompt_sha256": "8a2b3195ad1dbf08db23fce8bdc661c36a74a3111914e416a90282901a63c702",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/DAM-ROOM/states/2.json",
+    "phase1_specification_sha256": "7185b345b5b66b4dffdca11baa3c08a82a6c374cf682066383894e5b748c0c7f",
+    "phase1_prompt": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/DAM-ROOM/prompts/2.md",
+    "phase1_prompt_sha256": "46d8b86a18a369747c9ea8c299762ecb338f4b4ab593ca1d86e70067b43d6865",
+    "reference_roles": [
+      {
+        "path": "git:woh-pre-asset-cleanup:assets/source/dam-stream-upper-20261129/originals/room-215-state-8.png",
+        "sha256": "b3d59d0e3c549464df17e25b72ac011dcbe9f99fe049f42e7e6bbb22eba293c5",
+        "role": "selected Dam Room state-8 anchor; fixed architectural composition and high-water state edit target"
+      }
+    ],
+    "original_sha256": "33d96a8b8a1d13351cec305e6c41ab337c38454a19df6b0024c7c3b113f327b7",
+    "settings": {
+      "target": [
+        256,
+        159
+      ],
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ],
+      "resample": "BOX",
+      "yjk_quality": "optimized",
+      "yjk_mode": 2,
+      "yae_mode": 3
+    },
+    "rgb_preview": "git:woh-pre-asset-cleanup:assets/review/dam-stream-upper-20261129/previews/rgb/room-215-state-2.png",
+    "rgb_sha256": "f203672045842e2291cb8ebaa3807ace17257e1aa309c6ad8fd5081dfb261c8c",
+    "yjk": "git:woh-pre-asset-cleanup:assets/source/dam-stream-upper-20261129/kimg/room-215-state-2.img",
+    "yjk_sha256": "c24022168da06c513092e1dae55de4ea0685a8c7372abc27194d097f607ced8c",
+    "yjk_preview": "git:woh-pre-asset-cleanup:assets/review/dam-stream-upper-20261129/previews/yjk/room-215-state-2.png",
+    "yjk_preview_sha256": "e8909c080c73be8fa1ba087549460398fb29e852d7bd88d2391417d18cc1ae27",
+    "yae_img": "git:woh-pre-asset-cleanup:assets/source/dam-stream-upper-20261129/kimg-yae/room-215-state-2.img",
+    "yae_img_sha256": "06a6be42e5c49babff2fc8704a37ea343fe62ad6af2cd23419ed526d36f77fd5",
+    "yae_preview": "git:woh-pre-asset-cleanup:assets/review/dam-stream-upper-20261129/previews/yae/room-215-state-2.png",
+    "yae_preview_sha256": "f6c85aad289be98f6d4eabb9bfc3af32dacce4f0dbe0d4e7d181533ed2e2e686",
+    "encoder": "../ZephyrOS/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189"
+  }
+}

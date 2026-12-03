@@ -1,0 +1,42 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-DOWN",
+      "label": "Downstream",
+      "rect": [
+        0,
+        93,
+        184,
+        66
+      ],
+      "actions": [
+        {
+          "label": "Down",
+          "command": "down"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-LAND",
+      "label": "West beach",
+      "rect": [
+        181,
+        91,
+        75,
+        62
+      ],
+      "actions": [
+        {
+          "label": "Land",
+          "command": "land"
+        },
+        {
+          "label": "West",
+          "command": "west"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

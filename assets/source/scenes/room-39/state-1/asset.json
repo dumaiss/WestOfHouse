@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 39,
+  "state": 1,
+  "room_name": "DAMP-CAVE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "4d68e057681b424fe8f5deabd2cca3e5d7fba7c2bf49ba9f9481bbee01bf19d8",
+      "reference": "4d68e057681b424fe8f5deabd2cca3e5d7fba7c2bf49ba9f9481bbee01bf19d8",
+      "original": "af14b9497adeee0d82f1c77f15ff23e8e2d2073568268133212c89e0614d09fc",
+      "hotspots": "49cd8ce9a5bd1e55357d4afc34c44a2ba36ba0231067bde9d098edc1a830e7cc",
+      "specification": "bf61d9ffbea29e0a58d6138047abd586da6929cdf99ddf9f54069476f386d963",
+      "brief": "b491004c35b19793399867394f62ce75eb9df1bad11a352dca5c4e31b12b0115",
+      "provenance": "1dc12e9cf9870d1894b291cec275c66eb56b42a93c9f2bf51945e7eb9205c56a"
+    }
+  }
+}

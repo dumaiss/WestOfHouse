@@ -1,0 +1,52 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "TRIDENT",
+      "label": "Trident",
+      "rect": [
+        9,
+        93,
+        96,
+        27
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine trident"
+        },
+        {
+          "label": "Take",
+          "command": "take trident"
+        }
+      ]
+    },
+    {
+      "object_id": "STAIRS",
+      "label": "Stairs",
+      "rect": [
+        119,
+        0,
+        83,
+        96
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine stairs"
+        },
+        {
+          "label": "Up",
+          "command": "up"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-SOUTH",
+      "status": "unseen",
+      "detail": "Source establishes the south exit, but this viewpoint shows no separately identifiable doorway; ordinary south movement remains available."
+    }
+  ]
+}

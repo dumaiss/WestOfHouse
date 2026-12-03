@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 154,
+  "state": 1,
+  "room_name": "DAM-LOBBY",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "83b6a2aa1c2270d0fdb98b8f95e57e6479bc97e0bb779c93956945e306159033",
+      "reference": "83b6a2aa1c2270d0fdb98b8f95e57e6479bc97e0bb779c93956945e306159033",
+      "original": "8c299a2835ccabe3de92560be3a71dc93136dd113a09a1f5902b0c8b633944ae",
+      "hotspots": "9669fdf104f917146b2f2d0b794d26c5d785986623ccf8c9a0da0cf35e06f6de",
+      "specification": "bac64b2782d94eedaadadf246beea18ccb721ee237b90b30fafd4d80a029ea53",
+      "brief": "e5bbc50516096744e292c990ffe3a7bd4805bca7c198638be229da69995f2c1f",
+      "provenance": "09e6af9b24b70d04b427c0009a76686d441eeea78a53efc4e54152548142e04e"
+    }
+  }
+}

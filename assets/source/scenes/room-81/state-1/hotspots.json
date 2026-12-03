@@ -1,0 +1,134 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "WHITE-HOUSE",
+      "label": "House",
+      "rect": [
+        7,
+        18,
+        181,
+        135
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine house"
+        }
+      ]
+    },
+    {
+      "object_id": "BOARDED-WINDOW",
+      "label": "Window A",
+      "rect": [
+        49,
+        51,
+        36,
+        36
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine window"
+        },
+        {
+          "label": "Open",
+          "command": "open window"
+        }
+      ]
+    },
+    {
+      "object_id": "BOARDED-WINDOW",
+      "label": "Window B",
+      "rect": [
+        115,
+        51,
+        37,
+        36
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine window"
+        },
+        {
+          "label": "Open",
+          "command": "open window"
+        }
+      ]
+    },
+    {
+      "object_id": "BOARDED-WINDOW",
+      "label": "Window C",
+      "rect": [
+        49,
+        95,
+        36,
+        39
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine window"
+        },
+        {
+          "label": "Open",
+          "command": "open window"
+        }
+      ]
+    },
+    {
+      "object_id": "BOARDED-WINDOW",
+      "label": "Window D",
+      "rect": [
+        115,
+        95,
+        37,
+        39
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine window"
+        },
+        {
+          "label": "Open",
+          "command": "open window"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-NORTH",
+      "label": "North path",
+      "rect": [
+        188,
+        92,
+        68,
+        67
+      ],
+      "actions": [
+        {
+          "label": "Go north",
+          "command": "north"
+        }
+      ]
+    },
+    {
+      "object_id": "FOREST",
+      "label": "Forest",
+      "rect": [
+        191,
+        22,
+        65,
+        66
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine forest"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

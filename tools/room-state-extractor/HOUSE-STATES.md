@@ -60,27 +60,12 @@ definitions can change these generated IDs; always deploy matching resources.
 
 ## Outputs and verification
 
-The symbolic dictionary, native ZIL resolver, compiled story/sidecar and Phase 1
-specifications/prompts have been regenerated. The story bundle is in
-`libzvm/build/`; the canonical application bundle is `app/build/WestOfHouse/`. The latest
-darkness-aware story is staged in `libzvm/build/` for the next combined build.
-The image-completion work does not repack that archive or rebuild the executable
-while music integration is in progress.
-The global collection now has 101 ready rooms, 9 incomplete rooms and 138
-assigned image pairs. The completed White House art set has 20 pairs, including
-the two darkness presentations, with reviewable hotspot tables and WHT1 bytes.
-See `assets/source/white-house-completion/README.md`.
+`generated-room-states/room-states.yaml` is the recognition dictionary;
+`generated-zil/woh-state-ids.json` records local state values. The compiled story
+and sidecar are in `libzvm/build/`. The resource pipeline validates every scene
+against these values and the compiled ZIL object symbols. See the
+[asset guide](../../assets/README.md) for the complete scene catalog.
 
-Checks passed: 29 room-state tests, 15 state-reporting tests, 5 scene-extractor
-tests and 6 scene-art tests. The compiled story checks all eight Living Room
-combinations and a house walkthrough (lamp, lit Attic, rug, open/close trapdoor), plus actual
-Attic/Cellar light-on/off transitions and arrival in the Attic without a lamp.
-Walkthrough text matches the same-toolchain baseline byte for byte. Full Living
-Room combinations use controlled VM writes, including the Cyclops flag; this is
-not a complete winning walkthrough. No new MAME acceptance run is claimed.
-
-Current machine-readable evidence is in
-[`state-acceptance.json`](../../assets/review/white-house-completion/state-acceptance.json).
-The earlier lit-only milestone is preserved in
-[`house-extraction.json`](../state-reporting/acceptance-data/house-extraction.json).
-Earlier target acceptance reports retain their historical story hashes.
+Run the room-state and state-reporting unittest suites to verify recognition,
+controlled boolean partitions and normal-play house walkthroughs. The application
+bundle is `app/build/WestOfHouse/`; deploy its executable and archive together.

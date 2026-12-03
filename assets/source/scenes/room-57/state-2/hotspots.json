@@ -1,0 +1,26 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "GRATE",
+      "label": "Grate",
+      "rect": [
+        72,
+        0,
+        122,
+        47
+      ],
+      "actions": [
+        {
+          "label": "LOOK",
+          "command": "look at grate"
+        },
+        {
+          "label": "OPEN",
+          "command": "open grate"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

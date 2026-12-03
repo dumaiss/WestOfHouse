@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 215,
+  "state": 7,
+  "room_name": "DAM-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "d4eb5f1b911f82e8f7b98e0874efe9a81a6f03879ef5f3f1749735e26150f44f",
+      "reference": "d4eb5f1b911f82e8f7b98e0874efe9a81a6f03879ef5f3f1749735e26150f44f",
+      "original": "6c2a77b6a58fdeb023d5c8e3a4fe6f26e774a1711fad87ab3ea9bb251a058974",
+      "hotspots": "da29ae59f8cec619caffa7bc1329e4d64183ac36458690034792801551bafa41",
+      "specification": "4f41da8cd6a90d1254af6d1d09ef794626ff1d072b2fe6b0ffd1f1b6d146f901",
+      "brief": "7ac1b4c3721e1a1b9d9e7c771ed9f9fc00379bd00bf00592ed40948417c29b6b",
+      "provenance": "e7b93d0d2e9dc7ca494251d416ed3577b6833b852ec4bd92d95e6ff1488ea1e5"
+    }
+  }
+}

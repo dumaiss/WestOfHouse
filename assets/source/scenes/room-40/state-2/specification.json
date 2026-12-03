@@ -1,0 +1,114 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "DEEP-CANYON",
+  "title": "Deep Canyon",
+  "runtime_room": 40,
+  "runtime_state": 2,
+  "symbolic_state": "LOOK-D6A8BC3AD7BE",
+  "condition": {
+    "all": [
+      {
+        "ref": "GATES-OPEN",
+        "eq": false
+      },
+      {
+        "ref": "LIT",
+        "ne": 0
+      },
+      {
+        "ref": "LOW-TIDE",
+        "ne": false
+      }
+    ]
+  },
+  "extracted_states": [],
+  "description_ids": [
+    "M-LOOK-2"
+  ],
+  "canonical": [
+    {
+      "text": "You are on the south edge of a deep canyon. Passages lead off to the\neast, northwest and southwest. A stairway leads down.",
+      "pointer": "/scene/descriptions/1/text/0",
+      "source_refs": [
+        "SRC-ROOM-DEEP-CANYON",
+        "SRC-ROUTINE-DEEP-CANYON-F"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "You are on the south edge of a deep canyon. Passages lead off to the\neast, northwest and southwest. A stairway leads down."
+  ],
+  "required_visible_objects": [],
+  "artistic": {
+    "continuity": [
+      "DAM-RESERVOIR"
+    ],
+    "camera": "Stand at the southern edge, looking across the depth and down past the stair.",
+    "composition": "Preserve east, northwest and southwest route geometry; sound variants retain the same visible canyon unless source text establishes a visible change.",
+    "lighting_palette": "Muted cool stone, dark depth and restrained fill.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Retain the same canyon geometry; do not add a visible event to distinguish this separate image.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [],
+    "artistic": {
+      "continuity": [
+        "DAM-RESERVOIR"
+      ],
+      "camera": "Stand at the southern edge, looking across the depth and down past the stair.",
+      "composition": "Preserve east, northwest and southwest route geometry; sound variants retain the same visible canyon unless source text establishes a visible change.",
+      "lighting_palette": "Muted cool stone, dark depth and restrained fill.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [
+    "You are on the south edge of a deep canyon. Passages lead off to the\neast, northwest and southwest. A stairway leads down."
+  ],
+  "reference": {
+    "room": "DEEP-CANYON",
+    "runtime_room": 40,
+    "runtime_state": 1,
+    "asset_key": "room-40-state-1",
+    "status": "preferred future Phase 2 reference; no illustration exists yet"
+  },
+  "asset_key": "room-40-state-2",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/deep-canyon.scene.json",
+    "scene_sha256": "e6b04428263f1fd1785f4f69f3ef660443c47ae1093fd3385e316941a37b1cf0",
+    "runtime_source": {
+      "file": "1actions.zil",
+      "line": 1731,
+      "expression": "(<EQUAL? .RARG ,M-LOOK> <TELL \"You are on the south edge of a deep canyon. Passages lead off to the\\neast, northwest and southwest. A stairway leads down.\"> <COND (<AND ,GATES-OPEN <NOT ,LOW-TIDE>> <TELL \" You can hear a loud roaring sound, like that of rushing water, from\\nbelow.\">) (<AND <NOT ,GATES-OPEN> ,LOW-TIDE> <CRLF> <RTRUE>) (T <TELL \" You can hear the sound of flowing water from below.\">)> <CRLF>)"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "4f057df23065166358cc76a3bf8980893fae3efe31eacadcbb1feb1cb565016d",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "5f7c8c70be6fda738e32d254e1173880fde3795d3cd7d32defd08e807fe6f0e4",
+    "story_sha256": "a2d9c861c2ce15dd3520e9997e39b80c05119f3dd6537f9bf28d932919e9b246"
+  },
+  "unresolved": [
+    {
+      "kind": "legacy_state_relationship_unresolved",
+      "state": "LOOK-D6A8BC3AD7BE",
+      "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+    }
+  ]
+}

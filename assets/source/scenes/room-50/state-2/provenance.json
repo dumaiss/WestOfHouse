@@ -1,0 +1,281 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/dam-reservoir-upper-20261129/originals/room-50-state-2.png",
+      "sha256": "05cdb215f45aebc7fcb5a15c271839083f21c013e4a4511b24ce3cd841e316c9",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/dam-reservoir-upper-20261129/hotspots/scenes/room-50-state-2.json",
+    "sha256": "2d8a23a4241a9849690db23fe35b5bb21593690893aa94a87cdb284618e4be8b"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/reservoir-south.scene.json",
+    "scene_sha256": "4b1f22f6b205582217cf50a66d2fe275adcf4d8f052b40657587ad3e05ca59da",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/RESERVOIR-SOUTH/states/2.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-upper-20261129/hotspot-pilot/manifest.json"
+  },
+  "localization": {
+    "method": "Direct vision inspection of each selected original and its actual final 256x159 RGB preview; coordinates are estimates in final preview pixels.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-upper-20261129/hotspots/observations.json",
+    "observations_sha256": "499e0daeb0643f024961a5a23949cd7d7a96fadc1a81b460054d2fd71ee33554"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "PSEUDO-LAKE",
+      "confidence": "high",
+      "background": false,
+      "basis": "The deep lake surface fills the north-central basin; source presentation calls it a lake.",
+      "provenance": {
+        "pointer": "/scene/objects/1",
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH",
+          "SRC-ROUTINE-LAKE-PSEUDO"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-RESERVOIR-SOUTH",
+            "SRC-ROUTINE-LAKE-PSEUDO"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-WEST",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The left bank path continues west alongside the water; left is a visual orientation choice.",
+      "provenance": {
+        "pointer": "/scene/exits/4",
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-RESERVOIR-SOUTH"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-EAST",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The right bank path continues east alongside the water; right is a visual orientation choice.",
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-RESERVOIR-SOUTH"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h4",
+      "object_id": "EXIT-SW",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The steep stone climb on the left edge follows the chasm-side route; southwest is assigned from source route text.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-RESERVOIR-SOUTH"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h5",
+      "object_id": "EXIT-SE",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The right foreground route bends toward a separate canyon-like opening; southeast follows source route text.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-RESERVOIR-SOUTH"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "4ee5b67f8dae517ede75d5b72a59e2a1a21c9bee3b486155419d6d0f5b82165b",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "PSEUDO-LAKE",
+        "label": "Lake",
+        "rect": [
+          25,
+          35,
+          205,
+          92
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The deep lake surface fills the north-central basin; source presentation calls it a lake."
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-WEST",
+        "label": "W",
+        "rect": [
+          0,
+          49,
+          35,
+          39
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The left bank path continues west alongside the water; left is a visual orientation choice."
+      },
+      {
+        "id": "h3",
+        "object_id": "EXIT-EAST",
+        "label": "E",
+        "rect": [
+          221,
+          48,
+          35,
+          39
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The right bank path continues east alongside the water; right is a visual orientation choice."
+      },
+      {
+        "id": "h4",
+        "object_id": "EXIT-SW",
+        "label": "SW",
+        "rect": [
+          0,
+          83,
+          51,
+          65
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The steep stone climb on the left edge follows the chasm-side route; southwest is assigned from source route text."
+      },
+      {
+        "id": "h5",
+        "object_id": "EXIT-SE",
+        "label": "SE",
+        "rect": [
+          206,
+          84,
+          50,
+          65
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The right foreground route bends toward a separate canyon-like opening; southeast follows source route text."
+      }
+    ],
+    "unresolved": [
+      {
+        "object_id": "EXIT-NORTH",
+        "status": "not_visible",
+        "detail": "The source lake is still too deep to cross in these states; no visible traversable north exit is established."
+      },
+      {
+        "object_id": "PSEUDO-CHASM",
+        "status": "uncertain",
+        "detail": "The left cliffside route is visible, but a distinct open chasm surface is not clearly separable at 256x159; no separate chasm hotspot was placed."
+      }
+    ]
+  },
+  "generation": {
+    "tool": "built-in image_gen.imagegen",
+    "recorded_at_utc": "2026-11-29T23:31:37.064994+00:00",
+    "original_tool_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-f4f26045-5dfb-4ddb-826e-1acca6936a00.png",
+    "model_and_seed": "Not exposed by the built-in tool.",
+    "request": "Use case: precise-object-edit. Image 1 is the selected RESERVOIR-SOUTH state 1 anchor. Create a separate complete scene for state LOOK-7102492C0E61 (runtime room 50, state 2). State text describes a deep and wide lake too deep and wide to cross, with no visible rapid fall underway. Change only the lake level: raise the water slightly so it reaches farther across the same basin and hides most of the newly wet shelf. It remains a deep, un-crossable lake. Keep the exact basin, camera, shoreline contours, rock, east/west shore routes, southwest steep chasm path, southeast canyon path, lighting and palette. Do not invent a dam, bridge, boat, people, extra passage, or visible movement. Return one full illustration, no collage.",
+    "request_sha256": "2938271c0ad68f1513f303476c4dc6b5516536e09c860f1a28ac2ce96fece031",
+    "references": [
+      {
+        "path": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-upper-20261129/originals/room-50-state-1.png",
+        "role": "edit target; fixed basin and paths",
+        "sha256": "1e094d216859eb4a319e8e7a7d70b41215bc08a6bf26b28ccfa8922c9f3ec38a"
+      }
+    ],
+    "source_size": [
+      1448,
+      1086
+    ],
+    "source_sha256": "05cdb215f45aebc7fcb5a15c271839083f21c013e4a4511b24ce3cd841e316c9",
+    "generation_call_num": 7
+  }
+}

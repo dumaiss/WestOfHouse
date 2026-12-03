@@ -1,9 +1,0 @@
-Use case: illustration-story
-Asset type: one complete independent Zork I room illustration.
-Primary request: Create a complete static illustration of Canyon View, following the established Phase 1 brief.
-Scene/backdrop and subject: Stand on the western rim of the Great Canyon and look across and upstream toward the northern falls. Show the west wall rim foreground, the canyon and parts of the Frigid River upstream, pale White Cliffs across the gorge joining the Flathead Mountains to the east, Aragain Falls with its rainbow to the north, and the mighty river emerging from a great dark cavern. An immense forest stretches west and south. A path leads northwest; the cliff can be climbed down from here.
-Composition/framing: Depth from rim foreground to opposing cliffs, eastern mountains and northern falls. Keep the northwest path legible. Landscape near 4:3, with safe central crop to 256x159; essential features within the central 82.8% of source height, away from side edges.
-Style/medium: Painterly adventure-game illustration recalling fine late-1980s and early-1990s computer artwork; natural proportions, restrained brushwork, readable silhouettes and broad tonal masses, roughly 256 visually significant colors.
-Lighting/mood and color: Open daylight and restrained distant blue haze. Shared Frigid River identity: pale warm cliffs in large horizontal rock masses, dark teal water, chalk-white foam, restrained blue-gray mist; consistent gorge and falls silhouette.
-Input images: none; no approved image reference exists for this continuity group. Use this same shared architectural/material direction for the related Rocky Ledge room.
-Constraints: complete natural scene, no diagram, coordinates, labels, comparison panels, game UI, captions, borders, readable lettering, photographic noise, pixel grids or enlarged pixels. No characters, significant props, openings or events beyond established canon. No action in progress or collage.

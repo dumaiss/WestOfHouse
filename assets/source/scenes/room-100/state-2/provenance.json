@@ -1,0 +1,219 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/dam-reservoir-levels-20261130/originals/room-100-state-2.png",
+      "sha256": "bb07ea1d2a63b11b2499300574daf85c2d6238a07498d74ab171cfc9386b5b61",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/dam-reservoir-levels-20261130/hotspots/scenes/room-100-state-2.json",
+    "sha256": "c51a180525ce94cd73ec4d65b4054796e319ba8e5e2fa6aafce331ce817294f5"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/reservoir.scene.json",
+    "scene_sha256": "9e6ed14c2122d116d67f7c5a7281bc94e2f7cbf24d258679193d28dbc4c08ab6",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/RESERVOIR/states/2.json"
+  },
+  "localization": {
+    "method": "Vision inspection of selected original and actual final 256x159 RGB preview.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-levels-20261130/hotspots/observations.json"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "confidence": "high",
+      "background": false,
+      "basis": "North beach at the left bank.",
+      "provenance": {
+        "pointer": "/scene/exits",
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-RESERVOIR"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-SOUTH",
+      "confidence": "high",
+      "background": false,
+      "basis": "South beach at the right bank.",
+      "provenance": {
+        "pointer": "/scene/exits",
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-RESERVOIR"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-UP",
+      "confidence": "high",
+      "background": false,
+      "basis": "Small stream enters the lake through the upstream rock cleft.",
+      "provenance": {
+        "pointer": "/scene/exits",
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-RESERVOIR"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-ROOM-RESERVOIR"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "a3c285a50ce4404f30c1c2758c4afa286e8dae5e77439e2ebb152277f323abed",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-NORTH",
+        "label": "North",
+        "rect": [
+          0,
+          48,
+          56,
+          42
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "North beach at the left bank."
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-SOUTH",
+        "label": "South",
+        "rect": [
+          196,
+          47,
+          60,
+          45
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "South beach at the right bank."
+      },
+      {
+        "id": "h3",
+        "object_id": "EXIT-UP",
+        "label": "Upstream",
+        "rect": [
+          59,
+          8,
+          36,
+          38
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Small stream enters the lake through the upstream rock cleft."
+      }
+    ]
+  },
+  "generation": {
+    "asset_key": "room-100-state-2",
+    "room": "RESERVOIR",
+    "runtime_room": 100,
+    "runtime_state": 2,
+    "symbolic_state": "LOOK-EB9A6FD9C313",
+    "operation": "generate",
+    "image_call": 1,
+    "tool": "imagegen.imagegen",
+    "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-c0f2f771-7513-46e5-a635-f23b5bc4e890.png",
+    "selected_original": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-levels-20261130/originals/room-100-state-2.png",
+    "original_sha256": "bb07ea1d2a63b11b2499300574daf85c2d6238a07498d74ab171cfc9386b5b61",
+    "prompt_file": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-levels-20261130/prompts/room-100-state-2.md",
+    "prompt_sha256": "6ac9b9234a220aea594cc0540f9215719dd1c9ce42f970d7fd98df4f6e0f08b7",
+    "source_spec": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/RESERVOIR/states/2.json",
+    "source_phase1_prompt": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/RESERVOIR/prompts/2.md",
+    "reference_roles": [],
+    "edit_target": null,
+    "status": "approved",
+    "original_dimensions": [
+      1448,
+      1086
+    ],
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "rgb_preview_path": "git:woh-pre-asset-cleanup:assets/review/dam-reservoir-levels-20261130/previews/rgb/room-100-state-2.png",
+    "rgb_preview_sha256": "a3c285a50ce4404f30c1c2758c4afa286e8dae5e77439e2ebb152277f323abed",
+    "rgb_preview_dimensions": [
+      256,
+      159
+    ],
+    "yjk_path": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-levels-20261130/kimg-yjk/room-100-state-2.img",
+    "yjk_sha256": "35fe4eba43cb192e99ada49f3743d537ee3b4a16c20fef4228634e291838ea76",
+    "yjk_preview_path": "git:woh-pre-asset-cleanup:assets/review/dam-reservoir-levels-20261130/previews/yjk/room-100-state-2.png",
+    "yjk_preview_sha256": "943b2bb18463e2879f76e8f251f8c6bcc4d44c482c8ddaa599ab5456c12df3d1",
+    "yae_path": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-levels-20261130/kimg-yae/room-100-state-2.img",
+    "yae_sha256": "8d53ca6fed15e5c9c048b4d1d61218fe4844e1a685e9aa37de496eac2ee82a24",
+    "yae_preview_path": "git:woh-pre-asset-cleanup:assets/review/dam-reservoir-levels-20261130/previews/yae/room-100-state-2.png",
+    "yae_preview_sha256": "8a2a0901776e544fdeecb919a756235944f6d5e385a75191f245ce174124dbf9",
+    "encoder": "ZephyrOS tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_options": {
+      "size": "256x159",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-levels-20261130/hotspots/scenes/room-100-state-2.json",
+    "hotspot_sha256": "c51a180525ce94cd73ec4d65b4054796e319ba8e5e2fa6aafce331ce817294f5",
+    "hotspot_binary": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-levels-20261130/hotspots/binary/room-100-state-2.wht",
+    "hotspot_binary_sha256": "0d20ab221e7fb918d3d65b1ff29c795b364be4b8bd21487da6c4f13dea972e8d"
+  }
+}

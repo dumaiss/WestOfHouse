@@ -1,0 +1,42 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/maze-scenes-followup-20261202/originals/grating-dark.png",
+      "sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/artwork-completion-20261201/hotspots/scenes/room-57-state-4.json",
+    "sha256": "7be12f4b28c4c526ebf82b4c1ba68e38b18e75477114d4d2d4fca43720bd7c5c"
+  },
+  "grounding": {
+    "scene_file": "vendor/infocom-zork1/1dungeon.zil",
+    "scene_sha256": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/GRATING-ROOM/states/4.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766"
+    }
+  },
+  "localization": {
+    "method": "Reuse the approved final-crop geometry and saved observations; bind positive compiled IDs. The only command correction is PUTTY -> supported GUNK.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/observations.json",
+    "observations_sha256": "5d817406ee3f7e199cbea0aa81c14855a33457a5f058dfed3b4f378396ab718d"
+  },
+  "hotspots": [],
+  "observations": {
+    "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "hotspots": [],
+    "unresolved": [],
+    "reused_from": "git:woh-pre-asset-cleanup:assets/review/maze-scenes-followup-20261202/hotspots/grating-dark.json",
+    "reused_source_sha256": "6bb4b229ac71fe72f7d90e14a0a4b55768a216186b1a1755123d5f5613505990"
+  }
+}

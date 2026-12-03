@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 72,
+  "state": 1,
+  "room_name": "CELLAR",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "ad9c83970d15af90237dd4ffb7bc9896a324ccf273ea8dfda412716fba84c95c",
+      "reference": "ad9c83970d15af90237dd4ffb7bc9896a324ccf273ea8dfda412716fba84c95c",
+      "original": "72a070ef932a25d58daad2b3f8b7ac64beab6041cbe4e9062880b0087c19ba8d",
+      "hotspots": "e262a0adcee166969db5c9db5b6728f0badbdac916da8f73e4cace8c7ed29fca",
+      "specification": "1f895ceff33968738cf4a5342a44ee9f20584b5514e76c1d839078bb28673719",
+      "brief": "4d81f326e56f8e09e141e04ffcd9a5ce0fdfac0f388a1d2defe5d77f702ebc2e",
+      "provenance": "dd0d9da532147c0f00886b7202d8a6f51e1f9996fef4348b9f684158f722bed2"
+    }
+  }
+}

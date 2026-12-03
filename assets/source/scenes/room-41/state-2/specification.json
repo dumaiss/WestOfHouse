@@ -1,0 +1,82 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "EW-PASSAGE",
+  "title": "East-West Passage",
+  "runtime_room": 41,
+  "runtime_state": 2,
+  "symbolic_state": "VISIBILITY-DARK",
+  "condition": {
+    "ref": "LIT",
+    "eq": 0
+  },
+  "extracted_states": [],
+  "description_ids": [],
+  "canonical": [],
+  "required_environmental_features": [],
+  "required_visible_objects": [],
+  "artistic": {
+    "continuity": [
+      "CAVES"
+    ],
+    "camera": "Look along the east-west axis from a slightly offset position.",
+    "composition": "Give the northern descending stair a clear mouth distinct from the continuing corridor; keep the space narrow.",
+    "lighting_palette": "Cool low fill on compressed stone planes.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Pitch black: every pixel is pure black, with no visible room geometry, passage, object, silhouette, light source, eyes or highlights.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [],
+    "artistic": {
+      "continuity": [
+        "CAVES"
+      ],
+      "camera": "Look along the east-west axis from a slightly offset position.",
+      "composition": "Give the northern descending stair a clear mouth distinct from the continuing corridor; keep the space narrow.",
+      "lighting_palette": "Cool low fill on compressed stone planes.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [],
+  "reference": {
+    "room": "EW-PASSAGE",
+    "runtime_room": 41,
+    "runtime_state": 1,
+    "asset_key": "room-41-state-1",
+    "status": "preferred future Phase 2 reference; no illustration exists yet"
+  },
+  "asset_key": "room-41-state-2",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/ew-passage.scene.json",
+    "scene_sha256": "46d5e8fef540032bc0e20dc96ff6c2b685258d899c4e374a4d7b0dca7ab88d40",
+    "runtime_source": {
+      "file": "gverbs.zil",
+      "line": 1637,
+      "expression": "(<NOT ,LIT> <TELL \"It is pitch black.\"> <COND (<NOT ,SPRAYED?> <TELL \" You are likely to be eaten by a grue.\">)> <CRLF> % <COND (<==? ,ZORK-NUMBER 3> ' <COND (<EQUAL? ,HERE ,DARK-2> <TELL \"The ground continues to slope upwards away from the lake. You can barely\\ndetect a dim light from the east.\" CR>)>) (T ' <NULL-F>)> <RFALSE>)",
+      "description": "It is pitch black."
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "13f77b88d0768c2e2b24ed61efad27219af1359718d5814db5849befd409a088",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "c43cc791f8d8c05c83ff18008fefcce44b4aceb8045c82f0f1a433903e31515c",
+    "story_sha256": "39440d31e0b92efbcf715e5d71344e832b972b26ed48e8df40caf49afe3dbb8a"
+  },
+  "unresolved": []
+}

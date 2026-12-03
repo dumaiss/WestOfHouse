@@ -1,0 +1,100 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "NORTH-TEMPLE",
+  "title": "Temple",
+  "runtime_room": 220,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "condition": true,
+  "extracted_states": [
+    {
+      "id": "INITIAL",
+      "condition": {
+        "op": "true"
+      },
+      "source_refs": [
+        "SRC-ROOM-NORTH-TEMPLE"
+      ],
+      "method": "equivalent_static_predicate_and_matching_presentation_text"
+    }
+  ],
+  "description_ids": [
+    "LDESC"
+  ],
+  "canonical": [
+    {
+      "text": "This is the north end of a large temple. On the east wall is an\nancient inscription, probably a prayer in a long-forgotten language.\nBelow the prayer is a staircase leading down. The west wall is solid\ngranite. The exit to the north end of the room is through huge\nmarble pillars.",
+      "pointer": "/scene/descriptions/0/text/0",
+      "source_refs": [
+        "SRC-ROOM-NORTH-TEMPLE"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "This is the north end of a large temple. On the east wall is an\nancient inscription, probably a prayer in a long-forgotten language.\nBelow the prayer is a staircase leading down. The west wall is solid\ngranite. The exit to the north end of the room is through huge\nmarble pillars."
+  ],
+  "required_visible_objects": [
+    "BELL",
+    "PRAYER"
+  ],
+  "artistic": {
+    "continuity": [
+      "DOME-TEMPLE"
+    ],
+    "camera": "View diagonally across the northern temple toward the eastern inscription wall.",
+    "composition": "Retain the stair below the inscription surface, solid west granite and huge marble pillars at the north exit; omit readable text.",
+    "lighting_palette": "Muted stone with soft ivory marble highlights.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Depict the complete room presentation described above.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [
+      "This is the north end of a large temple. On the east wall is an\nancient inscription, probably a prayer in a long-forgotten language.\nBelow the prayer is a staircase leading down. The west wall is solid\ngranite. The exit to the north end of the room is through huge\nmarble pillars."
+    ],
+    "artistic": {
+      "continuity": [
+        "DOME-TEMPLE"
+      ],
+      "camera": "View diagonally across the northern temple toward the eastern inscription wall.",
+      "composition": "Retain the stair below the inscription surface, solid west granite and huge marble pillars at the north exit; omit readable text.",
+      "lighting_palette": "Muted stone with soft ivory marble highlights.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [],
+  "reference": null,
+  "asset_key": "room-220-state-1",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/north-temple.scene.json",
+    "scene_sha256": "bf2da30bf101e90ced959e1cbbb52503c81b6b9f926265f1a3808a6bb9131e20",
+    "runtime_source": {
+      "file": "1dungeon.zil",
+      "line": 2098,
+      "expression": "<ROOM NORTH-TEMPLE (IN ROOMS) (LDESC \"This is the north end of a large temple. On the east wall is an\\nancient inscription, probably a prayer in a long-forgotten language.\\nBelow the prayer is a staircase leading down. The west wall is solid\\ngranite. The exit to the north end of the room is through huge\\nmarble pillars.\") (DESC \"Temple\") (DOWN TO EGYPT-ROOM) (EAST TO EGYPT-ROOM) (NORTH TO TORCH-ROOM) (OUT TO TORCH-ROOM) (UP TO TORCH-ROOM) (SOUTH TO SOUTH-TEMPLE) (FLAGS RLANDBIT ONBIT SACREDBIT) (GLOBAL STAIRS)>"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+  },
+  "unresolved": []
+}

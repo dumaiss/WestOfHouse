@@ -1,0 +1,101 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "MAZE-5",
+  "title": "Maze",
+  "runtime_room": 167,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "condition": {
+    "ref": "LIT",
+    "ne": 0
+  },
+  "extracted_states": [],
+  "description_ids": [
+    "LDESC"
+  ],
+  "canonical": [
+    {
+      "text": "This is part of a maze of twisty little passages, all alike.\nA skeleton, probably the remains of a luckless adventurer, lies here.",
+      "pointer": "/scene/descriptions/0/text/0",
+      "source_refs": [
+        "SRC-ROOM-MAZE-5"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "This is part of a maze of twisty little passages, all alike.\nA skeleton, probably the remains of a luckless adventurer, lies here."
+  ],
+  "required_visible_objects": [
+    "BONES",
+    "BURNED-OUT-LANTERN",
+    "BAG-OF-COINS",
+    "RUSTY-KNIFE",
+    "KEYS"
+  ],
+  "artistic": {
+    "continuity": [
+      "MAZE"
+    ],
+    "camera": "Low human eye level within a cramped twisting passage.",
+    "composition": "Repeat the shared maze proportions and material treatment without unique decorative navigation clues. Preserve only source-established exits and, where described, the skeleton.",
+    "lighting_palette": "Dim gray-brown stone; broad readable edges with deep corners.",
+    "assumptions": [
+      "Shared passage finish and camera are artistic; all-alike descriptions must stay visually confusable."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Depict the complete room presentation described above.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [],
+    "artistic": {
+      "continuity": [
+        "MAZE"
+      ],
+      "camera": "Low human eye level within a cramped twisting passage.",
+      "composition": "Repeat the shared maze proportions and material treatment without unique decorative navigation clues. Preserve only source-established exits and, where described, the skeleton.",
+      "lighting_palette": "Dim gray-brown stone; broad readable edges with deep corners.",
+      "assumptions": [
+        "Shared passage finish and camera are artistic; all-alike descriptions must stay visually confusable."
+      ]
+    }
+  },
+  "changes": [
+    "This is part of a maze of twisty little passages, all alike.\nA skeleton, probably the remains of a luckless adventurer, lies here."
+  ],
+  "reference": null,
+  "asset_key": "room-167-state-1",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/maze-5.scene.json",
+    "scene_sha256": "84f63943926f7bbe6ccedaf1e5994546d096df844af1972ceb480feadcb76094",
+    "runtime_source": {
+      "file": "1dungeon.zil",
+      "line": 1582,
+      "expression": "<ROOM MAZE-5 (IN ROOMS) (LDESC \"This is part of a maze of twisty little passages, all alike.\\nA skeleton, probably the remains of a luckless adventurer, lies here.\") (DESC \"Maze\") (EAST TO DEAD-END-2) (NORTH TO MAZE-3) (SW TO MAZE-6) (FLAGS RLANDBIT MAZEBIT)>"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "f1c27981dcbe474bc3c02ca2b418a11ce4e0037df16241be30ae114477d80d99",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "eff355c31fb44c49b9bcdd6ac4eacbe9222f257629c5ade3b092bc348bb3c0af",
+    "story_sha256": "bc75824a76fab3426e1ee124b882b376b0acabfb961a659f9500eb261f33172f"
+  },
+  "unresolved": [
+    {
+      "kind": "legacy_state_relationship_unresolved",
+      "state": "INITIAL",
+      "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+    }
+  ]
+}

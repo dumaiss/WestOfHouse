@@ -1,0 +1,58 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-NE",
+      "label": "Go NE",
+      "rect": [
+        204,
+        24,
+        47,
+        26
+      ],
+      "actions": [
+        {
+          "label": "Go NE",
+          "command": "ne"
+        }
+      ]
+    },
+    {
+      "object_id": "SHOVEL",
+      "label": "Shovel",
+      "rect": [
+        179,
+        104,
+        49,
+        25
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine shovel"
+        },
+        {
+          "label": "Take",
+          "command": "take shovel"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "Go south",
+      "rect": [
+        90,
+        73,
+        80,
+        38
+      ],
+      "actions": [
+        {
+          "label": "Go south",
+          "command": "south"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

@@ -1,3 +1,0 @@
-# Preflight — forest-trails-20261128
-
-All queue pinned input hashes matched before selection. Selected the next eligible coherent FOREST group in walk order: GRATING-CLEARING (states 1–3), CLEARING (state 1), and PATH (state 1). All five pairs have positive runtime mappings, matching state specs and scene facts, consistent registry/diagnostics, and no deployed images. All are ONBIT; the shared light gate resolves true. The three grating presentations are source mapped: closed/exposed, absent under leaves, open with a dark descent. No blocking questions. Approved FOREST paintings provide material/palette continuity only.

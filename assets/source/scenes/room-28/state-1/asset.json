@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 28,
+  "state": 1,
+  "room_name": "ON-RAINBOW",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "33fd7ecf0c7fe3db0f932f6543702fa44c713c589920f4c622e80d62f0d6d20a",
+      "reference": "33fd7ecf0c7fe3db0f932f6543702fa44c713c589920f4c622e80d62f0d6d20a",
+      "original": "74b2e01146c986b22f3f6896c3d114edaf48b336fa7df099b4fface4e65e471b",
+      "hotspots": "9277e2ef843dd59e2163cf4411bd1cc838c85d52059730710ff9c783b60b9769",
+      "specification": "1ca5f2d7ee35594c9529282073dec5ce45cd32280f4f81782f557d73fa4d2174",
+      "brief": "9ac086fa14264df039f0fef20c3a9fd141dba8af0c4145c26bc9ee82de99ef94",
+      "provenance": "228218fa3766926e294f40b06793af699dd50aa159faa993e52bbdba16be7739"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 203,
+  "state": 2,
+  "room_name": "KITCHEN",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "6e494ff2cef5bbb4b645197b051e6520ee1b31ceeaaa98970c61683c05afcb37",
+      "reference": "6e494ff2cef5bbb4b645197b051e6520ee1b31ceeaaa98970c61683c05afcb37",
+      "original": "661b6744058cff67f37613f3da436cbef1544674fcb31e8c67d013bd069ca2c0",
+      "hotspots": "c06ba86065dc82b09a9664bc7e5bd60f85990db5a5efe8f70464314d3650c3c7",
+      "specification": "3b14dc95d9a7bd9c9002406e01774828693563b569e2c9f916585e734791f326",
+      "brief": "2be7eb23188b936cfac86a1c29c8f705391effd6064c822b5f7892cc98f2a1f9",
+      "provenance": "4ac23d93e1b97c0308c492b1799c6b726b683e4f1cabb7176c37e238551b38d9"
+    }
+  }
+}

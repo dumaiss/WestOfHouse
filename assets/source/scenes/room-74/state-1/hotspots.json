@@ -1,0 +1,53 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "FOREST",
+      "label": "Forest",
+      "rect": [
+        0,
+        0,
+        256,
+        84
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine forest"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-EAST",
+      "status": "uncertain",
+      "detail": "The two path mouths are visible but the image does not establish which side is east."
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "status": "uncertain",
+      "detail": "The two path mouths are visible but the image does not establish which side is west."
+    },
+    {
+      "object_id": "EXIT-NORTH",
+      "status": "uncertain",
+      "detail": "No separate north passage is identifiable among the surrounding trees."
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "status": "uncertain",
+      "detail": "No separate south passage is identifiable among the surrounding trees."
+    },
+    {
+      "object_id": "SONGBIRD",
+      "status": "not_visible",
+      "detail": "The nearby songbird is a source sound, not a visible bird in this illustration."
+    },
+    {
+      "object_id": "WHITE-HOUSE",
+      "status": "not_visible",
+      "detail": "The white house is not visible in this forest clearing."
+    }
+  ]
+}

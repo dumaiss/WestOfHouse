@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 172,
+  "state": 4,
+  "room_name": "RESERVOIR-NORTH",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "f72205d8ae5c4dd3f6c857f6dbf17a892817f92ff5b61d2dfcca6769b1b3641c",
+      "reference": "f72205d8ae5c4dd3f6c857f6dbf17a892817f92ff5b61d2dfcca6769b1b3641c",
+      "original": "40031c2b8cd7a95bd4e8d6c9527ad235857710d316d3c1503dde3b02e790125f",
+      "hotspots": "fc99a6343f6b848234bbd91d46361bc9b5688019a7a04e30d83b2bd4d7643999",
+      "specification": "6d9292f76982bb1145f2fd3825de5b92263fa8907d0c7411ff968b2748f85de3",
+      "brief": "40856de23ad7d5ec935ba02c9a7afcd92385b8b96fe524fee1d6ae61acb8686f",
+      "provenance": "6380b387efd1fb3ff83a6465e7c721a858f370fb3ce31f9eaacef07d77cae185"
+    }
+  }
+}

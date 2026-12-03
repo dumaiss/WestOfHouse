@@ -1,0 +1,280 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/mirror-room-2-20261129/originals/room-152-state-2.png",
+      "sha256": "416b4d2e5e92cf12f630d9daa2cbd737830121e5de9f0180631a289d269eaf80",
+      "crop_box": [
+        0,
+        1,
+        1589,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/mirror-room-2-20261129/hotspots/json/room-152-state-2.json",
+    "sha256": "5267dcb9f36dcf63ce47dc8546f7214a93756f3d983aa5167e7c030460a687f0"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/mirror-room-2.scene.json",
+    "scene_sha256": "3b98f77a709830d5034905ca9b1db31b3644e7fc8f4005ab72e8d7fe1f3e69c2",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "vendor/infocom-zork1/gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/MIRROR-ROOM-2/states/2.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/mirror-room-2-20261129/manifest.json"
+  },
+  "localization": {
+    "method": "Visual inspection of each final 256x159 RGB crop; rectangles directly estimated in final-pixel coordinates.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/mirror-room-2-20261129/hotspots/observations.json",
+    "observations_sha256": "b9dfd6005a1aaafcd0961db94e5829a6fc36e84e20738f401c62151ba3089d06"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "MIRROR-2",
+      "confidence": "high",
+      "background": false,
+      "basis": "The large reflective/broken mirror surface fills the south-wall frame.",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-MIRROR-2"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-MIRROR-2"
+          ],
+          "parser_source": {
+            "kind": "source_object_verb",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-NORTH",
+      "confidence": "low",
+      "background": false,
+      "basis": "The north doorway appears in the central reflection; hotspot follows the source-defined north exit, while keyboard navigation remains available.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-MIRROR-ROOM-2"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-MIRROR-ROOM-2"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-WEST",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The physical west doorway is visible at the left edge of the crop.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-MIRROR-ROOM-2"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-MIRROR-ROOM-2"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h4",
+      "object_id": "EXIT-EAST",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The physical east doorway is visible at the right edge of the crop.",
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-MIRROR-ROOM-2"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-MIRROR-ROOM-2"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "080677730db01234926a2a8dc77cc763721c7d6c03d6b4400de82631a14b2e13",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "MIRROR-2",
+        "label": "Mirror",
+        "rect": [
+          55,
+          36,
+          147,
+          77
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The large reflective/broken mirror surface fills the south-wall frame.",
+        "actions": [
+          [
+            "Examine",
+            "examine mirror"
+          ]
+        ],
+        "pointer": "/scene/objects/0",
+        "refs": [
+          "SRC-OBJECT-MIRROR-2"
+        ]
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-NORTH",
+        "label": "North",
+        "rect": [
+          111,
+          78,
+          33,
+          37
+        ],
+        "confidence": "low",
+        "background": false,
+        "basis": "The north doorway appears in the central reflection; hotspot follows the source-defined north exit, while keyboard navigation remains available.",
+        "actions": [
+          [
+            "North",
+            "north"
+          ]
+        ],
+        "pointer": "/scene/exits/2",
+        "refs": [
+          "SRC-ROOM-MIRROR-ROOM-2"
+        ]
+      },
+      {
+        "id": "h3",
+        "object_id": "EXIT-WEST",
+        "label": "West",
+        "rect": [
+          8,
+          61,
+          17,
+          57
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The physical west doorway is visible at the left edge of the crop.",
+        "actions": [
+          [
+            "West",
+            "west"
+          ]
+        ],
+        "pointer": "/scene/exits/1",
+        "refs": [
+          "SRC-ROOM-MIRROR-ROOM-2"
+        ]
+      },
+      {
+        "id": "h4",
+        "object_id": "EXIT-EAST",
+        "label": "East",
+        "rect": [
+          231,
+          61,
+          17,
+          57
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The physical east doorway is visible at the right edge of the crop.",
+        "actions": [
+          [
+            "East",
+            "east"
+          ]
+        ],
+        "pointer": "/scene/exits/3",
+        "refs": [
+          "SRC-ROOM-MIRROR-ROOM-2"
+        ]
+      }
+    ],
+    "unresolved": []
+  },
+  "generation": {
+    "schema": "woh_image_generation_metadata_v1",
+    "tool": "built-in image_gen",
+    "operation": "anchor",
+    "asset_key": "room-152-state-2",
+    "generated_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-05c12ed5-6665-4522-b99c-954b4a7d8e98.png",
+    "original_sha256": "416b4d2e5e92cf12f630d9daa2cbd737830121e5de9f0180631a289d269eaf80",
+    "prompt": "git:woh-pre-asset-cleanup:assets/source/mirror-room-2-20261129/prompts/room-152-state-2.md",
+    "prompt_sha256": "5129cfefb97d5eb0c209d891c2c0866d3240530b1c4d7f62d0655e34635dee41",
+    "phase1_prompt": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/MIRROR-ROOM-2/prompts/2.md",
+    "phase1_prompt_sha256": "c0a98193d7a08d7b53b83dda533ba1982bb5ad83890f9cf50c737a436acdd0d1",
+    "specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/MIRROR-ROOM-2/states/2.json",
+    "specification_sha256": "3f8c991051b3f63436748531c58a9d7bf8960f1ae9b6787d5e11801721645d9e",
+    "references": [],
+    "image_size": [
+      1589,
+      989
+    ],
+    "crop_box": [
+      0,
+      1,
+      1589,
+      988
+    ],
+    "rgb_preview": "git:woh-pre-asset-cleanup:assets/review/mirror-room-2-20261129/previews/rgb/room-152-state-2.png",
+    "rgb_sha256": "080677730db01234926a2a8dc77cc763721c7d6c03d6b4400de82631a14b2e13",
+    "kimg": "git:woh-pre-asset-cleanup:assets/source/mirror-room-2-20261129/kimg/room-152-state-2.img",
+    "kimg_sha256": "35804bac312414af03a2874b39eae92befc56ac6bcdae3240cd4fba0a6a35ce0",
+    "yae_preview": "git:woh-pre-asset-cleanup:assets/review/mirror-room-2-20261129/previews/yae/room-152-state-2.png",
+    "yjk_yae_sha256": "c924d2ca23babfb5eff8a51b89f9e210d0e3408608c1489168299edf40edbac2",
+    "encoder": {
+      "path": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+      "mode": "yae",
+      "size": "256x159",
+      "resample": "box",
+      "yjk_quality": "optimized",
+      "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189"
+    },
+    "generated_at": "2026-11-29"
+  }
+}

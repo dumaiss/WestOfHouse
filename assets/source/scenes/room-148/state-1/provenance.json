@@ -1,0 +1,195 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/caves-gallery-20261129/originals/room-148-state-1.png",
+      "sha256": "ab939d58910e07cbf9a84d88b216a864f77c1e8cecbad9e2abe80b8d4f9c3254",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/caves-gallery-20261129/hotspots/room-148-state-1.json",
+    "sha256": "eb1dac5486b251700150b752b7c6fc7acd41390fc4614492dc94b21d0094fd4f"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/gallery.scene.json",
+    "scene_sha256": "19e77d66209e88a92844bcc884044020bc509bbabb48971dfbd995b1dcf23e9d",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    },
+    "runtime_mapping_file": "generated-zil/woh-state-ids.json",
+    "runtime_mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "runtime_state": "INITIAL",
+    "direction_file": "tools/scene-art/direction.json",
+    "direction_sha256": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a"
+  },
+  "localization": {
+    "method": "Visual inspection of final 256x159 RGB preview; rectangles estimated directly in final-pixel coordinates.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/caves-gallery-20261129/hotspots/observations.json"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-WEST",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The left-side passage mouth is assigned to the west exit as an artistic compass mapping; the source confirms a west exit but gives no screen coordinates.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-GALLERY"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-GALLERY"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction established by source room exit."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "PAINTING",
+      "confidence": "high",
+      "background": false,
+      "basis": "The sole remaining framed painting hangs on the far wall. Its painted landscape is contained within the canvas.",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-PAINTING"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-PAINTING"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-PAINTING"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 469,
+            "expression": "<SYNTAX TAKE OBJECT (FIND TAKEBIT) (ON-GROUND IN-ROOM MANY) = V-TAKE PRE-TAKE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-NORTH",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The right-side passage mouth is assigned to the north exit as an artistic compass mapping; the source confirms a north exit but gives no screen coordinates.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-GALLERY"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-GALLERY"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction established by source room exit."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "75163ce95d1f141fe40e73a6fe02f2a9f82b99a81c4a1df09cb442f7f6a5048a",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-WEST",
+        "label": "Go west",
+        "rect": [
+          0,
+          34,
+          31,
+          82
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The left-side passage mouth is assigned to the west exit as an artistic compass mapping; the source confirms a west exit but gives no screen coordinates."
+      },
+      {
+        "id": "h2",
+        "object_id": "PAINTING",
+        "label": "Painting",
+        "rect": [
+          77,
+          36,
+          68,
+          49
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The sole remaining framed painting hangs on the far wall. Its painted landscape is contained within the canvas."
+      },
+      {
+        "id": "h3",
+        "object_id": "EXIT-NORTH",
+        "label": "Go north",
+        "rect": [
+          155,
+          37,
+          41,
+          62
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The right-side passage mouth is assigned to the north exit as an artistic compass mapping; the source confirms a north exit but gives no screen coordinates."
+      }
+    ],
+    "unresolved": []
+  },
+  "generation": {
+    "asset_key": "room-148-state-1",
+    "tool": "built-in image_gen",
+    "use_case": "illustration-story",
+    "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-28f04cf9-244d-45db-a134-9cbf7985ff2f.png",
+    "copied_to": "git:woh-pre-asset-cleanup:assets/source/caves-gallery-20261129/originals/room-148-state-1.png",
+    "output_dimensions": [
+      1590,
+      989
+    ],
+    "output_sha256": "ab939d58910e07cbf9a84d88b216a864f77c1e8cecbad9e2abe80b8d4f9c3254",
+    "reference": [],
+    "reference_policy": "Text-only CAVES continuity; no approved CAVES artwork available.",
+    "call_count": 1,
+    "revision": 0,
+    "selection": "selected original",
+    "exact_prompt_path": "git:woh-pre-asset-cleanup:assets/source/caves-gallery-20261129/prompts/room-148-state-1.md",
+    "exact_prompt_sha256": "e658ae1820c4c4ff8c945c53b12b7dbcf3498fe4e3b1294cc03c1a3b0271e000",
+    "tool_metadata": "ImageGen provenance embedded in generated PNG (C2PA)."
+  }
+}

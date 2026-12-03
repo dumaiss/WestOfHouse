@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 42,
+  "state": 1,
+  "room_name": "TWISTING-PASSAGE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "fb56ec352b8bdcdbff01630a21c919b5483bc10d9e3c652c000f41478e26cbbd",
+      "reference": "fb56ec352b8bdcdbff01630a21c919b5483bc10d9e3c652c000f41478e26cbbd",
+      "original": "346f6c59bd2a3abcd253768c99c3e7d8631b58e632120c39d5458576917ee2e8",
+      "hotspots": "245f0059c64bc20558328adcb9809dce566460ad8abb6fa8dd644f6a340bd127",
+      "specification": "1b8f6d3ed67f5c5f39cb21bdf28984e9fa8b01c9526ee735e5bc35607b98c742",
+      "brief": "f4e52aa3ec0eb835e450c3d1b47ca80437cbbdb2137b710aa3a489a14c77e87c",
+      "provenance": "425b7617fc9243c54ba4655ba9f94bda7ac8ff1dad86d179cf18f87e22cd8973"
+    }
+  }
+}

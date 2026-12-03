@@ -1,0 +1,58 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "CRACK",
+      "label": "Crack",
+      "rect": [
+        121,
+        17,
+        18,
+        81
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine crack"
+        },
+        {
+          "label": "Through",
+          "command": "climb through crack"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "label": "West",
+      "rect": [
+        0,
+        19,
+        63,
+        74
+      ],
+      "actions": [
+        {
+          "label": "W",
+          "command": "west"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "label": "East",
+      "rect": [
+        198,
+        19,
+        58,
+        74
+      ],
+      "actions": [
+        {
+          "label": "E",
+          "command": "east"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

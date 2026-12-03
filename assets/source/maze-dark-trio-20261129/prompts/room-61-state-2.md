@@ -1,1 +1,0 @@
-Pure black room: every pixel RGB (0,0,0). No visible geometry, passages, openings, objects, silhouettes, light sources, eyes, highlights, text, UI or borders. This is runtime state VISIBILITY-DARK (LIT == 0), derived from the established lit room; no image generation call is needed for this deterministic exact-black state.

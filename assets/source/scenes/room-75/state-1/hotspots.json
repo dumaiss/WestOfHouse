@@ -1,0 +1,89 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "FOREST",
+      "label": "Forest",
+      "rect": [
+        0,
+        0,
+        62,
+        149
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine forest"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-UP",
+      "label": "Up tree",
+      "rect": [
+        61,
+        0,
+        88,
+        53
+      ],
+      "actions": [
+        {
+          "label": "Go up",
+          "command": "up"
+        }
+      ]
+    },
+    {
+      "object_id": "TREE",
+      "label": "Tree",
+      "rect": [
+        148,
+        0,
+        108,
+        159
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine tree"
+        },
+        {
+          "label": "Climb",
+          "command": "climb tree"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-NORTH",
+      "status": "uncertain",
+      "detail": "The path continues into the distance, but its north end cannot be distinguished from south in the view."
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "status": "uncertain",
+      "detail": "The path continues into the distance, but its south end cannot be distinguished from north in the view."
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "status": "uncertain",
+      "detail": "No separate east passage is identifiable in the image."
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "status": "uncertain",
+      "detail": "No separate west passage is identifiable in the image."
+    },
+    {
+      "object_id": "SONGBIRD",
+      "status": "not_visible",
+      "detail": "The nearby songbird is a source sound, not a visible bird in this illustration."
+    },
+    {
+      "object_id": "WHITE-HOUSE",
+      "status": "not_visible",
+      "detail": "The white house is not visible from this forest path."
+    }
+  ]
+}

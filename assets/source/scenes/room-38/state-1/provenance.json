@@ -1,0 +1,216 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/caves-passages-20261129/originals/room-38-state-1.png",
+      "sha256": "63a21f29a4bf77e1a56a969c1832bf2aff747810c6063f114a6bdcf6aee4191c",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/caves-passages-20261129/hotspots/scenes/room-38-state-1.json",
+    "sha256": "188d24a770ed0477546fcc89b3cc8fc5852c6ae88d26fd940b985d187801f36c"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/ns-passage.scene.json",
+    "scene_sha256": "827da48d88da6faec2656084636034882c328f39e9667a9d869cf6a0e2b2af6a",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/NS-PASSAGE/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/caves-passages-20261129/hotspot-pilot/manifest.json"
+  },
+  "localization": {
+    "method": "Vision inspection of the selected originals and actual final 256x159 RGB previews; rectangles estimated directly in final preview pixels.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/caves-passages-20261129/hotspots/observations.json",
+    "observations_sha256": "c3065b36474c610c8672ea83d38084bcef6a93b8f15af2e55e6794c85c8539d5"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "confidence": "high",
+      "background": false,
+      "basis": "The straight north-south passage recedes through the tall central-left opening.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-NS-PASSAGE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-NS-PASSAGE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-NE",
+      "confidence": "high",
+      "background": false,
+      "basis": "The separate northeast branch opens to the right of the main axis.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-NS-PASSAGE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-NS-PASSAGE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-SOUTH",
+      "confidence": "high",
+      "background": false,
+      "basis": "Foreground main passage continues to the southern approach.",
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-NS-PASSAGE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-NS-PASSAGE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "0472517407081dcdf1f30eee8ea9c84e00257d884122e58bb1ed59b912cbc3e7",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-NORTH",
+        "label": "North",
+        "rect": [
+          82,
+          20,
+          52,
+          88
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The straight north-south passage recedes through the tall central-left opening."
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-NE",
+        "label": "NE",
+        "rect": [
+          184,
+          35,
+          72,
+          91
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The separate northeast branch opens to the right of the main axis."
+      },
+      {
+        "id": "h3",
+        "object_id": "EXIT-SOUTH",
+        "label": "South",
+        "rect": [
+          76,
+          112,
+          101,
+          47
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Foreground main passage continues to the southern approach."
+      }
+    ],
+    "unresolved": []
+  },
+  "generation": {
+    "schema": "woh_scene_image_metadata_v1",
+    "asset_key": "room-38-state-1",
+    "room": "NS-PASSAGE",
+    "runtime_room": 38,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "operation": "generate",
+    "tool": "built-in image_gen",
+    "tool_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-d15f7e24-df92-4747-94a9-8f31e2b6d187.png",
+    "original_path": "git:woh-pre-asset-cleanup:assets/source/caves-passages-20261129/originals/room-38-state-1.png",
+    "original_sha256": "63a21f29a4bf77e1a56a969c1832bf2aff747810c6063f114a6bdcf6aee4191c",
+    "original_dimensions": [
+      1448,
+      1086
+    ],
+    "exact_prompt_path": "git:woh-pre-asset-cleanup:assets/source/caves-passages-20261129/prompts/room-38-state-1.md",
+    "exact_prompt_sha256": "c26ca9cd46825f5663715533f1aadeb17ab4a1b2642dc83264d80d1a323291c6",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/caves-passages-20261129/jobs/NS-PASSAGE-state-1.phase1.json",
+    "phase1_prompt_source": "/tmp/woh-caves-p1/rooms/NS-PASSAGE/prompts/1.md",
+    "phase1_prompt_sha256": "45b11aac228683aa0b86d3cf43af2713e8c93bbff0fc84b47ba552545373f248",
+    "reference_path": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/originals/room-71-state-1.png",
+    "reference_sha256": "46f936fc67cfa4966c74ebb5e08a6ef24aecfce08d8ec7048194faed9e883ae5",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "rgb_preview_path": "git:woh-pre-asset-cleanup:assets/review/caves-passages-20261129/previews/rgb/room-38-state-1.png",
+    "rgb_preview_sha256": "0472517407081dcdf1f30eee8ea9c84e00257d884122e58bb1ed59b912cbc3e7",
+    "rgb_preview_dimensions": [
+      256,
+      159
+    ],
+    "kimg_path": "git:woh-pre-asset-cleanup:assets/source/caves-passages-20261129/kimg/room-38-state-1.img",
+    "kimg_sha256": "92b65eeb7bbb64e6e4645b19cb346250df323b680a2fb3df20e17921a899136a",
+    "yae_preview_path": "git:woh-pre-asset-cleanup:assets/review/caves-passages-20261129/previews/yae/room-38-state-1.png",
+    "yae_preview_sha256": "a6d3305c74825b24c7fa288060699d68e4fa86186ae6b7212254382c6f7593fa",
+    "encoder": "ZephyrOS tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_options": {
+      "mode": "yae",
+      "size": "256x159",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    }
+  }
+}

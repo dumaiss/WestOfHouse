@@ -1,0 +1,43 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/shaft-endpoints-20261202/originals/shaft-room-dark.png",
+      "sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/artwork-completion-20261201/hotspots/scenes/room-226-state-3.json",
+    "sha256": "1a84988266b44b6ff81f3795462924ecd6117094ba0f9eb40f9d137dea331054"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/shaft-room.scene.json",
+    "scene_sha256": "a47ae416d17900918391a2738be6018c37796d428a4a44d4258813ba8f6d8f87",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/SHAFT-ROOM/states/3.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7"
+    }
+  },
+  "localization": {
+    "method": "Reuse the approved final-crop geometry and saved observations; bind positive compiled IDs. The only command correction is PUTTY -> supported GUNK.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/observations.json",
+    "observations_sha256": "5d817406ee3f7e199cbea0aa81c14855a33457a5f058dfed3b4f378396ab718d"
+  },
+  "hotspots": [],
+  "observations": {
+    "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "hotspots": [],
+    "unresolved": [],
+    "reused_from": "git:woh-pre-asset-cleanup:assets/review/shaft-endpoints-20261202/hotspots/shaft-room-dark.json",
+    "reused_source_sha256": "dddf29e8224194d55a2c31a92b24212b32467b9ccf6d096f9a1defe18997d679"
+  }
+}

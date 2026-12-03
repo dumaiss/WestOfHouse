@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 80,
+  "state": 1,
+  "room_name": "SOUTH-OF-HOUSE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "2963988b05ccadc5e45f311c9e01b50b555d74a1ca1693a8204d8619c9f76d24",
+      "reference": "2963988b05ccadc5e45f311c9e01b50b555d74a1ca1693a8204d8619c9f76d24",
+      "original": "9f8f08ec4fa3629e3158576d131964691bccb9d38cbf2dc43217ec1228896226",
+      "hotspots": "8172f350758453ed0250c3ad60be7ed6116a9e77c0ca7cfd1893aebbde057f32",
+      "specification": "8d9f31bf480d2a2cb8f519a56f979fef8967f9db8206897e8a862166f5f42a7d",
+      "brief": "45fc701633dbbc0158ef941bc9779d594995b8f4bff9ce01e26fab6626cec56a",
+      "provenance": "167f7d2c92d6b7218a2137c69c388ea53ecd54bb5f0508d9b31c3caab41cc5ff"
+    }
+  }
+}

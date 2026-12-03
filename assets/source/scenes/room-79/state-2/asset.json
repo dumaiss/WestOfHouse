@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 79,
+  "state": 2,
+  "room_name": "EAST-OF-HOUSE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "3ba10b42003529a57c4b85c1563d445054e01ecc35a652e56160ef6ff274ab3a",
+      "reference": "3ba10b42003529a57c4b85c1563d445054e01ecc35a652e56160ef6ff274ab3a",
+      "original": "d8946397139731533cad24cc61c56e2c135ec8f15e08ba2a7aa19487ff99e250",
+      "hotspots": "f42385bde509f8e1e67213929a926e5b442b6fc9d451439d313bc3b4e125cfd5",
+      "specification": "85bf155dd21c1f909495cfc05707dfb25ae2c683b48c19670ef426edca47b8df",
+      "brief": "441b136691776aa780619a4d5aa4142d571042a710c4a92c9c769a9a0587d1c7",
+      "provenance": "1c91effa6be84177ac73ad8fa0d9081861848f3aad53d6a05836428d4cf20b70"
+    }
+  }
+}

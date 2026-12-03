@@ -1,0 +1,95 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "MAZE-10",
+  "title": "Maze",
+  "runtime_room": 59,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "condition": {
+    "ref": "LIT",
+    "ne": 0
+  },
+  "extracted_states": [],
+  "description_ids": [
+    "LDESC"
+  ],
+  "canonical": [
+    {
+      "text": "This is part of a maze of twisty little passages, all alike.",
+      "pointer": "/scene/descriptions/0/text/0",
+      "source_refs": [
+        "SRC-ROOM-MAZE-10"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "This is part of a maze of twisty little passages, all alike."
+  ],
+  "required_visible_objects": [],
+  "artistic": {
+    "continuity": [
+      "MAZE"
+    ],
+    "camera": "Low human eye level within a cramped twisting passage.",
+    "composition": "Repeat the shared maze proportions and material treatment without unique decorative navigation clues. Preserve only source-established exits and, where described, the skeleton.",
+    "lighting_palette": "Dim gray-brown stone; broad readable edges with deep corners.",
+    "assumptions": [
+      "Shared passage finish and camera are artistic; all-alike descriptions must stay visually confusable."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [],
+    "artistic": {
+      "continuity": [
+        "MAZE"
+      ],
+      "camera": "Low human eye level within a cramped twisting passage.",
+      "composition": "Repeat the shared maze proportions and material treatment without unique decorative navigation clues. Preserve only source-established exits and, where described, the skeleton.",
+      "lighting_palette": "Dim gray-brown stone; broad readable edges with deep corners.",
+      "assumptions": [
+        "Shared passage finish and camera are artistic; all-alike descriptions must stay visually confusable."
+      ]
+    }
+  },
+  "changes": [
+    "This is part of a maze of twisty little passages, all alike."
+  ],
+  "reference": null,
+  "asset_key": "room-59-state-1",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/maze-10.scene.json",
+    "scene_sha256": "da835cd407200e364a163c81b521558c335bc613b101bb1fd008020ef0dbc0fb",
+    "runtime_source": {
+      "file": "1dungeon.zil",
+      "line": 1648,
+      "expression": "<ROOM MAZE-10 (IN ROOMS) (LDESC \"This is part of a maze of twisty little passages, all alike.\") (DESC \"Maze\") (EAST TO MAZE-9) (WEST TO MAZE-13) (UP TO MAZE-11) (FLAGS RLANDBIT MAZEBIT)>"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "9c42b2a24999631b6100c1ed3c99e0af47a9570f513125d6a6bc6f677f2a5531",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "96d68c45154b7ca64cae50853d64dd6b7447a7550a35bd2edecddc156637c09f",
+    "story_sha256": "fc7a5c948b6ff677ebc2b747f8dd2dfb38616da72f608831a3bd3c8be52c03df"
+  },
+  "unresolved": [
+    {
+      "kind": "legacy_state_relationship_unresolved",
+      "state": "INITIAL",
+      "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+    }
+  ]
+}

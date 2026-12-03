@@ -1,0 +1,130 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/frigid-river-bend-20261129/originals/room-35-state-1.png",
+      "sha256": "e2ad26f934caf92df06dd28c051c9b7b7c3a6647a5baa90b8c6cb9f3e464d10f",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/frigid-river-bend-20261129/hotspots/json/room-35-state-1.json",
+    "sha256": "9fc7fcd9e0d17c9609952b6846a7a947e5f45a6412e800de17ea0fda5b862072"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/river-2.scene.json",
+    "scene_sha256": "eeedc0c907a88fe86846016c0bec925ba0dc54398cf794ecf6ec9355648aedf3",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "vendor/infocom-zork1/gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/RIVER-2/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/frigid-river-bend-20261129/manifest.json"
+  },
+  "localization": {
+    "method": "Visual inspection of each final 256x159 RGB preview; rectangles are direct final-pixel estimates.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/frigid-river-bend-20261129/hotspots/observations.json",
+    "observations_sha256": "427b606ce51ccda53c41e9e123b8be9e9f9fae043443f281309ad37808f2e23a"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-DOWN",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The unobstructed lower channel is the only traversable route; the source maps DOWN to RIVER-3.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-RIVER-2"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-RIVER-2"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "c2848ac4d1b53c501396a80fcde4eb94dc71d76b1b682d8443ad03ecaff110c5",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-DOWN",
+        "label": "Downstream",
+        "rect": [
+          74,
+          105,
+          182,
+          54
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The unobstructed lower channel is the only traversable route; the source maps DOWN to RIVER-3.",
+        "actions": [
+          [
+            "Down",
+            "down"
+          ]
+        ],
+        "pointer": "/scene/exits/2",
+        "refs": [
+          "SRC-ROOM-RIVER-2"
+        ]
+      }
+    ],
+    "unresolved": []
+  },
+  "generation": {
+    "schema": "woh_image_generation_metadata_v1",
+    "tool": "built-in image_gen",
+    "operation": "anchor",
+    "asset_key": "room-35-state-1",
+    "generated_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-3a018a4d-3643-47d6-bb8e-99bc5852775d.png",
+    "original_sha256": "e2ad26f934caf92df06dd28c051c9b7b7c3a6647a5baa90b8c6cb9f3e464d10f",
+    "prompt_sha256": "9f6365c3d4b0f87aa067a84d6fca80a7358089872d8247047c0272c7a6fcdc43",
+    "prompt": "git:woh-pre-asset-cleanup:assets/source/frigid-river-bend-20261129/prompts/room-35-state-1.md",
+    "phase1_prompt": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/RIVER-2/prompts/1.md",
+    "specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/RIVER-2/states/1.json",
+    "references": [
+      {
+        "room": "WHITE-CLIFFS-NORTH",
+        "path": "git:woh-pre-asset-cleanup:assets/source/white-cliffs-20261129/originals/room-33-state-1.png",
+        "sha256": "3ea7dff60f7eecd7f78358afdd998e4da47b7464872caada6b2697bee5298bfc"
+      },
+      {
+        "room": "SHORE",
+        "path": "git:woh-pre-asset-cleanup:assets/source/frigid-river-shores-20261129/originals/room-30-state-1.png",
+        "sha256": "8cdd6d889ad644dc8f7c31030803bd4d56bef6bcd76c68a3f30a51211445ff00"
+      }
+    ],
+    "image_size": [
+      1589,
+      990
+    ],
+    "crop_box": [
+      0,
+      2,
+      1589,
+      988
+    ],
+    "rgb_sha256": "c2848ac4d1b53c501396a80fcde4eb94dc71d76b1b682d8443ad03ecaff110c5",
+    "yjk_yae_sha256": "4859673b7f14d0cf74213e1fa585b5206d8513cadfaa05c18cb5f9cc0448e100",
+    "generated_at": "2026-11-29"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 185,
+  "state": 1,
+  "room_name": "CYCLOPS-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "1deaf06c9ddce4f835b184b336a80ce5e60e54504990d4539ee812a66ee60541",
+      "reference": "1deaf06c9ddce4f835b184b336a80ce5e60e54504990d4539ee812a66ee60541",
+      "original": "60673880007c1bbac4418cfe7c5c9f36aac862a5cf48995de786e55f98e8a20b",
+      "hotspots": "dbdcbe99f76c65ed27ed4a37d8f145952aaf2d1a36494d46f4ac79ebeb0a97dd",
+      "specification": "1a70d2ad67e35ed8e1d56e459f0bff01716a8fd4f5ff2079be9147a949353240",
+      "brief": "110d4727ac018b31174eb679604af835bed494457708239eedb1654fc2310025",
+      "provenance": "bac3d3b13243ba70bfbb655892c8c0707b3e78095f1969340b5f35435eb59e6d"
+    }
+  }
+}

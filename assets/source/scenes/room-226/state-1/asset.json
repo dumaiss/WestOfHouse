@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 226,
+  "state": 1,
+  "room_name": "SHAFT-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "93749111937c928162fd09f26d7b65d6f31cb7f4f099442f9c9c8a5a364f3650",
+      "reference": "93749111937c928162fd09f26d7b65d6f31cb7f4f099442f9c9c8a5a364f3650",
+      "original": "926ba8d523bd8d9d0bbc7622a1c92e1deb11a42f79b63856b4ecc556018b8d57",
+      "hotspots": "bfb3a27fa6ab8bd992bdbafcce1350a461a6ff6c4d5ed57f5c4b03f7ea25a5a5",
+      "specification": "70b2db75a75b83db1c031288b356daf70c050ba7f258043df472e243b51a626c",
+      "brief": "0c38c498d778b1d7a6edecfb7232a1c6181d170006cd84be631f5a799fa8856e",
+      "provenance": "25b78c6a292a7c9918c21026b74c5a16340b2549412ac00fb565d77192776d5a"
+    }
+  }
+}

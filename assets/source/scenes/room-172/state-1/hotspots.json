@@ -1,0 +1,44 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-NORTH",
+      "label": "North",
+      "rect": [
+        0,
+        0,
+        48,
+        63
+      ],
+      "actions": [
+        {
+          "label": "North",
+          "command": "north"
+        }
+      ]
+    },
+    {
+      "object_id": "PUMP",
+      "label": "Pump",
+      "rect": [
+        83,
+        47,
+        24,
+        34
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine pump"
+        },
+        {
+          "label": "Take",
+          "command": "take pump"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    "South exit is blocked by high water in this mapped state; it is not offered as an action."
+  ]
+}

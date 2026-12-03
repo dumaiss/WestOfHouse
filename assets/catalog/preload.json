@@ -1,0 +1,1259 @@
+{
+  "schema": "woh_preload_v1",
+  "rooms": [
+    {
+      "runtime_room": 180,
+      "asset_order": [
+        "room-180-state-1",
+        "room-180-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-78-state-1",
+        "room-81-state-1",
+        "room-80-state-1",
+        "room-178-state-1"
+      ]
+    },
+    {
+      "runtime_room": 78,
+      "asset_order": [
+        "room-78-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-76-state-1",
+        "room-143-state-2",
+        "room-75-state-1"
+      ]
+    },
+    {
+      "runtime_room": 76,
+      "asset_order": [
+        "room-76-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-74-state-1",
+        "room-78-state-1",
+        "room-80-state-1"
+      ]
+    },
+    {
+      "runtime_room": 74,
+      "asset_order": [
+        "room-74-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-25-state-1",
+        "room-79-state-1",
+        "room-77-state-1",
+        "room-76-state-1"
+      ]
+    },
+    {
+      "runtime_room": 77,
+      "asset_order": [
+        "room-77-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-74-state-1",
+        "room-239-state-1",
+        "room-75-state-1"
+      ]
+    },
+    {
+      "runtime_room": 239,
+      "asset_order": [
+        "room-239-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-77-state-1"
+      ]
+    },
+    {
+      "runtime_room": 75,
+      "asset_order": [
+        "room-75-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-78-state-1",
+        "room-77-state-1",
+        "room-143-state-2",
+        "room-81-state-1",
+        "room-88-state-1"
+      ]
+    },
+    {
+      "runtime_room": 81,
+      "asset_order": [
+        "room-81-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-79-state-1",
+        "room-75-state-1",
+        "room-180-state-1"
+      ]
+    },
+    {
+      "runtime_room": 79,
+      "asset_order": [
+        "room-79-state-1",
+        "room-79-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-74-state-1",
+        "room-81-state-1",
+        "room-80-state-1",
+        "room-203-state-1"
+      ]
+    },
+    {
+      "runtime_room": 80,
+      "asset_order": [
+        "room-80-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-79-state-1",
+        "room-76-state-1",
+        "room-180-state-1"
+      ]
+    },
+    {
+      "runtime_room": 25,
+      "asset_order": [
+        "room-25-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-74-state-1",
+        "room-26-state-1",
+        "room-76-state-1"
+      ]
+    },
+    {
+      "runtime_room": 26,
+      "asset_order": [
+        "room-26-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-27-state-1",
+        "room-25-state-1"
+      ]
+    },
+    {
+      "runtime_room": 27,
+      "asset_order": [
+        "room-27-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-26-state-1",
+        "room-136-state-1"
+      ]
+    },
+    {
+      "runtime_room": 136,
+      "asset_order": [
+        "room-136-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-27-state-1",
+        "room-28-state-1"
+      ]
+    },
+    {
+      "runtime_room": 28,
+      "asset_order": [
+        "room-28-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-29-state-1",
+        "room-136-state-1"
+      ]
+    },
+    {
+      "runtime_room": 29,
+      "asset_order": [
+        "room-29-state-1",
+        "room-29-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-30-state-1",
+        "room-28-state-1"
+      ]
+    },
+    {
+      "runtime_room": 30,
+      "asset_order": [
+        "room-30-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-29-state-1",
+        "room-120-state-1"
+      ]
+    },
+    {
+      "runtime_room": 120,
+      "asset_order": [
+        "room-120-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-126-state-1",
+        "room-30-state-1"
+      ]
+    },
+    {
+      "runtime_room": 126,
+      "asset_order": [
+        "room-126-state-1",
+        "room-126-state-4",
+        "room-126-state-2",
+        "room-126-state-3",
+        "room-126-state-6",
+        "room-126-state-5"
+      ],
+      "prefetch_asset_order": [
+        "room-120-state-1"
+      ]
+    },
+    {
+      "runtime_room": 143,
+      "asset_order": [
+        "room-143-state-2",
+        "room-143-state-1",
+        "room-143-state-3"
+      ],
+      "prefetch_asset_order": [
+        "room-78-state-1",
+        "room-77-state-1",
+        "room-75-state-1",
+        "room-57-state-1"
+      ]
+    },
+    {
+      "runtime_room": 88,
+      "asset_order": [
+        "room-88-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-75-state-1"
+      ]
+    },
+    {
+      "runtime_room": 57,
+      "asset_order": [
+        "room-57-state-1",
+        "room-57-state-2",
+        "room-57-state-3",
+        "room-57-state-4"
+      ],
+      "prefetch_asset_order": [
+        "room-58-state-1",
+        "room-143-state-2"
+      ]
+    },
+    {
+      "runtime_room": 58,
+      "asset_order": [
+        "room-58-state-1",
+        "room-58-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-57-state-1",
+        "room-59-state-1",
+        "room-56-state-1",
+        "room-54-state-1"
+      ]
+    },
+    {
+      "runtime_room": 59,
+      "asset_order": [
+        "room-59-state-1",
+        "room-59-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-58-state-1",
+        "room-54-state-1",
+        "room-60-state-1"
+      ]
+    },
+    {
+      "runtime_room": 60,
+      "asset_order": [
+        "room-60-state-1",
+        "room-60-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-59-state-1",
+        "room-58-state-1",
+        "room-56-state-1",
+        "room-54-state-1",
+        "room-64-state-1"
+      ]
+    },
+    {
+      "runtime_room": 54,
+      "asset_order": [
+        "room-54-state-1",
+        "room-54-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-59-state-1",
+        "room-58-state-1",
+        "room-56-state-1",
+        "room-60-state-1"
+      ]
+    },
+    {
+      "runtime_room": 56,
+      "asset_order": [
+        "room-56-state-1",
+        "room-56-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-55-state-1",
+        "room-58-state-1",
+        "room-54-state-1",
+        "room-167-state-1",
+        "room-60-state-1"
+      ]
+    },
+    {
+      "runtime_room": 55,
+      "asset_order": [
+        "room-55-state-1",
+        "room-55-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-56-state-1"
+      ]
+    },
+    {
+      "runtime_room": 167,
+      "asset_order": [
+        "room-167-state-1",
+        "room-167-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-65-state-1",
+        "room-68-state-1",
+        "room-64-state-1"
+      ]
+    },
+    {
+      "runtime_room": 68,
+      "asset_order": [
+        "room-68-state-1",
+        "room-68-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-69-state-1",
+        "room-67-state-1",
+        "room-167-state-1"
+      ]
+    },
+    {
+      "runtime_room": 69,
+      "asset_order": [
+        "room-69-state-1",
+        "room-69-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-70-state-1",
+        "room-68-state-1",
+        "room-67-state-1"
+      ]
+    },
+    {
+      "runtime_room": 67,
+      "asset_order": [
+        "room-67-state-1",
+        "room-67-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-66-state-1",
+        "room-70-state-1",
+        "room-68-state-1"
+      ]
+    },
+    {
+      "runtime_room": 70,
+      "asset_order": [
+        "room-70-state-1",
+        "room-70-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-69-state-1",
+        "room-67-state-1",
+        "room-102-state-1"
+      ]
+    },
+    {
+      "runtime_room": 102,
+      "asset_order": [
+        "room-102-state-1",
+        "room-102-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-72-state-1",
+        "room-41-state-1",
+        "room-70-state-1"
+      ]
+    },
+    {
+      "runtime_room": 72,
+      "asset_order": [
+        "room-72-state-1",
+        "room-72-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-71-state-1",
+        "room-102-state-1",
+        "room-193-state-1"
+      ]
+    },
+    {
+      "runtime_room": 71,
+      "asset_order": [
+        "room-71-state-1",
+        "room-71-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-72-state-1",
+        "room-148-state-1"
+      ]
+    },
+    {
+      "runtime_room": 148,
+      "asset_order": [
+        "room-148-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-71-state-1",
+        "room-94-state-1"
+      ]
+    },
+    {
+      "runtime_room": 94,
+      "asset_order": [
+        "room-94-state-1",
+        "room-94-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-148-state-1",
+        "room-203-state-1"
+      ]
+    },
+    {
+      "runtime_room": 203,
+      "asset_order": [
+        "room-203-state-1",
+        "room-203-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-201-state-1",
+        "room-193-state-1",
+        "room-79-state-1"
+      ]
+    },
+    {
+      "runtime_room": 201,
+      "asset_order": [
+        "room-201-state-1",
+        "room-201-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-203-state-1"
+      ]
+    },
+    {
+      "runtime_room": 193,
+      "asset_order": [
+        "room-193-state-1",
+        "room-193-state-3",
+        "room-193-state-7",
+        "room-193-state-8",
+        "room-193-state-2",
+        "room-193-state-4",
+        "room-193-state-6",
+        "room-193-state-5"
+      ],
+      "prefetch_asset_order": [
+        "room-203-state-1",
+        "room-72-state-1",
+        "room-51-state-1"
+      ]
+    },
+    {
+      "runtime_room": 51,
+      "asset_order": [
+        "room-51-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-185-state-3",
+        "room-193-state-1"
+      ]
+    },
+    {
+      "runtime_room": 185,
+      "asset_order": [
+        "room-185-state-3",
+        "room-185-state-1",
+        "room-185-state-2",
+        "room-185-state-4",
+        "room-185-state-5",
+        "room-185-state-6"
+      ],
+      "prefetch_asset_order": [
+        "room-52-state-1",
+        "room-51-state-1",
+        "room-190-state-1"
+      ]
+    },
+    {
+      "runtime_room": 52,
+      "asset_order": [
+        "room-52-state-1",
+        "room-52-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-185-state-3",
+        "room-53-state-1",
+        "room-63-state-1"
+      ]
+    },
+    {
+      "runtime_room": 63,
+      "asset_order": [
+        "room-63-state-1",
+        "room-63-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-66-state-1",
+        "room-53-state-1",
+        "room-52-state-1",
+        "room-64-state-1",
+        "room-62-state-1"
+      ]
+    },
+    {
+      "runtime_room": 66,
+      "asset_order": [
+        "room-66-state-1",
+        "room-66-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-67-state-1"
+      ]
+    },
+    {
+      "runtime_room": 64,
+      "asset_order": [
+        "room-64-state-1",
+        "room-64-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-167-state-1",
+        "room-63-state-1",
+        "room-60-state-1"
+      ]
+    },
+    {
+      "runtime_room": 62,
+      "asset_order": [
+        "room-62-state-1",
+        "room-62-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-61-state-1",
+        "room-63-state-1"
+      ]
+    },
+    {
+      "runtime_room": 61,
+      "asset_order": [
+        "room-61-state-1",
+        "room-61-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-62-state-1"
+      ]
+    },
+    {
+      "runtime_room": 53,
+      "asset_order": [
+        "room-53-state-1",
+        "room-53-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-52-state-1",
+        "room-63-state-1"
+      ]
+    },
+    {
+      "runtime_room": 65,
+      "asset_order": [
+        "room-65-state-1",
+        "room-65-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-167-state-1"
+      ]
+    },
+    {
+      "runtime_room": 190,
+      "asset_order": [
+        "room-190-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-185-state-3"
+      ]
+    },
+    {
+      "runtime_room": 41,
+      "asset_order": [
+        "room-41-state-1",
+        "room-41-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-37-state-1",
+        "room-107-state-1",
+        "room-102-state-1"
+      ]
+    },
+    {
+      "runtime_room": 107,
+      "asset_order": [
+        "room-107-state-1",
+        "room-107-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-96-state-1",
+        "room-41-state-1",
+        "room-138-state-2",
+        "room-44-state-1",
+        "room-38-state-1"
+      ]
+    },
+    {
+      "runtime_room": 38,
+      "asset_order": [
+        "room-38-state-1",
+        "room-38-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-37-state-1",
+        "room-40-state-3",
+        "room-107-state-1"
+      ]
+    },
+    {
+      "runtime_room": 37,
+      "asset_order": [
+        "room-37-state-1",
+        "room-37-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-41-state-1",
+        "room-38-state-1",
+        "room-50-state-2"
+      ]
+    },
+    {
+      "runtime_room": 50,
+      "asset_order": [
+        "room-50-state-2",
+        "room-50-state-1",
+        "room-50-state-3",
+        "room-50-state-4",
+        "room-50-state-5"
+      ],
+      "prefetch_asset_order": [
+        "room-37-state-1",
+        "room-215-state-2",
+        "room-40-state-3",
+        "room-49-state-1",
+        "room-100-state-2"
+      ]
+    },
+    {
+      "runtime_room": 40,
+      "asset_order": [
+        "room-40-state-3",
+        "room-40-state-1",
+        "room-40-state-2",
+        "room-40-state-4"
+      ],
+      "prefetch_asset_order": [
+        "room-215-state-2",
+        "room-138-state-2",
+        "room-38-state-1",
+        "room-50-state-2"
+      ]
+    },
+    {
+      "runtime_room": 215,
+      "asset_order": [
+        "room-215-state-2",
+        "room-215-state-1",
+        "room-215-state-4",
+        "room-215-state-8",
+        "room-215-state-3",
+        "room-215-state-6",
+        "room-215-state-7",
+        "room-215-state-5"
+      ],
+      "prefetch_asset_order": [
+        "room-140-state-1",
+        "room-154-state-1",
+        "room-40-state-3",
+        "room-50-state-2"
+      ]
+    },
+    {
+      "runtime_room": 140,
+      "asset_order": [
+        "room-140-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-215-state-2",
+        "room-36-state-1"
+      ]
+    },
+    {
+      "runtime_room": 154,
+      "asset_order": [
+        "room-154-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-215-state-2",
+        "room-199-state-1"
+      ]
+    },
+    {
+      "runtime_room": 199,
+      "asset_order": [
+        "room-199-state-1",
+        "room-199-state-2",
+        "room-199-state-4",
+        "room-199-state-9",
+        "room-199-state-7",
+        "room-199-state-6",
+        "room-199-state-10",
+        "room-199-state-5",
+        "room-199-state-8",
+        "room-199-state-3"
+      ],
+      "prefetch_asset_order": [
+        "room-154-state-1"
+      ]
+    },
+    {
+      "runtime_room": 138,
+      "asset_order": [
+        "room-138-state-2",
+        "room-138-state-1",
+        "room-138-state-3"
+      ],
+      "prefetch_asset_order": [
+        "room-39-state-1",
+        "room-40-state-3",
+        "room-107-state-1"
+      ]
+    },
+    {
+      "runtime_room": 39,
+      "asset_order": [
+        "room-39-state-1",
+        "room-39-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-138-state-2",
+        "room-33-state-1"
+      ]
+    },
+    {
+      "runtime_room": 33,
+      "asset_order": [
+        "room-33-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-39-state-1",
+        "room-32-state-1"
+      ]
+    },
+    {
+      "runtime_room": 32,
+      "asset_order": [
+        "room-32-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-33-state-1"
+      ]
+    },
+    {
+      "runtime_room": 44,
+      "asset_order": [
+        "room-44-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-152-state-2",
+        "room-107-state-1"
+      ]
+    },
+    {
+      "runtime_room": 152,
+      "asset_order": [
+        "room-152-state-2",
+        "room-152-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-44-state-1",
+        "room-46-state-1",
+        "room-43-state-1",
+        "room-150-state-2"
+      ]
+    },
+    {
+      "runtime_room": 43,
+      "asset_order": [
+        "room-43-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-152-state-2",
+        "room-46-state-1"
+      ]
+    },
+    {
+      "runtime_room": 46,
+      "asset_order": [
+        "room-46-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-232-state-2",
+        "room-152-state-2",
+        "room-43-state-1"
+      ]
+    },
+    {
+      "runtime_room": 232,
+      "asset_order": [
+        "room-232-state-2",
+        "room-232-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-46-state-1",
+        "room-230-state-1"
+      ]
+    },
+    {
+      "runtime_room": 230,
+      "asset_order": [
+        "room-230-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-232-state-2"
+      ]
+    },
+    {
+      "runtime_room": 150,
+      "asset_order": [
+        "room-150-state-2",
+        "room-150-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-45-state-1",
+        "room-47-state-1",
+        "room-42-state-1",
+        "room-152-state-2"
+      ]
+    },
+    {
+      "runtime_room": 45,
+      "asset_order": [
+        "room-45-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-150-state-2",
+        "room-15-state-1"
+      ]
+    },
+    {
+      "runtime_room": 15,
+      "asset_order": [
+        "room-15-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-72-state-1",
+        "room-45-state-1",
+        "room-24-state-1"
+      ]
+    },
+    {
+      "runtime_room": 24,
+      "asset_order": [
+        "room-24-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-15-state-1",
+        "room-23-state-1"
+      ]
+    },
+    {
+      "runtime_room": 23,
+      "asset_order": [
+        "room-23-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-222-state-1",
+        "room-24-state-1"
+      ]
+    },
+    {
+      "runtime_room": 222,
+      "asset_order": [
+        "room-222-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-226-state-1",
+        "room-23-state-1"
+      ]
+    },
+    {
+      "runtime_room": 226,
+      "asset_order": [
+        "room-226-state-1",
+        "room-226-state-2",
+        "room-226-state-3"
+      ],
+      "prefetch_asset_order": [
+        "room-222-state-1",
+        "room-22-state-1"
+      ]
+    },
+    {
+      "runtime_room": 22,
+      "asset_order": [
+        "room-22-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-124-state-1",
+        "room-226-state-1"
+      ]
+    },
+    {
+      "runtime_room": 124,
+      "asset_order": [
+        "room-124-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-19-state-1",
+        "room-22-state-1"
+      ]
+    },
+    {
+      "runtime_room": 19,
+      "asset_order": [
+        "room-19-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-124-state-1",
+        "room-18-state-1"
+      ]
+    },
+    {
+      "runtime_room": 18,
+      "asset_order": [
+        "room-18-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-19-state-1",
+        "room-17-state-1"
+      ]
+    },
+    {
+      "runtime_room": 17,
+      "asset_order": [
+        "room-17-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-18-state-1",
+        "room-16-state-1"
+      ]
+    },
+    {
+      "runtime_room": 16,
+      "asset_order": [
+        "room-16-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-21-state-1",
+        "room-17-state-1"
+      ]
+    },
+    {
+      "runtime_room": 21,
+      "asset_order": [
+        "room-21-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-20-state-1",
+        "room-16-state-1"
+      ]
+    },
+    {
+      "runtime_room": 20,
+      "asset_order": [
+        "room-20-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-118-state-1",
+        "room-21-state-1",
+        "room-206-state-1"
+      ]
+    },
+    {
+      "runtime_room": 206,
+      "asset_order": [
+        "room-206-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-20-state-1",
+        "room-228-state-1"
+      ]
+    },
+    {
+      "runtime_room": 118,
+      "asset_order": [
+        "room-118-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-20-state-1"
+      ]
+    },
+    {
+      "runtime_room": 228,
+      "asset_order": [
+        "room-228-state-1",
+        "room-228-state-2",
+        "room-228-state-3"
+      ],
+      "prefetch_asset_order": [
+        "room-157-state-1",
+        "room-206-state-1"
+      ]
+    },
+    {
+      "runtime_room": 157,
+      "asset_order": [
+        "room-157-state-1",
+        "room-157-state-2",
+        "room-157-state-3"
+      ],
+      "prefetch_asset_order": [
+        "room-228-state-1"
+      ]
+    },
+    {
+      "runtime_room": 47,
+      "asset_order": [
+        "room-47-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-187-state-1",
+        "room-150-state-2",
+        "room-42-state-1"
+      ]
+    },
+    {
+      "runtime_room": 187,
+      "asset_order": [
+        "room-187-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-172-state-4",
+        "room-47-state-1"
+      ]
+    },
+    {
+      "runtime_room": 172,
+      "asset_order": [
+        "room-172-state-4",
+        "room-172-state-1",
+        "room-172-state-3",
+        "room-172-state-2"
+      ],
+      "prefetch_asset_order": [
+        "room-187-state-1",
+        "room-100-state-2"
+      ]
+    },
+    {
+      "runtime_room": 42,
+      "asset_order": [
+        "room-42-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-150-state-2",
+        "room-47-state-1"
+      ]
+    },
+    {
+      "runtime_room": 100,
+      "asset_order": [
+        "room-100-state-2",
+        "room-100-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-48-state-1",
+        "room-172-state-4",
+        "room-50-state-2"
+      ]
+    },
+    {
+      "runtime_room": 48,
+      "asset_order": [
+        "room-48-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-100-state-2",
+        "room-49-state-1"
+      ]
+    },
+    {
+      "runtime_room": 49,
+      "asset_order": [
+        "room-49-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-50-state-2"
+      ]
+    },
+    {
+      "runtime_room": 96,
+      "asset_order": [
+        "room-96-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-133-state-2",
+        "room-107-state-1"
+      ]
+    },
+    {
+      "runtime_room": 133,
+      "asset_order": [
+        "room-133-state-2",
+        "room-133-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-96-state-1",
+        "room-105-state-2"
+      ]
+    },
+    {
+      "runtime_room": 105,
+      "asset_order": [
+        "room-105-state-2",
+        "room-105-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-220-state-1"
+      ]
+    },
+    {
+      "runtime_room": 220,
+      "asset_order": [
+        "room-220-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-175-state-1",
+        "room-212-state-1",
+        "room-105-state-2"
+      ]
+    },
+    {
+      "runtime_room": 175,
+      "asset_order": [
+        "room-175-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-220-state-1"
+      ]
+    },
+    {
+      "runtime_room": 212,
+      "asset_order": [
+        "room-212-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-220-state-1",
+        "room-46-state-1"
+      ]
+    },
+    {
+      "runtime_room": 36,
+      "asset_order": [
+        "room-36-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-140-state-1",
+        "room-35-state-1"
+      ]
+    },
+    {
+      "runtime_room": 35,
+      "asset_order": [
+        "room-35-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-34-state-1"
+      ]
+    },
+    {
+      "runtime_room": 34,
+      "asset_order": [
+        "room-34-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-130-state-1",
+        "room-33-state-1"
+      ]
+    },
+    {
+      "runtime_room": 130,
+      "asset_order": [
+        "room-130-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-31-state-1",
+        "room-120-state-1",
+        "room-32-state-1"
+      ]
+    },
+    {
+      "runtime_room": 31,
+      "asset_order": [
+        "room-31-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-30-state-1"
+      ]
+    },
+    {
+      "runtime_room": 178,
+      "asset_order": [
+        "room-178-state-1"
+      ],
+      "prefetch_asset_order": [
+        "room-180-state-1"
+      ]
+    }
+  ],
+  "defer_until_endgame": [
+    "room-180-state-2"
+  ],
+  "policy": {
+    "scope": "neighbors_only",
+    "state_selection": "preferred_state",
+    "max_states_per_neighbor": 1,
+    "exclude_current_room": true,
+    "endgame_destinations_last": true,
+    "current_room_states_field": "asset_order"
+  }
+}

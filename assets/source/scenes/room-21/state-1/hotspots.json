@@ -1,0 +1,46 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "LADDER",
+      "label": "Ladder",
+      "rect": [
+        14,
+        51,
+        42,
+        106
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine ladder"
+        },
+        {
+          "label": "Go down",
+          "command": "down"
+        }
+      ]
+    },
+    {
+      "object_id": "STAIRS",
+      "label": "Stairs",
+      "rect": [
+        190,
+        0,
+        66,
+        116
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine stairs"
+        },
+        {
+          "label": "Go up",
+          "command": "up"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 50,
+  "state": 3,
+  "room_name": "RESERVOIR-SOUTH",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "216bb7afd6ba3d683fc07eb8d0636d85e5646255d67bbbb8fa959ba9096b50f9",
+      "reference": "216bb7afd6ba3d683fc07eb8d0636d85e5646255d67bbbb8fa959ba9096b50f9",
+      "original": "efdb29cad621cf5d6a3ae3c5add2b9a4dda097046946ad32bf1a8dce34ee5459",
+      "hotspots": "32bcccbcc59db02467eec4da4d1a84e7da4724869630a1337d2fd11cbc3e24ac",
+      "specification": "c526e7b724d4d434487e6384eb389ec81bb024d5df42ad0d2461392c00417ed5",
+      "brief": "0199b868ce1e4298bf0fe3fe6ceb02f811f45a425a26dd223763b876364e0a64",
+      "provenance": "0d07dda1bae161b4467f0251a1022f76aecf239bcd75a0ce19edee38f7e6c4e6"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [],
+  "unresolved": [
+    {
+      "object_id": "EXIT-NORTH",
+      "status": "uncertain",
+      "detail": "Story source names this a dead end but also defines NORTH TO MAZE-8. Per user direction, the image depicts a closed end to match the room text; the north command remains available in the story but no visible opening or click target is assigned."
+    }
+  ]
+}

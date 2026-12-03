@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 71,
+  "state": 2,
+  "room_name": "EAST-OF-CHASM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "../../../shared/darkness.png",
+    "reference": "../../../shared/darkness.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "reference": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "original": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+      "hotspots": "73d4822cdfde28be03a66f393f662ee750edfb1584315cc365ea71bfce8dd28d",
+      "specification": "049f13125ee00e24223de52ed29e42b6afad57402e776fd77dec6f9754f29616",
+      "brief": "2fc2c4e239d410ff59914b12bdef927697212e7046fdbd156c33168b641272b3",
+      "provenance": "472d10f63bd05338125157f9be31619cb0835d1bdfe37f07ad81eaa80b6e259f"
+    }
+  }
+}

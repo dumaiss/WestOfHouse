@@ -1,0 +1,221 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/maze-scenes-followup-20261202/originals/cyclops-gone-opening.png",
+      "sha256": "60673880007c1bbac4418cfe7c5c9f36aac862a5cf48995de786e55f98e8a20b",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/artwork-completion-20261201/hotspots/scenes/room-185-state-1.json",
+    "sha256": "23eaae85d9af0f2cdddfb55884d2a5d8c34df7d9e6286543ee79ade0289d0c70"
+  },
+  "grounding": {
+    "scene_file": "vendor/infocom-zork1/1dungeon.zil",
+    "scene_sha256": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/CYCLOPS-ROOM/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766"
+    }
+  },
+  "localization": {
+    "method": "Reuse the approved final-crop geometry and saved observations; bind positive compiled IDs. The only command correction is PUTTY -> supported GUNK.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/observations.json",
+    "observations_sha256": "5d817406ee3f7e199cbea0aa81c14855a33457a5f058dfed3b4f378396ab718d"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "CYCLOPS-ROOM.EAST",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Cyclops-sized east opening is visible.",
+      "provenance": {
+        "pointer": "/exits",
+        "source_refs": [
+          "SRC-ROOM-CYCLOPS-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-CYCLOPS-ROOM"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 1732
+          },
+          "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "CYCLOPS-ROOM.NORTHWEST",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Northwest passage opening is visible.",
+      "provenance": {
+        "pointer": "/exits",
+        "source_refs": [
+          "SRC-ROOM-CYCLOPS-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-CYCLOPS-ROOM"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 1731
+          },
+          "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "STAIRS",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Stone stairs are visible; source condition may refuse passage.",
+      "provenance": {
+        "pointer": "/objects",
+        "source_refs": [
+          "SRC-OBJECT-STAIRS"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-STAIRS"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 134
+          },
+          "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "1deaf06c9ddce4f835b184b336a80ce5e60e54504990d4539ee812a66ee60541",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "CYCLOPS-ROOM.EAST",
+        "label": "East opening",
+        "rect": [
+          130,
+          22,
+          78,
+          74
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "Cyclops-sized east opening is visible.",
+        "actions": [
+          {
+            "label": "EAST",
+            "command": "east",
+            "source_refs": [
+              "SRC-ROOM-CYCLOPS-ROOM"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/1dungeon.zil",
+              "line": 1732
+            },
+            "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+          }
+        ],
+        "provenance": {
+          "pointer": "/exits",
+          "source_refs": [
+            "SRC-ROOM-CYCLOPS-ROOM"
+          ]
+        }
+      },
+      {
+        "id": "h2",
+        "object_id": "CYCLOPS-ROOM.NORTHWEST",
+        "label": "Northwest passage",
+        "rect": [
+          18,
+          38,
+          68,
+          80
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "Northwest passage opening is visible.",
+        "actions": [
+          {
+            "label": "NW",
+            "command": "northwest",
+            "source_refs": [
+              "SRC-ROOM-CYCLOPS-ROOM"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/1dungeon.zil",
+              "line": 1731
+            },
+            "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+          }
+        ],
+        "provenance": {
+          "pointer": "/exits",
+          "source_refs": [
+            "SRC-ROOM-CYCLOPS-ROOM"
+          ]
+        }
+      },
+      {
+        "id": "h3",
+        "object_id": "STAIRS",
+        "label": "Stairs",
+        "rect": [
+          178,
+          0,
+          72,
+          110
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "Stone stairs are visible; source condition may refuse passage.",
+        "actions": [
+          {
+            "label": "CLIMB",
+            "command": "climb stairs",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/gsyntax.zil",
+              "line": 134
+            },
+            "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+          }
+        ],
+        "provenance": {
+          "pointer": "/objects",
+          "source_refs": [
+            "SRC-OBJECT-STAIRS"
+          ]
+        }
+      }
+    ],
+    "unresolved": [],
+    "reused_from": "git:woh-pre-asset-cleanup:assets/review/maze-scenes-followup-20261202/hotspots/cyclops-gone-opening.json",
+    "reused_source_sha256": "ec63833bd5bd98932f2c43af608bebdcb7770a1ac7ac4be52c2d7939d2247e0a"
+  }
+}

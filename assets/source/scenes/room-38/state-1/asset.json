@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 38,
+  "state": 1,
+  "room_name": "NS-PASSAGE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "0472517407081dcdf1f30eee8ea9c84e00257d884122e58bb1ed59b912cbc3e7",
+      "reference": "0472517407081dcdf1f30eee8ea9c84e00257d884122e58bb1ed59b912cbc3e7",
+      "original": "63a21f29a4bf77e1a56a969c1832bf2aff747810c6063f114a6bdcf6aee4191c",
+      "hotspots": "ae253604e85325bbf75acfecc5b2990b9731e853ea22f92a42f6a16906ab1af4",
+      "specification": "e8082ca3b8e60eed39da96a14b2b209dc8aa07f8b187cd4d5493231dba942011",
+      "brief": "45b11aac228683aa0b86d3cf43af2713e8c93bbff0fc84b47ba552545373f248",
+      "provenance": "094cf4979a30928a5b0431818ba50eba252d43805fed8a0d814d578cd2d7f5ce"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 96,
+  "state": 1,
+  "room_name": "ENGRAVINGS-CAVE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "bbeea6b7cf7c7ba0895426f4e7ddba0c62c343b868589750028e7eb447e07f05",
+      "reference": "bbeea6b7cf7c7ba0895426f4e7ddba0c62c343b868589750028e7eb447e07f05",
+      "original": "ee908f2bc1e800b373c3cc57d00faa62269cd524eebd0d52f54375922bb5835a",
+      "hotspots": "ea38c9093d690508af31ede78bfc8941d17151885dcd2340039de778b169c10f",
+      "specification": "eb2eb0d6c297bffee3cea90ef3b15bfd915829a51c36880104c957b31c979966",
+      "brief": "14da1eb214cf3706842d3b1bbd120756788e0b45a586a456c7d66930987afe94",
+      "provenance": "51af9f6821a2fdf2b9339d43162e2c8c8facaba5c5fea06781f1be3891c7f4e8"
+    }
+  }
+}

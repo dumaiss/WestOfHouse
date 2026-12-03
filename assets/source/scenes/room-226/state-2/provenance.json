@@ -1,0 +1,281 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/shaft-endpoints-20261202/originals/shaft-room-basket-down.png",
+      "sha256": "75f9375140a206394c771bf90d1fa8b86f538d280af786a2cf9b7a9567b69886",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/artwork-completion-20261201/hotspots/scenes/room-226-state-2.json",
+    "sha256": "1fdc19fe1a7cdc3010588c69ab873dffe56e7fca5ffaaf8a6dce91aca75c8698"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/shaft-room.scene.json",
+    "scene_sha256": "a47ae416d17900918391a2738be6018c37796d428a4a44d4258813ba8f6d8f87",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/SHAFT-ROOM/states/2.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7"
+    }
+  },
+  "localization": {
+    "method": "Reuse the approved final-crop geometry and saved observations; bind positive compiled IDs. The only command correction is PUTTY -> supported GUNK.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/observations.json",
+    "observations_sha256": "5d817406ee3f7e199cbea0aa81c14855a33457a5f058dfed3b4f378396ab718d"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-WEST",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Distinct visible room feature or passage in the selected camera view.",
+      "provenance": {
+        "pointer": "/exits",
+        "source_refs": [
+          "SRC-ROOM-SHAFT-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-SHAFT-ROOM"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 2449
+          },
+          "authority": "Source room description and exit; hotspot target localization follows the selected camera."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-NORTH",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Distinct visible room feature or passage in the selected camera view.",
+      "provenance": {
+        "pointer": "/exits",
+        "source_refs": [
+          "SRC-ROOM-SHAFT-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-SHAFT-ROOM"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 2449
+          },
+          "authority": "Source room description and exit; hotspot target localization follows the selected camera."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "SHAFT",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Distinct visible room feature or passage in the selected camera view.",
+      "provenance": {
+        "pointer": "/objects/SHAFT",
+        "source_refs": [
+          "SRC-ROOM-SHAFT-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-SHAFT-ROOM"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 2449
+          },
+          "authority": "Source room description and exit; hotspot target localization follows the selected camera."
+        }
+      ]
+    },
+    {
+      "id": "h4",
+      "object_id": "RAISED-BASKET",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Distinct visible room feature or passage in the selected camera view.",
+      "provenance": {
+        "pointer": "/objects/RAISED-BASKET",
+        "source_refs": [
+          "SRC-ROOM-SHAFT-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-SHAFT-ROOM"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 2449
+          },
+          "authority": "Source room description and exit; hotspot target localization follows the selected camera."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "1a2c5b7f738a6c551af01c3ef2a0542d2bd0f63391a67bfb0e12c846c4442503",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-WEST",
+        "label": "West passage",
+        "rect": [
+          0,
+          48,
+          44,
+          69
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "Distinct visible room feature or passage in the selected camera view.",
+        "actions": [
+          {
+            "label": "WEST",
+            "command": "west",
+            "source_refs": [
+              "SRC-ROOM-SHAFT-ROOM"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/1dungeon.zil",
+              "line": 2449
+            },
+            "authority": "Source room description and exit; hotspot target localization follows the selected camera."
+          }
+        ],
+        "provenance": {
+          "pointer": "/exits",
+          "source_refs": [
+            "SRC-ROOM-SHAFT-ROOM"
+          ]
+        }
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-NORTH",
+        "label": "North passage",
+        "rect": [
+          105,
+          46,
+          48,
+          53
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "Distinct visible room feature or passage in the selected camera view.",
+        "actions": [
+          {
+            "label": "NORTH",
+            "command": "north",
+            "source_refs": [
+              "SRC-ROOM-SHAFT-ROOM"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/1dungeon.zil",
+              "line": 2449
+            },
+            "authority": "Source room description and exit; hotspot target localization follows the selected camera."
+          }
+        ],
+        "provenance": {
+          "pointer": "/exits",
+          "source_refs": [
+            "SRC-ROOM-SHAFT-ROOM"
+          ]
+        }
+      },
+      {
+        "id": "h3",
+        "object_id": "SHAFT",
+        "label": "Shaft opening",
+        "rect": [
+          97,
+          101,
+          65,
+          39
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "Distinct visible room feature or passage in the selected camera view.",
+        "actions": [
+          {
+            "label": "LOOK DOW",
+            "command": "look down",
+            "source_refs": [
+              "SRC-ROOM-SHAFT-ROOM"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/1dungeon.zil",
+              "line": 2449
+            },
+            "authority": "Source room description and exit; hotspot target localization follows the selected camera."
+          }
+        ],
+        "provenance": {
+          "pointer": "/objects/SHAFT",
+          "source_refs": [
+            "SRC-ROOM-SHAFT-ROOM"
+          ]
+        }
+      },
+      {
+        "id": "h4",
+        "object_id": "RAISED-BASKET",
+        "label": "Basket",
+        "rect": [
+          117,
+          48,
+          23,
+          24
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "Distinct visible room feature or passage in the selected camera view.",
+        "actions": [
+          {
+            "label": "LOOK AT ",
+            "command": "look at basket",
+            "source_refs": [
+              "SRC-ROOM-SHAFT-ROOM"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/1dungeon.zil",
+              "line": 2449
+            },
+            "authority": "Source room description and exit; hotspot target localization follows the selected camera."
+          }
+        ],
+        "provenance": {
+          "pointer": "/objects/RAISED-BASKET",
+          "source_refs": [
+            "SRC-ROOM-SHAFT-ROOM"
+          ]
+        }
+      }
+    ],
+    "unresolved": [],
+    "reused_from": "git:woh-pre-asset-cleanup:assets/review/shaft-endpoints-20261202/hotspots/shaft-room-basket-down.json",
+    "reused_source_sha256": "2431005f0dc45ca596b95147d7e3d254cab081b545c36bb447ac767bb985f97a"
+  }
+}

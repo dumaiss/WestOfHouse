@@ -1,0 +1,296 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/frigid-river-bend-20261129/originals/room-130-state-1.png",
+      "sha256": "6d804b7ad6d3f4ce5ffa0a88ff5d81ae51c5b3cfd2ec727694fb025d0e9571ad",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/frigid-river-bend-20261129/hotspots/json/room-130-state-1.json",
+    "sha256": "0cb9b5321396f125c1c63691be4c14b954f75da0b62208426360040d61773c9b"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/river-4.scene.json",
+    "scene_sha256": "33dcc10baf6b12cf2264b45482d71a94b9079dd03e5d8ccaa0cdcbf839617838",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "vendor/infocom-zork1/gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/RIVER-4/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/frigid-river-bend-20261129/manifest.json"
+  },
+  "localization": {
+    "method": "Visual inspection of each final 256x159 RGB preview; rectangles are direct final-pixel estimates.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/frigid-river-bend-20261129/hotspots/observations.json",
+    "observations_sha256": "427b606ce51ccda53c41e9e123b8be9e9f9fae043443f281309ad37808f2e23a"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-DOWN",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The foreground river channel continues toward RIVER-5.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-RIVER-4"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-RIVER-4"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-EAST",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Broad sandy east shore is clearly visible on the right side of the final crop.",
+      "provenance": {
+        "pointer": "/scene/exits/4",
+        "source_refs": [
+          "SRC-ROOM-RIVER-4"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-RIVER-4"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-WEST",
+      "confidence": "low",
+      "background": false,
+      "basis": "Small sandy patch below the west cliffs is visible at the left edge; its exact compass placement follows the approved oblique composition.",
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-RIVER-4"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-RIVER-4"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h4",
+      "object_id": "BUOY",
+      "confidence": "high",
+      "background": false,
+      "basis": "Small red buoy is clearly visible floating near the left-center of the river.",
+      "provenance": {
+        "pointer": "/scene/objects/2",
+        "source_refs": [
+          "SRC-OBJECT-BUOY"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-BUOY"
+          ],
+          "parser_source": {
+            "kind": "source_object_verb",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-BUOY"
+          ],
+          "parser_source": {
+            "kind": "source_object_verb",
+            "note": "Command is source-grounded; original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "3488dab44c3a5e0d96545861c172ffa6a7c7fc8e9ed7ab92900fb230638932ee",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-DOWN",
+        "label": "Downstream",
+        "rect": [
+          105,
+          119,
+          151,
+          40
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The foreground river channel continues toward RIVER-5.",
+        "actions": [
+          [
+            "Down",
+            "down"
+          ]
+        ],
+        "pointer": "/scene/exits/2",
+        "refs": [
+          "SRC-ROOM-RIVER-4"
+        ]
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-EAST",
+        "label": "East beach",
+        "rect": [
+          180,
+          68,
+          76,
+          52
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "Broad sandy east shore is clearly visible on the right side of the final crop.",
+        "actions": [
+          [
+            "East",
+            "east"
+          ]
+        ],
+        "pointer": "/scene/exits/4",
+        "refs": [
+          "SRC-ROOM-RIVER-4"
+        ]
+      },
+      {
+        "id": "h3",
+        "object_id": "EXIT-WEST",
+        "label": "West beach",
+        "rect": [
+          0,
+          58,
+          51,
+          28
+        ],
+        "confidence": "low",
+        "background": false,
+        "basis": "Small sandy patch below the west cliffs is visible at the left edge; its exact compass placement follows the approved oblique composition.",
+        "actions": [
+          [
+            "West",
+            "west"
+          ]
+        ],
+        "pointer": "/scene/exits/3",
+        "refs": [
+          "SRC-ROOM-RIVER-4"
+        ]
+      },
+      {
+        "id": "h4",
+        "object_id": "BUOY",
+        "label": "Red buoy",
+        "rect": [
+          43,
+          79,
+          19,
+          23
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Small red buoy is clearly visible floating near the left-center of the river.",
+        "actions": [
+          [
+            "Examine",
+            "examine red buoy"
+          ],
+          [
+            "Take",
+            "take red buoy"
+          ]
+        ],
+        "pointer": "/scene/objects/2",
+        "refs": [
+          "SRC-OBJECT-BUOY"
+        ]
+      }
+    ],
+    "unresolved": []
+  },
+  "generation": {
+    "schema": "woh_image_generation_metadata_v1",
+    "tool": "built-in image_gen",
+    "operation": "anchor",
+    "asset_key": "room-130-state-1",
+    "generated_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-52128de0-c83f-4b82-9bed-53f981846e2a.png",
+    "original_sha256": "6d804b7ad6d3f4ce5ffa0a88ff5d81ae51c5b3cfd2ec727694fb025d0e9571ad",
+    "prompt_sha256": "0868e6ec24c66e0396daf3f6f6f67c1336842c864ab1afecc3e7c65e87c0e945",
+    "prompt": "git:woh-pre-asset-cleanup:assets/source/frigid-river-bend-20261129/prompts/room-130-state-1.md",
+    "phase1_prompt": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/RIVER-4/prompts/1.md",
+    "specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/RIVER-4/states/1.json",
+    "references": [
+      {
+        "room": "WHITE-CLIFFS-SOUTH",
+        "path": "git:woh-pre-asset-cleanup:assets/source/white-cliffs-20261129/originals/room-32-state-1.png",
+        "sha256": "8c59fe98f6051ed9126cc89fc0744c6cd7da9f1712d84417e110c40e4240af18"
+      },
+      {
+        "room": "SHORE",
+        "path": "git:woh-pre-asset-cleanup:assets/source/frigid-river-shores-20261129/originals/room-30-state-1.png",
+        "sha256": "8cdd6d889ad644dc8f7c31030803bd4d56bef6bcd76c68a3f30a51211445ff00"
+      },
+      {
+        "room": "SANDY-BEACH",
+        "path": "git:woh-pre-asset-cleanup:assets/source/frigid-river-shores-20261129/originals/room-120-state-1.png",
+        "sha256": "5ec29c5f01537fa8a7a35bdeff1e289700fd55a01434f8c97420653f95621e2b"
+      }
+    ],
+    "image_size": [
+      1448,
+      1086
+    ],
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "rgb_sha256": "3488dab44c3a5e0d96545861c172ffa6a7c7fc8e9ed7ab92900fb230638932ee",
+    "yjk_yae_sha256": "23d9083df51e873458414318038e54a4cd94c72f1845cc6bc6fb76ea2d25aed2",
+    "generated_at": "2026-11-29"
+  }
+}

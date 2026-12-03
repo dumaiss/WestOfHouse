@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 74,
+  "state": 1,
+  "room_name": "CLEARING",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "b5bd72aa05d56c2e2e8737a0dd944f56cfafd7bc1e99abd946258c34e25ecaf4",
+      "reference": "b5bd72aa05d56c2e2e8737a0dd944f56cfafd7bc1e99abd946258c34e25ecaf4",
+      "original": "cf6b50a55870a9222fc54ce49c4d47c1513d438099ce7e6af97a630cf93d7de9",
+      "hotspots": "8fcc4f4d088138d24ae40633e249e8e151df4d77e67d81316758121cc29ac281",
+      "specification": "e8a09eeb07cb263e53b6dc07e2b3f885b83e266d3adced6691cb99a107265658",
+      "brief": "2d88868394848f4dd14baa9fe4cdf059a0b5eac78f5d4a1cca332f4bd4a1852d",
+      "provenance": "72c9f294cde916f2a9a947884a417006e79a74cf6c55895b3d7ae17576cb1e39"
+    }
+  }
+}

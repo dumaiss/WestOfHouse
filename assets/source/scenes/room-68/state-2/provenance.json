@@ -1,0 +1,87 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/maze-maze-next-20261129/originals/room-68-state-2.png",
+      "sha256": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/maze-maze-next-20261129/hotspots/room-68-state-2.json",
+    "sha256": "42a8c601261f214496c2fe5755ae663ffd8abe458e87cbeb66dd262117565d9a"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/maze-3.scene.json",
+    "scene_sha256": "0d42b96e32daf6b629dff4bb080395b1be7d394b39d0124e380bddbabd91163f",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/MAZE-3/states/2.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/maze-maze-next-20261129/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    }
+  },
+  "localization": {
+    "method": "Exact-black state; no visible geometry or click targets.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/maze-maze-next-20261129/hotspots/observations.json",
+    "observations_sha256": "bc99ba384c3c94fab3fbce0f6b4a5f269c6dd8fd17dc8b3d8ce7589191667803"
+  },
+  "hotspots": [],
+  "observations": {
+    "origin": "git:woh-pre-asset-cleanup:assets/source/maze-maze-next-20261129/hotspots/observations.json"
+  },
+  "generation": {
+    "schema": "scene_image_generation_metadata_v1",
+    "batch": "maze-maze-next-20261129",
+    "room": "MAZE-3",
+    "runtime_room": 68,
+    "runtime_state": 2,
+    "symbolic_state": "VISIBILITY-DARK",
+    "asset_key": "room-68-state-2",
+    "tool": "deterministic local black fill",
+    "mode": "deterministic-derived",
+    "prompt": "git:woh-pre-asset-cleanup:assets/source/maze-maze-next-20261129/prompts/room-68-state-2.md",
+    "prompt_sha256": "8475ec41d8642a87c5114ee4f2a5c8372f948721156fc1f746c79cb3323cddde",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "source_dimensions": [
+      1448,
+      1086
+    ],
+    "selected_original_sha256": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+    "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "yae_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "kimg": "git:woh-pre-asset-cleanup:assets/build/maze-maze-next-20261129/room-68-state-2.img",
+    "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+    "encoder": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_settings": {
+      "mode": "yae",
+      "size": [
+        256,
+        159
+      ],
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    "references": [],
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/maze-maze-next-20261129/hotspots/room-68-state-2.json",
+    "hotspot_json_sha256": "42a8c601261f214496c2fe5755ae663ffd8abe458e87cbeb66dd262117565d9a",
+    "wht": "git:woh-pre-asset-cleanup:assets/build/maze-maze-next-20261129/room-68-state-2.wht",
+    "wht_sha256": "92234f21e89b29da79721a72edb97deaa5bcfaeedcc2b0e8a6049715692a107a",
+    "image_generation_call": null,
+    "original_method": "deterministic exact-black RGB fill"
+  }
+}

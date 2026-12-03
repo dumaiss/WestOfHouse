@@ -1,0 +1,97 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "PSEUDO-LAKE",
+      "label": "Lake",
+      "rect": [
+        37,
+        40,
+        183,
+        80
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine lake"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "label": "W",
+      "rect": [
+        0,
+        49,
+        35,
+        39
+      ],
+      "actions": [
+        {
+          "label": "W",
+          "command": "west"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "label": "E",
+      "rect": [
+        221,
+        48,
+        35,
+        39
+      ],
+      "actions": [
+        {
+          "label": "E",
+          "command": "east"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-SW",
+      "label": "SW",
+      "rect": [
+        0,
+        83,
+        51,
+        65
+      ],
+      "actions": [
+        {
+          "label": "SW",
+          "command": "southwest"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-SE",
+      "label": "SE",
+      "rect": [
+        206,
+        84,
+        50,
+        65
+      ],
+      "actions": [
+        {
+          "label": "SE",
+          "command": "se"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-NORTH",
+      "status": "not_visible",
+      "detail": "The source lake is still too deep to cross in these states; no visible traversable north exit is established."
+    },
+    {
+      "object_id": "PSEUDO-CHASM",
+      "status": "uncertain",
+      "detail": "The left cliffside route is visible, but a distinct open chasm surface is not clearly separable at 256x159; no separate chasm hotspot was placed."
+    }
+  ]
+}

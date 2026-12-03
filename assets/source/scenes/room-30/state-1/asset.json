@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 30,
+  "state": 1,
+  "room_name": "SHORE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "7dfdadf111225681a9ba23fd8542a3cc79a551016ff8f2a179202bd7776901cf",
+      "reference": "7dfdadf111225681a9ba23fd8542a3cc79a551016ff8f2a179202bd7776901cf",
+      "original": "8cdd6d889ad644dc8f7c31030803bd4d56bef6bcd76c68a3f30a51211445ff00",
+      "hotspots": "4c0a41814979c0e05a5c092b3a8b29d956ac78683e076659000dbec234de7582",
+      "specification": "0b50179d183f1295628e916f7476df7c9a4463738b5ec7748b7504725edca357",
+      "brief": "3b3909305f1aaa89a413a3517500e2e720be1cc4247bc5c034a61aa264713009",
+      "provenance": "fb0e37f0a32914892d8f1913cf833249f97971839572486e8142582452cca75e"
+    }
+  }
+}

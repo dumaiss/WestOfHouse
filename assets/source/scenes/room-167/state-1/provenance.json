@@ -1,0 +1,93 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/maze-maze-next-20261129/originals/room-167-state-1.png",
+      "sha256": "eccbe7b909842cfbf3c4e59ab2dfcd7fbe3e68fc426ccc51fba673a5a2ab2510",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/maze-maze-next-20261129/hotspots/room-167-state-1.json",
+    "sha256": "090f1b5e45dd426a561f546bb79c1c10b2af3a09135d5ead570b6dae816c3b33"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/maze-5.scene.json",
+    "scene_sha256": "84f63943926f7bbe6ccedaf1e5994546d096df844af1972ceb480feadcb76094",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/MAZE-5/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/maze-maze-next-20261129/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    }
+  },
+  "localization": {
+    "method": "Visual inspection of final RGB crop; no directional exits localized because source exit data supplies no camera orientation.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/maze-maze-next-20261129/hotspots/observations.json",
+    "observations_sha256": "bc99ba384c3c94fab3fbce0f6b4a5f269c6dd8fd17dc8b3d8ce7589191667803"
+  },
+  "hotspots": [],
+  "observations": {
+    "origin": "git:woh-pre-asset-cleanup:assets/source/maze-maze-next-20261129/hotspots/observations.json"
+  },
+  "generation": {
+    "schema": "scene_image_generation_metadata_v1",
+    "batch": "maze-maze-next-20261129",
+    "room": "MAZE-5",
+    "runtime_room": 167,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "asset_key": "room-167-state-1",
+    "tool": "built-in image_gen.imagegen",
+    "mode": "generate",
+    "prompt": "git:woh-pre-asset-cleanup:assets/source/maze-maze-next-20261129/prompts/room-167-state-1.md",
+    "prompt_sha256": "b591ee121ee783ec87cba52b9742f567ce739d1068a58e0316db93868755f0a4",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "source_dimensions": [
+      1448,
+      1086
+    ],
+    "selected_original_sha256": "eccbe7b909842cfbf3c4e59ab2dfcd7fbe3e68fc426ccc51fba673a5a2ab2510",
+    "rgb_sha256": "dd14190d3f6e5abe111824a7a60ba18be3aa0e2f432d7e5b4fb68893eaae578e",
+    "yae_sha256": "97629b93e113fbef9dbfd5931f993b6349b47a5ec6f32c503b403ff040536496",
+    "kimg": "git:woh-pre-asset-cleanup:assets/build/maze-maze-next-20261129/room-167-state-1.img",
+    "kimg_sha256": "3decf0bb6d6e4342587e103c35e6b533c08949b601b4d52f70d44c209164ac9d",
+    "encoder": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_settings": {
+      "mode": "yae",
+      "size": [
+        256,
+        159
+      ],
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    "references": [
+      {
+        "path": "git:woh-pre-asset-cleanup:assets/source/maze-start-20261129/references/maze-1-corrected-style-anchor.png",
+        "sha256": "4334b946a9b9f1d617769ba2bc208cd9c6a13fc4aab91b3e7cc8be2f6fdf2994",
+        "role": "shared maze stone, palette and painterly light only"
+      }
+    ],
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/maze-maze-next-20261129/hotspots/room-167-state-1.json",
+    "hotspot_json_sha256": "090f1b5e45dd426a561f546bb79c1c10b2af3a09135d5ead570b6dae816c3b33",
+    "wht": "git:woh-pre-asset-cleanup:assets/build/maze-maze-next-20261129/room-167-state-1.wht",
+    "wht_sha256": "56a962bfa95b04271bb4351e6e184f063a38bdbfef818fd0b19105bbe0953aae",
+    "image_generation_call": 2,
+    "original_method": "built-in image_gen.imagegen"
+  }
+}

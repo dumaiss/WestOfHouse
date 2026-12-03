@@ -1,0 +1,62 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-NORTH",
+      "label": "North",
+      "rect": [
+        69,
+        0,
+        102,
+        88
+      ],
+      "actions": [
+        {
+          "label": "North",
+          "command": "north"
+        }
+      ]
+    },
+    {
+      "object_id": "BODIES",
+      "label": "Remains",
+      "rect": [
+        151,
+        69,
+        103,
+        43
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine remains"
+        },
+        {
+          "label": "Take",
+          "command": "take bodies"
+        }
+      ]
+    },
+    {
+      "object_id": "SKULL",
+      "label": "Skull",
+      "rect": [
+        214,
+        89,
+        21,
+        24
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine skull"
+        },
+        {
+          "label": "Take",
+          "command": "take skull"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

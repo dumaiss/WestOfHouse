@@ -1,0 +1,193 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/blocked-rooms-art-20261201/originals/up-a-tree-initial.png",
+      "sha256": "bd8cdd543a8f850dcb167b632ca2d2b1a4a51e19dac0657f563c6257a91510d0",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/artwork-completion-20261201/hotspots/scenes/room-88-state-1.json",
+    "sha256": "7ff1a7bfc6ab5ca82d8ca6ba7b8887a0a6d7a59cc42bb2e53a864bae0b18fbda"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/up-a-tree.scene.json",
+    "scene_sha256": "0df0c4a717ad5951273bdc86c8c6ec20e9a068c5329168c6ebf27e9c9e7a4d66",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/UP-A-TREE/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    }
+  },
+  "localization": {
+    "method": "Reuse the approved final-crop geometry and saved observations; bind positive compiled IDs. The only command correction is PUTTY -> supported GUNK.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/observations.json",
+    "observations_sha256": "5d817406ee3f7e199cbea0aa81c14855a33457a5f058dfed3b4f378396ab718d"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "NEST",
+      "confidence": "high",
+      "background": false,
+      "basis": "The small woven bird nest is clearly visible on the foreground branch in the final crop; contents are not visible.",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-NEST"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-NEST"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-NEST"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 469,
+            "expression": "<SYNTAX TAKE OBJECT (FIND TAKEBIT) (ON-GROUND IN-ROOM MANY) = V-TAKE PRE-TAKE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "4fcde3dcea0c1773be586e59a46076e4348f6fc7915b581c3ff78f326da73701",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "NEST",
+        "label": "Nest",
+        "rect": [
+          60,
+          98,
+          46,
+          27
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The small woven bird nest is clearly visible on the foreground branch in the final crop; contents are not visible.",
+        "actions": [
+          {
+            "label": "Examine",
+            "command": "examine nest",
+            "source_refs": [
+              "SRC-OBJECT-NEST"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/gsyntax.zil",
+              "line": 199,
+              "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+            },
+            "authority": "Suggestion only; the original parser validates and executes it."
+          },
+          {
+            "label": "Take",
+            "command": "take nest",
+            "source_refs": [
+              "SRC-OBJECT-NEST"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/gsyntax.zil",
+              "line": 469,
+              "expression": "<SYNTAX TAKE OBJECT (FIND TAKEBIT) (ON-GROUND IN-ROOM MANY) = V-TAKE PRE-TAKE>"
+            },
+            "authority": "Suggestion only; the original parser validates and executes it."
+          }
+        ],
+        "provenance": {
+          "pointer": "/scene/objects/0",
+          "source_refs": [
+            "SRC-OBJECT-NEST"
+          ]
+        }
+      }
+    ],
+    "unresolved": [],
+    "reused_from": "git:woh-pre-asset-cleanup:assets/review/blocked-rooms-art-20261201/hotspots/up-a-tree-initial.json",
+    "reused_source_sha256": "acb9dfc21c6102d0f2a0eba3b71f944043c66859360b0731af0dbf09768a9605"
+  },
+  "generation": {
+    "schema": "woh_scene_candidate_metadata_v1",
+    "room": "UP-A-TREE",
+    "runtime_room": 88,
+    "symbolic_state": "INITIAL",
+    "runtime_state": null,
+    "binding_status": "awaiting_code_agent_state_mapping",
+    "generation_calls_for_selected_image": 1,
+    "generated_tool": "built-in image_gen",
+    "tool_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-76a24fd6-2ca4-47ac-b734-ef69e914cc8b.png",
+    "selected_original": "git:woh-pre-asset-cleanup:assets/source/blocked-rooms-art-20261201/originals/up-a-tree-initial.png",
+    "original_sha256": "bd8cdd543a8f850dcb167b632ca2d2b1a4a51e19dac0657f563c6257a91510d0",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "references": [
+      {
+        "path": "git:woh-pre-asset-cleanup:assets/source/forest-trails-20261128/originals/room-75-state-1.png",
+        "sha256": "4cef315d7c58ebd3407c467d9fa078c532919ffb051bdc1d50c15595680402eb",
+        "role": "forest painterly style and palette"
+      },
+      {
+        "path": "git:woh-pre-asset-cleanup:assets/source/forest-outskirts-20261128/originals/room-78-state-1.png",
+        "sha256": "61a3dc765f378b9089240a32fd326631d5250f64f241a7f498bb3a7ced096ab4",
+        "role": "nearby foliage/material continuity"
+      }
+    ],
+    "prompt_path": "git:woh-pre-asset-cleanup:assets/source/blocked-rooms-art-20261201/prompts/up-a-tree-initial.md",
+    "prompt_sha256": "33f124026f09d8356afc4e114ad317c0eaa16dd299ab3a2a0a8e00dd3341ed53",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "rgb_preview": "git:woh-pre-asset-cleanup:assets/review/blocked-rooms-art-20261201/rgb/up-a-tree-initial.png",
+    "rgb_sha256": "4fcde3dcea0c1773be586e59a46076e4348f6fc7915b581c3ff78f326da73701",
+    "yae_preview": "git:woh-pre-asset-cleanup:assets/review/blocked-rooms-art-20261201/yae/up-a-tree-initial.png",
+    "yae_sha256": "aa8e7d659fa645f4696933683743cdd8d24358a96be085ac192a6dd89542fed7",
+    "kimg": "git:woh-pre-asset-cleanup:assets/review/blocked-rooms-art-20261201/yae/up-a-tree-initial.img",
+    "kimg_sha256": "cf271b423c9499777e3c4101b63c6c92bcc97ad5ecab25ef78d410bcb70c4fe4",
+    "encoder": "../ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "mode": "yae",
+    "quality": "optimized",
+    "resample": "BOX",
+    "review_status": "approved",
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/review/blocked-rooms-art-20261201/hotspots/up-a-tree-initial.json",
+    "wht1": "git:woh-pre-asset-cleanup:assets/review/blocked-rooms-art-20261201/hotspots/up-a-tree-initial.wht",
+    "wht1_sha256": "cf0146eb0d20967d327ed6fbfafc7e09b9b87b2605d376c7184403584396298b",
+    "limitations": [
+      "Runtime state ID is not assigned; hotspot JSON/WHT1 uses the schema-approved unbound concept form.",
+      "The first generated result was not captured in the workspace; the selected artwork is from the second built-in image-generation call."
+    ],
+    "review_observation": "The crop retains the nest and elevated forest view; YJK+YAE preview keeps the major silhouettes legible with mild color/texture loss.",
+    "approval": {
+      "artwork": "approved",
+      "by": "user",
+      "basis": "Standing instruction to assume generated images in the missing-image goal are approved."
+    }
+  }
+}

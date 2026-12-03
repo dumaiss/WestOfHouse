@@ -1,0 +1,111 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "SHAFT-ROOM",
+  "title": "Shaft Room",
+  "runtime_room": 226,
+  "runtime_state": 2,
+  "symbolic_state": "BASKET-LOWERED",
+  "condition": {
+    "all": [
+      {
+        "ref": "CAGE-TOP",
+        "eq": false
+      },
+      {
+        "ref": "LIT",
+        "ne": 0
+      }
+    ]
+  },
+  "extracted_states": [],
+  "description_ids": [
+    "LDESC"
+  ],
+  "canonical": [
+    {
+      "text": "This is a large room, in the middle of which is a small shaft\ndescending through the floor into darkness below. To the west and\nthe north are exits from this room. Constructed over the top of the\nshaft is a metal framework to which a heavy iron chain is attached.",
+      "pointer": "/scene/descriptions/0/text/0",
+      "source_refs": [
+        "SRC-ROOM-SHAFT-ROOM"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "This is a large room, in the middle of which is a small shaft\ndescending through the floor into darkness below. To the west and\nthe north are exits from this room. Constructed over the top of the\nshaft is a metal framework to which a heavy iron chain is attached."
+  ],
+  "required_visible_objects": [],
+  "artistic": {
+    "continuity": [
+      "MINE"
+    ],
+    "camera": "Stand back from the central shaft looking across the metal frame.",
+    "composition": "Keep the heavy chain vertically aligned with the lower-shaft view, plus west/north exits; basket placement follows the canonical room presentation.",
+    "lighting_palette": "Dark iron, umber rock and low cool fill.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Show the chain descending into the shaft, with the basket lowered below the upper landing. Keep the selected room geometry and camera. Do not depict contents or introduce a second basket.",
+    "omit_source_dressing": [
+      "RAISED-BASKET"
+    ]
+  },
+  "invariants": {
+    "canonical_text": [],
+    "artistic": {
+      "continuity": [
+        "MINE"
+      ],
+      "camera": "Stand back from the central shaft looking across the metal frame.",
+      "composition": "Keep the heavy chain vertically aligned with the lower-shaft view, plus west/north exits; basket placement follows the canonical room presentation.",
+      "lighting_palette": "Dark iron, umber rock and low cool fill.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [
+    "This is a large room, in the middle of which is a small shaft\ndescending through the floor into darkness below. To the west and\nthe north are exits from this room. Constructed over the top of the\nshaft is a metal framework to which a heavy iron chain is attached."
+  ],
+  "reference": {
+    "room": "SHAFT-ROOM",
+    "runtime_room": 226,
+    "runtime_state": 1,
+    "asset_key": "room-226-state-1",
+    "status": "preferred future Phase 2 reference; no illustration exists yet"
+  },
+  "asset_key": "room-226-state-2",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/shaft-room.scene.json",
+    "scene_sha256": "a47ae416d17900918391a2738be6018c37796d428a4a44d4258813ba8f6d8f87",
+    "runtime_source": {
+      "file": "1actions.zil",
+      "line": 277,
+      "expression": "<ROUTINE BASKET-F () <COND (<VERB? RAISE> <COND (,CAGE-TOP <TELL <PICK-ONE ,DUMMY> CR>) (T <MOVE ,RAISED-BASKET ,SHAFT-ROOM> <MOVE ,LOWERED-BASKET ,LOWER-SHAFT> <SETG CAGE-TOP T> <THIS-IS-IT ,RAISED-BASKET> <TELL \"The basket is raised to the top of the shaft.\" CR>)>) (<VERB? LOWER> <COND (<NOT ,CAGE-TOP> <TELL <PICK-ONE ,DUMMY> CR>) (T <MOVE ,RAISED-BASKET ,LOWER-SHAFT> <MOVE ,LOWERED-BASKET ,SHAFT-ROOM> <THIS-IS-IT ,LOWERED-BASKET> <TELL \"The basket is lowered to the bottom of the shaft.\" CR> <SETG CAGE-TOP <>> <COND (<AND ,LIT <NOT <SETG LIT <LIT? ,HERE>>>> <TELL \"It is now pitch black.\" CR>)> T)>) (<OR <EQUAL? ,PRSO ,LOWERED-BASKET> <EQUAL? ,PRSI ,LOWERED-BASKET>> <TELL \"The basket is at the other end of the chain.\" CR>) (<AND <VERB? TAKE> <EQUAL? ,PRSO ,RAISED-BASKET ,LOWERED-BASKET>> <TELL \"The cage is securely fastened to the iron chain.\" CR>)>>"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "ae79725de78dadfc8b98121c824ed6745ffeb15b40b3d383ced7d761956e88ed",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "86c06e0bdd56f5df9f944bbde4ea7c352692dd3e4ce7adf1081b5b1ac64a10b6",
+    "story_sha256": "98e7aff0c85780b1d1d9d568b48f93a826a795775b7e8cc001b42929d134661c"
+  },
+  "unresolved": [
+    {
+      "kind": "legacy_state_relationship_unresolved",
+      "state": "BASKET-LOWERED",
+      "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+    }
+  ]
+}

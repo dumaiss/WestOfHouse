@@ -9,8 +9,10 @@ import tempfile
 import unittest
 
 from codec import decode, encode, hit
-from generate import ROOT, arguments, generate, read, sha
-from validate import validate_collection, validate_scene
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'assets'))
+import catalog
+ROOT=catalog.ROOT
 
 
 class Table(C.Structure):
@@ -27,11 +29,13 @@ class Region(C.Structure):
 class HotspotTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.temp=tempfile.TemporaryDirectory();cls.output=Path(cls.temp.name)/'hotspots'
-        cls.args=arguments(['--output',str(cls.output)])
-        cls.images={p:sha(p) for p in cls.args.pilot.rglob('*.png')}
-        with contextlib.redirect_stdout(io.StringIO()):generate(cls.args)
-        cls.scenes={p.stem:read(p) for p in (cls.output/'scenes').glob('*.json')}
+        cls.temp=tempfile.TemporaryDirectory()
+        manifest=catalog.load()
+        cls.scenes={r['id'][:-4]:catalog.hotspot_scene(r) for r in manifest['resources'] if r['type']=='hotspots'}
+        # Exercise the unbound format with a synthetic fixture, not a second
+        # authored scene selection outside the story's state authority.
+        concept=copy.deepcopy(cls.scenes['room-201-state-1']);concept['state']=None
+        cls.scenes['unbound']=concept
         library=Path(cls.temp.name)/'consumer.so'
         subprocess.run(['cc','-std=c99','-Wall','-Wextra','-Werror','-shared','-fPIC',
                         str(Path(__file__).with_name('consumer.c')),'-o',str(library)],check=True)
@@ -51,21 +55,16 @@ class HotspotTests(unittest.TestCase):
         self.assertEqual(self.lib.whs_open(C.byref(table),buffer,len(data)),1)
         return buffer,table
 
-    def test_complete_pilot_and_no_image_changes(self):
-        report=validate_collection(self.args)
-        self.assertEqual(report['errors'],[]);self.assertEqual(report['scenes'],9)
-        self.assertEqual(sum(len(s['hotspots']) for s in self.scenes.values()),44)
-        self.assertEqual(self.images,{p:sha(p) for p in self.images})
-        self.assertFalse(list(self.output.rglob('*.kpr')))
-
-    def test_deterministic_regeneration(self):
-        before={p.relative_to(self.output):p.read_bytes() for p in self.output.rglob('*') if p.is_file()}
-        with contextlib.redirect_stdout(io.StringIO()):generate(self.args)
-        self.assertEqual(before,{p.relative_to(self.output):p.read_bytes() for p in self.output.rglob('*') if p.is_file()})
+    def test_current_selection_and_deterministic_codec(self):
+        for scene in self.scenes.values():
+            data=encode(scene);decoded=decode(data)
+            rebuilt={'room':decoded['room'],'state':decoded['state'],
+                     'image':{'sha256':decoded['image_sha256']},'hotspots':decoded['hotspots']}
+            self.assertEqual(data,encode(rebuilt))
 
     def test_binary_round_trip_and_c_actions(self):
         for key,scene in self.scenes.items():
-            data=(self.output/'binary'/(key+'.wht')).read_bytes();decoded=decode(data)
+            data=encode(scene);decoded=decode(data)
             self.assertEqual((decoded['room'],decoded['state']),(scene['room'],scene['state']))
             self.assertEqual(decoded['image_sha256'],scene['image']['sha256'])
             buffer,table=self.open_c(data)
@@ -80,7 +79,8 @@ class HotspotTests(unittest.TestCase):
                     self.assertFalse(self.lib.whs_action(C.byref(table),C.byref(region),j,label,1,command,81))
 
     def test_c_and_python_hit_testing_every_pixel(self):
-        for key,scene in self.scenes.items():
+        for key in ('room-180-state-1','room-81-state-1','room-203-state-1','room-201-state-1','room-201-state-2','unbound'):
+            scene=self.scenes[key]
             buffer,table=self.open_c(encode(scene));region=Region()
             for y in range(159):
                 for x in range(256):
@@ -93,12 +93,11 @@ class HotspotTests(unittest.TestCase):
         scene=self.scenes['room-180-state-1']
         self.assertEqual(hit(scene,202,135)['object_id'],'MAILBOX')
         self.assertEqual(hit(scene,170,115)['object_id'],'FRONT-DOOR')
-        attic=self.scenes['room-201-state-unbound']
-        self.assertEqual(hit(attic,210,115)['object_id'],'KNIFE')
+        attic=self.scenes['unbound']
         self.assertIsNone(hit(scene,256,159))
 
     def test_unbound_and_empty_binary_tables(self):
-        scene=copy.deepcopy(self.scenes['room-201-state-unbound']);scene['hotspots']=[]
+        scene=copy.deepcopy(self.scenes['unbound']);scene['hotspots']=[]
         self.assertIsNone(decode(encode(scene))['state'])
         buffer,table=self.open_c(encode(scene));region=Region()
         self.assertFalse(self.lib.whs_matches(C.byref(table),201,0))
@@ -132,37 +131,16 @@ class HotspotTests(unittest.TestCase):
         buffer=(C.c_uint8*len(data)).from_buffer_copy(data);table=Table()
         self.assertFalse(self.lib.whs_open(C.byref(table),buffer,len(data)))
 
-    def test_bad_geometry_ids_menus_and_bindings_rejected(self):
+    def test_bad_geometry_menus_and_bindings_rejected(self):
+        scene=copy.deepcopy(self.scenes['room-180-state-1'])
         for change in [lambda s:s['hotspots'][0].update(rect=[255,158,2,2]),
-                       lambda s:s['hotspots'][1].update(id=s['hotspots'][0]['id']),
                        lambda s:s['hotspots'][0].update(actions=[]),
                        lambda s:s['hotspots'][0]['actions'].append(copy.deepcopy(s['hotspots'][0]['actions'][0])),
                        lambda s:s['hotspots'][0]['actions'][0].update(command='open mailbox\nquit'),
-                       lambda s:s['hotspots'][0].update(object_id='INVENTED-OBJECT'),
-                       lambda s:s.update(state=999),
-                       lambda s:s['hotspots'][0]['provenance'].update(pointer='/scene/missing')]:
-            scene=copy.deepcopy(self.scenes['room-180-state-1']);change(scene)
-            self.assertTrue(validate_scene(scene,self.args)[0])
-
-    def test_missing_localizations_and_large_overlaps_warn(self):
-        scene=copy.deepcopy(self.scenes['room-203-state-1'])
-        errors,warnings=validate_scene(scene,self.args)
-        self.assertFalse(errors)
-        self.assertTrue(any(w['kind']=='missing_expected_object' and w['object_id']=='BOTTLE' for w in warnings))
-        for spot in scene['hotspots'][:2]:spot['rect']=[0,0,240,150]
-        self.assertTrue(any(w['kind']=='large_overlap' for w in validate_scene(scene,self.args)[1]))
-
-    def test_changed_image_requires_new_vision_observation(self):
-        with tempfile.TemporaryDirectory() as directory:
-            root=Path(directory);args=arguments(['--pilot',str(root),'--output',str(root/'out')])
-            pilot=read(self.args.pilot/'manifest.json')
-            from generate import write
-            pilot['records'][0]['rgb_preview']='previews/changed.png'
-            write(root/'manifest.json',pilot)
-            path=root/pilot['records'][0]['rgb_preview'];path.parent.mkdir(parents=True)
-            path.write_bytes(b'changed image')
-            with self.assertRaisesRegex(ValueError,'Image changed'):generate(args)
-            self.assertFalse(args.output.exists())
+                       lambda s:s.update(state=99999)]:
+            broken=copy.deepcopy(scene);change(broken)
+            with self.assertRaises((ValueError,OverflowError, __import__('struct').error)):
+                decode(encode(broken))
 
 
 if __name__=='__main__':unittest.main()

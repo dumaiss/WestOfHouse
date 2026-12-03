@@ -1,0 +1,97 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "CLIFF-MIDDLE",
+  "title": "Rocky Ledge",
+  "runtime_room": 26,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "condition": true,
+  "extracted_states": [
+    {
+      "id": "INITIAL",
+      "condition": {
+        "op": "true"
+      },
+      "source_refs": [
+        "SRC-ROOM-CLIFF-MIDDLE"
+      ],
+      "method": "equivalent_static_predicate_and_matching_presentation_text"
+    }
+  ],
+  "description_ids": [
+    "LDESC"
+  ],
+  "canonical": [
+    {
+      "text": "You are on a ledge about halfway up the wall of the river canyon.\nYou can see from here that the main flow from Aragain Falls twists\nalong a passage which it is impossible for you to enter. Below you is the\ncanyon bottom. Above you is more cliff, which appears\nclimbable.",
+      "pointer": "/scene/descriptions/0/text/0",
+      "source_refs": [
+        "SRC-ROOM-CLIFF-MIDDLE"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "You are on a ledge about halfway up the wall of the river canyon.\nYou can see from here that the main flow from Aragain Falls twists\nalong a passage which it is impossible for you to enter. Below you is the\ncanyon bottom. Above you is more cliff, which appears\nclimbable."
+  ],
+  "required_visible_objects": [],
+  "artistic": {
+    "continuity": [
+      "FRIGID-RIVER"
+    ],
+    "camera": "Stand on the mid-height ledge and angle the view between the valley below and cliff above.",
+    "composition": "Frame the inaccessible main-water channel and the drop below with the ledge as a readable foreground; preserve climbable wall above.",
+    "lighting_palette": "Pale daylight on large cliff planes with dark channel recesses.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Depict the complete room presentation described above.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [
+      "You are on a ledge about halfway up the wall of the river canyon.\nYou can see from here that the main flow from Aragain Falls twists\nalong a passage which it is impossible for you to enter. Below you is the\ncanyon bottom. Above you is more cliff, which appears\nclimbable."
+    ],
+    "artistic": {
+      "continuity": [
+        "FRIGID-RIVER"
+      ],
+      "camera": "Stand on the mid-height ledge and angle the view between the valley below and cliff above.",
+      "composition": "Frame the inaccessible main-water channel and the drop below with the ledge as a readable foreground; preserve climbable wall above.",
+      "lighting_palette": "Pale daylight on large cliff planes with dark channel recesses.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [],
+  "reference": null,
+  "asset_key": "room-26-state-1",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/cliff-middle.scene.json",
+    "scene_sha256": "4f14df10465978486c3e4913514644ee5d9d088ae41acbb10a2068ebbe9a1199",
+    "runtime_source": {
+      "file": "1dungeon.zil",
+      "line": 2370,
+      "expression": "<ROOM CLIFF-MIDDLE (IN ROOMS) (LDESC \"You are on a ledge about halfway up the wall of the river canyon.\\nYou can see from here that the main flow from Aragain Falls twists\\nalong a passage which it is impossible for you to enter. Below you is the\\ncanyon bottom. Above you is more cliff, which appears\\nclimbable.\") (DESC \"Rocky Ledge\") (UP TO CANYON-VIEW) (DOWN TO CANYON-BOTTOM) (FLAGS RLANDBIT ONBIT SACREDBIT) (GLOBAL CLIMBABLE-CLIFF RIVER)>"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+  },
+  "unresolved": []
+}

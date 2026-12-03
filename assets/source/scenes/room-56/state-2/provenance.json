@@ -1,0 +1,69 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/maze-continuation-20261129/originals/room-56-state-2.png",
+      "sha256": "1d220f95381fe38268992550adc58d11d27acf568f04fbfdaa589e55f19a8594",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/maze-continuation-20261129/hotspots/scenes/room-56-state-2.json",
+    "sha256": "e32f26f17fce26423dd0a0494fae794af91c316bdc3deceb3ef7cf716af3433c"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/maze-12.scene.json",
+    "scene_sha256": "101facbab48d31f9967685d7b5ce623fb6b3f0aec6ea1b295e40e4abf50db80c",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/MAZE-12/states/2.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/maze-continuation-20261129/hotspot-pilot/manifest.json"
+  },
+  "localization": {
+    "method": "Visual review of the exact final 256x159 RGB crops. MAZE-13 and MAZE-12 have no placed objects; DEAD-END-4 has no placed objects. Maze exit directions are source-backed but their locations are not established by the art; no directional hotspot is assigned. Darkness states are entirely black and have empty hotspot lists.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/maze-continuation-20261129/hotspot-pilot/observations.json",
+    "observations_sha256": "e9676038ad64ac07f32d4d94a890fb76b286b0d9f448fbc3d2f3c3d27c9ad528"
+  },
+  "hotspots": [],
+  "observations": {
+    "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "hotspots": [],
+    "unresolved": []
+  },
+  "generation": {
+    "schema": "woh_generation_metadata_v1",
+    "batch": "maze-continuation-20261129",
+    "room": "MAZE-12",
+    "runtime_room": 56,
+    "runtime_state": 2,
+    "symbolic_state": "VISIBILITY-DARK",
+    "asset_key": "room-56-state-2",
+    "operation": "deterministic-black",
+    "selected": true,
+    "original_path": "git:woh-pre-asset-cleanup:assets/source/maze-continuation-20261129/originals/room-56-state-2.png",
+    "original_sha256": "1d220f95381fe38268992550adc58d11d27acf568f04fbfdaa589e55f19a8594",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "prompt_path": "git:woh-pre-asset-cleanup:assets/source/maze-continuation-20261129/prompts/room-56-state-2.md",
+    "prompt_sha256": "e2f0828d40642361b74d1e9ae6adaba771dd27da243cabd6016b1c7b85164b45",
+    "reference": null
+  }
+}

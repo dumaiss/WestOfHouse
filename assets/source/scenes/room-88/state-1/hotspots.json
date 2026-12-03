@@ -1,0 +1,37 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "NEST",
+      "label": "Nest",
+      "rect": [
+        60,
+        98,
+        46,
+        27
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine nest"
+        },
+        {
+          "label": "Take",
+          "command": "take nest"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EGG",
+      "status": "concealed",
+      "detail": "The egg remains inside the nest and is not depicted; do not add it as an image target."
+    },
+    {
+      "object_id": "CANARY",
+      "status": "concealed",
+      "detail": "The canary remains inside the closed egg and is not depicted."
+    }
+  ]
+}

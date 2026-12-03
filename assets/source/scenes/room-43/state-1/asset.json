@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 43,
+  "state": 1,
+  "room_name": "WINDING-PASSAGE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "18287498c78603f27f4efb13e111245a8127b0fced3720a492be42694ba1b338",
+      "reference": "18287498c78603f27f4efb13e111245a8127b0fced3720a492be42694ba1b338",
+      "original": "8e6a2b3c433d15332b5276204450ec61d830c6af45e9ef4a47dfe612a3a6232b",
+      "hotspots": "ed4d0fd3b11c07022b4740caa8b433276c13854155660803c1a3db36dbefa6b2",
+      "specification": "bc560b652424b15453c36332c3b04161316465d58daadfc392ea8c0ba0da88b3",
+      "brief": "7ad70b0dda6f53a024451d35d354190ddb0d07c83de2ccbb18bdc7eaf5e29ec0",
+      "provenance": "96d9f0c46b81de3921702e31ab550ef1aa09cc88f40185d6364279bf86f24453"
+    }
+  }
+}

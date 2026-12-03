@@ -1,0 +1,74 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-DOWN",
+      "label": "Downstream",
+      "rect": [
+        105,
+        119,
+        151,
+        40
+      ],
+      "actions": [
+        {
+          "label": "Down",
+          "command": "down"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "label": "East beach",
+      "rect": [
+        180,
+        68,
+        76,
+        52
+      ],
+      "actions": [
+        {
+          "label": "East",
+          "command": "east"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "label": "West beach",
+      "rect": [
+        0,
+        58,
+        51,
+        28
+      ],
+      "actions": [
+        {
+          "label": "West",
+          "command": "west"
+        }
+      ]
+    },
+    {
+      "object_id": "BUOY",
+      "label": "Red buoy",
+      "rect": [
+        43,
+        79,
+        19,
+        23
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine red buoy"
+        },
+        {
+          "label": "Take",
+          "command": "take red buoy"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

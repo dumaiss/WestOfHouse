@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 140,
+  "state": 1,
+  "room_name": "DAM-BASE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "169b47fe287108523b63ecf9f2c8bda8ed037fa793f36e37fcdc2d8e758d59f6",
+      "reference": "169b47fe287108523b63ecf9f2c8bda8ed037fa793f36e37fcdc2d8e758d59f6",
+      "original": "e5c0cca21458d8bcaa687550a829678b440473fc8e2a725ac49864f77a224f06",
+      "hotspots": "f90311dcac30e3d45008772deb9b9479f7f554a81f8ff466e416deadc6a21fe5",
+      "specification": "fad50fe3cb8b43a619f9aa0b463b07fb1d5cae04f346bba6f8102c8d42543f0d",
+      "brief": "4199cac9fad98d4bc6504dbe886e45740db0dbe3e8f3c0d6cea9d002e56fd6c5",
+      "provenance": "af51ef24887e0ba8c1927a030a5477821454a44d3c7a0fef0e285e5e9667f403"
+    }
+  }
+}

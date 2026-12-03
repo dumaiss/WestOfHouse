@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 47,
+  "state": 1,
+  "room_name": "SMALL-CAVE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "195a9f16670dfa6e910c240a19a1d41ffd934fd5a23c51112b7cfe3f5e0162a4",
+      "reference": "195a9f16670dfa6e910c240a19a1d41ffd934fd5a23c51112b7cfe3f5e0162a4",
+      "original": "e8764c2a6c17a85973c56e45ca388178326771c0b7b20bf0176d47d78634f106",
+      "hotspots": "8eacfe86b2c922d4d1beabe33d9013b99a2aba06a0e81f38e1415c0f9f02c316",
+      "specification": "296501d6669557c8b1e1be764c25642eaf4dd4b65eda74206bb5c8385920f407",
+      "brief": "413418219fdc467ed819028ababbf9bfb73ad5754b345f66aa33ae7ae6427113",
+      "provenance": "0408e2b3d31234e58fa64fe72dd0c3eca07ea19e59cd6baed7765ecce6f2e7cd"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 67,
+  "state": 1,
+  "room_name": "MAZE-4",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "2c1f34b00961967be73c65c02dea970afb8c72fddf52db3122a395d649ee8416",
+      "reference": "2c1f34b00961967be73c65c02dea970afb8c72fddf52db3122a395d649ee8416",
+      "original": "40ccedbf38ece6a174ecef91257b7f812fee01c383c2d8e5f53aed5d4cf455b0",
+      "hotspots": "73d4822cdfde28be03a66f393f662ee750edfb1584315cc365ea71bfce8dd28d",
+      "specification": "a06414854c49d0cc0f6ed9f9b105eb7d0901f25ef8359c937247328652737e19",
+      "brief": "6fc1d77fb2f62a9a6962c200f9e1eb53ae48030ffb57e79700d49a5b261b3385",
+      "provenance": "46cfb69e7a37299e8c369575a9e149de7d48674062af989d1da6cd3777703b88"
+    }
+  }
+}

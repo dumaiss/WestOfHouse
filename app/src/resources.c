@@ -23,7 +23,7 @@ static uint32_t step_left;
 
 #if WOH_CACHE
 /* The scene cache: one XMEM object of CACHE_UNITS 8 KiB pages, page 0 the
- * archive's scene table (WST1, tools/resources/build.py scene_table) and
+ * archive's scene table (WST1, tools/assets/build.py scene_table) and
  * the hotspot areas, then the slots (scene_cache.c).  A load reaches it
  * through one view of the story zone (kres_xload), shown only while a
  * step's bytes are read, so the zone shows nothing of it between steps;

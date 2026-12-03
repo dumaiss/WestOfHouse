@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 175,
+  "state": 1,
+  "room_name": "EGYPT-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "b3f9b6ced38d0bc00689892baabfe7e575796c106a06ce027906a573d804e8e6",
+      "reference": "b3f9b6ced38d0bc00689892baabfe7e575796c106a06ce027906a573d804e8e6",
+      "original": "4c311e274e37dfae217230ff416a1a2dc06d63af32612bb0916f46dd4d6fa2a8",
+      "hotspots": "5b8310e79294f1ed5f3aa9b811219c0a463fd7523364160751509af129870fc1",
+      "specification": "4f05612111a53a50cf0236c2c93646978b35d446615d00bcf54344af512d12b7",
+      "brief": "22f65ad04e5a4eb6bff0587540b7e48d8cbb66cdf06ac8ad33f3e425b8cdc17e",
+      "provenance": "3037f04a1af86ad7dc506d439438fb6de0ca9c42119639142aafc0af7d21f477"
+    }
+  }
+}

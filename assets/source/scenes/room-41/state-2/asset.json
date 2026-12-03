@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 41,
+  "state": 2,
+  "room_name": "EW-PASSAGE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "../../../shared/darkness.png",
+    "reference": "../../../shared/darkness.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "reference": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "original": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+      "hotspots": "a3fc9387a09c894d04ad73fa7ce9787cb3ed69cd5691b2aa5772e4980f14761f",
+      "specification": "8e15763d8f6c5be2dad747bd1f9e9fb173f6098e75ba8d6b718c54ede085baca",
+      "brief": "0c117c06ef4fe99afd1a21c9dba89f1f68802225cc04b0062a7645bc688300a9",
+      "provenance": "02088cd5729344c0f193c10084c4b986104ca49292c73ce45da5a1f9f5b63a94"
+    }
+  }
+}

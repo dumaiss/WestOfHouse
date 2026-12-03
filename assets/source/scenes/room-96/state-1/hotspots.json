@@ -1,0 +1,54 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "ENGRAVINGS",
+      "label": "Engravings",
+      "rect": [
+        59,
+        28,
+        142,
+        71
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine engravings"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-NW",
+      "label": "NW",
+      "rect": [
+        0,
+        39,
+        46,
+        84
+      ],
+      "actions": [
+        {
+          "label": "NW",
+          "command": "nw"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "label": "East",
+      "rect": [
+        211,
+        42,
+        45,
+        76
+      ],
+      "actions": [
+        {
+          "label": "E",
+          "command": "east"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

@@ -1,0 +1,131 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/caves-cyclops-20261129/originals/room-51-state-1.png",
+      "sha256": "8a2b08c3b20832fcf68ba11393cfa4d7981c1311521c0c8f13002f4a6cb79a8d",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/caves-cyclops-20261129/hotspots/json/room-51-state-1.json",
+    "sha256": "9dbdb361db62e0dd935e5ff27995c54ddfdfc6dea71b110897ba7f35496e72ea"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/strange-passage.scene.json",
+    "scene_sha256": "dc854099ce3fa4fd4a6d2393282593f52de71462e43d3e7dec896bcf0f471a4a",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "vendor/infocom-zork1/gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/STRANGE-PASSAGE/states/1.json",
+    "batch_manifest": "git:woh-pre-asset-cleanup:assets/source/caves-cyclops-20261129/manifest.json"
+  },
+  "localization": {
+    "method": "Visual inspection of the final 256x159 RGB preview. Rectangles are direct final-pixel estimates; the YAE preview and scaled hotspot overlays were also inspected.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/caves-cyclops-20261129/hotspots/observations/observations.json",
+    "observations_sha256": "9b5170de0d500b23c9f943e81d3c9be6b8c99fc912d603086b3c97a9e89e3e93"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-EAST",
+      "confidence": "high",
+      "background": false,
+      "basis": "The old wooden door and its Cyclops-sized opening are centered at the end of the passage; east is the visible doorway leading to Living Room.",
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-STRANGE-PASSAGE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-STRANGE-PASSAGE"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded in the mapped room exit; the original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "753300d3c9ac6a20787a0efe91885ac57fea75ac672932c555343b0750218efe",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-EAST",
+        "label": "East",
+        "rect": [
+          158,
+          31,
+          57,
+          69
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The old wooden door and its Cyclops-sized opening are centered at the end of the passage; east is the visible doorway leading to Living Room.",
+        "actions": [
+          [
+            "E",
+            "east"
+          ]
+        ],
+        "pointer": "/scene/exits/3",
+        "refs": [
+          "SRC-ROOM-STRANGE-PASSAGE"
+        ]
+      }
+    ],
+    "unresolved": [
+      {
+        "object_id": "EXIT-WEST",
+        "status": "not_visible",
+        "detail": "The west entrance is behind the camera at the near edge of the composition. The source also gives an IN synonym to the Cyclops Room; it shares the unseen entrance, so no separate visible region is assigned."
+      },
+      {
+        "object_id": "EXIT-IN",
+        "status": "not_visible",
+        "detail": "The IN route duplicates the west-side Cyclops Room entry, which is behind the camera."
+      }
+    ]
+  },
+  "generation": {
+    "schema": "scene_image_generation_metadata_v1",
+    "asset_key": "room-51-state-1",
+    "tool": "image_gen.imagegen",
+    "generation_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-f69577f4-9cc5-4463-81ef-fd0a17d0baa4.png",
+    "original_path": "git:woh-pre-asset-cleanup:assets/source/caves-cyclops-20261129/originals/room-51-state-1.png",
+    "original_sha256": "8a2b08c3b20832fcf68ba11393cfa4d7981c1311521c0c8f13002f4a6cb79a8d",
+    "original_dimensions": [
+      1448,
+      1086
+    ],
+    "prompt_path": "git:woh-pre-asset-cleanup:assets/source/caves-cyclops-20261129/prompts/room-51-state-1.md",
+    "prompt_sha256": "b10fd9755842e286dd37e75add182c9c0aae7de8179996543c6391ec35180fa1",
+    "reference": {
+      "path": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/originals/room-71-state-1.png",
+      "sha256": "46f936fc67cfa4966c74ebb5e08a6ef24aecfce08d8ec7048194faed9e883ae5",
+      "role": "approved CAVES geology/material and painterly style only"
+    },
+    "input_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/STRANGE-PASSAGE/states/1.json",
+    "runtime_pair": {
+      "room": 51,
+      "state": 1,
+      "symbolic_state": "INITIAL"
+    },
+    "generated_at": "2026-11-29",
+    "call_index": 2
+  }
+}

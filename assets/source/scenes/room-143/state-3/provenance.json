@@ -1,0 +1,249 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/forest-trails-20261128/originals/room-143-state-3.png",
+      "sha256": "c47866027706a909f3af0e407bd228479e63919555422b6ad102faac0f2cdcae",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/forest-trails-20261128/hotspots/room-143-state-3.json",
+    "sha256": "d29a9d32d17fcac4ef967c0da62b0f5d6c9225b7b8b1eed9de917bfb706d45f4"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/grating-clearing.scene.json",
+    "scene_sha256": "456a795ae593d57e968907b18f88df65b067e50b815095850da95963bfffc686",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/GRATING-CLEARING/states/3.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/forest-trails-20261128/hotspots/pilot/manifest.json"
+  },
+  "localization": {
+    "method": "Vision inspection of each final 256x159 RGB preview and YJK+YAE contact sheet. Rectangles estimated directly in final RGB pixels. Directional exits are localized only where the Phase 1 camera and visible passage support the mapping. No keyword/template localization.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/forest-trails-20261128/hotspots/observations.json",
+    "observations_sha256": "02c4216b1bb1ce9bb4de2930af9b2ac50d61f8ecba3b646242d5f33ff5b15e4d"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-SOUTH",
+      "confidence": "high",
+      "background": false,
+      "basis": "The Phase 1 camera looks directly toward the canonical southbound trail; the central receding path is the visible south exit.",
+      "provenance": {
+        "pointer": "/scene/exits/4",
+        "source_refs": [
+          "SRC-ROOM-GRATING-CLEARING"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-GRATING-CLEARING"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "GRATE",
+      "confidence": "high",
+      "background": false,
+      "basis": "The open metal frame, swung cover and dark descent are visibly the source grating.",
+      "provenance": {
+        "pointer": "/scene/objects/2",
+        "source_refs": [
+          "SRC-OBJECT-GRATE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-GRATE"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-GRATE"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 140,
+            "expression": "<SYNTAX CLOSE OBJECT (FIND DOORBIT) (HELD CARRIED ON-GROUND IN-ROOM) = V-CLOSE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "LEAVES",
+      "confidence": "high",
+      "background": false,
+      "basis": "The distinct low mound of fallen leaves beside the open grate is the canonical leaf pile.",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-LEAVES"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-LEAVES"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-LEAVES"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 469,
+            "expression": "<SYNTAX TAKE OBJECT (FIND TAKEBIT) (ON-GROUND IN-ROOM MANY) = V-TAKE PRE-TAKE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "b62164f6567484faf36b8c436cd0797e11d24122ce16507f159bfb3c3a4ba77e",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-SOUTH",
+        "label": "South path",
+        "rect": [
+          92,
+          26,
+          78,
+          50
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The Phase 1 camera looks directly toward the canonical southbound trail; the central receding path is the visible south exit."
+      },
+      {
+        "id": "h2",
+        "object_id": "GRATE",
+        "label": "Grating",
+        "rect": [
+          37,
+          82,
+          123,
+          70
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The open metal frame, swung cover and dark descent are visibly the source grating."
+      },
+      {
+        "id": "h3",
+        "object_id": "LEAVES",
+        "label": "Leaves",
+        "rect": [
+          164,
+          88,
+          78,
+          56
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The distinct low mound of fallen leaves beside the open grate is the canonical leaf pile."
+      }
+    ],
+    "unresolved": [
+      {
+        "object_id": "EXIT-EAST",
+        "status": "uncertain",
+        "detail": "The image establishes a forest clearing but does not visually distinguish the east and west destinations."
+      },
+      {
+        "object_id": "EXIT-WEST",
+        "status": "uncertain",
+        "detail": "The image establishes a forest clearing but does not visually distinguish the east and west destinations."
+      },
+      {
+        "object_id": "WHITE-HOUSE",
+        "status": "not_visible",
+        "detail": "The white house is not visible from this forest clearing."
+      }
+    ]
+  },
+  "generation": {
+    "schema": "woh_image_generation_metadata_v1",
+    "batch": "forest-trails-20261128",
+    "asset_key": "room-143-state-3",
+    "call_index": 3,
+    "tool": "built-in imagegen",
+    "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-e0588685-5079-49a8-8e17-8a534964cdaf.png",
+    "original_path": "git:woh-pre-asset-cleanup:assets/source/forest-trails-20261128/originals/room-143-state-3.png",
+    "original_sha256": "c47866027706a909f3af0e407bd228479e63919555422b6ad102faac0f2cdcae",
+    "prompt_path": "git:woh-pre-asset-cleanup:assets/source/forest-trails-20261128/prompts/room-143-state-3.md",
+    "prompt_sha256": "553156a8152cfb53c65f6aba958806b78537fa699e040f0809b2b14324300330",
+    "reference_image": {
+      "role": "edit target; approved within this batch as anchor",
+      "path": "git:woh-pre-asset-cleanup:assets/source/forest-trails-20261128/originals/room-143-state-1.png",
+      "sha256": "a5799e431c821fec482dce94211c3a8485e93e15e38a177314956e4d8cb27ab7"
+    },
+    "dimensions": [
+      1591,
+      989
+    ],
+    "mode": "RGB",
+    "seed": null,
+    "model_metadata": "Not exposed by tool result.",
+    "crop_box": [
+      0,
+      0,
+      1591,
+      988
+    ],
+    "rgb_preview": "git:woh-pre-asset-cleanup:assets/review/forest-trails-20261128/rgb/room-143-state-3.png",
+    "rgb_sha256": "b62164f6567484faf36b8c436cd0797e11d24122ce16507f159bfb3c3a4ba77e",
+    "kimg": "git:woh-pre-asset-cleanup:assets/review/forest-trails-20261128/kimg/room-143-state-3.img",
+    "kimg_sha256": "4ad1480e7f665feef438060f99ebfb4bd9eeb46592e49daf06edd18a53d637b4",
+    "yae_preview": "git:woh-pre-asset-cleanup:assets/review/forest-trails-20261128/yae/room-143-state-3.png",
+    "yae_preview_sha256": "2a24d0b90a7abb094a9c39a65e68ec9677ee313c770153b118de4d651483b7c5",
+    "encoder_path": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_mode": "yae",
+    "encoder_quality": "optimized",
+    "resampling": "Pillow BOX to 256x159 after crop"
+  }
+}

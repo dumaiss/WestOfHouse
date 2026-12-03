@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 133,
+  "state": 1,
+  "room_name": "DOME-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "a0233d279dd419d1c2167b2a4c5fdb9b4dd752fc6880a9f830ca584b26296e48",
+      "reference": "a0233d279dd419d1c2167b2a4c5fdb9b4dd752fc6880a9f830ca584b26296e48",
+      "original": "961d41338ef26b0738f58b7610a2bee70ab77828fd2c0f5d4579c152db8a029d",
+      "hotspots": "63bb240d8814731efd26000939b12c7d101994aa54338867b6f8a24f589e96a3",
+      "specification": "c14656db7d8a256517775de49ee116df41a41e6ad6eec72aa1c7fdc3ae1038ec",
+      "brief": "a65fb73ca7ff0c605c3b852fcd51cb799e16d7bb34ece907db79ee69521fb2df",
+      "provenance": "ea4cf85b77095b171bc81386d7d41ed3cd5bb268876e3659d5613bf28bc85e3f"
+    }
+  }
+}

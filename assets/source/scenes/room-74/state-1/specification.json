@@ -1,0 +1,97 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "CLEARING",
+  "title": "Clearing",
+  "runtime_room": 74,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "condition": true,
+  "extracted_states": [
+    {
+      "id": "INITIAL",
+      "condition": {
+        "op": "true"
+      },
+      "source_refs": [
+        "SRC-ROOM-CLEARING"
+      ],
+      "method": "equivalent_static_predicate_and_matching_presentation_text"
+    }
+  ],
+  "description_ids": [
+    "LDESC"
+  ],
+  "canonical": [
+    {
+      "text": "You are in a small clearing in a well marked forest path that\nextends to the east and west.",
+      "pointer": "/scene/descriptions/0/text/0",
+      "source_refs": [
+        "SRC-ROOM-CLEARING"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "You are in a small clearing in a well marked forest path that\nextends to the east and west."
+  ],
+  "required_visible_objects": [],
+  "artistic": {
+    "continuity": [
+      "FOREST"
+    ],
+    "camera": "Eye-level view along the east-west forest track.",
+    "composition": "Keep this modest clearing enclosed by tree masses; distinguish the continuing marked path without adding a grating from another clearing.",
+    "lighting_palette": "Filtered daylight, warm earth and deep green.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Depict the complete room presentation described above.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [
+      "You are in a small clearing in a well marked forest path that\nextends to the east and west."
+    ],
+    "artistic": {
+      "continuity": [
+        "FOREST"
+      ],
+      "camera": "Eye-level view along the east-west forest track.",
+      "composition": "Keep this modest clearing enclosed by tree masses; distinguish the continuing marked path without adding a grating from another clearing.",
+      "lighting_palette": "Filtered daylight, warm earth and deep green.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [],
+  "reference": null,
+  "asset_key": "room-74-state-1",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/clearing.scene.json",
+    "scene_sha256": "e4a72780bd3713ab6d8e07710e7c3c96b959a0fb09d1469ad9f3e228315a1882",
+    "runtime_source": {
+      "file": "1dungeon.zil",
+      "line": 1410,
+      "expression": "<ROOM CLEARING (IN ROOMS) (LDESC \"You are in a small clearing in a well marked forest path that\\nextends to the east and west.\") (DESC \"Clearing\") (UP \"There is no tree here suitable for climbing.\") (EAST TO CANYON-VIEW) (NORTH TO FOREST-2) (SOUTH TO FOREST-3) (WEST TO EAST-OF-HOUSE) (ACTION FOREST-ROOM) (FLAGS RLANDBIT ONBIT SACREDBIT) (GLOBAL TREE SONGBIRD WHITE-HOUSE FOREST)>"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+  },
+  "unresolved": []
+}

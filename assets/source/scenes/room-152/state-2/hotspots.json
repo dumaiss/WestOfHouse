@@ -1,0 +1,70 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "MIRROR-2",
+      "label": "Mirror",
+      "rect": [
+        55,
+        36,
+        147,
+        77
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine mirror"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-NORTH",
+      "label": "North",
+      "rect": [
+        111,
+        78,
+        33,
+        37
+      ],
+      "actions": [
+        {
+          "label": "North",
+          "command": "north"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "label": "West",
+      "rect": [
+        8,
+        61,
+        17,
+        57
+      ],
+      "actions": [
+        {
+          "label": "West",
+          "command": "west"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "label": "East",
+      "rect": [
+        231,
+        61,
+        17,
+        57
+      ],
+      "actions": [
+        {
+          "label": "East",
+          "command": "east"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

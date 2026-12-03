@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 46,
+  "state": 1,
+  "room_name": "TINY-CAVE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "a732ec55c7fdc1bca83f58f5f1b56cb720a59d886df330cc567f7e01e3d67a52",
+      "reference": "a732ec55c7fdc1bca83f58f5f1b56cb720a59d886df330cc567f7e01e3d67a52",
+      "original": "3c881a323049f973057afe14e7976dfc36d2235fc55536cdb706d00afeaf8326",
+      "hotspots": "a1cb13c282dcfb7251d3fed4e67eda310df8da622d37e3859143da6cfc55cbc2",
+      "specification": "2c0bb8d886889b43b1f8215f6669e669dfb369b1280e3ec25f318b5d56c21fae",
+      "brief": "050ff0cf4d14bb3f6a74fa53ba7aa1a58ecd3e6ee30be70e682e467d2d3552c8",
+      "provenance": "9f244a2046d91f4319f79b8e8e14ca0e5022e4b7e4758aa8b2d6c52cb21c52bf"
+    }
+  }
+}

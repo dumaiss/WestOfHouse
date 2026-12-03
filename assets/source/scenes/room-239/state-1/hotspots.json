@@ -1,0 +1,32 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "MOUNTAIN-RANGE",
+      "label": "Mountains",
+      "rect": [
+        26,
+        0,
+        204,
+        119
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine mountain"
+        },
+        {
+          "label": "Climb up",
+          "command": "climb up mountain"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "TREE",
+      "status": "not_visible",
+      "detail": "Individual tree is not distinguishable as a specific target among the forest framing."
+    }
+  ]
+}

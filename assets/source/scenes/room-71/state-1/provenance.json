@@ -1,0 +1,181 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/caves-studio-chasm-20261129/originals/room-71-state-1.png",
+      "sha256": "46f936fc67cfa4966c74ebb5e08a6ef24aecfce08d8ec7048194faed9e883ae5",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/caves-studio-chasm-20261129/hotspots/room-71-state-1.json",
+    "sha256": "97f866283ba32ba3e2b7463cde349310b3c7efc0e29e574987180a21c438e144"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/east-of-chasm.scene.json",
+    "scene_sha256": "10d71dedda8d12e934e1830f8879c2bb83570e3571909ebff840dd3745855b12",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/EAST-OF-CHASM/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e"
+    }
+  },
+  "localization": {
+    "method": "Visual inspection of the final 256x159 RGB preview; rectangles localized directly in final-pixel coordinates.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/hotspots/observations.json",
+    "observations_sha256": "f1e319594a7b06b9a31be7299bd20ac0f08accf9e33571786cb78390b6bfce28"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The narrow passage visible at the back of the final crop is the source-listed north route.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-EAST-OF-CHASM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-EAST-OF-CHASM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction established by source room exit."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-EAST",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The solid path continues out of the right side of the final crop, matching the source-listed east route; no bridge or chasm bottom is shown.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-EAST-OF-CHASM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-EAST-OF-CHASM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction established by source room exit."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "method": "Visual inspection of the final 256x159 RGB preview; rectangles localized directly in final-pixel coordinates.",
+    "image_sha256": "3f124e405a4a16286ae755ee373c2ae0390bbb1aca7e6af2ee1d2fca768c445d",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-NORTH",
+        "label": "North",
+        "rect": [
+          126,
+          0,
+          61,
+          53
+        ],
+        "confidence": "medium",
+        "background": false,
+        "rationale": "The narrow passage visible at the back of the final crop is the source-listed north route."
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-EAST",
+        "label": "East",
+        "rect": [
+          190,
+          39,
+          66,
+          61
+        ],
+        "confidence": "medium",
+        "background": false,
+        "rationale": "The solid path continues out of the right side of the final crop, matching the source-listed east route; no bridge or chasm bottom is shown."
+      }
+    ],
+    "unresolved": []
+  },
+  "generation": {
+    "schema": "woh_scene_generation_metadata_v1",
+    "asset_key": "room-71-state-1",
+    "room": "EAST-OF-CHASM",
+    "runtime_room": 71,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "original": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/originals/room-71-state-1.png",
+    "original_sha256": "46f936fc67cfa4966c74ebb5e08a6ef24aecfce08d8ec7048194faed9e883ae5",
+    "original_size": [
+      1448,
+      1086
+    ],
+    "prompt": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/prompts/room-71-state-1.md",
+    "prompt_sha256": "6c69af39858c37e17169eee88cb3a040b7ba61986f008a9840943c94837e1c72",
+    "method": "image_gen_builtin",
+    "tool": "image_gen.imagegen",
+    "selected_generation_call": 3,
+    "reference_roles": [],
+    "reference_policy": "CAVES world direction text only; no approved CAVES artwork available.",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "rgb_preview": "git:woh-pre-asset-cleanup:assets/review/caves-studio-chasm-20261129/rgb/room-71-state-1.png",
+    "rgb_sha256": "3f124e405a4a16286ae755ee373c2ae0390bbb1aca7e6af2ee1d2fca768c445d",
+    "kimg": "git:woh-pre-asset-cleanup:assets/build/caves-studio-chasm-20261129/room-71-state-1.img",
+    "kimg_sha256": "d99ad2d4403cfd913c9d757694071a147202cbd89bdd3c0b195d70ee685f9c66",
+    "yae_preview": "git:woh-pre-asset-cleanup:assets/review/caves-studio-chasm-20261129/yae/room-71-state-1.png",
+    "yae_sha256": "ee709132e6746a71b62d097358b642b2c553aa791dc7c2ce8b8592d01e3d4d85",
+    "conversion": {
+      "encoder": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+      "mode": "yae",
+      "size": [
+        256,
+        159
+      ],
+      "resample": "BOX",
+      "yjk_quality": "optimized"
+    },
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/hotspots/room-71-state-1.json",
+    "hotspot_json_sha256": "97f866283ba32ba3e2b7463cde349310b3c7efc0e29e574987180a21c438e144",
+    "wht1": "git:woh-pre-asset-cleanup:assets/build/caves-studio-chasm-20261129/room-71-state-1.wht",
+    "wht1_sha256": "61b06e5f2160be4173fe784cb9a2c16883b1047bf9ff1ade4cab8912c3e7cd4f",
+    "wht1_bytes": 95,
+    "hotspot_count": 2,
+    "mapping_sha256": "82511297dede3ee7cdee547cb842bd4eb41f8eaf714c0b8515176b7b22c4b54c",
+    "dictionary_sha256": "f57d5b7c43e500b0b55d90f42b432895c370df5b2e7ac702dda38f2ac61ba061",
+    "direction_sha256": "1b1f45028b0f8703ca3c92d297ffcf9cf50b21eabfeb619737790b94b1657045",
+    "story_sha256": "7e949dd546073a122f42b64d46eba279b5974fb055a57549534b72cc09d796c0",
+    "specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/EAST-OF-CHASM/states/1.json",
+    "specification_sha256": "49ba2fcc5bb256201bdedc54edc301e23b8ad51832573d8f1054cad7badf87c5",
+    "phase1_prompt": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/EAST-OF-CHASM/prompts/1.md",
+    "phase1_prompt_sha256": "b942fb1136a67ab4b464bba06c9831b09a0e1a4244508d5ec54666e9773b32d5"
+  }
+}

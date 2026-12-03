@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 239,
+  "state": 1,
+  "room_name": "MOUNTAINS",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "f722ee5d4a5d982bd903a101726e58189518dc8ac533197f84dc138ebd3d4e2f",
+      "reference": "f722ee5d4a5d982bd903a101726e58189518dc8ac533197f84dc138ebd3d4e2f",
+      "original": "22298d07e3b71429b2a0f69f3e7ddf2a9b98a848c62756780372cf79e92b6500",
+      "hotspots": "c07ed5d1f2aa73fb12c16310034726d5f78d0f7c1f63e9b9e21f3957d643a9d6",
+      "specification": "8fc3f0e4379106723e5c44f100c5273c3e696564885608f27613d6c8e2409684",
+      "brief": "8122149bca87240efef5e7660b375d7bbdfb6632250beb3534c56dd67af4f076",
+      "provenance": "7798c0bc69c589b2f3335af67bfb1171a580a6ffb84be3dd8a0dbaa4c306ec43"
+    }
+  }
+}

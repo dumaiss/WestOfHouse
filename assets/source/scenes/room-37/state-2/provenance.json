@@ -1,0 +1,110 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/chasm-frigid-river-20261129/originals/room-37-state-2.png",
+      "sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/chasm-frigid-river-20261129/hotspots/scenes/room-37-state-2.json",
+    "sha256": "7a4781df23b43b6144dda51feb71e05cb40014d82576f8cddfd382705aa08a34"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/chasm-room.scene.json",
+    "scene_sha256": "31410d1be0ccc62984027998a969cbc3b25b8538d879c7d31cff26c6433ea036",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/CHASM-ROOM/states/2.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/chasm-frigid-river-20261129/hotspot-pilot/manifest.json"
+  },
+  "localization": {
+    "method": "Vision inspection of the final 256x159 RGB crops. Region geometry estimated directly from the images; compass-to-screen assignments follow the source and the chosen camera along the southwest-to-northeast chasm.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/chasm-frigid-river-20261129/hotspots/observations.json",
+    "observations_sha256": "45902862ed14732fc70385588f496c7b7f5d83a54a9fd180b12526c98ef5c570"
+  },
+  "hotspots": [],
+  "observations": {
+    "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "hotspots": [],
+    "unresolved": []
+  },
+  "generation": {
+    "schema": "woh_scene_image_generation_metadata_v1",
+    "asset_key": "room-37-state-2",
+    "runtime_room": 37,
+    "runtime_state": 2,
+    "symbolic_state": "VISIBILITY-DARK",
+    "tool": "deterministic RGB fill per explicit user-approved pitch-black state",
+    "tool_output": "deterministic all-black RGB image",
+    "selected": true,
+    "generation_call_num": null,
+    "crop_box": [
+      0,
+      0,
+      256,
+      159
+    ],
+    "source_dimensions": [
+      256,
+      159
+    ],
+    "rgb_dimensions": [
+      256,
+      159
+    ],
+    "generation_prompt": "git:woh-pre-asset-cleanup:assets/source/chasm-frigid-river-20261129/prompts/room-37-state-2.md",
+    "generation_prompt_sha256": "2099b5fd31c2cc1a4ec841a70657fb87cc7fe36cbdb1e667c8d795144d33950d",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/CHASM-ROOM/states/2.json",
+    "phase1_specification_sha256": "8b6f6372c1fa0c83e772194819f8b8113733edfb0323462cb992abe46c026c78",
+    "phase1_prompt": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/CHASM-ROOM/prompts/2.md",
+    "phase1_prompt_sha256": "2099b5fd31c2cc1a4ec841a70657fb87cc7fe36cbdb1e667c8d795144d33950d",
+    "reference_roles": [],
+    "original_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "rgb_preview": "git:woh-pre-asset-cleanup:assets/review/chasm-frigid-river-20261129/previews/rgb/room-37-state-2.png",
+    "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "yjk": "git:woh-pre-asset-cleanup:assets/source/chasm-frigid-river-20261129/kimg/room-37-state-2.img",
+    "yjk_sha256": "f14cecc788f9baddc8c24701d99d8f5c879cb5e08fc7a07d2285676f4e3c9b52",
+    "yjk_preview": "git:woh-pre-asset-cleanup:assets/review/chasm-frigid-river-20261129/previews/yjk/room-37-state-2.png",
+    "yjk_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "yae_img": "git:woh-pre-asset-cleanup:assets/source/chasm-frigid-river-20261129/kimg-yae/room-37-state-2.img",
+    "yae_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+    "yae_preview": "git:woh-pre-asset-cleanup:assets/review/chasm-frigid-river-20261129/previews/yae/room-37-state-2.png",
+    "yae_preview_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "encoder": "../ZephyrOS/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "settings": {
+      "target": [
+        256,
+        159
+      ],
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ],
+      "resample": "box",
+      "yjk_quality": "optimized",
+      "yjk_mode": 2,
+      "yae_mode": 3
+    }
+  }
+}

@@ -1,3 +1,0 @@
-# Preflight — mountains-20261129
-
-Queue input pins were checked before selection; all six matched. Selected the first remaining eligible room in the saved White House walk: MOUNTAINS, runtime room 239, INITIAL/runtime state 1, one state. Its art-direction state and room spec, runtime mapping, room-state registry and diagnostics agree; source facts are canonical and contain no unresolved mappings. It is ONBIT and `LIT?` returns true for ONBIT, so the shared darkness gate does not hide this room. Approved FOREST palette reference: `assets/source/forest-outskirts-20261128/originals/room-78-state-1.png` (consulted for continuity; no image attached to generation). No deployed image pair and no blocking question.

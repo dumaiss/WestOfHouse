@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 193,
+  "state": 3,
+  "room_name": "LIVING-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "112b1062fdb9cfbcfb88c26602e9410dffd459531b182983fbdd38b12387f4d8",
+      "reference": "112b1062fdb9cfbcfb88c26602e9410dffd459531b182983fbdd38b12387f4d8",
+      "original": "65a4141ee26c380c210eafb6b5401dd743a01e23dfd3d3dfd45d67c0be82e366",
+      "hotspots": "8b5b221bbd2707058dcba171551cb243fa629718fd461683614baf914bf2a5f5",
+      "specification": "aeb84aba4344b250265d1791680886ae7e3e2933b5b9c4fe3c0c0fc4f00d66e6",
+      "brief": "94c4b833c8424713aa40818837a22aca932990ba8672712f51236646c6241f6b",
+      "provenance": "0566bf129d2d7814ed59c10347f6c7684f4f8e691464ebbed06ae04b7632460e"
+    }
+  }
+}

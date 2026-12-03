@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 120,
+  "state": 1,
+  "room_name": "SANDY-BEACH",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "0e07680877330c115c1c8bb5f249bb0a43071c49ed18d93d587f551f62293ca3",
+      "reference": "0e07680877330c115c1c8bb5f249bb0a43071c49ed18d93d587f551f62293ca3",
+      "original": "5ec29c5f01537fa8a7a35bdeff1e289700fd55a01434f8c97420653f95621e2b",
+      "hotspots": "d2c5f8dd7e926284663c7a998e25692ece272aa05a5a18b82efe3d86c8d7d793",
+      "specification": "6c1f17a7b5bb83f88e94c72f4a0cd058cb958b021dec32cc01a18c07f541e187",
+      "brief": "7ad41c2c0401154627893c07e87b56ae8506708051ad0b8d5f230567728cff5e",
+      "provenance": "fd183b980764e49c4fdfd14186927458e60dba2fe70c6572cd7142d9358b0967"
+    }
+  }
+}

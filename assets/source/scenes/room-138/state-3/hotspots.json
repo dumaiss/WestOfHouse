@@ -1,0 +1,26 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [],
+  "unresolved": [
+    {
+      "object_id": "BAR",
+      "status": "not_visible",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "status": "not_visible",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "status": "not_visible",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "object_id": "EXIT-UP",
+      "status": "not_visible",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    }
+  ]
+}

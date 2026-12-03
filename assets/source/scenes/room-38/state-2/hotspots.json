@@ -1,0 +1,21 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [],
+  "unresolved": [
+    {
+      "object_id": "EXIT-NORTH",
+      "status": "not_visible",
+      "detail": "VISIBILITY-DARK is pitch black; this source-established exit has no visible geometry in this state."
+    },
+    {
+      "object_id": "EXIT-NE",
+      "status": "not_visible",
+      "detail": "VISIBILITY-DARK is pitch black; this source-established exit has no visible geometry in this state."
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "status": "not_visible",
+      "detail": "VISIBILITY-DARK is pitch black; this source-established exit has no visible geometry in this state."
+    }
+  ]
+}

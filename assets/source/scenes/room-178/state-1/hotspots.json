@@ -1,0 +1,57 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "BARROW-DOOR",
+      "label": "Door",
+      "rect": [
+        82,
+        59,
+        93,
+        76
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine stone door"
+        },
+        {
+          "label": "Close",
+          "command": "close door"
+        }
+      ]
+    },
+    {
+      "object_id": "BARROW",
+      "label": "Barrow",
+      "rect": [
+        20,
+        22,
+        216,
+        108
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine barrow"
+        },
+        {
+          "label": "Enter",
+          "command": "through barrow"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "EXIT-NE",
+      "status": "unseen",
+      "note": "The return route to WEST-OF-HOUSE is behind the camera or otherwise not visually distinguishable in the illustration."
+    },
+    {
+      "id": "EXIT-IN",
+      "status": "source_entry_only",
+      "note": "The source maps IN to a room destination only through the ending routine; no separate entrance direction is pictured."
+    }
+  ]
+}

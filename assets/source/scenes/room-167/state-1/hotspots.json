@@ -1,0 +1,11 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [],
+  "unresolved": [
+    {
+      "object_id": "BONES",
+      "status": "uncertain",
+      "detail": "Skeleton is visible, but no source-validated image hotspot action/menu adapter was authored."
+    }
+  ]
+}

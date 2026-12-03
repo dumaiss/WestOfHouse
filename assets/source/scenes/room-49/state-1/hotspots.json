@@ -1,0 +1,42 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-EAST",
+      "label": "East",
+      "rect": [
+        224,
+        58,
+        31,
+        57
+      ],
+      "actions": [
+        {
+          "label": "East",
+          "command": "east"
+        }
+      ]
+    },
+    {
+      "object_id": "STREAM",
+      "label": "Stream",
+      "rect": [
+        79,
+        54,
+        140,
+        83
+      ],
+      "actions": [
+        {
+          "label": "Cross",
+          "command": "cross stream"
+        },
+        {
+          "label": "Swim",
+          "command": "swim in stream"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

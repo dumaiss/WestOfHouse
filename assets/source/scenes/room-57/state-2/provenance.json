@@ -1,0 +1,125 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/maze-scenes-followup-20261202/originals/grating-closed-unlocked.png",
+      "sha256": "58eb51ea947fe1f3d7d43130817ea44961c969c4354259229052f4da7e2489be",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/artwork-completion-20261201/hotspots/scenes/room-57-state-2.json",
+    "sha256": "ad65e6a7b7bc631b31df09dac5968ac9ad7ccd00c09c6c730d7e3a78dc45609b"
+  },
+  "grounding": {
+    "scene_file": "vendor/infocom-zork1/1dungeon.zil",
+    "scene_sha256": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/GRATING-ROOM/states/2.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766"
+    }
+  },
+  "localization": {
+    "method": "Reuse the approved final-crop geometry and saved observations; bind positive compiled IDs. The only command correction is PUTTY -> supported GUNK.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/observations.json",
+    "observations_sha256": "5d817406ee3f7e199cbea0aa81c14855a33457a5f058dfed3b4f378396ab718d"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "GRATE",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Closed overhead grate is clearly visible.",
+      "provenance": {
+        "pointer": "/objects",
+        "source_refs": [
+          "SRC-OBJECT-GRATE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-GRATE"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 301
+          },
+          "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-GRATE"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 337
+          },
+          "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "3a845fceaa1703383c386456cd2554b240a6d92b1e2cd6ded921ad1ff77e3a22",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "GRATE",
+        "label": "Grate",
+        "rect": [
+          72,
+          0,
+          122,
+          47
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "Closed overhead grate is clearly visible.",
+        "actions": [
+          {
+            "label": "LOOK",
+            "command": "look at grate",
+            "source_refs": [
+              "SRC-OBJECT-GRATE"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/gsyntax.zil",
+              "line": 301
+            },
+            "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+          },
+          {
+            "label": "OPEN",
+            "command": "open grate",
+            "source_refs": [
+              "SRC-OBJECT-GRATE"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/gsyntax.zil",
+              "line": 337
+            },
+            "authority": "Source-backed parser syntax or room exit; runtime path remains state-conditional."
+          }
+        ],
+        "provenance": {
+          "pointer": "/objects",
+          "source_refs": [
+            "SRC-OBJECT-GRATE"
+          ]
+        }
+      }
+    ],
+    "unresolved": [],
+    "reused_from": "git:woh-pre-asset-cleanup:assets/review/maze-scenes-followup-20261202/hotspots/grating-closed-unlocked.json",
+    "reused_source_sha256": "7c4ac5a004fe2c87fc55676cc853e5b520843d26fe4bcc67c23566369a5111c5"
+  }
+}

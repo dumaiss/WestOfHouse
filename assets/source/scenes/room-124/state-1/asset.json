@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 124,
+  "state": 1,
+  "room_name": "GAS-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "9e05a4ee3e59e20dc1650a319f6262c63e5dc16917b403c8748074ee71321e1b",
+      "reference": "9e05a4ee3e59e20dc1650a319f6262c63e5dc16917b403c8748074ee71321e1b",
+      "original": "0cdab69192d00813bdbb3d01cf7db699380653db440d5fc55f7b0e9ff880ac83",
+      "hotspots": "48ab9060acfa6aaf973cc30166467b6acb7e4fc3496dabce6a20b26afaa6b1f4",
+      "specification": "efb21d32d24b11a57815f1b5fecc747e10aaf7dfd313365f4e41b082768b9716",
+      "brief": "1c15783a3e52b05ee5d62d826acc754fc0a0ba9187ec158e6662364bad14de7b",
+      "provenance": "90483f68510af73a057a998fb82c44f873b0626e182e8b16cd1c1561ffe6cf78"
+    }
+  }
+}

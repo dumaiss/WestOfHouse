@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 40,
+  "state": 2,
+  "room_name": "DEEP-CANYON",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "56a8279f19eb42ec1a44aeb99aa318195b8b4097eebc0b89ab895db2bb03beac",
+      "reference": "56a8279f19eb42ec1a44aeb99aa318195b8b4097eebc0b89ab895db2bb03beac",
+      "original": "ecd6b21c58e4651894731312b87783e534e79555953f63ce95941d5549fd9380",
+      "hotspots": "9051ddbaeecd26118ca20bc6b551ef69353d547dfa3eba06e8145ec87ac16a68",
+      "specification": "1edcdd084913b7191a9cf9944c36c142816bbf878fa2aaa9a9d6e6101694faca",
+      "brief": "2c09a958b02f7fd6950b312875e806552b3b6b7232cff0790da8a814f1a094e2",
+      "provenance": "aecc4f71bc3b9a9c3d90408fe4501c05511d354ca8541b3a5bcb60eabf5bd0b0"
+    }
+  }
+}

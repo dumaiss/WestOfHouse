@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 105,
+  "state": 2,
+  "room_name": "TORCH-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "84276f66bb62e3b47f3e0fe50a1fc607d77c7462675512cadd550db830336f5f",
+      "reference": "84276f66bb62e3b47f3e0fe50a1fc607d77c7462675512cadd550db830336f5f",
+      "original": "12c4f967de1c1772e7cd3a3d20570eb48e41f46feca516c232d353f058563015",
+      "hotspots": "e7e70c511447c8d70fbd0c589f3dde9bcbcb481c84995d76cdcf22d30740adc8",
+      "specification": "d3b6925fe1822f64473bd7766b7d4afadb0919300834b5145d2cdade0eb27f49",
+      "brief": "b8ae7071ad9c9d9bbbe1f319a3bd1970c53048a38657030b311f4bd419a903e6",
+      "provenance": "52f3dfbe1d29ac6a02dceecf74d7d769bb648a01ad800108c111da69ae57b77f"
+    }
+  }
+}

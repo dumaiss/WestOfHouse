@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 178,
+  "state": 1,
+  "room_name": "STONE-BARROW",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "d4479d8cc37d6a74bed8bff5a3d2138a005bf30ba7adaa0288a4e079e7c9ef4c",
+      "reference": "d4479d8cc37d6a74bed8bff5a3d2138a005bf30ba7adaa0288a4e079e7c9ef4c",
+      "original": "e8b7d3561ac4ad30bdf47efa947266e4907af5ba339085972def438787962c4c",
+      "hotspots": "139ce747597e95c27a1522142ad163829551cd11741a084a2c2a65bd9eb9407c",
+      "specification": "cff72ea1cd2c43572c1cd825578665a558ae7c39ad141467e488511764402681",
+      "brief": "fc846f10b8c5ae967dbc91ca1bee392881cf8b94b590cd48a97a97f99054cba6",
+      "provenance": "8fee68beae9c4f6bc776940afc020b749477a94a61f24d6dc62413b8d7e45713"
+    }
+  }
+}

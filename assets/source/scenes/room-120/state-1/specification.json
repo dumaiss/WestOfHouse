@@ -1,0 +1,94 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "SANDY-BEACH",
+  "title": "Sandy Beach",
+  "runtime_room": 120,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "condition": true,
+  "extracted_states": [],
+  "description_ids": [
+    "LDESC"
+  ],
+  "canonical": [
+    {
+      "text": "You are on a large sandy beach on the east shore of the river, which is\nflowing quickly by. A path runs beside the river to the south here, and\na passage is partially buried in sand to the northeast.",
+      "pointer": "/scene/descriptions/0/text/0",
+      "source_refs": [
+        "SRC-ROOM-SANDY-BEACH"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "You are on a large sandy beach on the east shore of the river, which is\nflowing quickly by. A path runs beside the river to the south here, and\na passage is partially buried in sand to the northeast."
+  ],
+  "required_visible_objects": [
+    "SHOVEL"
+  ],
+  "artistic": {
+    "continuity": [
+      "FRIGID-RIVER"
+    ],
+    "camera": "Stand on the eastern sandy shore looking diagonally along the river.",
+    "composition": "Retain the south river-side path and partly sand-buried northeast passage; use broad sand planes, not microtexture.",
+    "lighting_palette": "Pale warm sand and cool river daylight.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Depict the complete room presentation described above.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [
+      "You are on a large sandy beach on the east shore of the river, which is\nflowing quickly by. A path runs beside the river to the south here, and\na passage is partially buried in sand to the northeast."
+    ],
+    "artistic": {
+      "continuity": [
+        "FRIGID-RIVER"
+      ],
+      "camera": "Stand on the eastern sandy shore looking diagonally along the river.",
+      "composition": "Retain the south river-side path and partly sand-buried northeast passage; use broad sand planes, not microtexture.",
+      "lighting_palette": "Pale warm sand and cool river daylight.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [],
+  "reference": null,
+  "asset_key": "room-120-state-1",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/sandy-beach.scene.json",
+    "scene_sha256": "499c0fffa296f0f0b88473e063ebbfc5ceb8b11164c281e57af106add714fd15",
+    "runtime_source": {
+      "file": "1dungeon.zil",
+      "line": 2298,
+      "expression": "<ROOM SANDY-BEACH (IN ROOMS) (LDESC \"You are on a large sandy beach on the east shore of the river, which is\\nflowing quickly by. A path runs beside the river to the south here, and\\na passage is partially buried in sand to the northeast.\") (DESC \"Sandy Beach\") (NE TO SANDY-CAVE) (SOUTH TO SHORE) (FLAGS RLANDBIT SACREDBIT) (GLOBAL GLOBAL-WATER RIVER)>"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+  },
+  "unresolved": [
+    {
+      "kind": "legacy_state_relationship_unresolved",
+      "state": "INITIAL",
+      "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+    }
+  ]
+}

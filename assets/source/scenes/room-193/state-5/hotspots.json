@@ -1,0 +1,180 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "TROPHY-CASE",
+      "label": "Case",
+      "rect": [
+        88,
+        51,
+        90,
+        44
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine case"
+        }
+      ]
+    },
+    {
+      "object_id": "LAMP",
+      "label": "Lantern",
+      "rect": [
+        150,
+        28,
+        23,
+        24
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine lamp"
+        },
+        {
+          "label": "Take",
+          "command": "take lamp"
+        },
+        {
+          "label": "Turn on",
+          "command": "turn on lamp"
+        }
+      ]
+    },
+    {
+      "object_id": "SWORD",
+      "label": "Sword",
+      "rect": [
+        90,
+        16,
+        77,
+        17
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine sword"
+        },
+        {
+          "label": "Take",
+          "command": "take sword"
+        }
+      ]
+    },
+    {
+      "object_id": "WOODEN-DOOR",
+      "label": "Door",
+      "rect": [
+        12,
+        0,
+        60,
+        99
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine lettering"
+        },
+        {
+          "label": "Read",
+          "command": "read lettering"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "label": "Kitchen",
+      "rect": [
+        210,
+        22,
+        46,
+        84
+      ],
+      "actions": [
+        {
+          "label": "Go east",
+          "command": "east"
+        }
+      ]
+    },
+    {
+      "object_id": "RUG",
+      "label": "Rug",
+      "rect": [
+        8,
+        95,
+        237,
+        35
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine rug"
+        },
+        {
+          "label": "Move",
+          "command": "move rug"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "label": "Passage",
+      "rect": [
+        25,
+        34,
+        35,
+        44
+      ],
+      "actions": [
+        {
+          "label": "Go west",
+          "command": "west"
+        }
+      ]
+    },
+    {
+      "object_id": "TRAP-DOOR",
+      "label": "Trapdoor",
+      "rect": [
+        70,
+        132,
+        108,
+        27
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine trapdoor"
+        },
+        {
+          "label": "Close",
+          "command": "close trapdoor"
+        }
+      ]
+    },
+    {
+      "object_id": "STAIRS",
+      "label": "Stairs",
+      "rect": [
+        87,
+        143,
+        70,
+        16
+      ],
+      "actions": [
+        {
+          "label": "Go down",
+          "command": "down"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "MAP",
+      "status": "concealed",
+      "detail": "No map appears in this selected room illustration; inventory and treasure contents do not add image keys."
+    }
+  ]
+}

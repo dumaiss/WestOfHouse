@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 51,
+  "state": 1,
+  "room_name": "STRANGE-PASSAGE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "753300d3c9ac6a20787a0efe91885ac57fea75ac672932c555343b0750218efe",
+      "reference": "753300d3c9ac6a20787a0efe91885ac57fea75ac672932c555343b0750218efe",
+      "original": "8a2b08c3b20832fcf68ba11393cfa4d7981c1311521c0c8f13002f4a6cb79a8d",
+      "hotspots": "91c0d52e76ae5defd547a78bb1afeeb171d13f5257d4461edf310e4d3d554b6a",
+      "specification": "f03afb250a2d714105cc7fac2acf3dfe99f3939c37b6478778bb617259270cd3",
+      "brief": "27f569a9297bc7f4c5dccaeee18dc79851c5a6297d400baf7bf7fa0acf729d91",
+      "provenance": "92dad7fa57e0e6e7cd9e79d1538a5f7affff112ce09f7f191cd1739263e88c49"
+    }
+  }
+}

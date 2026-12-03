@@ -1,0 +1,347 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/white-house/originals/room-203-state-1.png",
+      "sha256": "34f9d904e66b82d9342ccd5438ee58faceca6ceb28dcf0b1ad1e40e93e22ffad",
+      "crop_box": [
+        0,
+        3,
+        1586,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/hotspots/scenes/room-203-state-1.json",
+    "sha256": "ab10feaf9d2b9530326b9d3fc8b51ef58b338f22842c893c0e1caddef6564ca8"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/kitchen.scene.json",
+    "scene_sha256": "0ac17aef4984969560c5b5624a3303416660938e9e4f0ed66483082ac18f9b38",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/KITCHEN/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/white-house-completion/manifest.json"
+  },
+  "localization": {
+    "method": "Assistant visual inspection of final RGB crops",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/white-house-completion/observations.json",
+    "observations_sha256": "4eede9b95b5bb8e64e9414ff94cbc2c22a7adeb9fc0ea1368190d15fed3bda90"
+  },
+  "hotspots": [
+    {
+      "object_id": "KITCHEN-TABLE",
+      "confidence": "high",
+      "background": false,
+      "basis": "Identified visually in the final preview; generous rectangle includes frame or support where useful.",
+      "id": "h1",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-KITCHEN-TABLE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-KITCHEN-TABLE"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "object_id": "KITCHEN-WINDOW",
+      "confidence": "high",
+      "background": false,
+      "basis": "Identified visually in the final preview; generous rectangle includes frame or support where useful.",
+      "id": "h2",
+      "provenance": {
+        "pointer": "/scene/objects/6",
+        "source_refs": [
+          "SRC-OBJECT-KITCHEN-WINDOW"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-KITCHEN-WINDOW"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-KITCHEN-WINDOW"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 337,
+            "expression": "<SYNTAX OPEN OBJECT (FIND DOORBIT) (HELD CARRIED ON-GROUND IN-ROOM) = V-OPEN>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-KITCHEN-WINDOW"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 194,
+            "expression": "<SYNTAX ENTER = V-ENTER>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "object_id": "STAIRS",
+      "confidence": "high",
+      "background": false,
+      "basis": "Identified visually in the final preview; generous rectangle includes frame or support where useful.",
+      "id": "h3",
+      "provenance": {
+        "pointer": "/scene/objects/8",
+        "source_refs": [
+          "SRC-OBJECT-STAIRS"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-STAIRS"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-STAIRS"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "object_id": "CHIMNEY",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Visible hearth aperture is an imperfect depiction of the source chimney. Avoid the table foreground where possible.",
+      "id": "h4",
+      "provenance": {
+        "pointer": "/scene/objects/7",
+        "source_refs": [
+          "SRC-OBJECT-CHIMNEY"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-CHIMNEY"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-CHIMNEY"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 130,
+            "expression": "<SYNTAX CLIMB UP OBJECT (FIND RMUNGBIT) = V-CLIMB-UP>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "1734009981ab52ca02f474b220e0873ca30cd7a3926aed76c8ee45d3642b37e6",
+    "hotspots": [
+      {
+        "object_id": "KITCHEN-TABLE",
+        "label": "Table",
+        "rect": [
+          88,
+          89,
+          130,
+          70
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Identified visually in the final preview; generous rectangle includes frame or support where useful.",
+        "actions": [
+          {
+            "label": "Examine",
+            "command": "examine table"
+          }
+        ]
+      },
+      {
+        "object_id": "KITCHEN-WINDOW",
+        "label": "Window",
+        "rect": [
+          208,
+          30,
+          39,
+          66
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Identified visually in the final preview; generous rectangle includes frame or support where useful.",
+        "actions": [
+          {
+            "label": "Examine",
+            "command": "examine window"
+          },
+          {
+            "label": "Open",
+            "command": "open window"
+          },
+          {
+            "label": "Go out",
+            "command": "enter window"
+          }
+        ]
+      },
+      {
+        "object_id": "STAIRS",
+        "label": "Stairs",
+        "rect": [
+          5,
+          17,
+          48,
+          141
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Identified visually in the final preview; generous rectangle includes frame or support where useful.",
+        "actions": [
+          {
+            "label": "Examine",
+            "command": "examine stairs"
+          },
+          {
+            "label": "Go up",
+            "command": "up"
+          }
+        ]
+      },
+      {
+        "object_id": "CHIMNEY",
+        "label": "Chimney",
+        "rect": [
+          81,
+          57,
+          77,
+          42
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "Visible hearth aperture is an imperfect depiction of the source chimney. Avoid the table foreground where possible.",
+        "actions": [
+          {
+            "label": "Examine",
+            "command": "examine chimney"
+          },
+          {
+            "label": "Climb",
+            "command": "climb down chimney"
+          }
+        ]
+      }
+    ],
+    "unresolved": [
+      {
+        "object_id": "SANDWICH-BAG",
+        "status": "not_visible",
+        "detail": "Source sack on table is not identifiable in the illustration."
+      },
+      {
+        "object_id": "BOTTLE",
+        "status": "not_visible",
+        "detail": "Source glass bottle is not identifiable; the painted brown jug is not a reliable match."
+      },
+      {
+        "object_id": "EXIT-WEST",
+        "status": "not_visible",
+        "detail": "No independently identifiable west passage is shown."
+      },
+      {
+        "object_id": "GARLIC",
+        "status": "concealed",
+        "detail": "Garlic is in the source sack; painted onions are not identified as it."
+      },
+      {
+        "object_id": "LUNCH",
+        "status": "concealed",
+        "detail": "Source sack contents are not shown."
+      }
+    ]
+  },
+  "generation": {
+    "tool": "built-in image_gen.imagegen",
+    "recorded_at_utc": "2026-11-14T03:26:37.364759+00:00",
+    "original_tool_path": "/home/kitamura/.codex/generated_images/01a1b30b-14e6-77a1-92d7-426c931a35aa/exec-dcbfe893-f7a9-425e-9f62-3884449b92b6.png",
+    "tool_result": {
+      "output_hint": "Generated images are saved to /home/kitamura/.codex/generated_images/01a1b30b-14e6-77a1-92d7-426c931a35aa as /home/kitamura/.codex/generated_images/01a1b30b-14e6-77a1-92d7-426c931a35aa/exec-dcbfe893-f7a9-425e-9f62-3884449b92b6.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    "request": "prompts/requests/room-203-state-1.md",
+    "request_sha256": "6ec2e1c615bab800fb8e6a39609cd7c8d68ad963ddf436ceec6e2d8782ef9b5a",
+    "references": [
+      {
+        "asset_key": "room-180-state-1",
+        "path": null,
+        "sha256": "82a5a950d4e3fc3c7632aef122b000978bba087fdb84067ac40a5bf4bcdc8978",
+        "retained": false,
+        "note": "Superseded reference image removed at user request; original generation hash retained for provenance."
+      },
+      {
+        "asset_key": "room-79-state-1",
+        "path": "originals/room-79-state-1.png",
+        "sha256": "9a01f7967c76dffb35dbb3843eb792353d0972fef8db3236ee4c2a4d6d3a88d7",
+        "retained": true
+      }
+    ],
+    "source_size": [
+      1586,
+      992
+    ],
+    "source_sha256": "34f9d904e66b82d9342ccd5438ee58faceca6ceb28dcf0b1ad1e40e93e22ffad",
+    "model_and_seed": "Not exposed by the built-in tool."
+  }
+}

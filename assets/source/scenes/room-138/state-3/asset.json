@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 138,
+  "state": 3,
+  "room_name": "LOUD-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "../../../shared/darkness.png",
+    "reference": "../../../shared/darkness.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "reference": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "original": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "hotspots": "f6e09a0806d073a00ead883c79b071e2891a0717bc92e51b2ef871ffdef440cf",
+      "specification": "44da5fdfb1357cf891b100a9d576ed76ab6ec63507035f5c84dad07b907e5f4d",
+      "brief": "a736366e0de8080deb789c4d47f242f60b96300775a7acbc1f36b5eb95beec96",
+      "provenance": "8dcf559f3bb362bf3fd74dfbb7b6d33183bfdec6320de1ebd8e4034091d2f603"
+    }
+  }
+}

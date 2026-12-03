@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 94,
+  "state": 2,
+  "room_name": "STUDIO",
+  "recipe": "scene",
+  "inputs": {
+    "image": "../../../shared/darkness.png",
+    "reference": "../../../shared/darkness.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "reference": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "original": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+      "hotspots": "73d4822cdfde28be03a66f393f662ee750edfb1584315cc365ea71bfce8dd28d",
+      "specification": "43bac76e882b497d3d92703f02830c7fcbacfe7ab6f5985dad990e996312a0ab",
+      "brief": "470e85dec864b85e26a59717f293077fb7ecd2b3318c502ab5b38bc45e72d6d6",
+      "provenance": "e92c68ddfc8beaeebbcfc2ed2673db3622d8c7afc30fd210f11af6050afba5e8"
+    }
+  }
+}

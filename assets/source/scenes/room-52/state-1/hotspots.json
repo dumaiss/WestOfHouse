@@ -1,0 +1,21 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [],
+  "unresolved": [
+    {
+      "object_id": "EXIT-WEST",
+      "status": "uncertain",
+      "detail": "Source establishes this direction and destination but not its visible opening or mapping to the illustration camera; no directional hotspot is assigned."
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "status": "uncertain",
+      "detail": "Source establishes this direction and destination but not its visible opening or mapping to the illustration camera; no directional hotspot is assigned."
+    },
+    {
+      "object_id": "EXIT-SE",
+      "status": "uncertain",
+      "detail": "Source establishes this direction and destination but not its visible opening or mapping to the illustration camera; no directional hotspot is assigned."
+    }
+  ]
+}

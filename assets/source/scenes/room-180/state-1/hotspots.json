@@ -1,0 +1,88 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "WHITE-HOUSE",
+      "label": "House",
+      "rect": [
+        52,
+        4,
+        190,
+        146
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine house"
+        }
+      ]
+    },
+    {
+      "object_id": "FRONT-DOOR",
+      "label": "Door",
+      "rect": [
+        153,
+        89,
+        39,
+        57
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine door"
+        },
+        {
+          "label": "Open",
+          "command": "open door"
+        }
+      ]
+    },
+    {
+      "object_id": "MAILBOX",
+      "label": "Mailbox",
+      "rect": [
+        193,
+        120,
+        20,
+        34
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine mailbox"
+        },
+        {
+          "label": "Open",
+          "command": "open mailbox"
+        },
+        {
+          "label": "Close",
+          "command": "close mailbox"
+        }
+      ]
+    },
+    {
+      "object_id": "FOREST",
+      "label": "Forest",
+      "rect": [
+        0,
+        67,
+        50,
+        49
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine forest"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "ADVERTISEMENT",
+      "status": "concealed",
+      "detail": "Leaflet is inside the closed mailbox; no visible leaflet is localized."
+    }
+  ]
+}

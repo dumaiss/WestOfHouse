@@ -1,0 +1,49 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-WEST",
+      "label": "West",
+      "rect": [
+        17,
+        27,
+        90,
+        106
+      ],
+      "actions": [
+        {
+          "label": "West",
+          "command": "west"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "South",
+      "rect": [
+        198,
+        23,
+        58,
+        111
+      ],
+      "actions": [
+        {
+          "label": "South",
+          "command": "south"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-IN",
+      "status": "unseen",
+      "detail": "Source exit in to SQUEEKY-ROOM has no separate visible region in this camera view."
+    },
+    {
+      "object_id": "EXIT-IN",
+      "status": "coincident",
+      "detail": "The source also names an IN route to the same SQUEEKY-ROOM destination as the visible west shaft; no separate physical opening is established."
+    }
+  ]
+}

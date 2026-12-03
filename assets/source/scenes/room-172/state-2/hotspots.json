@@ -1,0 +1,58 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-NORTH",
+      "label": "North",
+      "rect": [
+        0,
+        0,
+        48,
+        63
+      ],
+      "actions": [
+        {
+          "label": "North",
+          "command": "north"
+        }
+      ]
+    },
+    {
+      "object_id": "PUMP",
+      "label": "Pump",
+      "rect": [
+        83,
+        47,
+        24,
+        34
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine pump"
+        },
+        {
+          "label": "Take",
+          "command": "take pump"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "South",
+      "rect": [
+        0,
+        103,
+        256,
+        56
+      ],
+      "actions": [
+        {
+          "label": "South",
+          "command": "south"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

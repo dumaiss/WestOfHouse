@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 222,
+  "state": 1,
+  "room_name": "BAT-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "1fa077a7d18792d443d744b9469b2952df84555a5d91a8bbd3441aaf8af156d5",
+      "reference": "1fa077a7d18792d443d744b9469b2952df84555a5d91a8bbd3441aaf8af156d5",
+      "original": "2f0713f979690332bd4a045cd1ab5eacce22c5e9220663c19c2252c1118c293d",
+      "hotspots": "a47e8e3ceb92d4b10c421aede1ba90f6362b6b6e0cf2fee83abd2eecd9442190",
+      "specification": "f5c461ee6ccd77df5ed9c5cf0b71bc982042ffbbc05b293b39154549871c9dfc",
+      "brief": "210b7e502a9896227d66c833a61122f3d3ae47bdfc586451852eb5cccb74a4ca",
+      "provenance": "14244b3fc72953de6f7a3054303a18a8e0954a49738488149ede7657dd506461"
+    }
+  }
+}

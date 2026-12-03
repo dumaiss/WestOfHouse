@@ -18,7 +18,7 @@ ZVM = HERE.parents[1]
 OS_ROOT = ZVM.parents[1] / "ZephyrOS"
 SDK = OS_ROOT / "build-mk2/sys/kos-sdk-0.2.0-mk2"
 SIMCORE = OS_ROOT / "tests/simcore"
-STORY = ZVM.parent / "assets/runtime/story/zork1.z3"
+STORY = ZVM.parent / "build/assets/runtime/story/zork1.z3"
 FLAGS = ["-DDYN_CACHE_PAGES=4", "-DSTATIC_CACHE_PAGES=4", "-DZVM_CACHE_ASM=1"]
 COMMANDS = ["(start)", "look", "inventory", "north", "east", "open window", "enter house",
             "west", "east", "west", "up", "down", "east", "out"]

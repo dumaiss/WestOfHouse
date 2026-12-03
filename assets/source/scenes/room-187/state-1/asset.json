@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 187,
+  "state": 1,
+  "room_name": "ATLANTIS-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "89461280c09bfca1f9020a8c0bd11dc8d548b5fd6006742a29b44a4749a6aa2a",
+      "reference": "89461280c09bfca1f9020a8c0bd11dc8d548b5fd6006742a29b44a4749a6aa2a",
+      "original": "c45fe02056792f0100774d80e65944b42fbebdbb82ddc754606c5e76b245fb80",
+      "hotspots": "cb686c39b8d0bc5f799b06f3ba91ea6fa7700884de3e19d349566ce10089de66",
+      "specification": "bb55bd3bcf08f1005098ffae1e00407cd0d6e2a6a681b6c9eb984e93f7d4952a",
+      "brief": "6d8247253a2a540d32ee4bd42cc89d6c246ae4a0183776161fe0be615aa037f3",
+      "provenance": "90aea5e38f9d28304c4c4a667364d2e128661f1bbe01852b9cdd9f11e3ed8fab"
+    }
+  }
+}

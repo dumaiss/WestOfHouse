@@ -1,0 +1,95 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "CHASM-ROOM",
+  "title": "Chasm",
+  "runtime_room": 37,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "condition": {
+    "ref": "LIT",
+    "ne": 0
+  },
+  "extracted_states": [],
+  "description_ids": [
+    "LDESC"
+  ],
+  "canonical": [
+    {
+      "text": "A chasm runs southwest to northeast and the path follows it. You are\non the south side of the chasm, where a crack opens into a passage.",
+      "pointer": "/scene/descriptions/0/text/0",
+      "source_refs": [
+        "SRC-ROOM-CHASM-ROOM"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "A chasm runs southwest to northeast and the path follows it. You are\non the south side of the chasm, where a crack opens into a passage."
+  ],
+  "required_visible_objects": [],
+  "artistic": {
+    "continuity": [
+      "FRIGID-RIVER"
+    ],
+    "camera": "Stand on the south side, looking diagonally along the southwest-to-northeast cleft.",
+    "composition": "Let the chasm create the dominant diagonal, with its following path and the crack into a passage remaining distinct.",
+    "lighting_palette": "Muted slate rock with shadow inside the cleft.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Depict the complete lit room presentation described above. The shared darkness gate is inactive while LIT is nonzero.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [],
+    "artistic": {
+      "continuity": [
+        "FRIGID-RIVER"
+      ],
+      "camera": "Stand on the south side, looking diagonally along the southwest-to-northeast cleft.",
+      "composition": "Let the chasm create the dominant diagonal, with its following path and the crack into a passage remaining distinct.",
+      "lighting_palette": "Muted slate rock with shadow inside the cleft.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [
+    "A chasm runs southwest to northeast and the path follows it. You are\non the south side of the chasm, where a crack opens into a passage."
+  ],
+  "reference": null,
+  "asset_key": "room-37-state-1",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/chasm-room.scene.json",
+    "scene_sha256": "31410d1be0ccc62984027998a969cbc3b25b8538d879c7d31cff26c6433ea036",
+    "runtime_source": {
+      "file": "1dungeon.zil",
+      "line": 2008,
+      "expression": "<ROOM CHASM-ROOM (IN ROOMS) (LDESC \"A chasm runs southwest to northeast and the path follows it. You are\\non the south side of the chasm, where a crack opens into a passage.\") (DESC \"Chasm\") (NE TO RESERVOIR-SOUTH) (SW TO EW-PASSAGE) (UP TO EW-PASSAGE) (SOUTH TO NS-PASSAGE) (DOWN \"Are you out of your mind?\") (FLAGS RLANDBIT) (GLOBAL CRACK STAIRS) (PSEUDO \"CHASM\" CHASM-PSEUDO)>"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "e6b546fb14124b66bf68df606b9941bb91d41afcd270d63225461cfa9588a613",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "9cb08be8f4f1e34b894009165a281fb386fa1c2a67a5d9606f4272c45dc01023",
+    "story_sha256": "9458b9c88333f54f3439abb551d5630a209bb8c53b28e1cc579c0c2aabf1f853"
+  },
+  "unresolved": [
+    {
+      "kind": "legacy_state_relationship_unresolved",
+      "state": "INITIAL",
+      "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+    }
+  ]
+}

@@ -7,7 +7,7 @@ and all eight controlled Living Room boolean combinations. The room-state
 extractor passes 29 tests. Existing ready-room IDs are unchanged.
 
 Current darkness-aware house evidence:
-[state-acceptance.json](../../assets/review/white-house-completion/state-acceptance.json).
+`git show woh-pre-asset-cleanup:assets/review/white-house-completion/state-acceptance.json`.
 The earlier [house-extraction.json](acceptance-data/house-extraction.json)
 records the preceding lit-only extraction milestone.
 The story and sidecar have been rebuilt together in `libzvm/build/`.

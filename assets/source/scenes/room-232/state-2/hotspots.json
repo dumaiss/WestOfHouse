@@ -1,0 +1,73 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "South",
+      "rect": [
+        56,
+        36,
+        144,
+        99
+      ],
+      "actions": [
+        {
+          "label": "S",
+          "command": "south"
+        }
+      ]
+    },
+    {
+      "object_id": "BODIES",
+      "label": "Bodies",
+      "rect": [
+        153,
+        82,
+        36,
+        25
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine bodies"
+        }
+      ]
+    },
+    {
+      "object_id": "GHOSTS",
+      "label": "Spirits",
+      "rect": [
+        36,
+        73,
+        184,
+        65
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine ghosts"
+        },
+        {
+          "label": "Tell",
+          "command": "tell ghosts"
+        },
+        {
+          "label": "Exorcise",
+          "command": "exorcise ghosts"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-UP",
+      "status": "not_visible",
+      "detail": "UP returns to TINY-CAVE behind the camera; no visible opening is assigned."
+    },
+    {
+      "object_id": "EXIT-IN",
+      "status": "not_visible",
+      "detail": "The IN synonym shares the gate route; EXIT-SOUTH is the visible, source-backed direction hotspot."
+    }
+  ]
+}

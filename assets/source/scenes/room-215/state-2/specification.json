@@ -1,0 +1,175 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "DAM-ROOM",
+  "title": "Dam",
+  "runtime_room": 215,
+  "runtime_state": 2,
+  "symbolic_state": "LOOK-25CF5EFFF46F",
+  "condition": {
+    "all": [
+      {
+        "ref": "GATE-FLAG",
+        "eq": false
+      },
+      {
+        "not": {
+          "any": [
+            {
+              "all": [
+                {
+                  "ref": "GATES-OPEN",
+                  "ne": false
+                },
+                {
+                  "ref": "LOW-TIDE",
+                  "ne": false
+                }
+              ]
+            },
+            {
+              "ref": "GATES-OPEN",
+              "ne": false
+            },
+            {
+              "ref": "LOW-TIDE",
+              "ne": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "extracted_states": [
+    {
+      "id": "LOOK-STATE-8",
+      "condition": {
+        "op": "source_expression",
+        "expression": "<AND <NOT <OR <AND ,LOW-TIDE ,GATES-OPEN> ,GATES-OPEN ,LOW-TIDE>> <NOT <OR ,GATE-FLAG>>>"
+      },
+      "source_refs": [
+        "SRC-ROOM-DAM-ROOM",
+        "SRC-ROUTINE-DAM-ROOM-FCN"
+      ],
+      "method": "equivalent_static_predicate_and_matching_presentation_text"
+    }
+  ],
+  "description_ids": [
+    "M-LOOK-8"
+  ],
+  "canonical": [
+    {
+      "text": "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+      "pointer": "/scene/descriptions/7/text/0",
+      "source_refs": [
+        "SRC-ROOM-DAM-ROOM",
+        "SRC-ROUTINE-DAM-ROOM-FCN"
+      ]
+    },
+    {
+      "text": "The sluice gates on the dam are closed. Behind the dam, there can be\nseen a wide reservoir. Water is pouring over the top of the now\nabandoned dam.",
+      "pointer": "/scene/descriptions/7/text/1",
+      "source_refs": [
+        "SRC-ROOM-DAM-ROOM",
+        "SRC-ROUTINE-DAM-ROOM-FCN"
+      ]
+    },
+    {
+      "text": "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+      "pointer": "/scene/descriptions/7/text/2",
+      "source_refs": [
+        "SRC-ROOM-DAM-ROOM",
+        "SRC-ROUTINE-DAM-ROOM-FCN"
+      ]
+    },
+    {
+      "text": ".",
+      "pointer": "/scene/descriptions/7/text/3",
+      "source_refs": [
+        "SRC-ROOM-DAM-ROOM",
+        "SRC-ROUTINE-DAM-ROOM-FCN"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+    "The sluice gates on the dam are closed. Behind the dam, there can be\nseen a wide reservoir. Water is pouring over the top of the now\nabandoned dam.",
+    "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+    "."
+  ],
+  "required_visible_objects": [
+    "BOLT",
+    "BUBBLE",
+    "DAM",
+    "CONTROL-PANEL"
+  ],
+  "artistic": {
+    "continuity": [
+      "DAM-RESERVOIR"
+    ],
+    "camera": "Stand safely on the dam top with reservoir and sluice structure visible obliquely.",
+    "composition": "Keep the massive crest, control panel, bolt and small green indicator in stable positions; show water level and gate changes at large enough scale to read.",
+    "lighting_palette": "Overcast-leaning daylight as an artistic choice, concrete gray, teal water and restrained control colors.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Closed sluice gates and a high reservoir spilling over the dam crest; the small green bubble is unlit.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [
+      ".",
+      "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+      "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down."
+    ],
+    "artistic": {
+      "continuity": [
+        "DAM-RESERVOIR"
+      ],
+      "camera": "Stand safely on the dam top with reservoir and sluice structure visible obliquely.",
+      "composition": "Keep the massive crest, control panel, bolt and small green indicator in stable positions; show water level and gate changes at large enough scale to read.",
+      "lighting_palette": "Overcast-leaning daylight as an artistic choice, concrete gray, teal water and restrained control colors.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [
+    "The sluice gates on the dam are closed. Behind the dam, there can be\nseen a wide reservoir. Water is pouring over the top of the now\nabandoned dam."
+  ],
+  "reference": {
+    "room": "DAM-ROOM",
+    "runtime_room": 215,
+    "runtime_state": 1,
+    "asset_key": "room-215-state-1",
+    "status": "preferred future Phase 2 reference; no illustration exists yet"
+  },
+  "asset_key": "room-215-state-2",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/dam-room.scene.json",
+    "scene_sha256": "3bdfe1842e5510df7dc179f63cccba55ef1586c2b6611e2a53887be702a9551c",
+    "runtime_source": {
+      "file": "1actions.zil",
+      "line": 1157,
+      "expression": "(<EQUAL? .RARG ,M-LOOK> <TELL \"You are standing on the top of the Flood Control Dam #3, which was\\nquite a tourist attraction in times far distant. There are paths to\\nthe north, south, and west, and a scramble down.\" CR> <COND (<AND ,LOW-TIDE ,GATES-OPEN> <TELL \"The water level behind the dam is low: The sluice gates have been\\nopened. Water rushes through the dam and downstream.\" CR>) (,GATES-OPEN <TELL \"The sluice gates are open, and water rushes through the dam. The\\nwater level behind the dam is still high.\" CR>) (,LOW-TIDE <TELL \"The sluice gates are closed. The water level in the reservoir is\\nquite low, but the level is rising quickly.\" CR>) (T <TELL \"The sluice gates on the dam are closed. Behind the dam, there can be\\nseen a wide reservoir. Water is pouring over the top of the now\\nabandoned dam.\" CR>)> <TELL \"There is a control panel here, on which a large metal bolt is mounted.\\nDirectly above the bolt is a small green plastic bubble\"> <COND (,GATE-FLAG <TELL \" which is\\nglowing serenely\">)> <TELL \".\" CR>)"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+  },
+  "unresolved": []
+}

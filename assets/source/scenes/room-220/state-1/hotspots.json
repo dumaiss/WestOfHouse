@@ -1,0 +1,105 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-NORTH",
+      "label": "North",
+      "rect": [
+        51,
+        14,
+        91,
+        97
+      ],
+      "actions": [
+        {
+          "label": "N",
+          "command": "north"
+        },
+        {
+          "label": "Up",
+          "command": "up"
+        },
+        {
+          "label": "Out",
+          "command": "out"
+        }
+      ]
+    },
+    {
+      "object_id": "PRAYER",
+      "label": "Prayer",
+      "rect": [
+        173,
+        18,
+        79,
+        57
+      ],
+      "actions": [
+        {
+          "label": "Read",
+          "command": "read prayer"
+        },
+        {
+          "label": "Examine",
+          "command": "examine prayer"
+        }
+      ]
+    },
+    {
+      "object_id": "STAIRS",
+      "label": "Stairs",
+      "rect": [
+        155,
+        77,
+        99,
+        76
+      ],
+      "actions": [
+        {
+          "label": "Down",
+          "command": "down"
+        },
+        {
+          "label": "East",
+          "command": "east"
+        }
+      ]
+    },
+    {
+      "object_id": "BELL",
+      "label": "Bell",
+      "rect": [
+        174,
+        105,
+        18,
+        20
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine bell"
+        },
+        {
+          "label": "Take",
+          "command": "take bell"
+        },
+        {
+          "label": "Ring",
+          "command": "ring bell"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-SOUTH",
+      "status": "not_visible",
+      "detail": "The south route to SOUTH-TEMPLE is not represented by a visible opening in this north-facing composition."
+    },
+    {
+      "object_id": "EXIT-IN",
+      "status": "not_visible",
+      "detail": "The IN synonym is not a separate visible opening."
+    }
+  ]
+}

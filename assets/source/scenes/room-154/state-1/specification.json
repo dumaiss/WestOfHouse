@@ -1,0 +1,95 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "DAM-LOBBY",
+  "title": "Dam Lobby",
+  "runtime_room": 154,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "condition": true,
+  "extracted_states": [],
+  "description_ids": [
+    "LDESC"
+  ],
+  "canonical": [
+    {
+      "text": "This room appears to have been the waiting room for groups touring\nthe dam. There are open doorways here to the north and east marked\n\"Private\", and there is a path leading south over the top of the dam.",
+      "pointer": "/scene/descriptions/0/text/0",
+      "source_refs": [
+        "SRC-ROOM-DAM-LOBBY"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "This room appears to have been the waiting room for groups touring\nthe dam. There are open doorways here to the north and east marked\n\"Private\", and there is a path leading south over the top of the dam."
+  ],
+  "required_visible_objects": [
+    "MATCH",
+    "GUIDE"
+  ],
+  "artistic": {
+    "continuity": [
+      "DAM-RESERVOIR"
+    ],
+    "camera": "Eye-level corner view covering the north and east thresholds and south return route.",
+    "composition": "Arrange the waiting-room volume around its doorways and reception area only where objects establish it; omit readable signs.",
+    "lighting_palette": "Quiet cool interior light, weathered concrete and dark fittings.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Use the approved dam waiting-room view; room is inherently lit. Portable matchbook handling does not change its background.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [
+      "This room appears to have been the waiting room for groups touring\nthe dam. There are open doorways here to the north and east marked\n\"Private\", and there is a path leading south over the top of the dam."
+    ],
+    "artistic": {
+      "continuity": [
+        "DAM-RESERVOIR"
+      ],
+      "camera": "Eye-level corner view covering the north and east thresholds and south return route.",
+      "composition": "Arrange the waiting-room volume around its doorways and reception area only where objects establish it; omit readable signs.",
+      "lighting_palette": "Quiet cool interior light, weathered concrete and dark fittings.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [],
+  "reference": null,
+  "asset_key": "room-154-state-1",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/dam-lobby.scene.json",
+    "scene_sha256": "66550d9b5514d9256a336d9f8968ed918cbffef57b6092c89cfb3d1cb9a0b996",
+    "runtime_source": {
+      "file": "1dungeon.zil",
+      "line": 2147,
+      "expression": "<ROOM DAM-LOBBY (IN ROOMS) (LDESC \"This room appears to have been the waiting room for groups touring\\nthe dam. There are open doorways here to the north and east marked\\n\\\"Private\\\", and there is a path leading south over the top of the dam.\") (DESC \"Dam Lobby\") (SOUTH TO DAM-ROOM) (NORTH TO MAINTENANCE-ROOM) (EAST TO MAINTENANCE-ROOM) (FLAGS RLANDBIT ONBIT)>"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "2cd5efd0112a1c501f99cc1745e85912651fa6b76122708fa17dc257a915e067",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "abe57142e5edb695086dbaedcf8212c66c52684b254577ed799fc738666d98f1",
+    "story_sha256": "c12c048b5b2a140003c9c2a7bf99b94968a7ef26508c807edd444eea9ba796df"
+  },
+  "unresolved": [
+    {
+      "kind": "legacy_state_relationship_unresolved",
+      "state": "INITIAL",
+      "detail": "Runtime ID and presentation text are verified; no equivalent legacy state condition was proven. Source descriptions remain traced directly."
+    }
+  ]
+}

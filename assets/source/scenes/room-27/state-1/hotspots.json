@@ -1,0 +1,80 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "CLIMBABLE-CLIFF",
+      "label": "Cliff wall",
+      "rect": [
+        203,
+        26,
+        53,
+        99
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine cliff"
+        },
+        {
+          "label": "Climb",
+          "command": "climb cliff"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-UP",
+      "label": "Climb up",
+      "rect": [
+        176,
+        101,
+        79,
+        58
+      ],
+      "actions": [
+        {
+          "label": "Go up",
+          "command": "up"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-NORTH",
+      "label": "North path",
+      "rect": [
+        126,
+        82,
+        62,
+        47
+      ],
+      "actions": [
+        {
+          "label": "Go north",
+          "command": "north"
+        }
+      ]
+    },
+    {
+      "object_id": "RIVER",
+      "label": "Runoff",
+      "rect": [
+        0,
+        126,
+        142,
+        33
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine river"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "GLOBAL-WATER",
+      "status": "not_visible",
+      "detail": "The scenery shows the runoff channel represented by RIVER; no separate water object or target is distinguishable."
+    }
+  ]
+}

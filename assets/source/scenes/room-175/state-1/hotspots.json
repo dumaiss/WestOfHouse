@@ -1,0 +1,46 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "COFFIN",
+      "label": "Coffin",
+      "rect": [
+        132,
+        92,
+        103,
+        49
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine coffin"
+        }
+      ]
+    },
+    {
+      "object_id": "STAIRS",
+      "label": "Stairs",
+      "rect": [
+        40,
+        29,
+        87,
+        91
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine stairs"
+        },
+        {
+          "label": "West",
+          "command": "west"
+        },
+        {
+          "label": "Up",
+          "command": "up"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

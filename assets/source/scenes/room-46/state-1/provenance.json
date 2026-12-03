@@ -1,0 +1,208 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/caves-underground-20261130/originals/room-46-state-1.png",
+      "sha256": "3c881a323049f973057afe14e7976dfc36d2235fc55536cdb706d00afeaf8326",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/caves-underground-20261130/hotspots/scenes/room-46-state-1.json",
+    "sha256": "5a2ea7dd69010dc9b1ab23d65c41b155e2559f8528988f3de40baaa5931ad9b4"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/tiny-cave.scene.json",
+    "scene_sha256": "74913181da84ead8f2fb02a41b76d181f2a951e1e509685d96738272b859359e",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/TINY-CAVE/states/1.json"
+  },
+  "localization": {
+    "method": "Vision inspection of the selected original and final RGB preview; coordinates estimated directly in preview pixels.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/caves-underground-20261130/hotspots/observations.json"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-WEST",
+      "confidence": "high",
+      "background": false,
+      "basis": "Westward passage mouth at the left edge of the final RGB crop.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-TINY-CAVE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-TINY-CAVE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-NORTH",
+      "confidence": "high",
+      "background": false,
+      "basis": "Separate farther passage mouth centered beyond the chamber in the final RGB crop.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-TINY-CAVE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-TINY-CAVE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-DOWN",
+      "confidence": "high",
+      "background": false,
+      "basis": "Dark stair opening and first descending steps occupy the lower-right region; darkness is confined to the stair, while the cave remains visible.",
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-TINY-CAVE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-TINY-CAVE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "a732ec55c7fdc1bca83f58f5f1b56cb720a59d886df330cc567f7e01e3d67a52",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-WEST",
+        "label": "West",
+        "rect": [
+          0,
+          35,
+          47,
+          72
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Westward passage mouth at the left edge of the final RGB crop."
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-NORTH",
+        "label": "North",
+        "rect": [
+          67,
+          34,
+          45,
+          54
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Separate farther passage mouth centered beyond the chamber in the final RGB crop."
+      },
+      {
+        "id": "h3",
+        "object_id": "EXIT-DOWN",
+        "label": "Down",
+        "rect": [
+          160,
+          67,
+          83,
+          91
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Dark stair opening and first descending steps occupy the lower-right region; darkness is confined to the stair, while the cave remains visible."
+      }
+    ]
+  },
+  "generation": {
+    "asset_key": "room-46-state-1",
+    "room": "TINY-CAVE",
+    "runtime_room": 46,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "image_call": 2,
+    "tool": "imagegen.imagegen",
+    "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-1e4b0056-7776-4a4c-9e03-b74f86d951f9.png",
+    "selected_original": "git:woh-pre-asset-cleanup:assets/source/caves-underground-20261130/originals/room-46-state-1.png",
+    "original_sha256": "3c881a323049f973057afe14e7976dfc36d2235fc55536cdb706d00afeaf8326",
+    "prompt_file": "git:woh-pre-asset-cleanup:assets/source/caves-underground-20261130/prompts/room-46-state-1.md",
+    "prompt_sha256": "782254a3e250e033d65d364f4eb97822c3a68b65833673dde8b2613f702e18e2",
+    "source_spec": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/TINY-CAVE/states/1.json",
+    "reference_roles": [],
+    "status": "approved",
+    "original_dimensions": [
+      1591,
+      988
+    ],
+    "crop_box": [
+      0,
+      0,
+      1590,
+      988
+    ],
+    "rgb_preview_path": "git:woh-pre-asset-cleanup:assets/review/caves-underground-20261130/previews/rgb/room-46-state-1.png",
+    "rgb_preview_sha256": "a732ec55c7fdc1bca83f58f5f1b56cb720a59d886df330cc567f7e01e3d67a52",
+    "rgb_preview_dimensions": [
+      256,
+      159
+    ],
+    "yjk_path": "git:woh-pre-asset-cleanup:assets/source/caves-underground-20261130/kimg/room-46-state-1.img",
+    "yjk_sha256": "cdcce66e92a943dfe1f97517c02e1418eb8ae35c4cc9cf7daff55bcc4bfc65b3",
+    "yjk_preview_path": "git:woh-pre-asset-cleanup:assets/review/caves-underground-20261130/previews/yjk/room-46-state-1.png",
+    "yjk_preview_sha256": "bba9ed45526f5764b94cca2838b68948dff58e87de80c2a57cb64590aecc924c",
+    "yae_path": "git:woh-pre-asset-cleanup:assets/source/caves-underground-20261130/kimg-yae/room-46-state-1.img",
+    "yae_sha256": "cf55c958f5931299415119e7735b4010604ff4b441b9fb32eed38de2ddf3dff0",
+    "yae_preview_path": "git:woh-pre-asset-cleanup:assets/review/caves-underground-20261130/previews/yae/room-46-state-1.png",
+    "yae_preview_sha256": "2c2e60b07f449016ae44844d0c2fb5bb1bf2f8dd2aef81464b13b5a70e26ef20",
+    "encoder": "ZephyrOS tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_options": {
+      "mode": "yjk and yae",
+      "size": "256x159",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/caves-underground-20261130/hotspots/scenes/room-46-state-1.json",
+    "hotspot_sha256": "5a2ea7dd69010dc9b1ab23d65c41b155e2559f8528988f3de40baaa5931ad9b4",
+    "hotspot_binary": "git:woh-pre-asset-cleanup:assets/source/caves-underground-20261130/hotspots/binary/room-46-state-1.wht",
+    "hotspot_binary_sha256": "780734ccd00a5e14518253c90f8bf84443321245aed3397ac57945b49cfbc896"
+  }
+}

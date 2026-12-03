@@ -1,0 +1,38 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-WEST",
+      "label": "West landing",
+      "rect": [
+        179,
+        80,
+        77,
+        78
+      ],
+      "actions": [
+        {
+          "label": "Go west",
+          "command": "west"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-DOWN",
+      "label": "Downstream",
+      "rect": [
+        72,
+        103,
+        103,
+        54
+      ],
+      "actions": [
+        {
+          "label": "Go down",
+          "command": "down"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

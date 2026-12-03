@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 48,
+  "state": 1,
+  "room_name": "IN-STREAM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "a71dcf03922cec957cdcad485fad05484ee51b8ca90d169327f14a8052ac1902",
+      "reference": "a71dcf03922cec957cdcad485fad05484ee51b8ca90d169327f14a8052ac1902",
+      "original": "6a120769bf5635281e9d53ce1bbf56220ee01a1df06b07ec48cd3acd6891b86f",
+      "hotspots": "5e847eaad14c4fdaa50d3e68113896d4460bb17716ebe60214262a4872e940a4",
+      "specification": "8d63f5dbeb08f3c9b1e94d3e1f9f667c8652f1ae17b7ab7f38cd7cadab16d096",
+      "brief": "b809d07e180e2d318cf85ddded54ea52d663a8b8f910481e96a8cbcc629ace69",
+      "provenance": "ce9f501246e3aa5de2e3ca80cdcc9a90590fc08a97ee214daf1a8ab006a77042"
+    }
+  }
+}

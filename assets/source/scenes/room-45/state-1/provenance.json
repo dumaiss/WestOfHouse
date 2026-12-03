@@ -1,0 +1,147 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/caves-next-20261130/originals/room-45-state-1.png",
+      "sha256": "4742bf736c6cde0135fbe83cc8fb8f7ca0ab1c1e3edb290580bc52121a58852d",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/caves-next-20261130/hotspots/scenes/room-45-state-1.json",
+    "sha256": "d8c4ad56b1e0aa3599d1a12ce9828471724753dcde4b03f69f96ee49dea1a040"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/cold-passage.scene.json",
+    "scene_sha256": "87d19c4b13e6d6393c4b7beab5ddb63e7e8311c5083823bb362335044152855d",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/COLD-PASSAGE/states/1.json",
+    "phase1_specification_sha256": "cfcec342fef4c25bc0a97212cf12329c2ac6b7a7aeba5a59ea424ce9ccc221be"
+  },
+  "localization": {
+    "method": "Vision inspection of the final 256x159 RGB previews; exit rectangles estimated directly in those pixels.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/caves-next-20261130/hotspots/observations.json",
+    "observations_sha256": "e6952823c94bd44a61d00067896f0013bd5a8f7e5ed6adad7f69c4597b4a26c0"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-SOUTH",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible south passage in the final crop; source exit is south to MIRROR-ROOM-1.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-COLD-PASSAGE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-COLD-PASSAGE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit; ordinary parser outcome not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "6d360b57666b7382b55fd3b3f566a47e17d80ffa5b7d8b373aadcf37990a9266",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-SOUTH",
+        "label": "South",
+        "rect": [
+          137,
+          23,
+          74,
+          91
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visible south passage in the final crop; source exit is south to MIRROR-ROOM-1."
+      }
+    ],
+    "unresolved": [
+      {
+        "object_id": "EXIT-WEST",
+        "status": "unseen",
+        "detail": "Source exit west leads to SLIDE-ROOM, but the final crop does not identify a separate view for it."
+      }
+    ]
+  },
+  "generation": {
+    "asset_key": "room-45-state-1",
+    "room": "COLD-PASSAGE",
+    "runtime_room": 45,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "operation": "generate",
+    "image_call": 4,
+    "tool": "imagegen.imagegen",
+    "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-226aae39-f202-48f2-933d-0851250ac256.png",
+    "selected_original": "git:woh-pre-asset-cleanup:assets/source/caves-next-20261130/originals/room-45-state-1.png",
+    "original_sha256": "4742bf736c6cde0135fbe83cc8fb8f7ca0ab1c1e3edb290580bc52121a58852d",
+    "original_dimensions": [
+      1591,
+      989
+    ],
+    "prompt_file": "git:woh-pre-asset-cleanup:assets/source/caves-next-20261130/prompts/room-45-state-1.md",
+    "prompt_sha256": "f2b02a928605a822400f18c61987bb2a9c2874db2188c9d4e9a0a0197ee9b5a2",
+    "source_spec": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/COLD-PASSAGE/states/1.json",
+    "source_spec_sha256": "cfcec342fef4c25bc0a97212cf12329c2ac6b7a7aeba5a59ea424ce9ccc221be",
+    "room_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/COLD-PASSAGE/room.json",
+    "room_specification_sha256": "cfa255c9a3813ec18d26c8ba68f4b5149d857fb61a5ea759d2d3154b160117aa",
+    "scene_facts": "git:woh-pre-asset-cleanup:assets/source/scene-facts/cold-passage.scene.json",
+    "scene_facts_sha256": "87d19c4b13e6d6393c4b7beab5ddb63e7e8311c5083823bb362335044152855d",
+    "crop_box": [
+      0,
+      0,
+      1591,
+      988
+    ],
+    "rgb_preview_path": "git:woh-pre-asset-cleanup:assets/review/caves-next-20261130/previews/rgb/room-45-state-1.png",
+    "rgb_preview_sha256": "6d360b57666b7382b55fd3b3f566a47e17d80ffa5b7d8b373aadcf37990a9266",
+    "rgb_preview_dimensions": [
+      256,
+      159
+    ],
+    "yjk_path": "git:woh-pre-asset-cleanup:assets/source/caves-next-20261130/kimg-yjk/room-45-state-1.img",
+    "yjk_sha256": "4d484302a92fb3e00cdb55e40176821ba3168d751cc649da416f0845e1e5e32f",
+    "yjk_preview_path": "git:woh-pre-asset-cleanup:assets/review/caves-next-20261130/previews/yjk/room-45-state-1.png",
+    "yjk_preview_sha256": "c01cf1611cae4b1d6d2a801bff2a2825f5c532c3bc58c9378a173732097183d8",
+    "yae_path": "git:woh-pre-asset-cleanup:assets/source/caves-next-20261130/kimg-yae/room-45-state-1.img",
+    "yae_sha256": "530d4c8fdf0b6d996e1bd74f8f404a2db99f7bd9bbb6e0fc50e6f01305be208d",
+    "yae_preview_path": "git:woh-pre-asset-cleanup:assets/review/caves-next-20261130/previews/yae/room-45-state-1.png",
+    "yae_preview_sha256": "0a4da1df3cb0c44af7680ad82e7df099518aa1d98daf15a261bb06695a5570a2",
+    "encoder": "/home/kitamura/Documents/ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_options": {
+      "mode": [
+        "yjk",
+        "yae"
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    "status": "approved",
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/caves-next-20261130/hotspots/scenes/room-45-state-1.json",
+    "hotspot_binary": "git:woh-pre-asset-cleanup:assets/source/caves-next-20261130/hotspots/binary/room-45-state-1.wht",
+    "hotspot_sha256": "a4313346b741e0bbc4db797885c5c49760763817d20e23c68726e11652235c8d"
+  }
+}

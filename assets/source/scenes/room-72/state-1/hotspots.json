@@ -1,0 +1,74 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "SLIDE",
+      "label": "Ramp",
+      "rect": [
+        1,
+        1,
+        95,
+        154
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine ramp"
+        },
+        {
+          "label": "Climb",
+          "command": "climb ramp"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-NORTH",
+      "label": "Passage",
+      "rect": [
+        144,
+        39,
+        47,
+        77
+      ],
+      "actions": [
+        {
+          "label": "Go north",
+          "command": "north"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "Crawlway",
+      "rect": [
+        204,
+        85,
+        50,
+        39
+      ],
+      "actions": [
+        {
+          "label": "Go south",
+          "command": "south"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "STAIRS",
+      "status": "not_visible",
+      "detail": "The selected cellar illustration does not show stairs leading up; no rectangle is invented."
+    },
+    {
+      "object_id": "TRAP-DOOR",
+      "status": "not_visible",
+      "detail": "The upper trapdoor is outside the illustrated cellar view."
+    },
+    {
+      "object_id": "EXIT-UP",
+      "status": "not_visible",
+      "detail": "The exit up is not depicted; it remains available through normal text input."
+    }
+  ]
+}

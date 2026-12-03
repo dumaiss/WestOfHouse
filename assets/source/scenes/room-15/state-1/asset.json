@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 15,
+  "state": 1,
+  "room_name": "SLIDE-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "e25721c4c8e077327bce9aef9448d5bbd401372d472abe9cc990b5f671de263e",
+      "reference": "e25721c4c8e077327bce9aef9448d5bbd401372d472abe9cc990b5f671de263e",
+      "original": "e82df4a273370e985bbe4211fb3dfac4c413e0ba4d040ea76a21c23cf0df0727",
+      "hotspots": "375cac2a031c65509071a096ec89448faaf7de0c95eaa050afd16e39e39a506b",
+      "specification": "d66e74c0b658d33a6201b96acbc2c9a5b0f6a68e22ac02f491b00a287b5d4783",
+      "brief": "b1376e32b9372e3b5fed535a8cf3294f708cd970e33ca5056858590642120c43",
+      "provenance": "9dbac291cf438a302d92fd3f3b0da1d2d0a38f5d6c90f336e831f5af60b479af"
+    }
+  }
+}

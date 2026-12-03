@@ -1,0 +1,18 @@
+{
+  "schema": "woh_native_asset_v1",
+  "type": "ui",
+  "resource": "WoHTitle.img",
+  "inputs": {
+    "native": "title.img",
+    "original": "original.png"
+  },
+  "recipe": "native",
+  "notes": "Native playback bytes are authoritative. Preserve the original/master; an exact conversion recipe is not established.",
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "native": "2772ae805f4943c2001cb77010ebe3040b801cd13769bd987976b0b5e92f0bae",
+      "original": "f9d804223d03a3c952d401fe4707e60ef9db95d3e348e35d250a25f837d2e6ef"
+    }
+  }
+}

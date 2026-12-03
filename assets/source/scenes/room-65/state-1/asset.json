@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 65,
+  "state": 1,
+  "room_name": "DEAD-END-2",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "c3bd41db745c4559ca6eb76e206712af92e719bf11f1d3a9524d9cce660279e1",
+      "reference": "c3bd41db745c4559ca6eb76e206712af92e719bf11f1d3a9524d9cce660279e1",
+      "original": "349c366f728434c3fd113bee19b40ce8d76e2bcc63cc65e0f9ff76fbf7d26624",
+      "hotspots": "73d4822cdfde28be03a66f393f662ee750edfb1584315cc365ea71bfce8dd28d",
+      "specification": "b0c5a99bc54ad4473702b89402c2b781f2219897c6d7305ca2107c906dcf5ed0",
+      "brief": "fe31472a0176c353b262d27fab2d74b33e13fcf7a19e97b0808b36df0828bcf5",
+      "provenance": "b9112b4ab3af549140a666378183015dc07fe6b860d1d8b02f19f6055e4b7930"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 49,
+  "state": 1,
+  "room_name": "STREAM-VIEW",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "21c779561ce447babc817ab216c9b58aaed12f324feca1dd9ff7e7cb23270c5e",
+      "reference": "21c779561ce447babc817ab216c9b58aaed12f324feca1dd9ff7e7cb23270c5e",
+      "original": "60470732687637d2b197f25261dcfe4d29f6f76739b5641962a8cf7f07073f4e",
+      "hotspots": "f9cb60383d5e77c6dd1297f4107e99cda5c85a0f65e4c58d356e0b9b183e110f",
+      "specification": "b8ae436245e6523dacc38b6d01e8107fa440d168b9edfdd7fecb040a22bc3c7f",
+      "brief": "b684f0a2a833fa58f4bda1ebcf44382b7d9a211cd4297330bf6d8a0fa269306f",
+      "provenance": "9383a7153b4b42984f13c104354e7484c6cb987a57c25078ed8fefa63745d60d"
+    }
+  }
+}

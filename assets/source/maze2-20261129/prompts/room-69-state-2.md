@@ -1,1 +1,0 @@
-Deterministic image operation: create a 1536x1024 RGB image with every pixel set to (0, 0, 0). This represents the user-approved VISIBILITY-DARK state: pure black with no geometry, silhouettes, highlights, light source, eyes or other visible content. No image-generation call.

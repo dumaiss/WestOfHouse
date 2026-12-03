@@ -1,0 +1,48 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "FOREST",
+      "label": "Forest",
+      "rect": [
+        58,
+        16,
+        153,
+        128
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine forest"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-NORTH",
+      "status": "uncertain",
+      "detail": "A forest corridor is visible, but the final image does not establish which visible opening corresponds to this compass direction."
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "status": "uncertain",
+      "detail": "A forest corridor is visible, but the final image does not establish which visible opening corresponds to this compass direction."
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "status": "uncertain",
+      "detail": "A forest corridor is visible, but the final image does not establish which visible opening corresponds to this compass direction."
+    },
+    {
+      "object_id": "SONGBIRD",
+      "status": "not_visible",
+      "detail": "The source songbird is a nearby sound and is not visibly depicted."
+    },
+    {
+      "object_id": "WHITE-HOUSE",
+      "status": "not_visible",
+      "detail": "The white house is not visible in this forest view."
+    }
+  ]
+}

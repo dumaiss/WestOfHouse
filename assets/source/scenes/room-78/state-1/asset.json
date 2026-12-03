@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 78,
+  "state": 1,
+  "room_name": "FOREST-1",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "b6beda2052aaafc6162a51c2c1001961ecd0f06b98c504b095a55f32bcdedfff",
+      "reference": "b6beda2052aaafc6162a51c2c1001961ecd0f06b98c504b095a55f32bcdedfff",
+      "original": "61a3dc765f378b9089240a32fd326631d5250f64f241a7f498bb3a7ced096ab4",
+      "hotspots": "fda8e1bf4b601264ff8532ec5df50537402c711265794790c4586bf0a7e4cdbf",
+      "specification": "e840e6009764bfedaf2e1183497f2178d6aeac6e7e91c5e62309067114484c4d",
+      "brief": "2c5be8e0c8c5e3796afd1e2ac19d188512b7089ddfb983a934e68fe77b076a9f",
+      "provenance": "d8530778beafd84547322fde0fab364a28abcde21b6496ebf198187ee07e7fde"
+    }
+  }
+}

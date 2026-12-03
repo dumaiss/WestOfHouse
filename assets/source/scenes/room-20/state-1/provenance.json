@@ -1,0 +1,229 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/mine-ladder-20261130/originals/room-20-state-1.png",
+      "sha256": "8aba9c559a4bd6ba8c63c514d6769823edc6d3845cc78fe21e37a19ebea977da",
+      "crop_box": [
+        0,
+        3,
+        1587,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/mine-ladder-20261130/hotspots/scenes/room-20-state-1.json",
+    "sha256": "32d9c268a2dd211649cce4f6fe315aa949828d68acc47c0403283836404b11d5"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/ladder-bottom.scene.json",
+    "scene_sha256": "0897df784eeee474ffa453c2750f8f70789a783cdcf720143af2d56efa3a7622",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/LADDER-BOTTOM/states/1.json",
+    "phase1_specification_sha256": "e232ef317b1caf873b8d6f2b238aded9e55c9987112f856deb70fbfddfd68255"
+  },
+  "localization": {
+    "method": "Vision inspection of exact final 256x159 RGB previews; rectangles estimated directly in preview pixels.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/mine-ladder-20261130/hotspots/observations.json",
+    "observations_sha256": "bcb18b03f39c71ebfec6e65ce3bc3b440f935af94f2992fb49925acf49d64ca7"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "LADDER",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible source-listed ladder in the exact final crop.",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-LADDER"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-LADDER"
+          ],
+          "parser_source": {
+            "kind": "source_object_synonyms",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-LADDER"
+          ],
+          "parser_source": {
+            "kind": "source_room_exit",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-WEST",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible west route in the final crop, corresponding to the source exit.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-LADDER-BOTTOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-LADDER-BOTTOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-SOUTH",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible south route in the final crop, corresponding to the source exit.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-LADDER-BOTTOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-LADDER-BOTTOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "a4c92a8686c716f04efb2ea8151974159630e22dac76fb1029138d07086c63d6",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "LADDER",
+        "label": "Ladder",
+        "rect": [
+          189,
+          0,
+          46,
+          101
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visible source-listed ladder in the exact final crop."
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-WEST",
+        "label": "West",
+        "rect": [
+          0,
+          29,
+          63,
+          97
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visible west route in the final crop, corresponding to the source exit."
+      },
+      {
+        "id": "h3",
+        "object_id": "EXIT-SOUTH",
+        "label": "South",
+        "rect": [
+          82,
+          106,
+          80,
+          53
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visible south route in the final crop, corresponding to the source exit."
+      }
+    ],
+    "unresolved": []
+  },
+  "generation": {
+    "asset_key": "room-20-state-1",
+    "room": "LADDER-BOTTOM",
+    "runtime_room": 20,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "tool": "imagegen.imagegen",
+    "operation": "generate",
+    "image_call": 3,
+    "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-c17e6883-85cc-452e-88c4-cf326840dbe3.png",
+    "selected_original": "git:woh-pre-asset-cleanup:assets/source/mine-ladder-20261130/originals/room-20-state-1.png",
+    "original_sha256": "8aba9c559a4bd6ba8c63c514d6769823edc6d3845cc78fe21e37a19ebea977da",
+    "original_dimensions": [
+      1587,
+      991
+    ],
+    "prompt_file": "git:woh-pre-asset-cleanup:assets/source/mine-ladder-20261130/prompts/room-20-state-1.md",
+    "prompt_sha256": "5c0c7d32f38c066b7043367c66410fb0ac38dda36310bb561df3b2dba96a432f",
+    "source_spec": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/LADDER-BOTTOM/states/1.json",
+    "source_spec_sha256": "e232ef317b1caf873b8d6f2b238aded9e55c9987112f856deb70fbfddfd68255",
+    "room_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/LADDER-BOTTOM/room.json",
+    "room_specification_sha256": "fcbc1cb3c310f5f3f42af5762a8beb89ba91cc800b1c6a12c5108b5a37f06219",
+    "scene_facts": "git:woh-pre-asset-cleanup:assets/source/scene-facts/ladder-bottom.scene.json",
+    "scene_facts_sha256": "0897df784eeee474ffa453c2750f8f70789a783cdcf720143af2d56efa3a7622",
+    "crop_box": [
+      0,
+      3,
+      1587,
+      988
+    ],
+    "rgb_preview_path": "git:woh-pre-asset-cleanup:assets/review/mine-ladder-20261130/previews/rgb/room-20-state-1.png",
+    "rgb_preview_sha256": "a4c92a8686c716f04efb2ea8151974159630e22dac76fb1029138d07086c63d6",
+    "rgb_preview_dimensions": [
+      256,
+      159
+    ],
+    "yjk_path": "git:woh-pre-asset-cleanup:assets/source/mine-ladder-20261130/kimg-yjk/room-20-state-1.img",
+    "yjk_sha256": "b4a54222c38183cf9beb063e3f7493cfdc36d1a65913036088878458d6f0c479",
+    "yjk_preview_path": "git:woh-pre-asset-cleanup:assets/review/mine-ladder-20261130/previews/yjk/room-20-state-1.png",
+    "yjk_preview_sha256": "371a7b78935240e019137dcd64faeb1a55b399eff354d19a54bf165dda6c5545",
+    "yae_path": "git:woh-pre-asset-cleanup:assets/source/mine-ladder-20261130/kimg-yae/room-20-state-1.img",
+    "yae_sha256": "58c0a472a2894bd97f01a9d59e221f3bbc395054c3e9658cf28cc4b7bd7ac0e6",
+    "yae_preview_path": "git:woh-pre-asset-cleanup:assets/review/mine-ladder-20261130/previews/yae/room-20-state-1.png",
+    "yae_preview_sha256": "b74c2c0211189e9cf1ac34b127be52b583a86b3b7f4fb11ecd5e5c7cd171e3cd",
+    "encoder": "/home/kitamura/Documents/ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_options": {
+      "mode": [
+        "yjk",
+        "yae"
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    "status": "approved",
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/mine-ladder-20261130/hotspots/scenes/room-20-state-1.json",
+    "hotspot_binary": "git:woh-pre-asset-cleanup:assets/source/mine-ladder-20261130/hotspots/binary/room-20-state-1.wht",
+    "hotspot_sha256": "fe23294fd940a49a7c5446430d17d9b50c772d4c302db0479f2fd475e6cf85f7"
+  }
+}

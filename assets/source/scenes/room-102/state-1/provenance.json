@@ -1,0 +1,260 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/caves-studio-chasm-20261129/originals/room-102-state-1.png",
+      "sha256": "8906ebd60df7bb2c7676e1a32a81a2fa4b1030f78a7c98a9fab13dbf01c590f2",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/caves-studio-chasm-20261129/hotspots/room-102-state-1.json",
+    "sha256": "9d4763c23ff544a7cd2fc5c91647a8a81a6f17402247d1696724f1afb48287a3"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/troll-room.scene.json",
+    "scene_sha256": "dbbfd91385a7b7e3e1f201c6276d2bfef8969befb043c5de35c2ac7aa63bbf78",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/TROLL-ROOM/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e"
+    }
+  },
+  "localization": {
+    "method": "Visual inspection of the final 256x159 RGB preview; rectangles localized directly in final-pixel coordinates.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/hotspots/observations.json",
+    "observations_sha256": "f1e319594a7b06b9a31be7299bd20ac0f08accf9e33571786cb78390b6bfce28"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-WEST",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The forbidding hole on the left side of the final crop is the source-listed west exit; the troll can block it and the parser resolves the command.",
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-TROLL-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-TROLL-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction established by source room exit."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "TROLL",
+      "confidence": "high",
+      "background": false,
+      "basis": "The source-described troll is centered in the room and brandishes a bloody axe.",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-TROLL"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-TROLL"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-EAST",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The passage on the right side of the final crop is the source-listed east exit; the troll blocks it until the parser state permits passage.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-TROLL-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-TROLL-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction established by source room exit."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h4",
+      "object_id": "EXIT-SOUTH",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The foreground passage continues south to the Cellar.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-TROLL-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-TROLL-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction established by source room exit."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "method": "Visual inspection of the final 256x159 RGB preview; rectangles localized directly in final-pixel coordinates.",
+    "image_sha256": "1380b5053468e79dcb913ca0ea38ce02a3c1b3387fb766576fd4f6f95a44ea78",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-WEST",
+        "label": "West",
+        "rect": [
+          0,
+          45,
+          53,
+          89
+        ],
+        "confidence": "medium",
+        "background": false,
+        "rationale": "The forbidding hole on the left side of the final crop is the source-listed west exit; the troll can block it and the parser resolves the command."
+      },
+      {
+        "id": "h2",
+        "object_id": "TROLL",
+        "label": "Troll",
+        "rect": [
+          61,
+          26,
+          126,
+          119
+        ],
+        "confidence": "high",
+        "background": false,
+        "rationale": "The source-described troll is centered in the room and brandishes a bloody axe."
+      },
+      {
+        "id": "h3",
+        "object_id": "EXIT-EAST",
+        "label": "East",
+        "rect": [
+          204,
+          49,
+          52,
+          72
+        ],
+        "confidence": "medium",
+        "background": false,
+        "rationale": "The passage on the right side of the final crop is the source-listed east exit; the troll blocks it until the parser state permits passage."
+      },
+      {
+        "id": "h4",
+        "object_id": "EXIT-SOUTH",
+        "label": "South",
+        "rect": [
+          83,
+          129,
+          92,
+          30
+        ],
+        "confidence": "medium",
+        "background": false,
+        "rationale": "The foreground passage continues south to the Cellar."
+      }
+    ],
+    "unresolved": []
+  },
+  "generation": {
+    "schema": "woh_scene_generation_metadata_v1",
+    "asset_key": "room-102-state-1",
+    "room": "TROLL-ROOM",
+    "runtime_room": 102,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "original": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/originals/room-102-state-1.png",
+    "original_sha256": "8906ebd60df7bb2c7676e1a32a81a2fa4b1030f78a7c98a9fab13dbf01c590f2",
+    "original_size": [
+      1448,
+      1086
+    ],
+    "prompt": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/prompts/room-102-state-1.md",
+    "prompt_sha256": "fd645f2bb4aa3ffea3fb072fc039b12d07a04ab9428a767dc116b3ccf54538a3",
+    "method": "image_gen_builtin",
+    "tool": "image_gen.imagegen",
+    "selected_generation_call": 4,
+    "reference_roles": [],
+    "reference_policy": "CAVES world direction text only; no approved CAVES artwork available.",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "rgb_preview": "git:woh-pre-asset-cleanup:assets/review/caves-studio-chasm-20261129/rgb/room-102-state-1.png",
+    "rgb_sha256": "1380b5053468e79dcb913ca0ea38ce02a3c1b3387fb766576fd4f6f95a44ea78",
+    "kimg": "git:woh-pre-asset-cleanup:assets/build/caves-studio-chasm-20261129/room-102-state-1.img",
+    "kimg_sha256": "f1ba4942d4c06a43e0a54fa8ac9ff63d13980071b522c85f3e52bf0cd8a0cea6",
+    "yae_preview": "git:woh-pre-asset-cleanup:assets/review/caves-studio-chasm-20261129/yae/room-102-state-1.png",
+    "yae_sha256": "8850e59fdbe5e90c0f9c8a479834bef5e968fd8ef59fd3810b22cc7e2e7bfe9e",
+    "conversion": {
+      "encoder": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+      "mode": "yae",
+      "size": [
+        256,
+        159
+      ],
+      "resample": "BOX",
+      "yjk_quality": "optimized"
+    },
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/hotspots/room-102-state-1.json",
+    "hotspot_json_sha256": "9d4763c23ff544a7cd2fc5c91647a8a81a6f17402247d1696724f1afb48287a3",
+    "wht1": "git:woh-pre-asset-cleanup:assets/build/caves-studio-chasm-20261129/room-102-state-1.wht",
+    "wht1_sha256": "551afca614f899e164c53388d7ac4582bb00b086449560f58095116186bfab47",
+    "wht1_bytes": 152,
+    "hotspot_count": 4,
+    "mapping_sha256": "82511297dede3ee7cdee547cb842bd4eb41f8eaf714c0b8515176b7b22c4b54c",
+    "dictionary_sha256": "f57d5b7c43e500b0b55d90f42b432895c370df5b2e7ac702dda38f2ac61ba061",
+    "direction_sha256": "1b1f45028b0f8703ca3c92d297ffcf9cf50b21eabfeb619737790b94b1657045",
+    "story_sha256": "7e949dd546073a122f42b64d46eba279b5974fb055a57549534b72cc09d796c0",
+    "specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/TROLL-ROOM/states/1.json",
+    "specification_sha256": "b1b099bdc4b4a3781d2d738f9c42e0be20bb5306cc534105cca73c033183031e",
+    "phase1_prompt": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/TROLL-ROOM/prompts/1.md",
+    "phase1_prompt_sha256": "d938f94b61d4cd6171b894422fd0a6402e0dd30ec14adfd53e0ae87697d98f77"
+  }
+}

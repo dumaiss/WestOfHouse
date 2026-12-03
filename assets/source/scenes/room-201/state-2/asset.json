@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 201,
+  "state": 2,
+  "room_name": "ATTIC",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "33f78c567cd44635491c7529b025fa4fdc9bffe3ecd3173da64daddf83910aab",
+      "reference": "33f78c567cd44635491c7529b025fa4fdc9bffe3ecd3173da64daddf83910aab",
+      "original": "c29079b5f06b9b7c28e7dfdd4645ba03474824a992b82c540768bea681196af6",
+      "hotspots": "73d4822cdfde28be03a66f393f662ee750edfb1584315cc365ea71bfce8dd28d",
+      "specification": "532fc634a62980aa5fa64f0fd0b497cdd0582f551dc43ac68cb23c5f0006541c",
+      "brief": "02c83d6f6e35569e593d802284c7a27f8c3334f107d635d1bb637bf4ab9b9a09",
+      "provenance": "ae5101747188ed477d5a926d142b72360efea9d474ba83efdcfb0981a0fa37de"
+    }
+  }
+}

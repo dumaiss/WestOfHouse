@@ -1,0 +1,158 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "WHITE-HOUSE",
+      "label": "House",
+      "rect": [
+        35,
+        16,
+        190,
+        138
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine house"
+        }
+      ]
+    },
+    {
+      "object_id": "FOREST",
+      "label": "Forest",
+      "rect": [
+        0,
+        79,
+        33,
+        49
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine forest"
+        }
+      ]
+    },
+    {
+      "object_id": "BOARDED-WINDOW",
+      "label": "Window 1",
+      "rect": [
+        65,
+        51,
+        32,
+        37
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine window"
+        },
+        {
+          "label": "Open",
+          "command": "open window"
+        }
+      ]
+    },
+    {
+      "object_id": "BOARDED-WINDOW",
+      "label": "Window 2",
+      "rect": [
+        116,
+        51,
+        32,
+        37
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine window"
+        },
+        {
+          "label": "Open",
+          "command": "open window"
+        }
+      ]
+    },
+    {
+      "object_id": "BOARDED-WINDOW",
+      "label": "Window 3",
+      "rect": [
+        166,
+        51,
+        32,
+        37
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine window"
+        },
+        {
+          "label": "Open",
+          "command": "open window"
+        }
+      ]
+    },
+    {
+      "object_id": "BOARDED-WINDOW",
+      "label": "Window 4",
+      "rect": [
+        65,
+        94,
+        32,
+        37
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine window"
+        },
+        {
+          "label": "Open",
+          "command": "open window"
+        }
+      ]
+    },
+    {
+      "object_id": "BOARDED-WINDOW",
+      "label": "Window 5",
+      "rect": [
+        116,
+        94,
+        32,
+        37
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine window"
+        },
+        {
+          "label": "Open",
+          "command": "open window"
+        }
+      ]
+    },
+    {
+      "object_id": "BOARDED-WINDOW",
+      "label": "Window 6",
+      "rect": [
+        166,
+        94,
+        32,
+        37
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine window"
+        },
+        {
+          "label": "Open",
+          "command": "open window"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

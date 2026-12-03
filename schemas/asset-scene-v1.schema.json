@@ -1,0 +1,105 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Reviewed scene asset",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "room",
+    "state",
+    "room_name",
+    "recipe",
+    "inputs",
+    "approval"
+  ],
+  "properties": {
+    "schema": {
+      "const": "woh_scene_v1"
+    },
+    "room": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 255
+    },
+    "state": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 255
+    },
+    "room_name": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9?_-]*$"
+    },
+    "recipe": {
+      "const": "scene"
+    },
+    "inputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "image",
+        "reference",
+        "original",
+        "hotspots",
+        "specification",
+        "brief",
+        "provenance"
+      ],
+      "properties": {
+        "image": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "original": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hotspots": {
+          "type": "string",
+          "minLength": 1
+        },
+        "specification": {
+          "type": "string",
+          "minLength": 1
+        },
+        "brief": {
+          "type": "string",
+          "minLength": 1
+        },
+        "provenance": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "approval": {
+      "type": "object",
+      "required": [
+        "reviewer",
+        "sha256"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "reviewer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      }
+    }
+  }
+}

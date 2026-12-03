@@ -1,0 +1,88 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "MAZE-5",
+  "title": "Maze",
+  "runtime_room": 167,
+  "runtime_state": 2,
+  "symbolic_state": "VISIBILITY-DARK",
+  "condition": {
+    "ref": "LIT",
+    "eq": 0
+  },
+  "extracted_states": [],
+  "description_ids": [],
+  "canonical": [],
+  "required_environmental_features": [],
+  "required_visible_objects": [
+    "BONES",
+    "BURNED-OUT-LANTERN",
+    "BAG-OF-COINS",
+    "RUSTY-KNIFE",
+    "KEYS"
+  ],
+  "artistic": {
+    "continuity": [
+      "MAZE"
+    ],
+    "camera": "Low human eye level within a cramped twisting passage.",
+    "composition": "Repeat the shared maze proportions and material treatment without unique decorative navigation clues. Preserve only source-established exits and, where described, the skeleton.",
+    "lighting_palette": "Dim gray-brown stone; broad readable edges with deep corners.",
+    "assumptions": [
+      "Shared passage finish and camera are artistic; all-alike descriptions must stay visually confusable."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "The shared darkness gate hides the room completely. Render every pixel as pure black; show no stone, skeleton, object silhouette, highlight or visible geometry.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [],
+    "artistic": {
+      "continuity": [
+        "MAZE"
+      ],
+      "camera": "Low human eye level within a cramped twisting passage.",
+      "composition": "Repeat the shared maze proportions and material treatment without unique decorative navigation clues. Preserve only source-established exits and, where described, the skeleton.",
+      "lighting_palette": "Dim gray-brown stone; broad readable edges with deep corners.",
+      "assumptions": [
+        "Shared passage finish and camera are artistic; all-alike descriptions must stay visually confusable."
+      ]
+    }
+  },
+  "changes": [],
+  "reference": {
+    "room": "MAZE-5",
+    "runtime_room": 167,
+    "runtime_state": 1,
+    "asset_key": "room-167-state-1",
+    "status": "preferred future Phase 2 reference; no illustration exists yet"
+  },
+  "asset_key": "room-167-state-2",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/maze-5.scene.json",
+    "scene_sha256": "84f63943926f7bbe6ccedaf1e5994546d096df844af1972ceb480feadcb76094",
+    "runtime_source": {
+      "file": "gverbs.zil",
+      "line": 1637,
+      "expression": "(<NOT ,LIT> <TELL \"It is pitch black.\"> <COND (<NOT ,SPRAYED?> <TELL \" You are likely to be eaten by a grue.\">)> <CRLF> % <COND (<==? ,ZORK-NUMBER 3> ' <COND (<EQUAL? ,HERE ,DARK-2> <TELL \"The ground continues to slope upwards away from the lake. You can barely\\ndetect a dim light from the east.\" CR>)>) (T ' <NULL-F>)> <RFALSE>)",
+      "description": "It is pitch black."
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "f1c27981dcbe474bc3c02ca2b418a11ce4e0037df16241be30ae114477d80d99",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "eff355c31fb44c49b9bcdd6ac4eacbe9222f257629c5ade3b092bc348bb3c0af",
+    "story_sha256": "bc75824a76fab3426e1ee124b882b376b0acabfb961a659f9500eb261f33172f"
+  },
+  "unresolved": []
+}

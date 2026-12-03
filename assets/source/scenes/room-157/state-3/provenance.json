@@ -1,0 +1,44 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/machine-room-20261202/originals/machine-dark.png",
+      "sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "crop_box": [
+        0,
+        0,
+        256,
+        159
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/artwork-completion-20261201/hotspots/scenes/room-157-state-3.json",
+    "sha256": "12355afdf93ddf9183e2a0d1091daccf741bb7c3f2ebc0602670b5d72ed5ff00"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/machine-room.scene.json",
+    "scene_sha256": "b6ba126c886351f71e9c4ab05491c42601cc45fc0baba8a7cda698ca5650253d",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/MACHINE-ROOM/states/3.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    }
+  },
+  "localization": {
+    "method": "Reuse the approved final-crop geometry and saved observations; bind positive compiled IDs. The only command correction is PUTTY -> supported GUNK.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/observations.json",
+    "observations_sha256": "5d817406ee3f7e199cbea0aa81c14855a33457a5f058dfed3b4f378396ab718d"
+  },
+  "hotspots": [],
+  "observations": {
+    "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "hotspots": [],
+    "unresolved": [],
+    "reused_from": "git:woh-pre-asset-cleanup:assets/review/machine-room-20261202/hotspots/machine-dark.json",
+    "reused_source_sha256": "7aadb6d2907a79d88ccdce5b5b6972bf982939e53bd676448d5144b84809a889"
+  }
+}

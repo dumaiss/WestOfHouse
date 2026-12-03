@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 190,
+  "state": 1,
+  "room_name": "TREASURE-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "cf44c6d91b49a1693b29108fb4c4d5f662ed8898a1df12f40b4a39fac0ef44bb",
+      "reference": "cf44c6d91b49a1693b29108fb4c4d5f662ed8898a1df12f40b4a39fac0ef44bb",
+      "original": "aa43ecb0e771203d4d546c9c165a11d80ec2cf40967785d774a7a20dfb4f513b",
+      "hotspots": "f2cd84859b6e3fde888b65b784fc5fccf345484690f32904189593f40e028821",
+      "specification": "4bac6ce46c20575f2c221d7341068dff5e16f8e00eaa3c198121f8b3bb904088",
+      "brief": "7fd62133c1235b948fb1c4122ada584a659dfa6e558ce37dc0a150b9120f91ab",
+      "provenance": "49ddad29759a9322eca5f115b1d58cdcac0c7708ce758b358534f706c42dc3cc"
+    }
+  }
+}

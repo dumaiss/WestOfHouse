@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 63,
+  "state": 1,
+  "room_name": "MAZE-7",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "9d410240afda08502623d2b0b334085b7ee70199d4300ebba35757cbc570edde",
+      "reference": "9d410240afda08502623d2b0b334085b7ee70199d4300ebba35757cbc570edde",
+      "original": "f20617f80643e4e9b0d46d6be89f0bad97be782f87f8b04a8e5a2956b8698643",
+      "hotspots": "73d4822cdfde28be03a66f393f662ee750edfb1584315cc365ea71bfce8dd28d",
+      "specification": "47b2eb33fca7a658c63e8c54165040891fc2d626040f01d0f3526683ba53703c",
+      "brief": "943df1bd764c0298ff0567bd65192cd2ad07c71fdc850bb39098b0ef3e0163e3",
+      "provenance": "5a9ade6a77934032302e8a490c720ded7e666138f561236b6b94ddb486e0e03c"
+    }
+  }
+}

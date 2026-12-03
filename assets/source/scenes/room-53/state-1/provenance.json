@@ -1,0 +1,93 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/maze-dark-trio-20261129/originals/room-53-state-1.png",
+      "sha256": "69ba97f666decc1f4f244b0251d22ae1ebe129327dfd6df3e43a27e49d5883ca",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/maze-dark-trio-20261129/hotspots/scenes/room-53-state-1.json",
+    "sha256": "6a29d60dea8f212df6dbace10b12ed52c7923e9d4df56f544e888d67bbc3fa33"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/maze-14.scene.json",
+    "scene_sha256": "995dfe4b2a16c67ee1028ce2fe9038edac4134ee972be244c51f5198a6da6a8d",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/MAZE-14/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/maze-dark-trio-20261129/hotspot-pilot/manifest.json"
+  },
+  "localization": {
+    "method": "Visual review of final 256x159 RGB crops. Directional maze exits remain unlocalized because source directions do not establish camera-facing coordinates; all dark-state hotspots are empty. DEAD-END-3 lit artwork follows the explicit dead-end description; EXIT-NORTH remains an ordinary source-defined movement command but is not localized to a visible opening.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/maze-dark-trio-20261129/hotspot-pilot/observations.json",
+    "observations_sha256": "93f7fc29052f2a2f040853cd410c7f52087c9e9eb74d719d647466f65191e6a2"
+  },
+  "hotspots": [],
+  "observations": {
+    "image_sha256": "2dd7470584193aa63fc83c83260156d95cab771d0708cb3db02298901a7aa256",
+    "hotspots": [],
+    "unresolved": [
+      {
+        "object_id": "EXIT-WEST",
+        "status": "uncertain",
+        "detail": "Source establishes this direction and destination but not its visible opening or mapping to the illustration camera; no directional hotspot is assigned."
+      },
+      {
+        "object_id": "EXIT-NW",
+        "status": "uncertain",
+        "detail": "Source establishes this direction and destination but not its visible opening or mapping to the illustration camera; no directional hotspot is assigned."
+      },
+      {
+        "object_id": "EXIT-NE",
+        "status": "uncertain",
+        "detail": "Source establishes this direction and destination but not its visible opening or mapping to the illustration camera; no directional hotspot is assigned."
+      },
+      {
+        "object_id": "EXIT-SOUTH",
+        "status": "uncertain",
+        "detail": "Source establishes this direction and destination but not its visible opening or mapping to the illustration camera; no directional hotspot is assigned."
+      }
+    ]
+  },
+  "generation": {
+    "room": "MAZE-14",
+    "runtime_room": 53,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-51eaae1b-df38-4379-9e6d-1c46e39647f7.png",
+    "original_path": "git:woh-pre-asset-cleanup:assets/source/maze-dark-trio-20261129/originals/room-53-state-1.png",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "reference": {
+      "path": "git:woh-pre-asset-cleanup:assets/source/maze-corridor-6-8-20261129/originals/room-64-state-1.png",
+      "role": "approved MAZE continuity reference",
+      "sha256": "49a81da68f1a7f0bcd91acff10e659f2134b0ce934cccc8990d378daa4897e14"
+    },
+    "generation_calls": 1,
+    "tool": "built-in image_gen.imagegen",
+    "generation_prompt_file": "git:woh-pre-asset-cleanup:assets/source/maze-dark-trio-20261129/prompts/room-53-state-1.md",
+    "generation_prompt_sha256": "1fd6e116de4eb767dc92619c4d20dd312299285830991b44beb5598abda1858f",
+    "original_sha256": "69ba97f666decc1f4f244b0251d22ae1ebe129327dfd6df3e43a27e49d5883ca",
+    "model_and_seed": "Not exposed by built-in image_gen."
+  }
+}

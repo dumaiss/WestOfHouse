@@ -88,10 +88,10 @@ Passed: four host executables plus 3 app Python tests; resource pipeline 6,
 hotspots 11, art 6, scene extractor 5, state extractor 26. Focused SDK checks:
 KRES 20, TUI 30, placement 16, decoder-only lifecycle 1, source layout 52.
 
-[Summary and measurements](../assets/review/packaging/summary.json),
-[catalog](../assets/review/packaging/resource-index.txt),
-[deployment/maintenance](../assets/README.md), and
-[full review evidence](../assets/review/packaging/) include logs, hashes,
+`git show woh-pre-asset-cleanup:assets/review/packaging/summary.json`,
+`git show woh-pre-asset-cleanup:assets/review/packaging/resource-index.txt`,
+`git show woh-pre-asset-cleanup:assets/README.md`, and
+`git show woh-pre-asset-cleanup:assets/review/packaging/` include logs, hashes,
 placement, screenshots and target captures. Historical embedded-image G0
 acceptance is preserved in `acceptance-data/G0-ACCEPTANCE.md`.
 
@@ -113,5 +113,5 @@ expanded table, the generated lookup retains one image filename per pair and
 forms its validated matching `.wht` name in a bounded 32-byte stack buffer.
 No music behavior or VM cache settings were changed by this integration.
 
-See `assets/review/packaging/approved-white-house.json` for exact bundle hashes.
+See `git show woh-pre-asset-cleanup:assets/review/packaging/approved-white-house.json` for exact bundle hashes.
 No new MAME or real-hardware run was performed for this packaging update.

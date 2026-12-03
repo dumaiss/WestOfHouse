@@ -1,0 +1,28 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "Go south",
+      "rect": [
+        166,
+        45,
+        90,
+        63
+      ],
+      "actions": [
+        {
+          "label": "Go south",
+          "command": "south"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-NORTH",
+      "status": "not_distinguishable",
+      "detail": "A separate northbound route is outside the crop; the visible path is assigned to the explicitly described southern bend."
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/dam-reservoir-upper-20261129/originals/room-40-state-3.png",
+      "sha256": "60fccf048bb48aa9e445b20d6986b7f56ce3b0fb37443c675b5abbd24b0f6762",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/dam-reservoir-upper-20261129/hotspots/scenes/room-40-state-3.json",
+    "sha256": "34e28ee92aaf9c1a8e8a096968519c3de2d071a021e8c84f7f8ce97f8be69c5c"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/deep-canyon.scene.json",
+    "scene_sha256": "e6b04428263f1fd1785f4f69f3ef660443c47ae1093fd3385e316941a37b1cf0",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/DEEP-CANYON/states/3.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-upper-20261129/hotspot-pilot/manifest.json"
+  },
+  "localization": {
+    "method": "Direct vision inspection of each selected original and its actual final 256x159 RGB preview; coordinates are estimates in final preview pixels.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-upper-20261129/hotspots/observations.json",
+    "observations_sha256": "499e0daeb0643f024961a5a23949cd7d7a96fadc1a81b460054d2fd71ee33554"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NW",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The far-left upper mouth and ledge form a separate passage; assigned northwest by the scene route description.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-DEEP-CANYON"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-DEEP-CANYON"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-EAST",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The upper-right mouth is distinct; assigned east by the scene route description.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-DEEP-CANYON"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-DEEP-CANYON"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-SW",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The lower-left ledge passage is distinct from the far-left mouth; assigned southwest by the source routes.",
+      "provenance": {
+        "pointer": "/scene/exits/3",
+        "source_refs": [
+          "SRC-ROOM-DEEP-CANYON"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-DEEP-CANYON"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h4",
+      "object_id": "EXIT-DOWN",
+      "confidence": "high",
+      "background": false,
+      "basis": "The foreground-right descending stair visibly leads down past the canyon edge.",
+      "provenance": {
+        "pointer": "/scene/exits/4",
+        "source_refs": [
+          "SRC-ROOM-DEEP-CANYON"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-DEEP-CANYON"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "198428735a441e4b54dc94715e84af612b1de298c5e33ec957745b59d5d6bdaa",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-NW",
+        "label": "NW",
+        "rect": [
+          18,
+          5,
+          57,
+          42
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The far-left upper mouth and ledge form a separate passage; assigned northwest by the scene route description."
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-EAST",
+        "label": "E",
+        "rect": [
+          212,
+          19,
+          44,
+          58
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The upper-right mouth is distinct; assigned east by the scene route description."
+      },
+      {
+        "id": "h3",
+        "object_id": "EXIT-SW",
+        "label": "SW",
+        "rect": [
+          0,
+          70,
+          48,
+          54
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The lower-left ledge passage is distinct from the far-left mouth; assigned southwest by the source routes."
+      },
+      {
+        "id": "h4",
+        "object_id": "EXIT-DOWN",
+        "label": "DOWN",
+        "rect": [
+          175,
+          106,
+          81,
+          53
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The foreground-right descending stair visibly leads down past the canyon edge."
+      }
+    ],
+    "unresolved": []
+  },
+  "generation": {
+    "tool": "built-in image_gen.imagegen",
+    "recorded_at_utc": "2026-11-29T23:31:37.053935+00:00",
+    "original_tool_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-9d3970cd-10ca-46e9-8342-b165a888693a.png",
+    "model_and_seed": "Not exposed by the built-in tool.",
+    "request": "Use case: precise-object-edit. Image 1 is the selected DEEP-CANYON anchor. Create a separate complete illustration for state LOOK-F8FCD16BBA92 (runtime room 40, state 3). Canonical text says the sound of flowing water can be heard from below. This sound is audible only and establishes no visible source or effect. Make no visual alteration: preserve the anchor's exact canyon geometry, camera, east/northwest/southwest passage mouths, descending stair, materials, lighting, color and crop. Do not add water or sound waves. Return one complete illustration, not a collage.",
+    "request_sha256": "454c18ddec3ba0e13f456ebe10a242d21963658a790a31487d99c70685f8dacb",
+    "references": [
+      {
+        "path": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-upper-20261129/originals/room-40-state-1.png",
+        "role": "edit target; same canyon geometry",
+        "sha256": "2c46ad241ed6bfff587d5d76f8ac3b9ebc788f64af830027608d4a555d86fefb"
+      }
+    ],
+    "source_size": [
+      1448,
+      1086
+    ],
+    "source_sha256": "60fccf048bb48aa9e445b20d6986b7f56ce3b0fb37443c675b5abbd24b0f6762",
+    "generation_call_num": 5
+  }
+}

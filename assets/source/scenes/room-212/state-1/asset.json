@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 212,
+  "state": 1,
+  "room_name": "SOUTH-TEMPLE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "ae7ded8bde7cddcaf0992b8298dc3ec5f0268be47e0c2387a1165c92c5bf0537",
+      "reference": "ae7ded8bde7cddcaf0992b8298dc3ec5f0268be47e0c2387a1165c92c5bf0537",
+      "original": "3a2840e17a5dead152763b19b4e320b1338e779a4ed55e1c74905dc439a74915",
+      "hotspots": "35ce2766aaf8db9a201e067dc1799c7e3b213679a834d33d365b2231fc8c02cb",
+      "specification": "4a20825d9d5b53335d9478c18f802e485e1114af9922d39c7d24d07a0e005557",
+      "brief": "27336c1e50e1c7202b80bb801d780f1fe9576765c2d8ef7839236097b96736ea",
+      "provenance": "52aff91875fa396b519ac7971b4c1e72324a2227a001455651f4047d65ec2b5a"
+    }
+  }
+}

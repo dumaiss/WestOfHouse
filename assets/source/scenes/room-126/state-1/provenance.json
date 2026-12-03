@@ -1,0 +1,164 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/frigid-sandy-cave-20261202/originals/undug.png",
+      "sha256": "679568617684fbaa23224a5c8c5b8bf9e877f5b8277a39b955da4143bf96aa0d",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/artwork-completion-20261201/hotspots/scenes/room-126-state-1.json",
+    "sha256": "f61ad92b864ad98744db053432e05e01a9e48e75a832a9b8af361d79512515c2"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/sandy-cave.scene.json",
+    "scene_sha256": "d47de6e39d02c469c38bf83891b119de9c3f614bf6d4064c7eaeacae291eb5ed",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/SANDY-CAVE/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    }
+  },
+  "localization": {
+    "method": "Reuse the approved final-crop geometry and saved observations; bind positive compiled IDs. The only command correction is PUTTY -> supported GUNK.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/observations.json",
+    "observations_sha256": "5d817406ee3f7e199cbea0aa81c14855a33457a5f058dfed3b4f378396ab718d"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-SW",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The single clear passage mouth is visibly present on the left; the source room has a southwest exit.",
+      "provenance": {
+        "pointer": "/exits/1",
+        "source_refs": [
+          "SRC-ROOM-SANDY-CAVE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-SANDY-CAVE"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 2316
+          },
+          "authority": "Source room exit; direction command was not run through parser."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "SAND",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Visible sand floor and state-specific hole occupy this foreground area.",
+      "provenance": {
+        "pointer": "/objects/SAND",
+        "source_refs": [
+          "SRC-OBJECT-SAND"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-SAND"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 301
+          },
+          "authority": "Source-backed LOOK AT syntax; shovel-dependent digging is omitted from the menu."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "fb58cb6290e18813d377d32653ba5524077f5458ce99541f14ab34d08654001d",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-SW",
+        "label": "Southwest exit",
+        "rect": [
+          0,
+          38,
+          52,
+          78
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The single clear passage mouth is visibly present on the left; the source room has a southwest exit.",
+        "actions": [
+          {
+            "label": "SW",
+            "command": "southwest",
+            "source_refs": [
+              "SRC-ROOM-SANDY-CAVE"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/1dungeon.zil",
+              "line": 2316
+            },
+            "authority": "Source room exit; direction command was not run through parser."
+          }
+        ],
+        "provenance": {
+          "pointer": "/exits/1",
+          "source_refs": [
+            "SRC-ROOM-SANDY-CAVE"
+          ]
+        }
+      },
+      {
+        "id": "h2",
+        "object_id": "SAND",
+        "label": "Sand",
+        "rect": [
+          72,
+          84,
+          166,
+          72
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "Visible sand floor and state-specific hole occupy this foreground area.",
+        "actions": [
+          {
+            "label": "LOOK",
+            "command": "look at sand",
+            "source_refs": [
+              "SRC-OBJECT-SAND"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/gsyntax.zil",
+              "line": 301
+            },
+            "authority": "Source-backed LOOK AT syntax; shovel-dependent digging is omitted from the menu."
+          }
+        ],
+        "provenance": {
+          "pointer": "/objects/SAND",
+          "source_refs": [
+            "SRC-OBJECT-SAND"
+          ]
+        }
+      }
+    ],
+    "unresolved": [],
+    "reused_from": "git:woh-pre-asset-cleanup:assets/review/frigid-sandy-cave-20261202/hotspots/undug.json",
+    "reused_source_sha256": "0d7f34203887c99aa49c2d0bd22871ee09c54f204340e313df41638d58d8deaa"
+  }
+}

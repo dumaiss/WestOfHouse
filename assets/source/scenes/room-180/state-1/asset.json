@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 180,
+  "state": 1,
+  "room_name": "WEST-OF-HOUSE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "44a59b02072c23f28ef42e5ba277fd8e1f4137e5f33ad03744abaf5e09866bc7",
+      "reference": "44a59b02072c23f28ef42e5ba277fd8e1f4137e5f33ad03744abaf5e09866bc7",
+      "original": "30ae0d408cd44cd188af679fd76c0a5a31a840129526a916613cdcef0c34d102",
+      "hotspots": "3a51fa58042fc433b54ee2bac1045e83d66daa5c241db42999760fd9fc5a35db",
+      "specification": "565f71caa9a221cad7060e315408e64759557327be00c9c371186865a86c8b2a",
+      "brief": "d320bee3cbc09ea814b796fea35c2ec9ce5ba479274f1f1072ea01ec83c5e0aa",
+      "provenance": "a3c0068189a3c064e5d8af931d73905089097344eac50e3eb5d0949f91581355"
+    }
+  }
+}

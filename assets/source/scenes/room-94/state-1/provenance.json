@@ -1,0 +1,268 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/caves-studio-chasm-20261129/originals/room-94-state-1.png",
+      "sha256": "d3f8bc65732f331f3822542d942ab55adcfa17b8ed41b5bdb312b142cac96f64",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/caves-studio-chasm-20261129/hotspots/room-94-state-1.json",
+    "sha256": "3efb0d85221c195728dd65f3aa19d200bc77f657be511f54c7463566445837b9"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/studio.scene.json",
+    "scene_sha256": "6e8819afcc82b2a7bbc2d242eace727f277c4e73d3a4b16cab44a32ee35eb8b2",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/STUDIO/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e"
+    }
+  },
+  "localization": {
+    "method": "Visual inspection of the final 256x159 RGB preview; rectangles localized directly in final-pixel coordinates.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/hotspots/observations.json",
+    "observations_sha256": "f1e319594a7b06b9a31be7299bd20ac0f08accf9e33571786cb78390b6bfce28"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "OWNERS-MANUAL",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Small paper attached to the west wall; localized in the final RGB crop.",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-OWNERS-MANUAL"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-OWNERS-MANUAL"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-OWNERS-MANUAL"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 401,
+            "expression": "<SYNTAX READ OBJECT (FIND READBIT) (HELD CARRIED ON-GROUND IN-ROOM TAKE) = V-READ PRE-READ>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-OWNERS-MANUAL"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 469,
+            "expression": "<SYNTAX TAKE OBJECT (FIND TAKEBIT) (ON-GROUND IN-ROOM MANY) = V-TAKE PRE-TAKE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-SOUTH",
+      "confidence": "high",
+      "background": false,
+      "basis": "The open paint-covered door at the south end leads to Gallery.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-STUDIO"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-STUDIO"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction established by source room exit."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "CHIMNEY",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The narrow vertical chimney above the fireplace is distinct in the final crop; the source describes this route as leading up and says it appears climbable.",
+      "provenance": {
+        "pointer": "/scene/objects/1",
+        "source_refs": [
+          "SRC-OBJECT-CHIMNEY",
+          "SRC-ROOM-STUDIO",
+          "SRC-ROUTINE-UP-CHIMNEY-FUNCTION"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-CHIMNEY"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-ROOM-STUDIO",
+            "SRC-ROUTINE-UP-CHIMNEY-FUNCTION"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction established by source room exit."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "method": "Visual inspection of the final 256x159 RGB preview; rectangles localized directly in final-pixel coordinates.",
+    "image_sha256": "97f18882dcb8efb9bf547ee7226de2a9652e505a6fb6f0a0ba64db25a8a62179",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "OWNERS-MANUAL",
+        "label": "Paper",
+        "rect": [
+          27,
+          51,
+          20,
+          25
+        ],
+        "confidence": "medium",
+        "background": false,
+        "rationale": "Small paper attached to the west wall; localized in the final RGB crop."
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-SOUTH",
+        "label": "South",
+        "rect": [
+          85,
+          40,
+          43,
+          97
+        ],
+        "confidence": "high",
+        "background": false,
+        "rationale": "The open paint-covered door at the south end leads to Gallery."
+      },
+      {
+        "id": "h3",
+        "object_id": "CHIMNEY",
+        "label": "Chimney",
+        "rect": [
+          166,
+          0,
+          62,
+          115
+        ],
+        "confidence": "medium",
+        "background": false,
+        "rationale": "The narrow vertical chimney above the fireplace is distinct in the final crop; the source describes this route as leading up and says it appears climbable."
+      }
+    ],
+    "unresolved": []
+  },
+  "generation": {
+    "schema": "woh_scene_generation_metadata_v1",
+    "asset_key": "room-94-state-1",
+    "room": "STUDIO",
+    "runtime_room": 94,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "original": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/originals/room-94-state-1.png",
+    "original_sha256": "d3f8bc65732f331f3822542d942ab55adcfa17b8ed41b5bdb312b142cac96f64",
+    "original_size": [
+      1448,
+      1086
+    ],
+    "prompt": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/prompts/room-94-state-1.md",
+    "prompt_sha256": "b1b5d6a98f0c475baec6654a0d44d514e8e9c3253372f12105082a0beb65eefd",
+    "method": "image_gen_builtin",
+    "tool": "image_gen.imagegen",
+    "selected_generation_call": 2,
+    "reference_roles": [],
+    "reference_policy": "CAVES world direction text only; no approved CAVES artwork available.",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "rgb_preview": "git:woh-pre-asset-cleanup:assets/review/caves-studio-chasm-20261129/rgb/room-94-state-1.png",
+    "rgb_sha256": "97f18882dcb8efb9bf547ee7226de2a9652e505a6fb6f0a0ba64db25a8a62179",
+    "kimg": "git:woh-pre-asset-cleanup:assets/build/caves-studio-chasm-20261129/room-94-state-1.img",
+    "kimg_sha256": "c1417bd5556eab584d6d98eb37345ddf4338b07b44147d9dfd381791b08ed781",
+    "yae_preview": "git:woh-pre-asset-cleanup:assets/review/caves-studio-chasm-20261129/yae/room-94-state-1.png",
+    "yae_sha256": "ff0af6644ba6ffe5fab295732cf6c54c71f5ce1abf9f7f749f5490be524ec187",
+    "conversion": {
+      "encoder": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+      "mode": "yae",
+      "size": [
+        256,
+        159
+      ],
+      "resample": "BOX",
+      "yjk_quality": "optimized"
+    },
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/hotspots/room-94-state-1.json",
+    "hotspot_json_sha256": "3efb0d85221c195728dd65f3aa19d200bc77f657be511f54c7463566445837b9",
+    "wht1": "git:woh-pre-asset-cleanup:assets/build/caves-studio-chasm-20261129/room-94-state-1.wht",
+    "wht1_sha256": "16b837496351e9572428478bf97ddb64697cec6700775e3507d5b1b96beaca83",
+    "wht1_bytes": 186,
+    "hotspot_count": 3,
+    "mapping_sha256": "82511297dede3ee7cdee547cb842bd4eb41f8eaf714c0b8515176b7b22c4b54c",
+    "dictionary_sha256": "f57d5b7c43e500b0b55d90f42b432895c370df5b2e7ac702dda38f2ac61ba061",
+    "direction_sha256": "1b1f45028b0f8703ca3c92d297ffcf9cf50b21eabfeb619737790b94b1657045",
+    "story_sha256": "7e949dd546073a122f42b64d46eba279b5974fb055a57549534b72cc09d796c0",
+    "specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/STUDIO/states/1.json",
+    "specification_sha256": "35f03729d2d13171805c6dbdcba2b01df8ee45500a2512db4abd53c4c7cabb29",
+    "phase1_prompt": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/STUDIO/prompts/1.md",
+    "phase1_prompt_sha256": "a0f5bd9580411fbed47a566a4c244a184f8ec6563f9094f0dbe26c3479fa16ac",
+    "generation_call_history": [
+      {
+        "call": 1,
+        "status": "not_selected",
+        "reason": "Image generated but transfer failed due to a single shell argument exceeding the OS limit."
+      },
+      {
+        "call": 2,
+        "status": "selected"
+      }
+    ]
+  }
+}

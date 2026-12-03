@@ -1,0 +1,133 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "TROPHY-CASE",
+      "label": "Case",
+      "rect": [
+        88,
+        51,
+        90,
+        44
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine case"
+        }
+      ]
+    },
+    {
+      "object_id": "LAMP",
+      "label": "Lantern",
+      "rect": [
+        150,
+        28,
+        23,
+        24
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine lamp"
+        },
+        {
+          "label": "Take",
+          "command": "take lamp"
+        },
+        {
+          "label": "Turn on",
+          "command": "turn on lamp"
+        }
+      ]
+    },
+    {
+      "object_id": "SWORD",
+      "label": "Sword",
+      "rect": [
+        90,
+        16,
+        77,
+        17
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine sword"
+        },
+        {
+          "label": "Take",
+          "command": "take sword"
+        }
+      ]
+    },
+    {
+      "object_id": "WOODEN-DOOR",
+      "label": "Door",
+      "rect": [
+        12,
+        0,
+        60,
+        99
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine lettering"
+        },
+        {
+          "label": "Read",
+          "command": "read lettering"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "label": "Kitchen",
+      "rect": [
+        210,
+        22,
+        46,
+        84
+      ],
+      "actions": [
+        {
+          "label": "Go east",
+          "command": "east"
+        }
+      ]
+    },
+    {
+      "object_id": "RUG",
+      "label": "Rug",
+      "rect": [
+        3,
+        96,
+        247,
+        56
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine rug"
+        },
+        {
+          "label": "Move",
+          "command": "move rug"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "TRAP-DOOR",
+      "status": "concealed",
+      "detail": "The central rug covers the closed trapdoor in this presentation; no hidden hotspot is exposed."
+    },
+    {
+      "object_id": "MAP",
+      "status": "concealed",
+      "detail": "No map appears in this selected room illustration; inventory and treasure contents do not add image keys."
+    }
+  ]
+}

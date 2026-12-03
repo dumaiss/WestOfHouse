@@ -1,0 +1,116 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "KITCHEN",
+  "title": "Kitchen",
+  "runtime_room": 203,
+  "runtime_state": 1,
+  "symbolic_state": "LOOK-6DBE643B0841",
+  "condition": {
+    "ref": "KITCHEN-WINDOW.OPENBIT",
+    "ne": true
+  },
+  "extracted_states": [
+    {
+      "id": "LOOK-STATE-2",
+      "condition": {
+        "op": "source_expression",
+        "expression": "<NOT <OR <FSET? ,KITCHEN-WINDOW ,OPENBIT>>>"
+      },
+      "source_refs": [
+        "SRC-ROOM-KITCHEN",
+        "SRC-ROUTINE-KITCHEN-FCN"
+      ],
+      "method": "equivalent_static_predicate_and_matching_presentation_text"
+    }
+  ],
+  "description_ids": [
+    "M-LOOK-2"
+  ],
+  "canonical": [
+    {
+      "text": "You are in the kitchen of the white house. A table seems to\nhave been used recently for the preparation of food. A passage\nleads to the west and a dark staircase can be seen leading\nupward. A dark chimney leads down and to the east is a small\nwindow which is ",
+      "pointer": "/scene/descriptions/1/text/0",
+      "source_refs": [
+        "SRC-ROOM-KITCHEN",
+        "SRC-ROUTINE-KITCHEN-FCN"
+      ]
+    },
+    {
+      "text": "slightly ajar.",
+      "pointer": "/scene/descriptions/1/text/1",
+      "source_refs": [
+        "SRC-ROOM-KITCHEN",
+        "SRC-ROUTINE-KITCHEN-FCN"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "You are in the kitchen of the white house. A table seems to\nhave been used recently for the preparation of food. A passage\nleads to the west and a dark staircase can be seen leading\nupward. A dark chimney leads down and to the east is a small\nwindow which is ",
+    "slightly ajar."
+  ],
+  "required_visible_objects": [
+    "KITCHEN-TABLE"
+  ],
+  "artistic": {
+    "continuity": [
+      "WHITE-HOUSE"
+    ],
+    "camera": "Stand near the western passage looking diagonally toward the east window.",
+    "composition": "Place the kitchen table, dark upward stair and downward chimney as distinct masses; keep the east window construction identical to the rear exterior.",
+    "lighting_palette": "Cool window daylight where admitted, warm neutral domestic surfaces.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "The kitchen window is slightly ajar.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [
+      "You are in the kitchen of the white house. A table seems to\nhave been used recently for the preparation of food. A passage\nleads to the west and a dark staircase can be seen leading\nupward. A dark chimney leads down and to the east is a small\nwindow which is "
+    ],
+    "artistic": {
+      "continuity": [
+        "WHITE-HOUSE"
+      ],
+      "camera": "Stand near the western passage looking diagonally toward the east window.",
+      "composition": "Place the kitchen table, dark upward stair and downward chimney as distinct masses; keep the east window construction identical to the rear exterior.",
+      "lighting_palette": "Cool window daylight where admitted, warm neutral domestic surfaces.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [
+    "slightly ajar."
+  ],
+  "reference": null,
+  "asset_key": "room-203-state-1",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/kitchen.scene.json",
+    "scene_sha256": "0ac17aef4984969560c5b5624a3303416660938e9e4f0ed66483082ac18f9b38",
+    "runtime_source": {
+      "file": "1actions.zil",
+      "line": 386,
+      "expression": "(<EQUAL? .RARG ,M-LOOK> <TELL \"You are in the kitchen of the white house. A table seems to\\nhave been used recently for the preparation of food. A passage\\nleads to the west and a dark staircase can be seen leading\\nupward. A dark chimney leads down and to the east is a small\\nwindow which is \"> <COND (<FSET? ,KITCHEN-WINDOW ,OPENBIT> <TELL \"open.\" CR>) (T <TELL \"slightly ajar.\" CR>)>)"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+  },
+  "unresolved": []
+}

@@ -1,3 +1,0 @@
-Use case: precise-object-edit
-Asset type: derived state of the same Dam Room illustration.
-Image 1 is the selected closed-gates high-water anchor, room-215-state-8. Change only: Open the lower sluice plates and show rushing water passing through the open outlets downstream. Lower the reservoir to its low state, with the water clearly below its high mark. Turn the green bubble off. Keep the dam crest from overflowing. Preserve the exact camera, crop, dam silhouette, reservoir outline, sluice locations, control panel, bolt, bubble position, paths, scramble, materials, lighting direction and overall palette. No text, invented machinery, added props, or collage. Return one complete independent illustration with all changed features readable at the 256x159 crop.

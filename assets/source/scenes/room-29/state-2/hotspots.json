@@ -1,0 +1,46 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "RAINBOW",
+      "label": "Rainbow",
+      "rect": [
+        0,
+        24,
+        175,
+        70
+      ],
+      "actions": [
+        {
+          "label": "Look",
+          "command": "look under rainbow"
+        },
+        {
+          "label": "Go up",
+          "command": "up"
+        },
+        {
+          "label": "Go west",
+          "command": "west"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-NORTH",
+      "label": "Path",
+      "rect": [
+        188,
+        0,
+        68,
+        57
+      ],
+      "actions": [
+        {
+          "label": "Go north",
+          "command": "north"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

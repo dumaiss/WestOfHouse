@@ -1,0 +1,95 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-NW",
+      "label": "Northwest path",
+      "rect": [
+        0,
+        64,
+        58,
+        55
+      ],
+      "actions": [
+        {
+          "label": "Go NW",
+          "command": "northwest"
+        }
+      ]
+    },
+    {
+      "object_id": "CLIMBABLE-CLIFF",
+      "label": "Cliff",
+      "rect": [
+        45,
+        79,
+        57,
+        73
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine cliff"
+        },
+        {
+          "label": "Climb",
+          "command": "climb down cliff"
+        }
+      ]
+    },
+    {
+      "object_id": "RIVER",
+      "label": "River",
+      "rect": [
+        109,
+        83,
+        147,
+        76
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine river"
+        }
+      ]
+    },
+    {
+      "object_id": "RAINBOW",
+      "label": "Rainbow",
+      "rect": [
+        111,
+        40,
+        25,
+        17
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine rainbow"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "EXIT-EAST",
+      "status": "not_visible",
+      "detail": "The source links east to Rocky Ledge, but no distinct eastbound route is separable in this crop."
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "status": "not_visible",
+      "detail": "Forest is visible but no specific westbound opening or path can be distinguished."
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "status": "not_visible",
+      "detail": "The southward way is blocked in source; no clickable path is shown."
+    },
+    {
+      "object_id": "RAINBOW",
+      "status": "uncertain",
+      "detail": "The rainbow is present but very small and low contrast at 256x159; hotspot confidence is low."
+    }
+  ]
+}

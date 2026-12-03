@@ -1,0 +1,197 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/atlantis-room-20261130/originals/room-187-state-1.png",
+      "sha256": "c45fe02056792f0100774d80e65944b42fbebdbb82ddc754606c5e76b245fb80",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/atlantis-room-20261130/hotspots/scenes/room-187-state-1.json",
+    "sha256": "a23bf8907172618f8908614134d5ef1e48c0e13ed320ac9be381dee2e6ab7b18"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/atlantis-room.scene.json",
+    "scene_sha256": "603ec2968382247a410c8a356fb95e975bd65f7501ca0a06fdff300623706d77",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/ATLANTIS-ROOM/states/1.json",
+    "zil_references": [
+      "1dungeon.zil:1923-1932",
+      "1dungeon.zil:376-385",
+      "gglobals.zil:102-108"
+    ]
+  },
+  "localization": {
+    "method": "Vision inspection of the final 256x159 RGB preview; rectangles estimated directly in those pixels.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/atlantis-room-20261130/hotspots/observations.json",
+    "observations_sha256": "ecff17c4bd62c8dfa88e50f6e22382eb4d894cdb4f3422a6685aff9bcf81511a"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "TRIDENT",
+      "confidence": "high",
+      "background": false,
+      "basis": "The bright three-pronged crystal trident is fully visible on the left foreground shore.",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-TRIDENT"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-TRIDENT"
+          ],
+          "parser_source": {
+            "kind": "source_object_synonyms",
+            "note": "Source-backed noun; ordinary parser response not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-TRIDENT"
+          ],
+          "parser_source": {
+            "kind": "generic_takebit",
+            "note": "Source object has TAKEBIT; parser outcome not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "STAIRS",
+      "confidence": "high",
+      "background": false,
+      "basis": "The only ascending staircase occupies the center rear of the room.",
+      "provenance": {
+        "pointer": "/scene/objects/1",
+        "source_refs": [
+          "SRC-OBJECT-STAIRS"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-STAIRS"
+          ],
+          "parser_source": {
+            "kind": "source_object_synonyms",
+            "note": "Source-backed noun; ordinary parser response not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-ROOM-ATLANTIS-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "89461280c09bfca1f9020a8c0bd11dc8d548b5fd6006742a29b44a4749a6aa2a",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "TRIDENT",
+        "label": "Trident",
+        "rect": [
+          9,
+          93,
+          96,
+          27
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The bright three-pronged crystal trident is fully visible on the left foreground shore."
+      },
+      {
+        "id": "h2",
+        "object_id": "STAIRS",
+        "label": "Stairs",
+        "rect": [
+          119,
+          0,
+          83,
+          96
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The only ascending staircase occupies the center rear of the room."
+      }
+    ],
+    "unresolved": [
+      {
+        "object_id": "EXIT-SOUTH",
+        "status": "unseen",
+        "detail": "Source establishes the south exit, but this viewpoint shows no separately identifiable doorway; ordinary south movement remains available."
+      }
+    ]
+  },
+  "generation": {
+    "asset_key": "room-187-state-1",
+    "room": "ATLANTIS-ROOM",
+    "runtime_room": 187,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "operation": "generate",
+    "image_call": 1,
+    "tool": "imagegen.imagegen",
+    "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-f6c826fc-9b20-4712-8152-13e588a3a211.png",
+    "selected_original": "git:woh-pre-asset-cleanup:assets/source/atlantis-room-20261130/originals/room-187-state-1.png",
+    "original_sha256": "c45fe02056792f0100774d80e65944b42fbebdbb82ddc754606c5e76b245fb80",
+    "prompt_file": "git:woh-pre-asset-cleanup:assets/source/atlantis-room-20261130/prompts/room-187-state-1.md",
+    "prompt_sha256": "e75a2b3b15dc9eba29616506ea736e448848f74b1faeaeeb33c69c43a8c94aa2",
+    "source_spec": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/ATLANTIS-ROOM/states/1.json",
+    "source_phase1_prompt": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/ATLANTIS-ROOM/prompts/1.md",
+    "reference_roles": [],
+    "status": "generated",
+    "original_dimensions": [
+      1591,
+      989
+    ],
+    "crop_box": [
+      0,
+      0,
+      1591,
+      988
+    ],
+    "rgb_preview_path": "git:woh-pre-asset-cleanup:assets/review/atlantis-room-20261130/previews/rgb/room-187-state-1.png",
+    "rgb_preview_sha256": "89461280c09bfca1f9020a8c0bd11dc8d548b5fd6006742a29b44a4749a6aa2a",
+    "rgb_preview_dimensions": [
+      256,
+      159
+    ],
+    "yjk_path": "git:woh-pre-asset-cleanup:assets/source/atlantis-room-20261130/kimg-yjk/room-187-state-1.img",
+    "yjk_sha256": "ab09314a315d704b39a40227ef05b8a5436f5091d212bd3a49318501313b7407",
+    "yjk_preview_path": "git:woh-pre-asset-cleanup:assets/review/atlantis-room-20261130/previews/yjk/room-187-state-1.png",
+    "yjk_preview_sha256": "a1f9479bf9aeee3656d7232b95d54c28699d5e38441a2ee3375813e9ae4c8491",
+    "yae_path": "git:woh-pre-asset-cleanup:assets/source/atlantis-room-20261130/kimg-yae/room-187-state-1.img",
+    "yae_sha256": "c4774965537c488247495be5cf86bf39713632d308bd1930f9aef395ebad18cc",
+    "yae_preview_path": "git:woh-pre-asset-cleanup:assets/review/atlantis-room-20261130/previews/yae/room-187-state-1.png",
+    "yae_preview_sha256": "274458439c1c338300e2fcc25bae16114eb333d598e6fcc6681a6339c7bf3279",
+    "encoder": "ZephyrOS tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_options": {
+      "size": "256x159",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    }
+  }
+}

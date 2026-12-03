@@ -1,0 +1,101 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/caves-studio-chasm-20261129/originals/room-94-state-2.png",
+      "sha256": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/caves-studio-chasm-20261129/hotspots/room-94-state-2.json",
+    "sha256": "94db47f76f7ee9252069b653fd3a9c76375e788e0cc6d64303d494674037019e"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/studio.scene.json",
+    "scene_sha256": "6e8819afcc82b2a7bbc2d242eace727f277c4e73d3a4b16cab44a32ee35eb8b2",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/STUDIO/states/2.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e"
+    }
+  },
+  "localization": {
+    "method": "Visual inspection of the final 256x159 RGB preview; rectangles localized directly in final-pixel coordinates.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/hotspots/observations.json",
+    "observations_sha256": "f1e319594a7b06b9a31be7299bd20ac0f08accf9e33571786cb78390b6bfce28"
+  },
+  "hotspots": [],
+  "observations": {
+    "method": "Visual inspection of the final 256x159 RGB preview; rectangles localized directly in final-pixel coordinates.",
+    "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "hotspots": [],
+    "unresolved": []
+  },
+  "generation": {
+    "schema": "woh_scene_generation_metadata_v1",
+    "asset_key": "room-94-state-2",
+    "room": "STUDIO",
+    "runtime_room": 94,
+    "runtime_state": 2,
+    "symbolic_state": "VISIBILITY-DARK",
+    "original": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/originals/room-94-state-2.png",
+    "original_sha256": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+    "original_size": [
+      1448,
+      1086
+    ],
+    "prompt": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/prompts/room-94-state-2.md",
+    "prompt_sha256": "be891c7d0199a25b2498a7e29e0c3118d22a08f3c2cbbc2154afa209f8291ac5",
+    "method": "deterministic_rgb_black_fill",
+    "tool": null,
+    "selected_generation_call": null,
+    "reference_roles": [],
+    "reference_policy": "CAVES world direction text only; no approved CAVES artwork available.",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "rgb_preview": "git:woh-pre-asset-cleanup:assets/review/caves-studio-chasm-20261129/rgb/room-94-state-2.png",
+    "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "kimg": "git:woh-pre-asset-cleanup:assets/build/caves-studio-chasm-20261129/room-94-state-2.img",
+    "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+    "yae_preview": "git:woh-pre-asset-cleanup:assets/review/caves-studio-chasm-20261129/yae/room-94-state-2.png",
+    "yae_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "conversion": {
+      "encoder": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+      "mode": "yae",
+      "size": [
+        256,
+        159
+      ],
+      "resample": "BOX",
+      "yjk_quality": "optimized"
+    },
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/hotspots/room-94-state-2.json",
+    "hotspot_json_sha256": "94db47f76f7ee9252069b653fd3a9c76375e788e0cc6d64303d494674037019e",
+    "wht1": "git:woh-pre-asset-cleanup:assets/build/caves-studio-chasm-20261129/room-94-state-2.wht",
+    "wht1_sha256": "1ea3be1119a84a15297e3a2900443450ee93ea179dd88ea0500478de593646bc",
+    "wht1_bytes": 48,
+    "hotspot_count": 0,
+    "mapping_sha256": "82511297dede3ee7cdee547cb842bd4eb41f8eaf714c0b8515176b7b22c4b54c",
+    "dictionary_sha256": "f57d5b7c43e500b0b55d90f42b432895c370df5b2e7ac702dda38f2ac61ba061",
+    "direction_sha256": "1b1f45028b0f8703ca3c92d297ffcf9cf50b21eabfeb619737790b94b1657045",
+    "story_sha256": "7e949dd546073a122f42b64d46eba279b5974fb055a57549534b72cc09d796c0",
+    "specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/STUDIO/states/2.json",
+    "specification_sha256": "0cfa7fadef86aef26baafa2f9202b1232dfb4591fa095e39139f66ba39c06cbd",
+    "phase1_prompt": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/STUDIO/prompts/2.md",
+    "phase1_prompt_sha256": "470e85dec864b85e26a59717f293077fb7ecd2b3318c502ab5b38bc45e72d6d6"
+  }
+}

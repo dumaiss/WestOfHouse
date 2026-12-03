@@ -1,0 +1,38 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-SW",
+      "label": "Southwest exit",
+      "rect": [
+        0,
+        38,
+        52,
+        78
+      ],
+      "actions": [
+        {
+          "label": "SW",
+          "command": "southwest"
+        }
+      ]
+    },
+    {
+      "object_id": "SAND",
+      "label": "Sand",
+      "rect": [
+        72,
+        84,
+        166,
+        72
+      ],
+      "actions": [
+        {
+          "label": "LOOK",
+          "command": "look at sand"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

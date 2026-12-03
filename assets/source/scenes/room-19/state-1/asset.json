@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 19,
+  "state": 1,
+  "room_name": "MINE-1",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "22ac88984b23c3d0d6400cad4ba16b0be6db9d8dab0b42457fca31fbbd069384",
+      "reference": "22ac88984b23c3d0d6400cad4ba16b0be6db9d8dab0b42457fca31fbbd069384",
+      "original": "cd4be2efbc319ea8b539fcc63531b2b034cf8e35aa7e8e562e48903adbde33a6",
+      "hotspots": "90c3cef5bb57ef82c3bef5e181e83322f498a9236ca57b0fb257875f13cb3b8e",
+      "specification": "88487ff029c3223c6b5d1a9e1c13f1d3caefc5e8ee8d332865b38c969790f7bb",
+      "brief": "ff4361a82dac69fd37074737522ba128cdfd7b1bb6bdcfb3edf92636d55c5a59",
+      "provenance": "f16cef6d350fdcd1ee68bb0452da43a9662f6887b4a9fedf91a4bee1ce6eca33"
+    }
+  }
+}

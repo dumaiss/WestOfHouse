@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 61,
+  "state": 2,
+  "room_name": "DEAD-END-3",
+  "recipe": "scene",
+  "inputs": {
+    "image": "../../../shared/darkness.png",
+    "reference": "../../../shared/darkness.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "reference": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "original": "bfe16b5f96291adec932ba15577ecdcd9811c327a9900e27840f7b0629bcbb7f",
+      "hotspots": "73d4822cdfde28be03a66f393f662ee750edfb1584315cc365ea71bfce8dd28d",
+      "specification": "76ec2c1a981cb1c09210e0ce8b45f00c3eb72d577675eae3fa713735506e61ba",
+      "brief": "244081f6a9eb7a6e69257e16acfe8948b204246429398d3097f3b9d1e4ebf879",
+      "provenance": "a0e411020b6c36e75a8aa7b1b9950f7850f714246460d775a5025a785a488b18"
+    }
+  }
+}

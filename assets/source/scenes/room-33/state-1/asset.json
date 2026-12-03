@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 33,
+  "state": 1,
+  "room_name": "WHITE-CLIFFS-NORTH",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "17d0ada9451f3211489467d088333521a26eec326df2cb7d7996a989daf65861",
+      "reference": "17d0ada9451f3211489467d088333521a26eec326df2cb7d7996a989daf65861",
+      "original": "3ea7dff60f7eecd7f78358afdd998e4da47b7464872caada6b2697bee5298bfc",
+      "hotspots": "34d0e7cedd2473b6ff1bd7471c8d0f2626a91f7d2a0581f3ba0afadd8140c6d0",
+      "specification": "e3307cbee16cae023884e5e25c4f8e57160dfd779994bed9859e67f60dd8ec31",
+      "brief": "c75631145e617db670173d98e7d1dcc78d3877f3bfda575c920b9559c383a5b6",
+      "provenance": "1bcd62e07ed007e171e56b1c5ee7d15b2d0da1fbbe803879a5a8962e5453e419"
+    }
+  }
+}

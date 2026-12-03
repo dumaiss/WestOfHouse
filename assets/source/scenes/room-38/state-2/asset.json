@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 38,
+  "state": 2,
+  "room_name": "NS-PASSAGE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "../../../shared/darkness.png",
+    "reference": "../../../shared/darkness.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "reference": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "original": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+      "hotspots": "5ea676bab8a5b0d846b12ae0c2fdb5a75f8faf72c08c3ef13550c66c4445e66a",
+      "specification": "bcfa90b791aaefc5cc3ac7a00582d280d2c60ac123422497acef81c8df50134a",
+      "brief": "ea4997c18d38a68277c5451b136540c5baa1a110b5280e0e2940660a05bb8306",
+      "provenance": "a872bf323443d2e53598140829134be104314bc9cbcbd1cbaf9f27d02d9ac87a"
+    }
+  }
+}

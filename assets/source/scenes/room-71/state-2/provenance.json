@@ -1,0 +1,101 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/caves-studio-chasm-20261129/originals/room-71-state-2.png",
+      "sha256": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/caves-studio-chasm-20261129/hotspots/room-71-state-2.json",
+    "sha256": "f39e8e13de37e1b9784ea35e6f65d55b38478dd2b000b8ee22860bcd579404c4"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/east-of-chasm.scene.json",
+    "scene_sha256": "10d71dedda8d12e934e1830f8879c2bb83570e3571909ebff840dd3745855b12",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/EAST-OF-CHASM/states/2.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e"
+    }
+  },
+  "localization": {
+    "method": "Visual inspection of the final 256x159 RGB preview; rectangles localized directly in final-pixel coordinates.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/hotspots/observations.json",
+    "observations_sha256": "f1e319594a7b06b9a31be7299bd20ac0f08accf9e33571786cb78390b6bfce28"
+  },
+  "hotspots": [],
+  "observations": {
+    "method": "Visual inspection of the final 256x159 RGB preview; rectangles localized directly in final-pixel coordinates.",
+    "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "hotspots": [],
+    "unresolved": []
+  },
+  "generation": {
+    "schema": "woh_scene_generation_metadata_v1",
+    "asset_key": "room-71-state-2",
+    "room": "EAST-OF-CHASM",
+    "runtime_room": 71,
+    "runtime_state": 2,
+    "symbolic_state": "VISIBILITY-DARK",
+    "original": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/originals/room-71-state-2.png",
+    "original_sha256": "391d4cd99c102842c0d5ab562da324dc380bb5dd2f26daef3827a4c37180635f",
+    "original_size": [
+      1448,
+      1086
+    ],
+    "prompt": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/prompts/room-71-state-2.md",
+    "prompt_sha256": "caa829de6998a1279fc5ef67f5f22d20f83da592c9982b3a32c33c8cc18f396d",
+    "method": "image_gen_builtin",
+    "tool": "image_gen.imagegen",
+    "selected_generation_call": null,
+    "reference_roles": [],
+    "reference_policy": "CAVES world direction text only; no approved CAVES artwork available.",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "rgb_preview": "git:woh-pre-asset-cleanup:assets/review/caves-studio-chasm-20261129/rgb/room-71-state-2.png",
+    "rgb_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "kimg": "git:woh-pre-asset-cleanup:assets/build/caves-studio-chasm-20261129/room-71-state-2.img",
+    "kimg_sha256": "dcc6d61c90000ca39c67d52c57f2604eb7ea1d38a5f3be8015b73ad2bb1fb143",
+    "yae_preview": "git:woh-pre-asset-cleanup:assets/review/caves-studio-chasm-20261129/yae/room-71-state-2.png",
+    "yae_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "conversion": {
+      "encoder": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+      "mode": "yae",
+      "size": [
+        256,
+        159
+      ],
+      "resample": "BOX",
+      "yjk_quality": "optimized"
+    },
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/hotspots/room-71-state-2.json",
+    "hotspot_json_sha256": "f39e8e13de37e1b9784ea35e6f65d55b38478dd2b000b8ee22860bcd579404c4",
+    "wht1": "git:woh-pre-asset-cleanup:assets/build/caves-studio-chasm-20261129/room-71-state-2.wht",
+    "wht1_sha256": "82228ee20b2a95c0d86739001735317dfa00790d18815dd4af9e2ce714385f9e",
+    "wht1_bytes": 48,
+    "hotspot_count": 0,
+    "mapping_sha256": "82511297dede3ee7cdee547cb842bd4eb41f8eaf714c0b8515176b7b22c4b54c",
+    "dictionary_sha256": "f57d5b7c43e500b0b55d90f42b432895c370df5b2e7ac702dda38f2ac61ba061",
+    "direction_sha256": "1b1f45028b0f8703ca3c92d297ffcf9cf50b21eabfeb619737790b94b1657045",
+    "story_sha256": "7e949dd546073a122f42b64d46eba279b5974fb055a57549534b72cc09d796c0",
+    "specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/EAST-OF-CHASM/states/2.json",
+    "specification_sha256": "5350f4af383bc85fefc7fa18394eeb52e858f74296247dd3fecb60517073703b",
+    "phase1_prompt": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/EAST-OF-CHASM/prompts/2.md",
+    "phase1_prompt_sha256": "2fc2c4e239d410ff59914b12bdef927697212e7046fdbd156c33168b641272b3"
+  }
+}

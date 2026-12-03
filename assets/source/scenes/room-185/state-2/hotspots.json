@@ -1,0 +1,54 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "CYCLOPS",
+      "label": "Cyclops",
+      "rect": [
+        95,
+        31,
+        87,
+        110
+      ],
+      "actions": [
+        {
+          "label": "LOOK",
+          "command": "look at cyclops"
+        }
+      ]
+    },
+    {
+      "object_id": "CYCLOPS-ROOM.NORTHWEST",
+      "label": "Northwest passage",
+      "rect": [
+        18,
+        38,
+        68,
+        80
+      ],
+      "actions": [
+        {
+          "label": "NW",
+          "command": "northwest"
+        }
+      ]
+    },
+    {
+      "object_id": "STAIRS",
+      "label": "Stairs",
+      "rect": [
+        178,
+        0,
+        72,
+        110
+      ],
+      "actions": [
+        {
+          "label": "CLIMB",
+          "command": "climb stairs"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

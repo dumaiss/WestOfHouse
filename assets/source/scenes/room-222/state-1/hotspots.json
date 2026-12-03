@@ -1,0 +1,80 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "BAT",
+      "label": "Bat",
+      "rect": [
+        85,
+        0,
+        69,
+        29
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine bat"
+        }
+      ]
+    },
+    {
+      "object_id": "JADE",
+      "label": "Jade",
+      "rect": [
+        131,
+        119,
+        25,
+        27
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine jade"
+        },
+        {
+          "label": "Take",
+          "command": "take jade"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "South",
+      "rect": [
+        21,
+        39,
+        68,
+        91
+      ],
+      "actions": [
+        {
+          "label": "South",
+          "command": "south"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "label": "East",
+      "rect": [
+        203,
+        27,
+        53,
+        108
+      ],
+      "actions": [
+        {
+          "label": "East",
+          "command": "east"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "BAT",
+      "status": "position_only",
+      "detail": "Bat is visible as an actor; no interaction beyond ordinary examination is localized."
+    }
+  ]
+}

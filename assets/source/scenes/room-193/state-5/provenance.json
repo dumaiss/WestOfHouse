@@ -1,0 +1,567 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/white-house-completion/originals/room-193-state-5.png",
+      "sha256": "1a0ba94af726609b5e0c6442d3a6ee962dba004bddc1f46370b586ec514f577f",
+      "crop_box": [
+        0,
+        145,
+        1448,
+        1044
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/hotspots/scenes/room-193-state-5.json",
+    "sha256": "73870455abe2b76f56aaaaf49ea3c53d64723c497354d2a964020eb8b1fa8622"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/living-room.scene.json",
+    "scene_sha256": "e518fcd24be921e88812a00fc8de160139d12cf957f2b5f3cd95714b38a76040",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/LIVING-ROOM/states/5.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/white-house-completion/manifest.json"
+  },
+  "localization": {
+    "method": "Assistant visual inspection of final RGB crops",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/white-house-completion/observations.json",
+    "observations_sha256": "4eede9b95b5bb8e64e9414ff94cbc2c22a7adeb9fc0ea1368190d15fed3bda90"
+  },
+  "hotspots": [
+    {
+      "object_id": "TROPHY-CASE",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+      "id": "h1",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-TROPHY-CASE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-TROPHY-CASE"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "object_id": "LAMP",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+      "id": "h2",
+      "provenance": {
+        "pointer": "/scene/objects/3",
+        "source_refs": [
+          "SRC-OBJECT-LAMP"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-LAMP"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-LAMP"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 469,
+            "expression": "<SYNTAX TAKE OBJECT (FIND TAKEBIT) (ON-GROUND IN-ROOM MANY) = V-TAKE PRE-TAKE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-LAMP"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 505,
+            "expression": "<SYNTAX TURN OBJECT (FIND TURNBIT) (HELD CARRIED ON-GROUND IN-ROOM) WITH OBJECT (FIND RMUNGBIT) = V-TURN PRE-TURN>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "object_id": "SWORD",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+      "id": "h3",
+      "provenance": {
+        "pointer": "/scene/objects/5",
+        "source_refs": [
+          "SRC-OBJECT-SWORD"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-SWORD"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-SWORD"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 469,
+            "expression": "<SYNTAX TAKE OBJECT (FIND TAKEBIT) (ON-GROUND IN-ROOM MANY) = V-TAKE PRE-TAKE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "object_id": "WOODEN-DOOR",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+      "id": "h4",
+      "provenance": {
+        "pointer": "/scene/objects/4",
+        "source_refs": [
+          "SRC-OBJECT-WOODEN-DOOR"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-WOODEN-DOOR"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-WOODEN-DOOR"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 401,
+            "expression": "<SYNTAX READ OBJECT (FIND READBIT) (HELD CARRIED ON-GROUND IN-ROOM TAKE) = V-READ PRE-READ>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+      "id": "h5",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-LIVING-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "object_id": "RUG",
+      "confidence": "high",
+      "background": true,
+      "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+      "id": "h6",
+      "provenance": {
+        "pointer": "/scene/objects/1",
+        "source_refs": [
+          "SRC-OBJECT-RUG"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-RUG"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-RUG"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 323,
+            "expression": "<SYNTAX MOVE OBJECT (ON-GROUND IN-ROOM) = V-MOVE PRE-MOVE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+      "id": "h7",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-LIVING-ROOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "object_id": "TRAP-DOOR",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+      "id": "h8",
+      "provenance": {
+        "pointer": "/scene/objects/2",
+        "source_refs": [
+          "SRC-OBJECT-TRAP-DOOR"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-TRAP-DOOR"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-TRAP-DOOR"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 140,
+            "expression": "<SYNTAX CLOSE OBJECT (FIND DOORBIT) (HELD CARRIED ON-GROUND IN-ROOM) = V-CLOSE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "object_id": "STAIRS",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+      "id": "h9",
+      "provenance": {
+        "pointer": "/scene/objects/7",
+        "source_refs": [
+          "SRC-OBJECT-STAIRS"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-STAIRS"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "fba4460ee63d1673b775368cfb2602580c6162aceeea13a53d90cdab174019ea",
+    "hotspots": [
+      {
+        "object_id": "TROPHY-CASE",
+        "label": "Case",
+        "rect": [
+          88,
+          51,
+          90,
+          44
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+        "actions": [
+          {
+            "label": "Examine",
+            "command": "examine case"
+          }
+        ]
+      },
+      {
+        "object_id": "LAMP",
+        "label": "Lantern",
+        "rect": [
+          150,
+          28,
+          23,
+          24
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+        "actions": [
+          {
+            "label": "Examine",
+            "command": "examine lamp"
+          },
+          {
+            "label": "Take",
+            "command": "take lamp"
+          },
+          {
+            "label": "Turn on",
+            "command": "turn on lamp"
+          }
+        ]
+      },
+      {
+        "object_id": "SWORD",
+        "label": "Sword",
+        "rect": [
+          90,
+          16,
+          77,
+          17
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+        "actions": [
+          {
+            "label": "Examine",
+            "command": "examine sword"
+          },
+          {
+            "label": "Take",
+            "command": "take sword"
+          }
+        ]
+      },
+      {
+        "object_id": "WOODEN-DOOR",
+        "label": "Door",
+        "rect": [
+          12,
+          0,
+          60,
+          99
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+        "actions": [
+          {
+            "label": "Examine",
+            "command": "examine lettering"
+          },
+          {
+            "label": "Read",
+            "command": "read lettering"
+          }
+        ]
+      },
+      {
+        "object_id": "EXIT-EAST",
+        "label": "Kitchen",
+        "rect": [
+          210,
+          22,
+          46,
+          84
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+        "actions": [
+          {
+            "label": "Go east",
+            "command": "east"
+          }
+        ]
+      },
+      {
+        "object_id": "RUG",
+        "label": "Rug",
+        "rect": [
+          8,
+          95,
+          237,
+          35
+        ],
+        "confidence": "high",
+        "background": true,
+        "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+        "actions": [
+          {
+            "label": "Examine",
+            "command": "examine rug"
+          },
+          {
+            "label": "Move",
+            "command": "move rug"
+          }
+        ]
+      },
+      {
+        "object_id": "EXIT-WEST",
+        "label": "Passage",
+        "rect": [
+          25,
+          34,
+          35,
+          44
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+        "actions": [
+          {
+            "label": "Go west",
+            "command": "west"
+          }
+        ]
+      },
+      {
+        "object_id": "TRAP-DOOR",
+        "label": "Trapdoor",
+        "rect": [
+          70,
+          132,
+          108,
+          27
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+        "actions": [
+          {
+            "label": "Examine",
+            "command": "examine trapdoor"
+          },
+          {
+            "label": "Close",
+            "command": "close trapdoor"
+          }
+        ]
+      },
+      {
+        "object_id": "STAIRS",
+        "label": "Stairs",
+        "rect": [
+          87,
+          143,
+          70,
+          16
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visually localized in the final 256x159 crop; smaller fixture/exit regions take precedence over the rug or door.",
+        "actions": [
+          {
+            "label": "Go down",
+            "command": "down"
+          }
+        ]
+      }
+    ],
+    "unresolved": [
+      {
+        "object_id": "MAP",
+        "status": "concealed",
+        "detail": "No map appears in this selected room illustration; inventory and treasure contents do not add image keys."
+      }
+    ]
+  },
+  "generation": {
+    "tool": "built-in image_gen.imagegen",
+    "output_hint": "Generated images are saved to /home/kitamura/.codex/generated_images/01a1b30b-14e6-77a1-92d7-426c931a35aa as /home/kitamura/.codex/generated_images/01a1b30b-14e6-77a1-92d7-426c931a35aa/exec-066aaa3a-7520-475a-81b6-2d457eb19730.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "references": [
+      "git:woh-pre-asset-cleanup:assets/source/white-house-completion/originals/room-193-state-2.png",
+      "git:woh-pre-asset-cleanup:assets/source/white-house-completion/originals/room-193-state-3.png"
+    ],
+    "operation": "edit",
+    "runtime_room": 193,
+    "runtime_state": 5,
+    "prompt_path": "git:woh-pre-asset-cleanup:assets/source/white-house-completion/prompts/room-193-state-5.md",
+    "prompt_sha256": "cb83c6387dbdc51d4ee8aeb574c1cf4813b45b7a507e0518e0a4138ad9e3dd7c",
+    "source_sha256": "1a0ba94af726609b5e0c6442d3a6ee962dba004bddc1f46370b586ec514f577f",
+    "source_size": [
+      1448,
+      1086
+    ]
+  }
+}

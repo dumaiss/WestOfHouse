@@ -1,0 +1,58 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-NORTH",
+      "label": "North",
+      "rect": [
+        0,
+        54,
+        54,
+        39
+      ],
+      "actions": [
+        {
+          "label": "North",
+          "command": "north"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "South",
+      "rect": [
+        196,
+        53,
+        60,
+        45
+      ],
+      "actions": [
+        {
+          "label": "South",
+          "command": "south"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-UP",
+      "label": "Upstream",
+      "rect": [
+        58,
+        12,
+        39,
+        41
+      ],
+      "actions": [
+        {
+          "label": "Upstream",
+          "command": "up"
+        },
+        {
+          "label": "W",
+          "command": "west"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

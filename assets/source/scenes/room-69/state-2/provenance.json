@@ -1,0 +1,70 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/maze2-20261129/originals/room-69-state-2.png",
+      "sha256": "1d220f95381fe38268992550adc58d11d27acf568f04fbfdaa589e55f19a8594",
+      "crop_box": [
+        0,
+        35,
+        1536,
+        989
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/maze2-20261129/hotspots/scenes/room-69-state-2.json",
+    "sha256": "b5c6c5a191459835eec7a77ea0777c7711bcefc7657b6400b3d3952ec4e02acd"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/maze-2.scene.json",
+    "scene_sha256": "5093f5774ba9e4ffb14773b31211ff104da0f3973fdf361e6b4eb228875581f4",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/MAZE-2/states/2.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/maze2-20261129/hotspot-pilot/manifest.json"
+  },
+  "localization": {
+    "method": "Visual review of final 256x159 RGB crops. MAZE-2 has no source-placed objects. Its two mapped lit exits remain unlocalized because source direction labels do not establish camera-facing coordinates. The conditional down exit has no static destination mapping. Dark-state hotspots are empty.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/maze2-20261129/hotspot-pilot/observations.json",
+    "observations_sha256": "0150ae3935fed062412999b286e38be9f9ba2e06959d8a249039a0f944cda718"
+  },
+  "hotspots": [],
+  "observations": {
+    "image_sha256": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+    "hotspots": [],
+    "unresolved": []
+  },
+  "generation": {
+    "schema": "woh_generation_metadata_v1",
+    "batch": "maze2-20261129",
+    "room": "MAZE-2",
+    "runtime_room": 69,
+    "runtime_state": 2,
+    "symbolic_state": "VISIBILITY-DARK",
+    "asset_key": "room-69-state-2",
+    "operation": "deterministic-black",
+    "selected": true,
+    "original_path": "git:woh-pre-asset-cleanup:assets/source/maze2-20261129/originals/room-69-state-2.png",
+    "original_sha256": "1d220f95381fe38268992550adc58d11d27acf568f04fbfdaa589e55f19a8594",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "prompt_path": "git:woh-pre-asset-cleanup:assets/source/maze2-20261129/prompts/room-69-state-2.md",
+    "prompt_sha256": "a84c42dfe676603d354566a445bfd27e24c71698f61e9d8370326ac8fcc69215",
+    "reference": null,
+    "tool": null
+  }
+}

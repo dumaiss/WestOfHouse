@@ -1,0 +1,16 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [],
+  "unresolved": [
+    {
+      "object_id": "INFLATABLE-BOAT",
+      "status": "uncertain",
+      "detail": "The folded plastic pile is visible near the lower right. It is source-backed room dressing, but the current reviewed hotspot command adapter has no preferred parser noun for INFLATABLE-BOAT; left out of WHT1 pending a menu mapping."
+    },
+    {
+      "object_id": "EXIT-NORTH",
+      "status": "uncertain",
+      "detail": "North/up leads to DAM-ROOM, but the image shows a continuous dam face without a source-established doorway or climb path; no clickable rectangle is assigned."
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/dam-interiors-20261202/originals/dam-lobby.png",
+      "sha256": "8c299a2835ccabe3de92560be3a71dc93136dd113a09a1f5902b0c8b633944ae",
+      "crop_box": [
+        0,
+        0,
+        1591,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/artwork-completion-20261201/hotspots/scenes/room-154-state-1.json",
+    "sha256": "d780394446f0b781d46e55faacae8b171cff0ae9255d1ef8c4f497fe225c7af0"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/dam-lobby.scene.json",
+    "scene_sha256": "66550d9b5514d9256a336d9f8968ed918cbffef57b6092c89cfb3d1cb9a0b996",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/DAM-LOBBY/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    }
+  },
+  "localization": {
+    "method": "Reuse the approved final-crop geometry and saved observations; bind positive compiled IDs. The only command correction is PUTTY -> supported GUNK.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/observations.json",
+    "observations_sha256": "5d817406ee3f7e199cbea0aa81c14855a33457a5f058dfed3b4f378396ab718d"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Distinct visible opening; direction follows the authored visual layout in the selected camera.",
+      "provenance": {
+        "pointer": "/exits",
+        "source_refs": [
+          "SRC-ROOM-DAM-LOBBY"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-DAM-LOBBY"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 2155
+          },
+          "authority": "Source room exit; direction-to-opening mapping is an explicit artistic camera choice."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-EAST",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Distinct visible opening; direction follows the authored visual layout in the selected camera.",
+      "provenance": {
+        "pointer": "/exits",
+        "source_refs": [
+          "SRC-ROOM-DAM-LOBBY"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-DAM-LOBBY"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 2156
+          },
+          "authority": "Source room exit; direction-to-opening mapping is an explicit artistic camera choice."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-SOUTH",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Distinct visible opening; direction follows the authored visual layout in the selected camera.",
+      "provenance": {
+        "pointer": "/exits",
+        "source_refs": [
+          "SRC-ROOM-DAM-LOBBY"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-DAM-LOBBY"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 2154
+          },
+          "authority": "Source room exit; direction-to-opening mapping is an explicit artistic camera choice."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "83b6a2aa1c2270d0fdb98b8f95e57e6479bc97e0bb779c93956945e306159033",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-NORTH",
+        "label": "North doorway",
+        "rect": [
+          48,
+          39,
+          31,
+          65
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "Distinct visible opening; direction follows the authored visual layout in the selected camera.",
+        "actions": [
+          {
+            "label": "NORTH",
+            "command": "north",
+            "source_refs": [
+              "SRC-ROOM-DAM-LOBBY"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/1dungeon.zil",
+              "line": 2155
+            },
+            "authority": "Source room exit; direction-to-opening mapping is an explicit artistic camera choice."
+          }
+        ],
+        "provenance": {
+          "pointer": "/exits",
+          "source_refs": [
+            "SRC-ROOM-DAM-LOBBY"
+          ]
+        }
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-EAST",
+        "label": "East doorway",
+        "rect": [
+          218,
+          39,
+          32,
+          65
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "Distinct visible opening; direction follows the authored visual layout in the selected camera.",
+        "actions": [
+          {
+            "label": "EAST",
+            "command": "east",
+            "source_refs": [
+              "SRC-ROOM-DAM-LOBBY"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/1dungeon.zil",
+              "line": 2156
+            },
+            "authority": "Source room exit; direction-to-opening mapping is an explicit artistic camera choice."
+          }
+        ],
+        "provenance": {
+          "pointer": "/exits",
+          "source_refs": [
+            "SRC-ROOM-DAM-LOBBY"
+          ]
+        }
+      },
+      {
+        "id": "h3",
+        "object_id": "EXIT-SOUTH",
+        "label": "Dam path",
+        "rect": [
+          100,
+          22,
+          86,
+          74
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "Distinct visible opening; direction follows the authored visual layout in the selected camera.",
+        "actions": [
+          {
+            "label": "SOUTH",
+            "command": "south",
+            "source_refs": [
+              "SRC-ROOM-DAM-LOBBY"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/1dungeon.zil",
+              "line": 2154
+            },
+            "authority": "Source room exit; direction-to-opening mapping is an explicit artistic camera choice."
+          }
+        ],
+        "provenance": {
+          "pointer": "/exits",
+          "source_refs": [
+            "SRC-ROOM-DAM-LOBBY"
+          ]
+        }
+      }
+    ],
+    "unresolved": [],
+    "reused_from": "git:woh-pre-asset-cleanup:assets/review/dam-interiors-20261202/hotspots/dam-lobby-initial.json",
+    "reused_source_sha256": "0d64cd1e12a38ec13f9b4eb8bbe608501663f1c833e34c3db109f464d651522f"
+  }
+}

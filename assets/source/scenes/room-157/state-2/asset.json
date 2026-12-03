@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 157,
+  "state": 2,
+  "room_name": "MACHINE-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "8254f3ef45fa6dfd8de062c5abf49a5b15f7f0eca3dead15329bb1f6b689dfba",
+      "reference": "8254f3ef45fa6dfd8de062c5abf49a5b15f7f0eca3dead15329bb1f6b689dfba",
+      "original": "1533b78392073193a3b40a542a1e9aa9f84b2c3a6d4f59cf5d6468ca37e3eb83",
+      "hotspots": "a3d00d91ff25a44a221020399f4a17d7b0089c6ced6e4e0728b0e59765d6cf2c",
+      "specification": "53b411a9d9de6dd5c00b969febd254453d097bd886a36d05de397c486240ac90",
+      "brief": "edcdaece982f198a7fd54ace2a7c94206896e935067b76ffe14938e785746935",
+      "provenance": "a4fe1c5dec9307c957a86df1433c0eb57506ec2bc9fb6fc5724f592f6cc1e747"
+    }
+  }
+}

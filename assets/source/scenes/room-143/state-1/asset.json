@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 143,
+  "state": 1,
+  "room_name": "GRATING-CLEARING",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "147c8af02cb93b31b308e4358fd4259065d28b1dad225671f183a4604df05cb1",
+      "reference": "147c8af02cb93b31b308e4358fd4259065d28b1dad225671f183a4604df05cb1",
+      "original": "a5799e431c821fec482dce94211c3a8485e93e15e38a177314956e4d8cb27ab7",
+      "hotspots": "0b55eba5cd731938f6b7a680b4595cf4be5dd6d8f38fd96f1f887ac6f1c0a700",
+      "specification": "e0ce77a59fda169df31698da57fc4fdb6d929ed3c5164a5baa8d97f63c3abe73",
+      "brief": "6f4af2b9c7980ef8c2479328b30d8289dac0d1d32b8ec3f376113ee09af68b0a",
+      "provenance": "07da8aa61cfa5ad6d1d218dd105f948ea860262d5e017c93d966effb2a942445"
+    }
+  }
+}

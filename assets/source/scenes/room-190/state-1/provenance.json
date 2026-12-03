@@ -1,0 +1,191 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/caves-cyclops-20261129/originals/room-190-state-1.png",
+      "sha256": "aa43ecb0e771203d4d546c9c165a11d80ec2cf40967785d774a7a20dfb4f513b",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/caves-cyclops-20261129/hotspots/json/room-190-state-1.json",
+    "sha256": "4626024ccb9fdc1c2c146195273857f7afab06758dc3861cd20c30190986a86e"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/treasure-room.scene.json",
+    "scene_sha256": "8c502991451c152ce2abbd0f3947eb017dafe76e4324f16878e2944e3a06e735",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "vendor/infocom-zork1/gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/TREASURE-ROOM/states/1.json",
+    "batch_manifest": "git:woh-pre-asset-cleanup:assets/source/caves-cyclops-20261129/manifest.json"
+  },
+  "localization": {
+    "method": "Visual inspection of the final 256x159 RGB preview. Rectangles are direct final-pixel estimates; the YAE preview and scaled hotspot overlays were also inspected.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/caves-cyclops-20261129/hotspots/observations/observations.json",
+    "observations_sha256": "9b5170de0d500b23c9f943e81d3c9be6b8c99fc912d603086b3c97a9e89e3e93"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-DOWN",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The descending stone steps enter from the lower-left foreground and are the clearly visible staircase route down.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-TREASURE-ROOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-TREASURE-ROOM"
+          ],
+          "parser_source": {
+            "kind": "source_exit_direction",
+            "note": "Command is source-grounded in the mapped room exit; the original parser validates and executes it."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "CHALICE",
+      "confidence": "high",
+      "background": false,
+      "basis": "The small engraved silver chalice is visibly isolated on the floor just left of the large foreground-right discarded bag.",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-CHALICE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-CHALICE"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-CHALICE"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 469,
+            "expression": "<SYNTAX TAKE OBJECT (FIND TAKEBIT) (ON-GROUND IN-ROOM MANY) = V-TAKE PRE-TAKE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "cf44c6d91b49a1693b29108fb4c4d5f662ed8898a1df12f40b4a39fac0ef44bb",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-DOWN",
+        "label": "Down",
+        "rect": [
+          0,
+          121,
+          76,
+          38
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The descending stone steps enter from the lower-left foreground and are the clearly visible staircase route down.",
+        "actions": [
+          [
+            "Down",
+            "down"
+          ]
+        ],
+        "pointer": "/scene/exits/1",
+        "refs": [
+          "SRC-ROOM-TREASURE-ROOM"
+        ]
+      },
+      {
+        "id": "h2",
+        "object_id": "CHALICE",
+        "label": "Chalice",
+        "rect": [
+          168,
+          99,
+          29,
+          41
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The small engraved silver chalice is visibly isolated on the floor just left of the large foreground-right discarded bag.",
+        "actions": [
+          [
+            "Examine",
+            "examine chalice"
+          ],
+          [
+            "Take",
+            "take chalice"
+          ]
+        ],
+        "pointer": "/scene/objects/0",
+        "refs": [
+          "SRC-OBJECT-CHALICE"
+        ]
+      }
+    ],
+    "unresolved": [
+      {
+        "object_id": null,
+        "status": "not_visible",
+        "detail": "The scattered discarded bags are visible but are source-described dressing that crumbles at touch, not separate actionable objects in the scene facts; no hotspots are assigned."
+      }
+    ]
+  },
+  "generation": {
+    "schema": "scene_image_generation_metadata_v1",
+    "asset_key": "room-190-state-1",
+    "tool": "image_gen.imagegen",
+    "generation_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-78125b50-de95-4ae6-9dd4-67b0f163e609.png",
+    "original_path": "git:woh-pre-asset-cleanup:assets/source/caves-cyclops-20261129/originals/room-190-state-1.png",
+    "original_sha256": "aa43ecb0e771203d4d546c9c165a11d80ec2cf40967785d774a7a20dfb4f513b",
+    "original_dimensions": [
+      1448,
+      1086
+    ],
+    "prompt_path": "git:woh-pre-asset-cleanup:assets/source/caves-cyclops-20261129/prompts/room-190-state-1.md",
+    "prompt_sha256": "288239a61cc6b6f99c5069d4c582b29b3b6b5435c1c921bcc09183b994c61188",
+    "reference": {
+      "path": "git:woh-pre-asset-cleanup:assets/source/caves-studio-chasm-20261129/originals/room-71-state-1.png",
+      "sha256": "46f936fc67cfa4966c74ebb5e08a6ef24aecfce08d8ec7048194faed9e883ae5",
+      "role": "approved CAVES geology/material and painterly style only"
+    },
+    "input_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/TREASURE-ROOM/states/1.json",
+    "runtime_pair": {
+      "room": 190,
+      "state": 1,
+      "symbolic_state": "INITIAL"
+    },
+    "generated_at": "2026-11-29",
+    "call_index": 3
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/white-cliffs-20261129/originals/room-32-state-1.png",
+      "sha256": "8c59fe98f6051ed9126cc89fc0744c6cd7da9f1712d84417e110c40e4240af18",
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/white-cliffs-20261129/hotspots/scenes/room-32-state-1.json",
+    "sha256": "2f0f2a6f216d2f885b34ecef84aa36bbea1eca9f32b308a1e35ea99488a09776"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/white-cliffs-south.scene.json",
+    "scene_sha256": "8ef939cd8ac2191bc45e8b0ccb8e1e724c2badc47fe9adbd388c70cf85910f65",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/WHITE-CLIFFS-SOUTH/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/white-cliffs-20261129/hotspot-pilot/manifest.json"
+  },
+  "localization": {
+    "method": "Vision inspection of final 256x159 RGB previews; rectangles estimated directly at native size. Direction-to-screen mapping is an artistic interpretation; source provides direction and destination.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/white-cliffs-20261129/hotspots/observations.json",
+    "observations_sha256": "005ca74e51bd3ea0ff09371a14029a23a88ee0851aa09f512944e98d416557c5"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Narrow beach strip recedes north into the distance; source maps north to WHITE-CLIFFS-NORTH.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-WHITE-CLIFFS-SOUTH"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-WHITE-CLIFFS-SOUTH"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "c9f298927deb1f241188740a098b3d86c23c224c2c38ffac0b136433721b638e",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-NORTH",
+        "label": "N",
+        "rect": [
+          112,
+          68,
+          48,
+          30
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "Narrow beach strip recedes north into the distance; source maps north to WHITE-CLIFFS-NORTH."
+      }
+    ],
+    "unresolved": []
+  },
+  "generation": {
+    "schema": "woh_scene_image_generation_metadata_v1",
+    "asset_key": "room-32-state-1",
+    "runtime_room": 32,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "tool": "built-in image_gen.imagegen",
+    "tool_output": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-c0549c05-2f51-4573-bde1-600e96895296.png",
+    "selected": true,
+    "crop_box": [
+      0,
+      2,
+      1589,
+      988
+    ],
+    "source_dimensions": [
+      1589,
+      990
+    ],
+    "rgb_dimensions": [
+      256,
+      159
+    ],
+    "generation_prompt": "git:woh-pre-asset-cleanup:assets/source/white-cliffs-20261129/prompts/room-32-state-1.md",
+    "generation_prompt_sha256": "7bea900d46b9fe6c3629b40267fb632f6ceb678a4a0cdc4ed616680dc1046e9e",
+    "source_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/WHITE-CLIFFS-SOUTH/states/1.json",
+    "source_specification_sha256": "cd39ef01b815ead5f9418640ebf7484d0744eb20c16ec57b85d00bbe10ed161d",
+    "reference_path": "git:woh-pre-asset-cleanup:assets/source/frigid-river-shores-20261129/originals/room-30-state-1.png",
+    "reference_sha256": "8cdd6d889ad644dc8f7c31030803bd4d56bef6bcd76c68a3f30a51211445ff00",
+    "reference_role": "approved Frigid River cliff/beach/water palette and materials only",
+    "original_sha256": "8c59fe98f6051ed9126cc89fc0744c6cd7da9f1712d84417e110c40e4240af18",
+    "rgb_preview": "git:woh-pre-asset-cleanup:assets/review/white-cliffs-20261129/previews/rgb/room-32-state-1.png",
+    "rgb_sha256": "c9f298927deb1f241188740a098b3d86c23c224c2c38ffac0b136433721b638e",
+    "yjk": "git:woh-pre-asset-cleanup:assets/source/white-cliffs-20261129/kimg/room-32-state-1.img",
+    "yjk_sha256": "639e62bee62d4f9e8ee503dbc518f3076a896039b4d150909bbd04ececfee4d7",
+    "yjk_preview": "git:woh-pre-asset-cleanup:assets/review/white-cliffs-20261129/previews/yjk/room-32-state-1.png",
+    "yjk_preview_sha256": "4c17b5ee17079c51a63e3eaf452fccf1b34e364697d76569c8f998b401f20f5b",
+    "yae_img": "git:woh-pre-asset-cleanup:assets/source/white-cliffs-20261129/kimg-yae/room-32-state-1.img",
+    "yae_sha256": "b6d8197b52ee8e47efb089da997aae0187d423b5b8589bac8c8c95cf037cceea",
+    "yae_preview": "git:woh-pre-asset-cleanup:assets/review/white-cliffs-20261129/previews/yae/room-32-state-1.png",
+    "yae_preview_sha256": "18e3e484fe17f1825e9902ec0454907b8be8316181ffebcb75cfca134bf158f3",
+    "encoder": "../ZephyrOS/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "settings": {
+      "target": [
+        256,
+        159
+      ],
+      "crop_box": [
+        0,
+        2,
+        1589,
+        988
+      ],
+      "resample": "box",
+      "yjk_quality": "optimized",
+      "yjk_mode": 2,
+      "yae_mode": 3
+    },
+    "generation_call_num": null,
+    "generation_call_status": "selected"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "TWISTING-PASSAGE",
+  "title": "Twisting Passage",
+  "runtime_room": 42,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "condition": true,
+  "extracted_states": [
+    {
+      "id": "INITIAL",
+      "condition": {
+        "op": "true"
+      },
+      "source_refs": [
+        "SRC-ROOM-TWISTING-PASSAGE"
+      ],
+      "method": "equivalent_static_predicate_and_matching_presentation_text"
+    }
+  ],
+  "description_ids": [
+    "LDESC"
+  ],
+  "canonical": [
+    {
+      "text": "This is a winding passage. It seems that there are only exits\non the east and north.",
+      "pointer": "/scene/descriptions/0/text/0",
+      "source_refs": [
+        "SRC-ROOM-TWISTING-PASSAGE"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "This is a winding passage. It seems that there are only exits\non the east and north."
+  ],
+  "required_visible_objects": [],
+  "artistic": {
+    "continuity": [
+      "CAVES"
+    ],
+    "camera": "Look diagonally toward the bend between east and north openings.",
+    "composition": "Use the winding wall geometry as the main silhouette and preserve the small number of established openings.",
+    "lighting_palette": "Cool rock, low fill and deep turns.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Depict the complete room presentation described above.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [
+      "This is a winding passage. It seems that there are only exits\non the east and north."
+    ],
+    "artistic": {
+      "continuity": [
+        "CAVES"
+      ],
+      "camera": "Look diagonally toward the bend between east and north openings.",
+      "composition": "Use the winding wall geometry as the main silhouette and preserve the small number of established openings.",
+      "lighting_palette": "Cool rock, low fill and deep turns.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [],
+  "reference": null,
+  "asset_key": "room-42-state-1",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/twisting-passage.scene.json",
+    "scene_sha256": "7af9649d7fc00bca2cfc76acfe4ca5a5d6464b8cca50f9ff66e07cb63791a09d",
+    "runtime_source": {
+      "file": "1dungeon.zil",
+      "line": 1913,
+      "expression": "<ROOM TWISTING-PASSAGE (IN ROOMS) (LDESC \"This is a winding passage. It seems that there are only exits\\non the east and north.\") (DESC \"Twisting Passage\") (NORTH TO MIRROR-ROOM-1) (EAST TO SMALL-CAVE) (FLAGS RLANDBIT)>"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+  },
+  "unresolved": []
+}

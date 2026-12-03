@@ -1,0 +1,99 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "GALLERY",
+  "title": "Gallery",
+  "runtime_room": 148,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "condition": true,
+  "extracted_states": [
+    {
+      "id": "INITIAL",
+      "condition": {
+        "op": "true"
+      },
+      "source_refs": [
+        "SRC-ROOM-GALLERY"
+      ],
+      "method": "equivalent_static_predicate_and_matching_presentation_text"
+    }
+  ],
+  "description_ids": [
+    "LDESC"
+  ],
+  "canonical": [
+    {
+      "text": "This is an art gallery. Most of the paintings have been stolen by\nvandals with exceptional taste. The vandals left through either the\nnorth or west exits.",
+      "pointer": "/scene/descriptions/0/text/0",
+      "source_refs": [
+        "SRC-ROOM-GALLERY"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "This is an art gallery. Most of the paintings have been stolen by\nvandals with exceptional taste. The vandals left through either the\nnorth or west exits."
+  ],
+  "required_visible_objects": [
+    "PAINTING"
+  ],
+  "artistic": {
+    "continuity": [
+      "CAVES"
+    ],
+    "camera": "View across the former gallery between the north and west exits.",
+    "composition": "Show broad gallery wall spaces; the source-listed remaining painting provides the main focal object. Do not invent a collection of replacement artworks.",
+    "lighting_palette": "Cool quiet wall tones and low neutral fill.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Depict the complete room presentation described above.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [
+      "This is an art gallery. Most of the paintings have been stolen by\nvandals with exceptional taste. The vandals left through either the\nnorth or west exits."
+    ],
+    "artistic": {
+      "continuity": [
+        "CAVES"
+      ],
+      "camera": "View across the former gallery between the north and west exits.",
+      "composition": "Show broad gallery wall spaces; the source-listed remaining painting provides the main focal object. Do not invent a collection of replacement artworks.",
+      "lighting_palette": "Cool quiet wall tones and low neutral fill.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [],
+  "reference": null,
+  "asset_key": "room-148-state-1",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/gallery.scene.json",
+    "scene_sha256": "19e77d66209e88a92844bcc884044020bc509bbabb48971dfbd995b1dcf23e9d",
+    "runtime_source": {
+      "file": "1dungeon.zil",
+      "line": 1507,
+      "expression": "<ROOM GALLERY (IN ROOMS) (LDESC \"This is an art gallery. Most of the paintings have been stolen by\\nvandals with exceptional taste. The vandals left through either the\\nnorth or west exits.\") (DESC \"Gallery\") (WEST TO EAST-OF-CHASM) (NORTH TO STUDIO) (FLAGS RLANDBIT ONBIT)>"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+  },
+  "unresolved": []
+}

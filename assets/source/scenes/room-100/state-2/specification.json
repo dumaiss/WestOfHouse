@@ -1,0 +1,109 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "RESERVOIR",
+  "title": "Reservoir",
+  "runtime_room": 100,
+  "runtime_state": 2,
+  "symbolic_state": "LOOK-EB9A6FD9C313",
+  "condition": {
+    "ref": "LOW-TIDE",
+    "eq": false
+  },
+  "extracted_states": [
+    {
+      "id": "LOOK-STATE-2",
+      "condition": {
+        "op": "source_expression",
+        "expression": "<NOT <OR ,LOW-TIDE>>"
+      },
+      "source_refs": [
+        "SRC-ROOM-RESERVOIR",
+        "SRC-ROUTINE-RESERVOIR-FCN"
+      ],
+      "method": "equivalent_static_predicate_and_matching_presentation_text"
+    }
+  ],
+  "description_ids": [
+    "M-LOOK-2"
+  ],
+  "canonical": [
+    {
+      "text": "You are on the lake. Beaches can be seen north and south.\nUpstream a small stream enters the lake through a narrow cleft\nin the rocks. The dam can be seen downstream.",
+      "pointer": "/scene/descriptions/1/text/0",
+      "source_refs": [
+        "SRC-ROOM-RESERVOIR",
+        "SRC-ROUTINE-RESERVOIR-FCN"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "You are on the lake. Beaches can be seen north and south.\nUpstream a small stream enters the lake through a narrow cleft\nin the rocks. The dam can be seen downstream."
+  ],
+  "required_visible_objects": [],
+  "artistic": {
+    "continuity": [
+      "DAM-RESERVOIR"
+    ],
+    "camera": "View from near water or mud level along the basin's north-south extent.",
+    "composition": "Show north and south banks and source-stated upstream rock cleft/downstream dam only in descriptions that establish them; keep the same basin shape for lake and mud variants.",
+    "lighting_palette": "Muted teal water or broad brown mud under consistent cool light.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Show the lake, beaches north and south, upstream rock cleft and downstream dam.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [],
+    "artistic": {
+      "continuity": [
+        "DAM-RESERVOIR"
+      ],
+      "camera": "View from near water or mud level along the basin's north-south extent.",
+      "composition": "Show north and south banks and source-stated upstream rock cleft/downstream dam only in descriptions that establish them; keep the same basin shape for lake and mud variants.",
+      "lighting_palette": "Muted teal water or broad brown mud under consistent cool light.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [
+    "You are on the lake. Beaches can be seen north and south.\nUpstream a small stream enters the lake through a narrow cleft\nin the rocks. The dam can be seen downstream."
+  ],
+  "reference": {
+    "room": "RESERVOIR",
+    "runtime_room": 100,
+    "runtime_state": 1,
+    "asset_key": "room-100-state-1",
+    "status": "preferred future Phase 2 reference; no illustration exists yet"
+  },
+  "asset_key": "room-100-state-2",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/reservoir.scene.json",
+    "scene_sha256": "9e6ed14c2122d116d67f7c5a7281bc94e2f7cbf24d258679193d28dbc4c08ab6",
+    "runtime_source": {
+      "file": "1actions.zil",
+      "line": 1452,
+      "expression": "(<EQUAL? .RARG ,M-LOOK> <COND (,LOW-TIDE <TELL \"You are on what used to be a large lake, but which is now a large\\nmud pile. There are \\\"shores\\\" to the north and south.\">) (T <TELL \"You are on the lake. Beaches can be seen north and south.\\nUpstream a small stream enters the lake through a narrow cleft\\nin the rocks. The dam can be seen downstream.\">)> <CRLF>)"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+  },
+  "unresolved": []
+}

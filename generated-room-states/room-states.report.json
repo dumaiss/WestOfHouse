@@ -678,7 +678,7 @@
         }
       ],
       "reviewed_projection": {
-        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "handoff": "tools/room-state-extractor/reviewed_rooms.py",
         "source_hashes": {
           "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
           "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
@@ -754,7 +754,7 @@
         }
       ],
       "reviewed_projection": {
-        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "handoff": "tools/room-state-extractor/reviewed_rooms.py",
         "source_hashes": {
           "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
           "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
@@ -2194,7 +2194,7 @@
         }
       ],
       "reviewed_projection": {
-        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "handoff": "tools/room-state-extractor/reviewed_rooms.py",
         "source_hashes": {
           "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
           "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
@@ -2973,7 +2973,7 @@
         }
       ],
       "reviewed_projection": {
-        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "handoff": "tools/room-state-extractor/reviewed_rooms.py",
         "source_hashes": {
           "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
           "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
@@ -3255,7 +3255,7 @@
         }
       ],
       "reviewed_projection": {
-        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "handoff": "tools/room-state-extractor/reviewed_rooms.py",
         "source_hashes": {
           "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
           "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
@@ -5074,7 +5074,7 @@
         }
       ],
       "reviewed_projection": {
-        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "handoff": "tools/room-state-extractor/reviewed_rooms.py",
         "source_hashes": {
           "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
           "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
@@ -5299,7 +5299,7 @@
         }
       ],
       "reviewed_projection": {
-        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "handoff": "tools/room-state-extractor/reviewed_rooms.py",
         "source_hashes": {
           "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
           "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
@@ -5594,7 +5594,7 @@
         }
       ],
       "reviewed_projection": {
-        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "handoff": "tools/room-state-extractor/reviewed_rooms.py",
         "source_hashes": {
           "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
           "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
@@ -6021,7 +6021,7 @@
         }
       ],
       "reviewed_projection": {
-        "handoff": "tools/scene-images/automation/blocked-room-resolutions.json",
+        "handoff": "tools/room-state-extractor/reviewed_rooms.py",
         "source_hashes": {
           "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
           "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",

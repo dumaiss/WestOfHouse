@@ -1,0 +1,22 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-EAST",
+      "label": "East landing",
+      "rect": [
+        169,
+        74,
+        87,
+        84
+      ],
+      "actions": [
+        {
+          "label": "Go east",
+          "command": "east"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

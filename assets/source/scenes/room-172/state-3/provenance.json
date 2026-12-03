@@ -1,0 +1,225 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/dam-reservoir-levels-20261130/originals/room-172-state-3.png",
+      "sha256": "afbb0b815472a56159521e0362b125093fb0b6b52e3d81a637f589033f60c2d2",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/dam-reservoir-levels-20261130/hotspots/scenes/room-172-state-3.json",
+    "sha256": "3eeb8a41e627ce354bf86c4b037e14cb9462b4f58cc9ef4d357f4d9b40fefe83"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/reservoir-north.scene.json",
+    "scene_sha256": "d90b836551af1e42c479eb7300cd34c7d8dc6f0266682a31975431de82760a4f",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "vendor/infocom-zork1/gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "vendor/infocom-zork1/gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/RESERVOIR-NORTH/states/3.json"
+  },
+  "localization": {
+    "method": "Vision inspection of selected original and actual final 256x159 RGB preview.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-levels-20261130/hotspots/observations.json"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "confidence": "high",
+      "background": false,
+      "basis": "Slimy stairway leading north is visible at upper left.",
+      "provenance": {
+        "pointer": "/scene/exits",
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-NORTH"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-RESERVOIR-NORTH"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "PUMP",
+      "confidence": "high",
+      "background": false,
+      "basis": "Small hand-held pump lies beside the stair.",
+      "provenance": {
+        "pointer": "/scene/objects",
+        "source_refs": [
+          "SRC-OBJECT-PUMP"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-PUMP"
+          ],
+          "parser_source": {
+            "kind": "source_object_verb"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-PUMP"
+          ],
+          "parser_source": {
+            "kind": "source_object_verb"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-SOUTH",
+      "confidence": "high",
+      "background": false,
+      "basis": "Very wide stream spreads across the southern basin; source allows the southern exit in LOW-TIDE.",
+      "provenance": {
+        "pointer": "/scene/exits",
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-NORTH"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-RESERVOIR-NORTH"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "e770b597a6183f0a39fe14d247498bef5faa39cd0faa81d0c3c10eb584d3ffa3",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-NORTH",
+        "label": "North",
+        "rect": [
+          0,
+          0,
+          48,
+          63
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Slimy stairway leading north is visible at upper left."
+      },
+      {
+        "id": "h2",
+        "object_id": "PUMP",
+        "label": "Pump",
+        "rect": [
+          83,
+          47,
+          24,
+          34
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Small hand-held pump lies beside the stair."
+      },
+      {
+        "id": "h3",
+        "object_id": "EXIT-SOUTH",
+        "label": "South",
+        "rect": [
+          0,
+          84,
+          256,
+          75
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Very wide stream spreads across the southern basin; source allows the southern exit in LOW-TIDE."
+      }
+    ]
+  },
+  "generation": {
+    "asset_key": "room-172-state-3",
+    "room": "RESERVOIR-NORTH",
+    "runtime_room": 172,
+    "runtime_state": 3,
+    "symbolic_state": "LOOK-AF3761505961",
+    "operation": "precise-object-edit",
+    "image_call": 6,
+    "tool": "imagegen.imagegen",
+    "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-01b0ee06-0995-4876-9b3f-3db6d4ca57e5.png",
+    "selected_original": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-levels-20261130/originals/room-172-state-3.png",
+    "original_sha256": "afbb0b815472a56159521e0362b125093fb0b6b52e3d81a637f589033f60c2d2",
+    "prompt_file": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-levels-20261130/prompts/room-172-state-3.md",
+    "prompt_sha256": "a938fe7d4e7b6223126a88d9e7425a5e979b2646f4f86da5a596f67b2dbba4d0",
+    "source_spec": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/RESERVOIR-NORTH/states/3.json",
+    "source_phase1_prompt": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/RESERVOIR-NORTH/prompts/3.md",
+    "reference_roles": [
+      {
+        "path": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-levels-20261130/originals/room-172-state-2.png",
+        "role": "edit target; broaden the stream only"
+      }
+    ],
+    "edit_target": "room-172-state-2",
+    "status": "approved",
+    "original_dimensions": [
+      1448,
+      1086
+    ],
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "rgb_preview_path": "git:woh-pre-asset-cleanup:assets/review/dam-reservoir-levels-20261130/previews/rgb/room-172-state-3.png",
+    "rgb_preview_sha256": "e770b597a6183f0a39fe14d247498bef5faa39cd0faa81d0c3c10eb584d3ffa3",
+    "rgb_preview_dimensions": [
+      256,
+      159
+    ],
+    "yjk_path": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-levels-20261130/kimg-yjk/room-172-state-3.img",
+    "yjk_sha256": "f623c182e699f8028965455130e1f85bfdc447927e98237008a0ce7d9bab787f",
+    "yjk_preview_path": "git:woh-pre-asset-cleanup:assets/review/dam-reservoir-levels-20261130/previews/yjk/room-172-state-3.png",
+    "yjk_preview_sha256": "7e43b65acad956f7dba7dbb890a9270355ec4d7b6c1bac1b7a323a135c709f1b",
+    "yae_path": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-levels-20261130/kimg-yae/room-172-state-3.img",
+    "yae_sha256": "c37297d8cdde5341294d3d7f8db57b5ec91345dbf3b466497ddce0cfd15a6995",
+    "yae_preview_path": "git:woh-pre-asset-cleanup:assets/review/dam-reservoir-levels-20261130/previews/yae/room-172-state-3.png",
+    "yae_preview_sha256": "ad9904522ffd9b1e5cc5c81b57f22b2fb74bbcf463990bd531f981a854796432",
+    "encoder": "ZephyrOS tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_options": {
+      "size": "256x159",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-levels-20261130/hotspots/scenes/room-172-state-3.json",
+    "hotspot_sha256": "3eeb8a41e627ce354bf86c4b037e14cb9462b4f58cc9ef4d357f4d9b40fefe83",
+    "hotspot_binary": "git:woh-pre-asset-cleanup:assets/source/dam-reservoir-levels-20261130/hotspots/binary/room-172-state-3.wht",
+    "hotspot_binary_sha256": "5aafb383bdd9212bc82269b7c43cf6b2f3b497411f7b515f3872ae1ee743a9c8"
+  }
+}

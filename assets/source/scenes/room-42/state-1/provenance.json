@@ -1,0 +1,180 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/caves-next-20261130/originals/room-42-state-1.png",
+      "sha256": "346f6c59bd2a3abcd253768c99c3e7d8631b58e632120c39d5458576917ee2e8",
+      "crop_box": [
+        0,
+        0,
+        1590,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/caves-next-20261130/hotspots/scenes/room-42-state-1.json",
+    "sha256": "91a834f3411ef3b1fbbaf3d75b84b3559786f49590c92da12abef19d22628a47"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/twisting-passage.scene.json",
+    "scene_sha256": "7af9649d7fc00bca2cfc76acfe4ca5a5d6464b8cca50f9ff66e07cb63791a09d",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/TWISTING-PASSAGE/states/1.json",
+    "phase1_specification_sha256": "3c77f3023e556926370a96a907c22ff542991e75cc4012c6e774d18f443f5711"
+  },
+  "localization": {
+    "method": "Vision inspection of the final 256x159 RGB previews; exit rectangles estimated directly in those pixels.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/caves-next-20261130/hotspots/observations.json",
+    "observations_sha256": "e6952823c94bd44a61d00067896f0013bd5a8f7e5ed6adad7f69c4597b4a26c0"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible north passage in the final crop; source exit is north to MIRROR-ROOM-1.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-TWISTING-PASSAGE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-TWISTING-PASSAGE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit; ordinary parser outcome not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-EAST",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible east passage in the final crop; source exit is east to SMALL-CAVE.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-TWISTING-PASSAGE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-TWISTING-PASSAGE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit; ordinary parser outcome not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "fb56ec352b8bdcdbff01630a21c919b5483bc10d9e3c652c000f41478e26cbbd",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-NORTH",
+        "label": "North",
+        "rect": [
+          0,
+          17,
+          67,
+          109
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visible north passage in the final crop; source exit is north to MIRROR-ROOM-1."
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-EAST",
+        "label": "East",
+        "rect": [
+          177,
+          17,
+          79,
+          108
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visible east passage in the final crop; source exit is east to SMALL-CAVE."
+      }
+    ],
+    "unresolved": []
+  },
+  "generation": {
+    "asset_key": "room-42-state-1",
+    "room": "TWISTING-PASSAGE",
+    "runtime_room": 42,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "operation": "generate",
+    "image_call": 3,
+    "tool": "imagegen.imagegen",
+    "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-37ebebf4-6984-471c-a283-8826bc41fbc0.png",
+    "selected_original": "git:woh-pre-asset-cleanup:assets/source/caves-next-20261130/originals/room-42-state-1.png",
+    "original_sha256": "346f6c59bd2a3abcd253768c99c3e7d8631b58e632120c39d5458576917ee2e8",
+    "original_dimensions": [
+      1591,
+      988
+    ],
+    "prompt_file": "git:woh-pre-asset-cleanup:assets/source/caves-next-20261130/prompts/room-42-state-1.md",
+    "prompt_sha256": "617ac8ede8dd58a88ed467c890d78c493eb7655d20b7fe4e632b15be2beac117",
+    "source_spec": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/TWISTING-PASSAGE/states/1.json",
+    "source_spec_sha256": "3c77f3023e556926370a96a907c22ff542991e75cc4012c6e774d18f443f5711",
+    "room_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/TWISTING-PASSAGE/room.json",
+    "room_specification_sha256": "dc1b8e938e6f4d765b87842d1ad2121791e24840ff735918e8cfbbc31dacf951",
+    "scene_facts": "git:woh-pre-asset-cleanup:assets/source/scene-facts/twisting-passage.scene.json",
+    "scene_facts_sha256": "7af9649d7fc00bca2cfc76acfe4ca5a5d6464b8cca50f9ff66e07cb63791a09d",
+    "crop_box": [
+      0,
+      0,
+      1590,
+      988
+    ],
+    "rgb_preview_path": "git:woh-pre-asset-cleanup:assets/review/caves-next-20261130/previews/rgb/room-42-state-1.png",
+    "rgb_preview_sha256": "fb56ec352b8bdcdbff01630a21c919b5483bc10d9e3c652c000f41478e26cbbd",
+    "rgb_preview_dimensions": [
+      256,
+      159
+    ],
+    "yjk_path": "git:woh-pre-asset-cleanup:assets/source/caves-next-20261130/kimg-yjk/room-42-state-1.img",
+    "yjk_sha256": "aebebd6a444fade33dbca12cee1ade41e7c2a050fc3291d555b25c627cd5e119",
+    "yjk_preview_path": "git:woh-pre-asset-cleanup:assets/review/caves-next-20261130/previews/yjk/room-42-state-1.png",
+    "yjk_preview_sha256": "b55cd81c6479e42ddc26f70bec01ea856ca6ca9733cbb1f58f240990aeda2b63",
+    "yae_path": "git:woh-pre-asset-cleanup:assets/source/caves-next-20261130/kimg-yae/room-42-state-1.img",
+    "yae_sha256": "3e447a669e8622d04f6517141430e837638ae5c37e8c0528e5d1067ef51e4c6d",
+    "yae_preview_path": "git:woh-pre-asset-cleanup:assets/review/caves-next-20261130/previews/yae/room-42-state-1.png",
+    "yae_preview_sha256": "156ef2cc945264f20712c04cf7ed0c902556dfe839f527a95f0cd5eaaee2cf87",
+    "encoder": "/home/kitamura/Documents/ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_options": {
+      "mode": [
+        "yjk",
+        "yae"
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    "status": "approved",
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/caves-next-20261130/hotspots/scenes/room-42-state-1.json",
+    "hotspot_binary": "git:woh-pre-asset-cleanup:assets/source/caves-next-20261130/hotspots/binary/room-42-state-1.wht",
+    "hotspot_sha256": "30485e3be72da7551fcf0ab4b8b3dee00cc947f58422665ce023fcd41303becd"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 220,
+  "state": 1,
+  "room_name": "NORTH-TEMPLE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "dba959704418d8ba57678a949051975030b3fc70ede773a8349c7a72d15e110b",
+      "reference": "dba959704418d8ba57678a949051975030b3fc70ede773a8349c7a72d15e110b",
+      "original": "d57622e17ace1c6a611f45bdb14365e9ebb681ac9050480e21eac3433471474a",
+      "hotspots": "9c20179d490885c7599f83d15af377ec0be2ae18f632fa989ddbd403e44fd597",
+      "specification": "ce2beccbd8576f0a8f31fd88f248783ded004b8adc59c0153e53a6feadb4555d",
+      "brief": "5d11ceea60a27a93937ea5ca9abfbd374de1ec1e4d81a761b9231c7097dffbf3",
+      "provenance": "332e4831a8c95d3445bfc9ad0eef26b1884641461305b73fc23dd507b773aaaa"
+    }
+  }
+}

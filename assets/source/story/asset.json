@@ -1,0 +1,8 @@
+{
+  "schema": "woh_story_asset_v1",
+  "resource": "zork1.z3",
+  "source": "libzvm/build/ZORK1.Z3",
+  "bindings": "libzvm/build/ZORK1.WOH",
+  "states": "generated-zil/woh-state-ids.json",
+  "symbols": "build/state-reporting/instrumented/zork1_data.zap"
+}

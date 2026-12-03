@@ -1,0 +1,48 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "RAINBOW",
+      "label": "Rainbow",
+      "rect": [
+        100,
+        0,
+        150,
+        74
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine rainbow"
+        },
+        {
+          "label": "Look",
+          "command": "look under rainbow"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-SW",
+      "label": "SW path",
+      "rect": [
+        0,
+        73,
+        87,
+        84
+      ],
+      "actions": [
+        {
+          "label": "Go SW",
+          "command": "southwest"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "object_id": "POT-OF-GOLD",
+      "status": "not_visible",
+      "detail": "The object is source-marked INVISIBLE in this INITIAL state; it is intentionally omitted."
+    }
+  ]
+}

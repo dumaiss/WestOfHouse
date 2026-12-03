@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 232,
+  "state": 1,
+  "room_name": "ENTRANCE-TO-HADES",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "616971408b43499983d81ed05694d9fb3258c7f452e4e6976b517493b13cc2a2",
+      "reference": "616971408b43499983d81ed05694d9fb3258c7f452e4e6976b517493b13cc2a2",
+      "original": "320ca37ae69af7b13a1d066caef228de2b6fa75dd077bed1df26038183cc1b45",
+      "hotspots": "bc3d87e66e5c3b5a6a99115ed5da651decdb04ac23e5d42e83945bc30bf8aa29",
+      "specification": "3e9ba9b227df280635eb8c191d2364d800cc2d4d15ac4173226740aa6999f744",
+      "brief": "4fda6eaf308c4a86f9776a06684cf67be498d5607fd44891e01d3713a9c69260",
+      "provenance": "6f6da3dc7d12c641cd6155d8ba553d892a375efd484c1f1d8b42227a64a35fe2"
+    }
+  }
+}

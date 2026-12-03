@@ -1,0 +1,66 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "OWNERS-MANUAL",
+      "label": "Paper",
+      "rect": [
+        27,
+        51,
+        20,
+        25
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine paper"
+        },
+        {
+          "label": "Read",
+          "command": "read manual"
+        },
+        {
+          "label": "Take",
+          "command": "take paper"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "South",
+      "rect": [
+        85,
+        40,
+        43,
+        97
+      ],
+      "actions": [
+        {
+          "label": "South",
+          "command": "south"
+        }
+      ]
+    },
+    {
+      "object_id": "CHIMNEY",
+      "label": "Chimney",
+      "rect": [
+        166,
+        0,
+        62,
+        115
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine chimney"
+        },
+        {
+          "label": "Up",
+          "command": "up"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

@@ -30,9 +30,9 @@ def check(directory, sdk):
     for name,key in [('scene-initial','room-180-state-1'),
                      ('scene-window-open','room-79-state-2'),
                      ('scene-window-closed','room-79-state-1')]:
-        expected=(ROOT/'assets/runtime/scenes'/(key+'.img')).read_bytes()[16:]
+        expected=(ROOT/'build/assets/runtime/scenes'/(key+'.img')).read_bytes()[16:]
         assert pixels(name)==expected, 'Archived scene differs: '+key
-    assert pixels('title')==(ROOT/'assets/runtime/ui/WoHTitle.img').read_bytes()[16:], 'Title payload differs'
+    assert pixels('title')==(ROOT/'build/assets/runtime/ui/WoHTitle.img').read_bytes()[16:], 'Title payload differs'
     host = ROOT/'app/build/host'
     host.mkdir(parents=True,exist_ok=True)
     library = host/'libzvm-reference.so'
@@ -40,7 +40,7 @@ def check(directory, sdk):
                '-I'+str(ROOT/'libzvm/tests/host/include'),'-I'+str(sdk/'include/abi'),
                '-I'+str(ROOT/'libzvm/include'),'-o',str(library)]
     subprocess.run(command+[str(p) for p in sorted((ROOT/'libzvm/src').glob('*.c'))],check=True)
-    vm = NarrativeVM(library,ROOT/'assets/runtime/story/zork1.z3')
+    vm = NarrativeVM(library,ROOT/'build/assets/runtime/story/zork1.z3')
     sequence = [None,'look','open mailbox','inventory','north','east','open window',
                 'close window','xyzzy','score','quit','y']
     rows = [list(map(int,line.split('\t')[:11])) for line in (directory/'interface.tsv').read_text().splitlines()]

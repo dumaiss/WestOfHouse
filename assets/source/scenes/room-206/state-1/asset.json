@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 206,
+  "state": 1,
+  "room_name": "TIMBER-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "7e2764fbbe438c0434e5300e42ada3cb6a9509a828daed8c62eb3d2051647cde",
+      "reference": "7e2764fbbe438c0434e5300e42ada3cb6a9509a828daed8c62eb3d2051647cde",
+      "original": "79bc27e3e166d066bb277c1c5b704e4509028ba52dce710ed5e208fa866cb539",
+      "hotspots": "6aad8a8cc3c5cbbf061b225ddea292f70b6ec5cacd6d96216c58383c76af19db",
+      "specification": "5b805795b0387edff0511a46cd2086c1fa88c11cb52fe7a981d1d3abe677f1b8",
+      "brief": "a9a1219910152dbfb23a641aefdb4673af2adecec0620d166a5d065ddffb1a61",
+      "provenance": "45a75783f25d76f84ce1cd6822225793b209d1335c5b629f8748065cdd3d51c2"
+    }
+  }
+}

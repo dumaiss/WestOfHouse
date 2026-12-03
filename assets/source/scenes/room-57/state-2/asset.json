@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 57,
+  "state": 2,
+  "room_name": "GRATING-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "3a845fceaa1703383c386456cd2554b240a6d92b1e2cd6ded921ad1ff77e3a22",
+      "reference": "3a845fceaa1703383c386456cd2554b240a6d92b1e2cd6ded921ad1ff77e3a22",
+      "original": "58eb51ea947fe1f3d7d43130817ea44961c969c4354259229052f4da7e2489be",
+      "hotspots": "ecc7370df988e90a2eb06942b63d204f4a816b59304269e91fd14db2e6a7d7c9",
+      "specification": "3af1aafbc8948c1db5d34eef7ce14478ff239c8be2c484ea8d0f22a6edcbeb01",
+      "brief": "9efce4a62b162f3f84208ed8994f32834a0a526966246601ae5493349d75b1cf",
+      "provenance": "10799399796e3b8a31fa2362b2832a1f50d40258d933828e619220c18d608dfd"
+    }
+  }
+}

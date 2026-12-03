@@ -1,0 +1,54 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-NORTH",
+      "label": "North Temple",
+      "rect": [
+        96,
+        24,
+        64,
+        74
+      ],
+      "actions": [
+        {
+          "label": "NORTH",
+          "command": "north"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-DOWN",
+      "label": "Floor hole",
+      "rect": [
+        216,
+        110,
+        34,
+        43
+      ],
+      "actions": [
+        {
+          "label": "DOWN",
+          "command": "down"
+        }
+      ]
+    },
+    {
+      "object_id": "ALTAR",
+      "label": "Altar",
+      "rect": [
+        52,
+        100,
+        150,
+        54
+      ],
+      "actions": [
+        {
+          "label": "LOOK",
+          "command": "look at altar"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

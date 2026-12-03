@@ -1,0 +1,92 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/maze-corridor-6-8-20261129/originals/room-63-state-1.png",
+      "sha256": "f20617f80643e4e9b0d46d6be89f0bad97be782f87f8b04a8e5a2956b8698643",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/maze-corridor-6-8-20261129/hotspots/room-63-state-1.json",
+    "sha256": "6deaac7b0eba2804cbc1a216f97c04cc7eb334a53c77613d225c01a56f8a4c50"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/maze-7.scene.json",
+    "scene_sha256": "116507322028bc93dc03cb0722a1e0d8898fc9632fcf953c39031284837ab220",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/MAZE-7/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/maze-corridor-6-8-20261129/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    }
+  },
+  "localization": {
+    "method": "Visual inspection of final 256x159 RGB crop; no direction-to-opening mapping inferred.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/maze-corridor-6-8-20261129/hotspots/observations.json",
+    "observations_sha256": "b0bc430e9c068baccf78d64ef2b8c5dd5443c450463b44dd9999ba9e926c028e"
+  },
+  "hotspots": [],
+  "observations": {
+    "origin": "git:woh-pre-asset-cleanup:assets/source/maze-corridor-6-8-20261129/hotspots/observations.json"
+  },
+  "generation": {
+    "schema": "scene_image_generation_metadata_v1",
+    "batch": "maze-corridor-6-8-20261129",
+    "room": "MAZE-7",
+    "runtime_room": 63,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "asset_key": "room-63-state-1",
+    "tool": "built-in image_gen.imagegen",
+    "mode": "generate",
+    "prompt": "git:woh-pre-asset-cleanup:assets/source/maze-corridor-6-8-20261129/prompts/room-63-state-1.md",
+    "prompt_sha256": "4ae1de39c661871e065ae791b8a0f00509c65900528f36503a08725f97105f74",
+    "crop_box": [
+      0,
+      93,
+      1448,
+      992
+    ],
+    "source_dimensions": [
+      1448,
+      1086
+    ],
+    "selected_original_sha256": "f20617f80643e4e9b0d46d6be89f0bad97be782f87f8b04a8e5a2956b8698643",
+    "rgb_sha256": "9d410240afda08502623d2b0b334085b7ee70199d4300ebba35757cbc570edde",
+    "yae_sha256": "3d34c78b64b604c5292d6fe5cbb84ec283259ae019dba72ed8eb24c9e3583e53",
+    "kimg": "git:woh-pre-asset-cleanup:assets/build/maze-corridor-6-8-20261129/room-63-state-1.img",
+    "kimg_sha256": "ace783ff63c56fd000bec6119c1b78e6a34a6c5c98471462f3c986cbbaa8875a",
+    "encoder": "/home/kitamura/Documents/ZephyrOS/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_settings": {
+      "mode": "yae",
+      "size": [
+        256,
+        159
+      ],
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    "references": [
+      {
+        "path": "git:woh-pre-asset-cleanup:assets/source/maze-maze-next-20261129/originals/room-68-state-1.png",
+        "sha256": "72ea5fbb69da620ab313888a9d7d01f48bc22da3056d15ceb1430d0719f7aa69",
+        "role": "accepted maze stone/palette/painterly-light reference"
+      }
+    ],
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/maze-corridor-6-8-20261129/hotspots/room-63-state-1.json",
+    "hotspot_json_sha256": "6deaac7b0eba2804cbc1a216f97c04cc7eb334a53c77613d225c01a56f8a4c50",
+    "wht": "git:woh-pre-asset-cleanup:assets/build/maze-corridor-6-8-20261129/room-63-state-1.wht",
+    "wht_sha256": "2e79d4856380b028943b75a307b88c408e206848acd49a3dc0f91e12f47fb00f",
+    "image_generation_call": 2
+  }
+}

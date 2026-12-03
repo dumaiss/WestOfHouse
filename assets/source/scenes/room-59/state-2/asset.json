@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 59,
+  "state": 2,
+  "room_name": "MAZE-10",
+  "recipe": "scene",
+  "inputs": {
+    "image": "../../../shared/darkness.png",
+    "reference": "../../../shared/darkness.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "reference": "fc25718c2639936e4ea4eda637a2bbde8c02eae5ee9a1cb14b862dadf896ae8f",
+      "original": "2a1f708a7b07b1703d629999a26a42ee0badc3185453eb89e9ac41b38e583c2d",
+      "hotspots": "73d4822cdfde28be03a66f393f662ee750edfb1584315cc365ea71bfce8dd28d",
+      "specification": "4147e63676a49174980dccec9a30e9a2e4b2361d7790d1d80cc8c82dbc0b39c0",
+      "brief": "b8cb8186cb55011a9735fe3980a8cfc44996e101c781ecdc0abe10c87e9be09f",
+      "provenance": "5af077f97ad0e1c20add46feeeb84d16967aa7cf35fc762b397ec0b4b09e3a84"
+    }
+  }
+}

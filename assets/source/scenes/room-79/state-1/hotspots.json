@@ -1,0 +1,78 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "WHITE-HOUSE",
+      "label": "House",
+      "rect": [
+        0,
+        3,
+        183,
+        154
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine house"
+        }
+      ]
+    },
+    {
+      "object_id": "KITCHEN-WINDOW",
+      "label": "Window",
+      "rect": [
+        114,
+        69,
+        30,
+        58
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine window"
+        },
+        {
+          "label": "Open",
+          "command": "open window"
+        },
+        {
+          "label": "Enter",
+          "command": "enter window"
+        }
+      ]
+    },
+    {
+      "object_id": "FOREST",
+      "label": "Forest",
+      "rect": [
+        185,
+        0,
+        71,
+        103
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine forest"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "label": "Forest path",
+      "rect": [
+        192,
+        108,
+        64,
+        49
+      ],
+      "actions": [
+        {
+          "label": "Go east",
+          "command": "east"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

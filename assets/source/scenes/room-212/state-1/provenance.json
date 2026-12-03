@@ -1,0 +1,222 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/south-temple-20261202/originals/south-temple-initial.png",
+      "sha256": "3a2840e17a5dead152763b19b4e320b1338e779a4ed55e1c74905dc439a74915",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/artwork-completion-20261201/hotspots/scenes/room-212-state-1.json",
+    "sha256": "43cb80b0e71181ae1bb5293b3b10d75bccb665dbcd0516048bf61881e83d58df"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/south-temple.scene.json",
+    "scene_sha256": "15e25aa5413de419441bf6df7610dddbd8b1f5054c7a590d889475065127ed6c",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/SOUTH-TEMPLE/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/manifest.json",
+    "zil_source_sha256": {
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621"
+    }
+  },
+  "localization": {
+    "method": "Reuse the approved final-crop geometry and saved observations; bind positive compiled IDs. The only command correction is PUTTY -> supported GUNK.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/observations.json",
+    "observations_sha256": "5d817406ee3f7e199cbea0aa81c14855a33457a5f058dfed3b4f378396ab718d"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The open pillar-framed temple passage is clearly visible behind the altar.",
+      "provenance": {
+        "pointer": "/exits/1",
+        "source_refs": [
+          "SRC-ROOM-SOUTH-TEMPLE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-SOUTH-TEMPLE"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 2127
+          },
+          "authority": "Source-backed north exit."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-DOWN",
+      "confidence": "medium",
+      "background": false,
+      "basis": "Small dark floor opening is visible in the right corner.",
+      "provenance": {
+        "pointer": "/exits/2",
+        "source_refs": [
+          "SRC-ROOM-SOUTH-TEMPLE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-SOUTH-TEMPLE"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/1dungeon.zil",
+            "line": 2128
+          },
+          "authority": "Source-backed conditional down exit; carrying the coffin can block it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "ALTAR",
+      "confidence": "high",
+      "background": false,
+      "basis": "The altar occupies the clear foreground center.",
+      "provenance": {
+        "pointer": "/objects/ALTAR",
+        "source_refs": [
+          "SRC-OBJECT-ALTAR"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-ALTAR"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 301
+          },
+          "authority": "Source-backed LOOK AT syntax."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "ae7ded8bde7cddcaf0992b8298dc3ec5f0268be47e0c2387a1165c92c5bf0537",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-NORTH",
+        "label": "North Temple",
+        "rect": [
+          96,
+          24,
+          64,
+          74
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The open pillar-framed temple passage is clearly visible behind the altar.",
+        "actions": [
+          {
+            "label": "NORTH",
+            "command": "north",
+            "source_refs": [
+              "SRC-ROOM-SOUTH-TEMPLE"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/1dungeon.zil",
+              "line": 2127
+            },
+            "authority": "Source-backed north exit."
+          }
+        ],
+        "provenance": {
+          "pointer": "/exits/1",
+          "source_refs": [
+            "SRC-ROOM-SOUTH-TEMPLE"
+          ]
+        }
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-DOWN",
+        "label": "Floor hole",
+        "rect": [
+          216,
+          110,
+          34,
+          43
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "Small dark floor opening is visible in the right corner.",
+        "actions": [
+          {
+            "label": "DOWN",
+            "command": "down",
+            "source_refs": [
+              "SRC-ROOM-SOUTH-TEMPLE"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/1dungeon.zil",
+              "line": 2128
+            },
+            "authority": "Source-backed conditional down exit; carrying the coffin can block it."
+          }
+        ],
+        "provenance": {
+          "pointer": "/exits/2",
+          "source_refs": [
+            "SRC-ROOM-SOUTH-TEMPLE"
+          ]
+        }
+      },
+      {
+        "id": "h3",
+        "object_id": "ALTAR",
+        "label": "Altar",
+        "rect": [
+          52,
+          100,
+          150,
+          54
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The altar occupies the clear foreground center.",
+        "actions": [
+          {
+            "label": "LOOK",
+            "command": "look at altar",
+            "source_refs": [
+              "SRC-OBJECT-ALTAR"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/gsyntax.zil",
+              "line": 301
+            },
+            "authority": "Source-backed LOOK AT syntax."
+          }
+        ],
+        "provenance": {
+          "pointer": "/objects/ALTAR",
+          "source_refs": [
+            "SRC-OBJECT-ALTAR"
+          ]
+        }
+      }
+    ],
+    "unresolved": [],
+    "reused_from": "git:woh-pre-asset-cleanup:assets/review/south-temple-20261202/hotspots/south-temple-initial.json",
+    "reused_source_sha256": "b573c298dab06f73aa9ed4b72ac1d9283543290e32682c3ea319f3dc5eb29f90"
+  }
+}

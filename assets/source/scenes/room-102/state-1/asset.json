@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 102,
+  "state": 1,
+  "room_name": "TROLL-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "1380b5053468e79dcb913ca0ea38ce02a3c1b3387fb766576fd4f6f95a44ea78",
+      "reference": "1380b5053468e79dcb913ca0ea38ce02a3c1b3387fb766576fd4f6f95a44ea78",
+      "original": "8906ebd60df7bb2c7676e1a32a81a2fa4b1030f78a7c98a9fab13dbf01c590f2",
+      "hotspots": "2aafd3ac78ffcac0da38191d0521d6a8e3ad513b9e2db5920cd332ec8a625714",
+      "specification": "eb4f9b7577a454a10ac16bb12af0c03491a97d4638fad1805f0068ddca447957",
+      "brief": "d938f94b61d4cd6171b894422fd0a6402e0dd30ec14adfd53e0ae87697d98f77",
+      "provenance": "58e2d27f7995eca759ad164c08fc17b576f7a9e5d41cbfc20717e57e662d1b5a"
+    }
+  }
+}

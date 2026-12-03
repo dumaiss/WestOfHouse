@@ -1,0 +1,361 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/frigid-river-north-20261128/originals/room-27-state-1.png",
+      "sha256": "828dfe29d65c17ee907418e5d0264e4b5d080b7d8bd4ee273741dd647209c2c5",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/artwork-completion-20261201/hotspots/scenes/room-27-state-1.json",
+    "sha256": "573fb5b15a837846f537b52e15c9c71eba057c6eca2a3e7decfc4592fd43f680"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/canyon-bottom.scene.json",
+    "scene_sha256": "56353fb591aef407d415b2a65a6752160bda3a2ccf9f184a241ff6e0cf5d0eb8",
+    "zil_source_sha256": {
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/CANYON-BOTTOM/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/manifest.json"
+  },
+  "localization": {
+    "method": "Reuse the approved final-crop geometry and saved observations; bind positive compiled IDs. The only command correction is PUTTY -> supported GUNK.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/artwork-completion-20261201/observations.json",
+    "observations_sha256": "5d817406ee3f7e199cbea0aa81c14855a33457a5f058dfed3b4f378396ab718d"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "CLIMBABLE-CLIFF",
+      "confidence": "medium",
+      "background": false,
+      "basis": "A near-vertical pale canyon wall fills this area; canonical room facts say the walls may be climbable.",
+      "provenance": {
+        "pointer": "/scene/objects/1",
+        "source_refs": [
+          "SRC-OBJECT-CLIMBABLE-CLIFF"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-CLIMBABLE-CLIFF"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-CLIMBABLE-CLIFF"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 134,
+            "expression": "<SYNTAX CLIMB OBJECT (FIND CLIMBBIT) (ON-GROUND IN-ROOM) = V-CLIMB-FOO>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-UP",
+      "confidence": "medium",
+      "background": false,
+      "basis": "The rocky slope at the right edge leads upward; source maps UP to Rocky Ledge.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-CANYON-BOTTOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-CANYON-BOTTOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction established by source room exit."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "object_id": "EXIT-NORTH",
+      "confidence": "high",
+      "background": false,
+      "basis": "The narrow north path runs from the foreground toward the center-right middle distance; rectangle follows the visible path.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-CANYON-BOTTOM"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-CANYON-BOTTOM"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction established by source room exit."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h4",
+      "object_id": "RIVER",
+      "confidence": "high",
+      "background": false,
+      "basis": "The small blue runoff channel crosses the bottom of the final crop.",
+      "provenance": {
+        "pointer": "/scene/objects/2",
+        "source_refs": [
+          "SRC-OBJECT-RIVER"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-RIVER"
+          ],
+          "parser_source": {
+            "file": "vendor/infocom-zork1/gsyntax.zil",
+            "line": 199,
+            "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "16a50b7ae54cd5a99166f1a16114deb171331db6346b81657de26d9dec33b6b5",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "CLIMBABLE-CLIFF",
+        "label": "Cliff wall",
+        "rect": [
+          203,
+          26,
+          53,
+          99
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "A near-vertical pale canyon wall fills this area; canonical room facts say the walls may be climbable.",
+        "actions": [
+          {
+            "label": "Examine",
+            "command": "examine cliff",
+            "source_refs": [
+              "SRC-OBJECT-CLIMBABLE-CLIFF"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/gsyntax.zil",
+              "line": 199,
+              "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+            },
+            "authority": "Suggestion only; the original parser validates and executes it."
+          },
+          {
+            "label": "Climb",
+            "command": "climb cliff",
+            "source_refs": [
+              "SRC-OBJECT-CLIMBABLE-CLIFF"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/gsyntax.zil",
+              "line": 134,
+              "expression": "<SYNTAX CLIMB OBJECT (FIND CLIMBBIT) (ON-GROUND IN-ROOM) = V-CLIMB-FOO>"
+            },
+            "authority": "Suggestion only; the original parser validates and executes it."
+          }
+        ],
+        "provenance": {
+          "pointer": "/scene/objects/1",
+          "source_refs": [
+            "SRC-OBJECT-CLIMBABLE-CLIFF"
+          ]
+        }
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-UP",
+        "label": "Climb up",
+        "rect": [
+          176,
+          101,
+          79,
+          58
+        ],
+        "confidence": "medium",
+        "background": false,
+        "basis": "The rocky slope at the right edge leads upward; source maps UP to Rocky Ledge.",
+        "actions": [
+          {
+            "label": "Go up",
+            "command": "up",
+            "source_refs": [
+              "SRC-ROOM-CANYON-BOTTOM"
+            ],
+            "parser_source": {
+              "kind": "room_exit_direction",
+              "note": "Direction established by source room exit."
+            },
+            "authority": "Suggestion only; the original parser validates and executes it."
+          }
+        ],
+        "provenance": {
+          "pointer": "/scene/exits/1",
+          "source_refs": [
+            "SRC-ROOM-CANYON-BOTTOM"
+          ]
+        }
+      },
+      {
+        "id": "h3",
+        "object_id": "EXIT-NORTH",
+        "label": "North path",
+        "rect": [
+          126,
+          82,
+          62,
+          47
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The narrow north path runs from the foreground toward the center-right middle distance; rectangle follows the visible path.",
+        "actions": [
+          {
+            "label": "Go north",
+            "command": "north",
+            "source_refs": [
+              "SRC-ROOM-CANYON-BOTTOM"
+            ],
+            "parser_source": {
+              "kind": "room_exit_direction",
+              "note": "Direction established by source room exit."
+            },
+            "authority": "Suggestion only; the original parser validates and executes it."
+          }
+        ],
+        "provenance": {
+          "pointer": "/scene/exits/2",
+          "source_refs": [
+            "SRC-ROOM-CANYON-BOTTOM"
+          ]
+        }
+      },
+      {
+        "id": "h4",
+        "object_id": "RIVER",
+        "label": "Runoff",
+        "rect": [
+          0,
+          126,
+          142,
+          33
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The small blue runoff channel crosses the bottom of the final crop.",
+        "actions": [
+          {
+            "label": "Examine",
+            "command": "examine river",
+            "source_refs": [
+              "SRC-OBJECT-RIVER"
+            ],
+            "parser_source": {
+              "file": "vendor/infocom-zork1/gsyntax.zil",
+              "line": 199,
+              "expression": "<SYNTAX EXAMINE OBJECT (MANY) = V-EXAMINE>"
+            },
+            "authority": "Suggestion only; the original parser validates and executes it."
+          }
+        ],
+        "provenance": {
+          "pointer": "/scene/objects/2",
+          "source_refs": [
+            "SRC-OBJECT-RIVER"
+          ]
+        }
+      }
+    ],
+    "unresolved": [],
+    "reused_from": "git:woh-pre-asset-cleanup:assets/source/frigid-river-north-20261128/hotspots/room-27-state-1.json",
+    "reused_source_sha256": "317ba7185c5e01295d422679fa441db319276869aee5daa49a9fc6db38e65bb6"
+  },
+  "generation": {
+    "tool": "built-in image_gen.imagegen",
+    "recorded_at_utc": "2026-11-29T00:39:24.851931+00:00",
+    "original_tool_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-5efc9663-4b21-4f23-8a65-ce8e7d718f85.png",
+    "tool_result": {
+      "artifact_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-5efc9663-4b21-4f23-8a65-ce8e7d718f85.png",
+      "model_and_seed": "Not exposed by built-in tool."
+    },
+    "request": "git:woh-pre-asset-cleanup:assets/source/frigid-river-north-20261128/prompts/room-27-state-1.md",
+    "request_sha256": "78f848e8ef2ee4825022fef8c258360c9a6e4d633b92394bdaca5709766ca34c",
+    "reference_roles": [
+      {
+        "role": "shared visual style and landscape",
+        "path": "tools/scene-art/direction.json",
+        "sha256": "7a13af8913fffc66268773c440ed2f724a9a6d63833cbdd86ad19fa39040120a",
+        "type": "text art direction"
+      },
+      {
+        "role": "FRIGID-RIVER material identity and continuity",
+        "path": "git:woh-pre-asset-cleanup:assets/source/art-direction/world/continuity.json",
+        "sha256": "10e778384d35355230bfca9559d5df976db2cef41954bbb9a1a8587f602a6d63",
+        "type": "text continuity reference"
+      },
+      {
+        "role": "same-group companion room brief",
+        "path": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/CANYON-VIEW/prompts/1.md",
+        "sha256": "075a4786477b9ca7ba232a5650f7547c9309b22ef7402ba2e8e6855eece21d09",
+        "type": "text reference; no image supplied"
+      },
+      {
+        "role": "same-group companion room brief",
+        "path": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/CLIFF-MIDDLE/prompts/1.md",
+        "sha256": "086835ce49e5fc39cba400a4d00cc73eef7cadb3162054d62b19af31f4565600",
+        "type": "text reference; no image supplied"
+      }
+    ],
+    "reference_note": "No approved image assets exist for FRIGID-RIVER; the same group art-direction/continuity text references and companion room briefs are shared across all three room anchors.",
+    "source_size": [
+      1448,
+      1086
+    ],
+    "source_sha256": "828dfe29d65c17ee907418e5d0264e4b5d080b7d8bd4ee273741dd647209c2c5",
+    "runtime_pair": "room-27-state-1"
+  }
+}

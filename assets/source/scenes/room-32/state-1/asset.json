@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 32,
+  "state": 1,
+  "room_name": "WHITE-CLIFFS-SOUTH",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "c9f298927deb1f241188740a098b3d86c23c224c2c38ffac0b136433721b638e",
+      "reference": "c9f298927deb1f241188740a098b3d86c23c224c2c38ffac0b136433721b638e",
+      "original": "8c59fe98f6051ed9126cc89fc0744c6cd7da9f1712d84417e110c40e4240af18",
+      "hotspots": "382b1636c27e8d588976176f43f19d292735c29df132c955dd5798398ec2203e",
+      "specification": "e39d55eb3d22b4dddca1da87de962ccf0039abbf01fc68d7e10cfc66a8b18fdb",
+      "brief": "7a96dfcca0cb06bb390031d5f391b72feb0dcf737570c2aba5b0355612a8f2a8",
+      "provenance": "e32608448cc145bba1ab53293d69064525017d8f090b662491fbd3ed648e256a"
+    }
+  }
+}

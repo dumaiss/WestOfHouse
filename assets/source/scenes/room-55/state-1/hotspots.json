@@ -1,0 +1,11 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [],
+  "unresolved": [
+    {
+      "object_id": "EXIT-SOUTH",
+      "status": "uncertain",
+      "detail": "Source defines exit south to MAZE-12, but no camera-facing location is established by the art; no directional hotspot is assigned."
+    }
+  ]
+}

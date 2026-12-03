@@ -1,0 +1,200 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/mine-ladder-20261130/originals/room-21-state-1.png",
+      "sha256": "342ccbc72fc1dd625b0e5a6ef43d6c4e07ac92de1ade7feaccf242c4b3cd94a7",
+      "crop_box": [
+        0,
+        3,
+        1587,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/mine-ladder-20261130/hotspots/scenes/room-21-state-1.json",
+    "sha256": "23e16e6771fee491092304abfb5c363a1d36217a8bdd09cc627c69e13417b75d"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/ladder-top.scene.json",
+    "scene_sha256": "eec9d515f1f7135b3b1fd71d0a6a449097641d7dc801c6fbde97b6cc218ff6ec",
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/LADDER-TOP/states/1.json",
+    "phase1_specification_sha256": "8ee26f19f770d5f27c9efa21270c72a064619a7ff6c8080376a61e9b761b1709"
+  },
+  "localization": {
+    "method": "Vision inspection of exact final 256x159 RGB previews; rectangles estimated directly in preview pixels.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/mine-ladder-20261130/hotspots/observations.json",
+    "observations_sha256": "bcb18b03f39c71ebfec6e65ce3bc3b440f935af94f2992fb49925acf49d64ca7"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "LADDER",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible source-listed ladder in the exact final crop.",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-LADDER"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-LADDER"
+          ],
+          "parser_source": {
+            "kind": "source_object_synonyms",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-LADDER"
+          ],
+          "parser_source": {
+            "kind": "source_room_exit",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "STAIRS",
+      "confidence": "high",
+      "background": false,
+      "basis": "Visible source-listed stairs in the exact final crop.",
+      "provenance": {
+        "pointer": "/scene/objects/1",
+        "source_refs": [
+          "SRC-OBJECT-STAIRS"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-STAIRS"
+          ],
+          "parser_source": {
+            "kind": "source_object_synonyms",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-STAIRS"
+          ],
+          "parser_source": {
+            "kind": "source_room_exit",
+            "note": "Source-backed ordinary command; parser behavior not exercised."
+          },
+          "authority": "Suggestion only; original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "38040392d171ecb0edc3ea90d695ff86d888c532929e3c4a6c071cb46f01b705",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "LADDER",
+        "label": "Ladder",
+        "rect": [
+          14,
+          51,
+          42,
+          106
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visible source-listed ladder in the exact final crop."
+      },
+      {
+        "id": "h2",
+        "object_id": "STAIRS",
+        "label": "Stairs",
+        "rect": [
+          190,
+          0,
+          66,
+          116
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Visible source-listed stairs in the exact final crop."
+      }
+    ],
+    "unresolved": []
+  },
+  "generation": {
+    "asset_key": "room-21-state-1",
+    "room": "LADDER-TOP",
+    "runtime_room": 21,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "tool": "imagegen.imagegen",
+    "operation": "generate",
+    "image_call": 2,
+    "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-cadcd007-fa74-4789-934b-f8393b69d010.png",
+    "selected_original": "git:woh-pre-asset-cleanup:assets/source/mine-ladder-20261130/originals/room-21-state-1.png",
+    "original_sha256": "342ccbc72fc1dd625b0e5a6ef43d6c4e07ac92de1ade7feaccf242c4b3cd94a7",
+    "original_dimensions": [
+      1587,
+      991
+    ],
+    "prompt_file": "git:woh-pre-asset-cleanup:assets/source/mine-ladder-20261130/prompts/room-21-state-1.md",
+    "prompt_sha256": "9cb777cd44d28b0b4b605447875508e4d000310fd13c017ff9e15843c36afb7a",
+    "source_spec": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/LADDER-TOP/states/1.json",
+    "source_spec_sha256": "8ee26f19f770d5f27c9efa21270c72a064619a7ff6c8080376a61e9b761b1709",
+    "room_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/LADDER-TOP/room.json",
+    "room_specification_sha256": "e46c5709e0e0976b9f4e3acc56fa6718e9e821c8ae066055b0a52bcfddd8bb67",
+    "scene_facts": "git:woh-pre-asset-cleanup:assets/source/scene-facts/ladder-top.scene.json",
+    "scene_facts_sha256": "eec9d515f1f7135b3b1fd71d0a6a449097641d7dc801c6fbde97b6cc218ff6ec",
+    "crop_box": [
+      0,
+      3,
+      1587,
+      988
+    ],
+    "rgb_preview_path": "git:woh-pre-asset-cleanup:assets/review/mine-ladder-20261130/previews/rgb/room-21-state-1.png",
+    "rgb_preview_sha256": "38040392d171ecb0edc3ea90d695ff86d888c532929e3c4a6c071cb46f01b705",
+    "rgb_preview_dimensions": [
+      256,
+      159
+    ],
+    "yjk_path": "git:woh-pre-asset-cleanup:assets/source/mine-ladder-20261130/kimg-yjk/room-21-state-1.img",
+    "yjk_sha256": "11f90d604ca3ef38e5b68099de664c131acad30ffb8d6a355ab787775a92d4fb",
+    "yjk_preview_path": "git:woh-pre-asset-cleanup:assets/review/mine-ladder-20261130/previews/yjk/room-21-state-1.png",
+    "yjk_preview_sha256": "008a47f53fcdcdbf895d7ef8f735e46b45f7e9af5e936841d781faa119dbbdaf",
+    "yae_path": "git:woh-pre-asset-cleanup:assets/source/mine-ladder-20261130/kimg-yae/room-21-state-1.img",
+    "yae_sha256": "de64db4fd7dd90878183c61dd628bc910f7baee7083e20838f63506866d05db6",
+    "yae_preview_path": "git:woh-pre-asset-cleanup:assets/review/mine-ladder-20261130/previews/yae/room-21-state-1.png",
+    "yae_preview_sha256": "d99a49b824c97f244c6a440efbe93f3dfdafb61fc0a2f81bd039386c7aabff93",
+    "encoder": "/home/kitamura/Documents/ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2/tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_options": {
+      "mode": [
+        "yjk",
+        "yae"
+      ],
+      "size": [
+        256,
+        159
+      ],
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    "status": "approved",
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/mine-ladder-20261130/hotspots/scenes/room-21-state-1.json",
+    "hotspot_binary": "git:woh-pre-asset-cleanup:assets/source/mine-ladder-20261130/hotspots/binary/room-21-state-1.wht",
+    "hotspot_sha256": "d1a25be869f5ef036b84e04dbed767996d412bb721fa62237986d2bd5dc3412a"
+  }
+}

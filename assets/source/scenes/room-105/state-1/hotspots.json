@@ -1,0 +1,74 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "PEDESTAL",
+      "label": "Pedestal",
+      "rect": [
+        110,
+        101,
+        37,
+        52
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine pedestal"
+        }
+      ]
+    },
+    {
+      "object_id": "TORCH",
+      "label": "Torch",
+      "rect": [
+        124,
+        82,
+        9,
+        21
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine torch"
+        },
+        {
+          "label": "Take",
+          "command": "take torch"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-DOWN",
+      "label": "Down",
+      "rect": [
+        181,
+        68,
+        53,
+        82
+      ],
+      "actions": [
+        {
+          "label": "Down",
+          "command": "down"
+        }
+      ]
+    },
+    {
+      "object_id": "ROPE",
+      "label": "Rope",
+      "rect": [
+        123,
+        34,
+        9,
+        42
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine rope"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

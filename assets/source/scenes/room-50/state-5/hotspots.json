@@ -1,0 +1,46 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [],
+  "unresolved": [
+    {
+      "object_id": "GLOBAL-WATER",
+      "status": "not_visible",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "object_id": "PSEUDO-LAKE",
+      "status": "not_visible",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "object_id": "PSEUDO-CHASM",
+      "status": "not_visible",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "object_id": "EXIT-SE",
+      "status": "not_visible",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "object_id": "EXIT-SW",
+      "status": "not_visible",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "status": "not_visible",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "status": "not_visible",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    },
+    {
+      "object_id": "EXIT-NORTH",
+      "status": "not_visible",
+      "detail": "VISIBILITY-DARK is completely black; the source-established target has no visible geometry in this state."
+    }
+  ]
+}

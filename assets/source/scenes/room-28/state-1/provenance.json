@@ -1,0 +1,158 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/frigid-river-rainbow-20261129/originals/room-28-state-1.png",
+      "sha256": "74b2e01146c986b22f3f6896c3d114edaf48b336fa7df099b4fface4e65e471b",
+      "crop_box": [
+        0,
+        93,
+        1448,
+        992
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/frigid-river-rainbow-20261129/hotspots/room-28-state-1.json",
+    "sha256": "1eda4f4d036e2ff7ae896759df8653dce3fb07a6c484ec0fbf57ae8e084056a8"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/on-rainbow.scene.json",
+    "scene_sha256": "69e9f31045bad4404fb7a0eec2f34fef5b0ad8c6c4a78055a5999bda240ffa47",
+    "zil_source_sha256": {
+      "1actions.zil": "443b9e0082f51b04ae053418039005945efa29945d945102cf7d494fef02fdf7",
+      "1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766",
+      "gclock.zil": "92c4d66f18eeba8de1497215a0e17ade6c2cf1e5e050f016cf99160e41b154c6",
+      "gglobals.zil": "5945abfeeff71cd2b2088653c7572d3c72bf14d5af65c41b4425d945a6bb6e0a",
+      "gmacros.zil": "d665c73e9231429a772877357fd56d57c946838a5260a74f705c2dc898ebd8f5",
+      "gmain.zil": "712e27ab29d36f3d36c7994ec6d41011cb869990d8780a03bb2ee8148d3f1740",
+      "gparser.zil": "869e1391bdd1518495a9f36391ec36045f5f5af401f18edb921b5c9cfd442397",
+      "gsyntax.zil": "b0f0b4de6068bb85cf96306a16e07f410518669d12260682d3ac71e2e42b5621",
+      "gverbs.zil": "e1150d6300e262f774b59fe96f8139980dfad3c41f0e93f3af49140b5f57e74e",
+      "zork1.zil": "3a96d90419db3907951d05fbd0032b3b935775db9f8c41c13bf1f5addaebac9e"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/ON-RAINBOW/states/1.json",
+    "pilot_manifest": "git:woh-pre-asset-cleanup:assets/source/frigid-river-rainbow-20261129/hotspots/pilot/manifest.json"
+  },
+  "localization": {
+    "method": "Visual inspection of each final 256x159 RGB preview; rectangles were estimated directly in final-pixel coordinates.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/frigid-river-rainbow-20261129/hotspots/observations.json",
+    "observations_sha256": "17c42b635ce849f425310d0192f7e4ba9514d16db58bca8ecda0271e314ccacd"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "RAINBOW",
+      "confidence": "high",
+      "background": false,
+      "basis": "The solid rainbow forms the broad foreground walking surface underfoot across the width of the final crop.",
+      "provenance": {
+        "pointer": "/scene/objects/0",
+        "source_refs": [
+          "SRC-OBJECT-RAINBOW"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-OBJECT-RAINBOW"
+          ],
+          "parser_source": {
+            "file": "gsyntax.zil",
+            "line": 297,
+            "expression": "<SYNTAX LOOK = V-LOOK>"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-RAINBOW"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        },
+        {
+          "source_refs": [
+            "SRC-OBJECT-RAINBOW"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction",
+            "note": "Direction is established by the source room exit, not a new game action."
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "33fd7ecf0c7fe3db0f932f6543702fa44c713c589920f4c622e80d62f0d6d20a",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "RAINBOW",
+        "label": "Rainbow",
+        "rect": [
+          0,
+          93,
+          256,
+          66
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "The solid rainbow forms the broad foreground walking surface underfoot across the width of the final crop."
+      }
+    ],
+    "unresolved": []
+  },
+  "generation": {
+    "schema": "woh_image_generation_metadata_v1",
+    "batch": "frigid-river-rainbow-20261129",
+    "asset_key": "room-28-state-1",
+    "tool": "built-in imagegen",
+    "selected_original_path": "git:woh-pre-asset-cleanup:assets/source/frigid-river-rainbow-20261129/originals/room-28-state-1.png",
+    "selected_original_sha256": "74b2e01146c986b22f3f6896c3d114edaf48b336fa7df099b4fface4e65e471b",
+    "selected_dimensions": [
+      1448,
+      1086
+    ],
+    "mode": "RGB",
+    "calls": [
+      {
+        "call_index": 2,
+        "operation": "generate",
+        "tool": "built-in imagegen",
+        "tool_output_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-10eb6b66-236d-4243-b720-2833037cdc29.png",
+        "output_sha256": "74b2e01146c986b22f3f6896c3d114edaf48b336fa7df099b4fface4e65e471b",
+        "dimensions": [
+          1448,
+          1086
+        ],
+        "mode": "RGB",
+        "prompt_path": "git:woh-pre-asset-cleanup:assets/source/frigid-river-rainbow-20261129/prompts/room-28-state-1-call-1.md",
+        "prompt_sha256": "7cf6f915385eeb2064068c9339b03e91b9e37dbe4514d6c6b7988f9067e20a2a",
+        "selected": true,
+        "review": "Anchor accepted.",
+        "seed": null,
+        "model_metadata": "Not exposed by tool result.",
+        "tool_reference_images": []
+      }
+    ],
+    "continuity_references": [
+      {
+        "path": "git:woh-pre-asset-cleanup:assets/source/frigid-river-north-20261128/originals/room-25-state-1.png",
+        "sha256": "763917e44c71bee1e148d9678a0c0d9542cbe07ce381497867651dffe8a01333",
+        "role": "approved river canyon / waterfall palette and distant watercourse"
+      },
+      {
+        "path": "git:woh-pre-asset-cleanup:assets/source/frigid-river-north-20261128/originals/room-27-state-1.png",
+        "sha256": "828dfe29d65c17ee907418e5d0264e4b5d080b7d8bd4ee273741dd647209c2c5",
+        "role": "approved pale cliff material, rocky ledges and dark teal river"
+      }
+    ],
+    "reference_policy": "New anchors use approved CANYON-VIEW and CANYON-BOTTOM as textual geology/material guides only; no reference images were attached. Rainbow state 2 edit targets the selected state 1 image."
+  }
+}

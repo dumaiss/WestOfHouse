@@ -1,0 +1,54 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-NORTH",
+      "label": "North doorway",
+      "rect": [
+        48,
+        39,
+        31,
+        65
+      ],
+      "actions": [
+        {
+          "label": "NORTH",
+          "command": "north"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "label": "East doorway",
+      "rect": [
+        218,
+        39,
+        32,
+        65
+      ],
+      "actions": [
+        {
+          "label": "EAST",
+          "command": "east"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "Dam path",
+      "rect": [
+        100,
+        22,
+        86,
+        74
+      ],
+      "actions": [
+        {
+          "label": "SOUTH",
+          "command": "south"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

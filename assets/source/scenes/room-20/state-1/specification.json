@@ -1,0 +1,97 @@
+{
+  "schema": "scene_art_v1",
+  "kind": "state",
+  "room": "LADDER-BOTTOM",
+  "title": "Ladder Bottom",
+  "runtime_room": 20,
+  "runtime_state": 1,
+  "symbolic_state": "INITIAL",
+  "condition": true,
+  "extracted_states": [
+    {
+      "id": "INITIAL",
+      "condition": {
+        "op": "true"
+      },
+      "source_refs": [
+        "SRC-ROOM-LADDER-BOTTOM"
+      ],
+      "method": "equivalent_static_predicate_and_matching_presentation_text"
+    }
+  ],
+  "description_ids": [
+    "LDESC"
+  ],
+  "canonical": [
+    {
+      "text": "This is a rather wide room. On one side is the bottom of a\nnarrow wooden ladder. To the west and the south are passages\nleaving the room.",
+      "pointer": "/scene/descriptions/0/text/0",
+      "source_refs": [
+        "SRC-ROOM-LADDER-BOTTOM"
+      ]
+    }
+  ],
+  "required_environmental_features": [
+    "This is a rather wide room. On one side is the bottom of a\nnarrow wooden ladder. To the west and the south are passages\nleaving the room."
+  ],
+  "required_visible_objects": [],
+  "artistic": {
+    "continuity": [
+      "MINE"
+    ],
+    "camera": "Stand in the wider lower chamber and look up toward the narrow wood ladder.",
+    "composition": "Use the ladder foot as the vertical anchor and retain west and south passage geometry.",
+    "lighting_palette": "Dim brown-gray rock and worn wood.",
+    "assumptions": [
+      "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+    ]
+  },
+  "state_artistic": {
+    "visual_treatment": "Depict the complete room presentation described above.",
+    "omit_source_dressing": []
+  },
+  "invariants": {
+    "canonical_text": [
+      "This is a rather wide room. On one side is the bottom of a\nnarrow wooden ladder. To the west and the south are passages\nleaving the room."
+    ],
+    "artistic": {
+      "continuity": [
+        "MINE"
+      ],
+      "camera": "Stand in the wider lower chamber and look up toward the narrow wood ladder.",
+      "composition": "Use the ladder foot as the vertical anchor and retain west and south passage geometry.",
+      "lighting_palette": "Dim brown-gray rock and worn wood.",
+      "assumptions": [
+        "Camera, framing, lighting palette and unspecified surface finishes are artistic choices."
+      ]
+    }
+  },
+  "changes": [],
+  "reference": null,
+  "asset_key": "room-20-state-1",
+  "target": {
+    "width": 256,
+    "height": 159,
+    "hardware": "Yamaha V9958",
+    "eventual_encoding": "YJK",
+    "phase": 1,
+    "source_aspect": "4:3 landscape",
+    "crop": "Safe center crop from 4:3 to 256:159; protect subjects within the central 82.8% of source height and central 90% of width."
+  },
+  "negative_prompt": "No UI, borders, readable text, photorealism, pixel grid, invented props, extra exits or transient action events.",
+  "provenance": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/ladder-bottom.scene.json",
+    "scene_sha256": "0897df784eeee474ffa453c2750f8f70789a783cdcf720143af2d56efa3a7622",
+    "runtime_source": {
+      "file": "1dungeon.zil",
+      "line": 2501,
+      "expression": "<ROOM LADDER-BOTTOM (IN ROOMS) (LDESC \"This is a rather wide room. On one side is the bottom of a\\nnarrow wooden ladder. To the west and the south are passages\\nleaving the room.\") (DESC \"Ladder Bottom\") (SOUTH TO DEAD-END-5) (WEST TO TIMBER-ROOM) (UP TO LADDER-TOP) (FLAGS RLANDBIT) (GLOBAL LADDER)>"
+    },
+    "mapping_file": "generated-zil/woh-state-ids.json",
+    "mapping_sha256": "fac10745f9bcaff4aa469691821db5bd8a3ff68adb7e4d9d02c8336c0548ad50",
+    "dictionary_file": "generated-room-states/room-states.yaml",
+    "dictionary_sha256": "9eff0d15621441d15a6fb427d75b65ddb1a5d8fa7f6d6fe48c223b1d42d25695",
+    "story_sha256": "dabcfa053043aeaebfb9d0839c0a05e31a277fc2aeb724111bcdb85be60a1e3d"
+  },
+  "unresolved": []
+}

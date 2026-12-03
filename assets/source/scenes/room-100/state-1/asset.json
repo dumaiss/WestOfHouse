@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 100,
+  "state": 1,
+  "room_name": "RESERVOIR",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "3019ccace555a23a61bdc74cd002b6ba04b32faf30d093476346c3a41edf9e28",
+      "reference": "3019ccace555a23a61bdc74cd002b6ba04b32faf30d093476346c3a41edf9e28",
+      "original": "9a99d1d67aac92eaa14f86cb4bb850aec02198d5a0b25fcb049a2874468da888",
+      "hotspots": "6c5b138118fae2712c112709e950cb6716b22248a0e729ef5bc0090842e95c41",
+      "specification": "60a3d1bcc4513f3f3ba22d748c108bd873ea154db1fdab1b6f7a56da6e4af948",
+      "brief": "42122ada5b1aea2a71a20968f7d591867cd5715f9b1f3de883b7bb64659358ca",
+      "provenance": "e3a83d4025677e3555dcbf3b173f8b8e6b5f1ee48be4bafc1c177fc08ce383e0"
+    }
+  }
+}

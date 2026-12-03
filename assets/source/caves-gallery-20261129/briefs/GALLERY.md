@@ -1,5 +1,0 @@
-# Gallery brief — source verified
-
-Runtime room 148 maps to local state 1, `INITIAL`. The room has the `ONBIT` flag, so the shared `DESCRIBE-ROOM` gate does not hide it in darkness. Runtime description: most paintings were stolen; vandals left through north or west. Source-linked `PAINTING` remains on the far wall, flagged TAKEBIT and BURNBIT. The art direction calls for a former gallery with broad empty wall areas and a single remaining focal painting. Its subject matter is unspecified; treat the image inside the frame as an artistic choice and do not imply it is an opening. The two represented exits are north to STUDIO and west to EAST-OF-CHASM; adjacency does not establish visible sightlines beyond their thresholds.
-
-Use the CAVES direction: broad cool gray and brown stone planes with soft illustrative fill. No approved CAVES artwork is currently available, so this batch has no image reference. Studio is excluded and marked blocked because the unlit/no-light condition can hide it while only `INITIAL` is mapped.

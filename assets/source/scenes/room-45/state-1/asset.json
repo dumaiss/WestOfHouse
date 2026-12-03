@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 45,
+  "state": 1,
+  "room_name": "COLD-PASSAGE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "6d360b57666b7382b55fd3b3f566a47e17d80ffa5b7d8b373aadcf37990a9266",
+      "reference": "6d360b57666b7382b55fd3b3f566a47e17d80ffa5b7d8b373aadcf37990a9266",
+      "original": "4742bf736c6cde0135fbe83cc8fb8f7ca0ab1c1e3edb290580bc52121a58852d",
+      "hotspots": "3331ddc9aa83a920f8829f9f92dc9b235e9cbb2ec81bbb077fedae8d2de074ae",
+      "specification": "cfcf4a1f7ee7f72dee2bf8025274fdaa5798dbf759f7441eb70cbe5d1de66098",
+      "brief": "2d3f8b8886392255b33d87da790c13e885c41024a3aab1fc3dd29d03ee39de0e",
+      "provenance": "4697cfc3e80c0b8725b43dcea034f23f41734f0e5eea7f55309296fa85c9dd11"
+    }
+  }
+}

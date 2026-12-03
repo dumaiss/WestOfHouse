@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 71,
+  "state": 1,
+  "room_name": "EAST-OF-CHASM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "3f124e405a4a16286ae755ee373c2ae0390bbb1aca7e6af2ee1d2fca768c445d",
+      "reference": "3f124e405a4a16286ae755ee373c2ae0390bbb1aca7e6af2ee1d2fca768c445d",
+      "original": "46f936fc67cfa4966c74ebb5e08a6ef24aecfce08d8ec7048194faed9e883ae5",
+      "hotspots": "97d187a740063fab9749335ebe1c66cc70f429ccf0c6efcfaf07660228c84c38",
+      "specification": "a9a67df850f28829f23c51b6637d97e99c81bf1440a12e5252bcbd18ffcb438c",
+      "brief": "b942fb1136a67ab4b464bba06c9831b09a0e1a4244508d5ec54666e9773b32d5",
+      "provenance": "7385c581bcdf0dea138e42a7cf9eba02de9aac52e8d39cd01abb8b7d3cf92b02"
+    }
+  }
+}

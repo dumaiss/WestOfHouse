@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 23,
+  "state": 1,
+  "room_name": "SQUEEKY-ROOM",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "341ed093c94e89d528ac131a91fda89a017088bd93951bef9caf036eaa03c955",
+      "reference": "341ed093c94e89d528ac131a91fda89a017088bd93951bef9caf036eaa03c955",
+      "original": "2264077041aa6ffecde5ae9eb9c04af63514153550d414279e90cfb1163cc248",
+      "hotspots": "f9f3a4a073ddd8580efd70caf2cf3a81bd80d2d980461fb974624ad89cd73a36",
+      "specification": "ed37fa141d800f0d28f1bcc0399ff29406c46f754c14e977e9801611eba0894e",
+      "brief": "0478e409a07a0d05264d304daae1799c8b904814e8ddd24c9f2118b9e8c48fe0",
+      "provenance": "db61e8684de2af22336ec0ab4dd01945de2a7c0807ce087476a48ee501da2330"
+    }
+  }
+}

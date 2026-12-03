@@ -1,0 +1,30 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "RAINBOW",
+      "label": "Rainbow",
+      "rect": [
+        0,
+        93,
+        256,
+        66
+      ],
+      "actions": [
+        {
+          "label": "Look",
+          "command": "look under rainbow"
+        },
+        {
+          "label": "Go east",
+          "command": "east"
+        },
+        {
+          "label": "Go west",
+          "command": "west"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

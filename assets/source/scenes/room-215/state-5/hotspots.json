@@ -1,0 +1,158 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "EXIT-NORTH",
+      "label": "North",
+      "rect": [
+        119,
+        38,
+        42,
+        18
+      ],
+      "actions": [
+        {
+          "label": "North",
+          "command": "north"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-SOUTH",
+      "label": "South",
+      "rect": [
+        106,
+        139,
+        73,
+        20
+      ],
+      "actions": [
+        {
+          "label": "South",
+          "command": "south"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-WEST",
+      "label": "West",
+      "rect": [
+        0,
+        52,
+        23,
+        54
+      ],
+      "actions": [
+        {
+          "label": "West",
+          "command": "west"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-DOWN",
+      "label": "Down",
+      "rect": [
+        43,
+        113,
+        50,
+        43
+      ],
+      "actions": [
+        {
+          "label": "Down",
+          "command": "down"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-EAST",
+      "label": "East",
+      "rect": [
+        232,
+        77,
+        24,
+        36
+      ],
+      "actions": [
+        {
+          "label": "East",
+          "command": "east"
+        }
+      ]
+    },
+    {
+      "object_id": "DAM",
+      "label": "Dam",
+      "rect": [
+        2,
+        21,
+        156,
+        112
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine dam"
+        }
+      ]
+    },
+    {
+      "object_id": "CONTROL-PANEL",
+      "label": "Control",
+      "rect": [
+        160,
+        55,
+        95,
+        62
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine control panel"
+        }
+      ]
+    },
+    {
+      "object_id": "BOLT",
+      "label": "Bolt",
+      "rect": [
+        198,
+        73,
+        26,
+        22
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine bolt"
+        },
+        {
+          "label": "Take",
+          "command": "take bolt"
+        }
+      ]
+    },
+    {
+      "object_id": "BUBBLE",
+      "label": "Bubble",
+      "rect": [
+        220,
+        64,
+        23,
+        25
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine bubble"
+        },
+        {
+          "label": "Take",
+          "command": "take bubble"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

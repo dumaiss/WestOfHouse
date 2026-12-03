@@ -1,0 +1,168 @@
+{
+  "schema": "woh_asset_provenance_v1",
+  "origin": {
+    "tag": "woh-pre-asset-cleanup",
+    "source": {
+      "path": "assets/source/caves-underground-20261130/originals/room-43-state-1.png",
+      "sha256": "8e6a2b3c433d15332b5276204450ec61d830c6af45e9ef4a47dfe612a3a6232b",
+      "crop_box": [
+        0,
+        1,
+        1590,
+        988
+      ]
+    }
+  },
+  "annotation_source": {
+    "path": "assets/source/caves-underground-20261130/hotspots/scenes/room-43-state-1.json",
+    "sha256": "4b746278dc42444c3baadeaa49bc8a345b6a3f758469555dbc2a56331c638f5b"
+  },
+  "grounding": {
+    "scene_file": "git:woh-pre-asset-cleanup:assets/source/scene-facts/winding-passage.scene.json",
+    "scene_sha256": "0d08ae534327d82fbc3a1b5ac52d9a017af4224203ef50d950346d6678cc87a8",
+    "zil_source_sha256": {
+      "vendor/infocom-zork1/1dungeon.zil": "8e223dc75ce64cff8542266101742ea73774533787c5257e8df4a262e4f02766"
+    },
+    "phase1_specification": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/WINDING-PASSAGE/states/1.json"
+  },
+  "localization": {
+    "method": "Vision inspection of the selected original and final RGB preview; coordinates estimated directly in preview pixels.",
+    "observations": "git:woh-pre-asset-cleanup:assets/source/caves-underground-20261130/hotspots/observations.json"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "object_id": "EXIT-NORTH",
+      "confidence": "high",
+      "background": false,
+      "basis": "Left-hand passage mouth is visible in the final RGB crop; its association with the north exit follows the scene prompt’s two-opening layout.",
+      "provenance": {
+        "pointer": "/scene/exits/1",
+        "source_refs": [
+          "SRC-ROOM-WINDING-PASSAGE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-WINDING-PASSAGE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "object_id": "EXIT-EAST",
+      "confidence": "high",
+      "background": false,
+      "basis": "Right-hand passage mouth is visible in the final RGB crop; its association with the east exit follows the scene prompt’s two-opening layout.",
+      "provenance": {
+        "pointer": "/scene/exits/2",
+        "source_refs": [
+          "SRC-ROOM-WINDING-PASSAGE"
+        ]
+      },
+      "actions": [
+        {
+          "source_refs": [
+            "SRC-ROOM-WINDING-PASSAGE"
+          ],
+          "parser_source": {
+            "kind": "room_exit_direction"
+          },
+          "authority": "Suggestion only; the original parser validates and executes it."
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "image_sha256": "18287498c78603f27f4efb13e111245a8127b0fced3720a492be42694ba1b338",
+    "hotspots": [
+      {
+        "id": "h1",
+        "object_id": "EXIT-NORTH",
+        "label": "North",
+        "rect": [
+          6,
+          37,
+          50,
+          61
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Left-hand passage mouth is visible in the final RGB crop; its association with the north exit follows the scene prompt’s two-opening layout."
+      },
+      {
+        "id": "h2",
+        "object_id": "EXIT-EAST",
+        "label": "East",
+        "rect": [
+          216,
+          51,
+          40,
+          67
+        ],
+        "confidence": "high",
+        "background": false,
+        "basis": "Right-hand passage mouth is visible in the final RGB crop; its association with the east exit follows the scene prompt’s two-opening layout."
+      }
+    ]
+  },
+  "generation": {
+    "asset_key": "room-43-state-1",
+    "room": "WINDING-PASSAGE",
+    "runtime_room": 43,
+    "runtime_state": 1,
+    "symbolic_state": "INITIAL",
+    "image_call": 1,
+    "tool": "imagegen.imagegen",
+    "generated_image_path": "/home/kitamura/.codex/generated_images/01a224a2-225b-7342-9c98-861b3177f617/exec-3f676fbd-976f-4852-9e00-7a0e45269269.png",
+    "selected_original": "git:woh-pre-asset-cleanup:assets/source/caves-underground-20261130/originals/room-43-state-1.png",
+    "original_sha256": "8e6a2b3c433d15332b5276204450ec61d830c6af45e9ef4a47dfe612a3a6232b",
+    "prompt_file": "git:woh-pre-asset-cleanup:assets/source/caves-underground-20261130/prompts/room-43-state-1.md",
+    "prompt_sha256": "929ef1bdd5d6accefd57ded36272640c517a4c106a0e5d8a13ab8448b93cd00a",
+    "source_spec": "git:woh-pre-asset-cleanup:assets/source/art-direction/rooms/WINDING-PASSAGE/states/1.json",
+    "reference_roles": [],
+    "status": "approved",
+    "original_dimensions": [
+      1590,
+      989
+    ],
+    "crop_box": [
+      0,
+      1,
+      1590,
+      988
+    ],
+    "rgb_preview_path": "git:woh-pre-asset-cleanup:assets/review/caves-underground-20261130/previews/rgb/room-43-state-1.png",
+    "rgb_preview_sha256": "18287498c78603f27f4efb13e111245a8127b0fced3720a492be42694ba1b338",
+    "rgb_preview_dimensions": [
+      256,
+      159
+    ],
+    "yjk_path": "git:woh-pre-asset-cleanup:assets/source/caves-underground-20261130/kimg/room-43-state-1.img",
+    "yjk_sha256": "0d5bde48e67d79899e3ca105222c10cb74e6e1676eb19e921613942e93ceafe2",
+    "yjk_preview_path": "git:woh-pre-asset-cleanup:assets/review/caves-underground-20261130/previews/yjk/room-43-state-1.png",
+    "yjk_preview_sha256": "54de2d4a25b78f07dc36cc0c8ac560209b5f6eb4fdc1ce95f9196a40b1dc956c",
+    "yae_path": "git:woh-pre-asset-cleanup:assets/source/caves-underground-20261130/kimg-yae/room-43-state-1.img",
+    "yae_sha256": "7edd91d539fa64989fab238dfc67ace3ecf8547bdd30c29691307a8ecc330ed0",
+    "yae_preview_path": "git:woh-pre-asset-cleanup:assets/review/caves-underground-20261130/previews/yae/room-43-state-1.png",
+    "yae_preview_sha256": "d3c942d0097fbd7ea069537d90c9303b9af56541bbc301588fad51e8b0a4346a",
+    "encoder": "ZephyrOS tools/kimg.py",
+    "encoder_sha256": "1b00dd1dd4e5053fb565337687dd109bd4cf25b76c352c74e7ead77abaf56189",
+    "encoder_options": {
+      "mode": "yjk and yae",
+      "size": "256x159",
+      "resample": "box",
+      "yjk_quality": "optimized"
+    },
+    "hotspot_json": "git:woh-pre-asset-cleanup:assets/source/caves-underground-20261130/hotspots/scenes/room-43-state-1.json",
+    "hotspot_sha256": "4b746278dc42444c3baadeaa49bc8a345b6a3f758469555dbc2a56331c638f5b",
+    "hotspot_binary": "git:woh-pre-asset-cleanup:assets/source/caves-underground-20261130/hotspots/binary/room-43-state-1.wht",
+    "hotspot_binary_sha256": "8f0999d3d7a1ec954d05176e05370e66325769b933ac79cc8592ff74fdf4e612"
+  }
+}

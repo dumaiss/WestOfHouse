@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 81,
+  "state": 1,
+  "room_name": "NORTH-OF-HOUSE",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "a9463f48ebe0bf463904fc7c1cb67f1a9a53a4095a1a45f9da428e64a567f3b3",
+      "reference": "a9463f48ebe0bf463904fc7c1cb67f1a9a53a4095a1a45f9da428e64a567f3b3",
+      "original": "35c72846709cf21287a1698525955b52318b3f5ac68f0fadafa46f511b5a33ca",
+      "hotspots": "8d114afd65461b7a2f1a16e2c1b7bf96743e7d98e04bb9a0ecccfeab99191499",
+      "specification": "50c130175a10e5738844d4aa8f79b75fbf627fc3c06113a3d4e09c288d4cf6f2",
+      "brief": "779f3bb8d790d8234f5a59f6ac957a5da09401083c19f85bbfd7e8f576509b7f",
+      "provenance": "631a4bc7ab4e4f292ffd6d777ca372e9fa0a6acb72bf7bd2b6a88f104dc7f348"
+    }
+  }
+}

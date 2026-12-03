@@ -1,0 +1,40 @@
+{
+  "schema": "woh_hotspots_v1",
+  "hotspots": [
+    {
+      "object_id": "RAILING",
+      "label": "Railing",
+      "rect": [
+        0,
+        47,
+        256,
+        105
+      ],
+      "actions": [
+        {
+          "label": "Examine",
+          "command": "examine railing"
+        }
+      ]
+    },
+    {
+      "object_id": "EXIT-DOWN",
+      "label": "Down",
+      "rect": [
+        74,
+        68,
+        112,
+        53
+      ],
+      "actions": [
+        {
+          "label": "Down",
+          "command": "down"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    "West exit is not separately visible from this viewpoint; use keyboard west."
+  ]
+}

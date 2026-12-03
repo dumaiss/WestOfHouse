@@ -1,0 +1,28 @@
+{
+  "schema": "woh_scene_v1",
+  "room": 35,
+  "state": 1,
+  "room_name": "RIVER-2",
+  "recipe": "scene",
+  "inputs": {
+    "image": "image.png",
+    "reference": "image.png",
+    "original": "original.png",
+    "hotspots": "hotspots.json",
+    "specification": "specification.json",
+    "brief": "brief.md",
+    "provenance": "provenance.json"
+  },
+  "approval": {
+    "reviewer": "Imported approved selection",
+    "sha256": {
+      "image": "c2848ac4d1b53c501396a80fcde4eb94dc71d76b1b682d8443ad03ecaff110c5",
+      "reference": "c2848ac4d1b53c501396a80fcde4eb94dc71d76b1b682d8443ad03ecaff110c5",
+      "original": "e2ad26f934caf92df06dd28c051c9b7b7c3a6647a5baa90b8c6cb9f3e464d10f",
+      "hotspots": "00957ab6935344b534b069b50b72c1d596dadc70a7d1c23034745d967cec048c",
+      "specification": "b42e691163bfd30552b84eee0735c1a06b491af0c76b83b7a5276cef37e73101",
+      "brief": "b350e7a61ac247c6ce3e42b959e967509f792a157870c81f860935e8d5b402aa",
+      "provenance": "d369303fd744036a6a8993f134817989c5dcf85286420f44f1f5a8de9769e4df"
+    }
+  }
+}
