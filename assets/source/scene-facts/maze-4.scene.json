@@ -1,0 +1,130 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "MAZE-4",
+    "title": "Maze",
+    "descriptions": [
+      {
+        "id": "LDESC",
+        "trigger": "look",
+        "condition": {
+          "op": "true"
+        },
+        "text": [
+          "This is part of a maze of twisty little passages, all alike."
+        ],
+        "source_refs": [
+          "SRC-ROOM-MAZE-4"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT",
+      "MAZEBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-MAZE-4"
+        ]
+      },
+      {
+        "id": "EXIT-WEST",
+        "directions": [
+          "west"
+        ],
+        "destination": "MAZE-3",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-MAZE-4"
+        ]
+      },
+      {
+        "id": "EXIT-NORTH",
+        "directions": [
+          "north"
+        ],
+        "destination": "MAZE-1",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-MAZE-4"
+        ]
+      },
+      {
+        "id": "EXIT-EAST",
+        "directions": [
+          "east"
+        ],
+        "destination": "DEAD-END-1",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-MAZE-4"
+        ]
+      }
+    ],
+    "objects": [],
+    "dependencies": [],
+    "state_variables": [],
+    "states": [
+      {
+        "id": "INITIAL",
+        "stable": true,
+        "condition": {
+          "op": "true"
+        },
+        "facts": [
+          {
+            "subject": "MAZE-4",
+            "predicate": "source_description",
+            "value": "This is part of a maze of twisty little passages, all alike.",
+            "basis": "explicit_text",
+            "source_text": "This is part of a maze of twisty little passages, all alike.",
+            "source_refs": [
+              "SRC-ROOM-MAZE-4"
+            ]
+          }
+        ],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROOM-MAZE-4"
+        ]
+      }
+    ],
+    "transitions": [],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-ROOM-MAZE-4",
+        "file": "1dungeon.zil",
+        "line_start": 1566,
+        "line_end": 1573,
+        "subject": "MAZE-4"
+      }
+    ]
+  }
+}

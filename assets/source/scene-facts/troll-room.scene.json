@@ -1,0 +1,3697 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "TROLL-ROOM",
+    "title": "The Troll Room",
+    "descriptions": [
+      {
+        "id": "LDESC",
+        "trigger": "look",
+        "condition": {
+          "op": "true"
+        },
+        "text": [
+          "This is a small room with passages to the east and south and a\nforbidding hole leading west. Bloodstains and deep scratches\n(perhaps made by an axe) mar the walls."
+        ],
+        "source_refs": [
+          "SRC-ROOM-TROLL-ROOM"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-TROLL-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-SOUTH",
+        "directions": [
+          "south"
+        ],
+        "destination": "CELLAR",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-TROLL-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-EAST",
+        "directions": [
+          "east"
+        ],
+        "destination": "EW-PASSAGE",
+        "condition": {
+          "op": "source_expression",
+          "expression": "TROLL-FLAG"
+        },
+        "blocked_text": [
+          "The troll fends you off with a menacing gesture."
+        ],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-TROLL-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-WEST",
+        "directions": [
+          "west"
+        ],
+        "destination": "MAZE-1",
+        "condition": {
+          "op": "source_expression",
+          "expression": "TROLL-FLAG"
+        },
+        "blocked_text": [
+          "The troll fends you off with a menacing gesture."
+        ],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-TROLL-ROOM"
+        ]
+      }
+    ],
+    "objects": [
+      {
+        "id": "TROLL",
+        "kind": "object",
+        "description": "troll",
+        "location": "TROLL-ROOM",
+        "synonyms": [
+          "TROLL"
+        ],
+        "adjectives": [
+          "NASTY"
+        ],
+        "source_flags": [
+          "ACTORBIT",
+          "OPENBIT",
+          "TRYTAKEBIT"
+        ],
+        "source_properties": {
+          "STRENGTH": 2,
+          "LDESC": "A nasty-looking troll, brandishing a bloody axe, blocks all passages\nout of the room."
+        },
+        "initial_facts": [
+          {
+            "subject": "TROLL",
+            "predicate": "location",
+            "value": "TROLL-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-TROLL"
+            ]
+          },
+          {
+            "subject": "TROLL",
+            "predicate": "flag_set",
+            "value": "ACTORBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-TROLL"
+            ]
+          },
+          {
+            "subject": "TROLL",
+            "predicate": "flag_set",
+            "value": "OPENBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-TROLL"
+            ]
+          },
+          {
+            "subject": "TROLL",
+            "predicate": "flag_set",
+            "value": "TRYTAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-TROLL"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "TROLL-FCN-TELL-1",
+            "verbs": [
+              "TELL"
+            ],
+            "direct_object": "TROLL",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TELL>"
+            },
+            "handler": "TROLL-FCN",
+            "output_text": [
+              "The troll isn't much of a conversationalist."
+            ],
+            "effects": [
+              {
+                "operation": "set_variable",
+                "target": "P-CONT",
+                "value": false,
+                "source_expression": "<SETG P-CONT <>>"
+              }
+            ],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "id": "TROLL-FCN-EXAMINE-2",
+            "verbs": [
+              "EXAMINE"
+            ],
+            "direct_object": "TROLL",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? EXAMINE>"
+            },
+            "handler": "TROLL-FCN",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "id": "TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+            "verbs": [
+              "THROW",
+              "GIVE",
+              "TAKE",
+              "MOVE",
+              "MUNG"
+            ],
+            "direct_object": "TROLL",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>>"
+            },
+            "handler": "TROLL-FCN",
+            "output_text": [
+              "The troll scratches his head in confusion, then takes the axe.",
+              "You would have to get the ",
+              " first, and that seems unlikely.",
+              "The troll, who is remarkably coordinated, catches the ",
+              "The troll, who is not overly proud, graciously accepts the gift",
+              " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog.",
+              " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+              " falls to the floor. He does\nnot look pleased.",
+              " and not having the most discriminating tastes, gleefully eats it.",
+              "The troll spits in your face, grunting \"Better luck next time\" in a\nrather barbarous accent.",
+              "The troll laughs at your puny gesture."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <VERB? THROW> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "AXE",
+                    "destination": "TROLL",
+                    "source_expression": "<MOVE ,AXE ,TROLL>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "TROLL",
+                    "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "TROLL-FLAG",
+                    "value": true,
+                    "source_expression": "<SETG TROLL-FLAG T>"
+                  }
+                ],
+                "output_text": [
+                  "The troll scratches his head in confusion, then takes the axe.",
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <VERB? THROW> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "AXE",
+                    "destination": "TROLL",
+                    "source_expression": "<MOVE ,AXE ,TROLL>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "PRSO",
+                    "destination": "HERE",
+                    "source_expression": "<MOVE ,PRSO ,HERE>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  }
+                ],
+                "output_text": [
+                  "The troll scratches his head in confusion, then takes the axe.",
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+                  " falls to the floor. He does\nnot look pleased."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <VERB? THROW> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "AXE",
+                    "destination": "TROLL",
+                    "source_expression": "<MOVE ,AXE ,TROLL>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  }
+                ],
+                "output_text": [
+                  "The troll scratches his head in confusion, then takes the axe.",
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and not having the most discriminating tastes, gleefully eats it."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <NOT <OR <VERB? THROW>>> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "AXE",
+                    "destination": "TROLL",
+                    "source_expression": "<MOVE ,AXE ,TROLL>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "TROLL",
+                    "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "TROLL-FLAG",
+                    "value": true,
+                    "source_expression": "<SETG TROLL-FLAG T>"
+                  }
+                ],
+                "output_text": [
+                  "The troll scratches his head in confusion, then takes the axe.",
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <NOT <OR <VERB? THROW>>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "AXE",
+                    "destination": "TROLL",
+                    "source_expression": "<MOVE ,AXE ,TROLL>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "PRSO",
+                    "destination": "HERE",
+                    "source_expression": "<MOVE ,PRSO ,HERE>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  }
+                ],
+                "output_text": [
+                  "The troll scratches his head in confusion, then takes the axe.",
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+                  " falls to the floor. He does\nnot look pleased."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <NOT <OR <VERB? THROW>>> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "AXE",
+                    "destination": "TROLL",
+                    "source_expression": "<MOVE ,AXE ,TROLL>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  }
+                ],
+                "output_text": [
+                  "The troll scratches his head in confusion, then takes the axe.",
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and not having the most discriminating tastes, gleefully eats it."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <VERB? THROW> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "TROLL",
+                    "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "TROLL-FLAG",
+                    "value": true,
+                    "source_expression": "<SETG TROLL-FLAG T>"
+                  }
+                ],
+                "output_text": [
+                  "You would have to get the ",
+                  " first, and that seems unlikely.",
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <VERB? THROW> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+                },
+                "effects": [
+                  {
+                    "operation": "move_object",
+                    "target": "PRSO",
+                    "destination": "HERE",
+                    "source_expression": "<MOVE ,PRSO ,HERE>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  }
+                ],
+                "output_text": [
+                  "You would have to get the ",
+                  " first, and that seems unlikely.",
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+                  " falls to the floor. He does\nnot look pleased."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <VERB? THROW> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  }
+                ],
+                "output_text": [
+                  "You would have to get the ",
+                  " first, and that seems unlikely.",
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and not having the most discriminating tastes, gleefully eats it."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <NOT <OR <VERB? THROW>>> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "TROLL",
+                    "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "TROLL-FLAG",
+                    "value": true,
+                    "source_expression": "<SETG TROLL-FLAG T>"
+                  }
+                ],
+                "output_text": [
+                  "You would have to get the ",
+                  " first, and that seems unlikely.",
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <NOT <OR <VERB? THROW>>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+                },
+                "effects": [
+                  {
+                    "operation": "move_object",
+                    "target": "PRSO",
+                    "destination": "HERE",
+                    "source_expression": "<MOVE ,PRSO ,HERE>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  }
+                ],
+                "output_text": [
+                  "You would have to get the ",
+                  " first, and that seems unlikely.",
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+                  " falls to the floor. He does\nnot look pleased."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <NOT <OR <VERB? THROW>>> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  }
+                ],
+                "output_text": [
+                  "You would have to get the ",
+                  " first, and that seems unlikely.",
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and not having the most discriminating tastes, gleefully eats it."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <VERB? THROW> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "TROLL",
+                    "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "TROLL-FLAG",
+                    "value": true,
+                    "source_expression": "<SETG TROLL-FLAG T>"
+                  }
+                ],
+                "output_text": [
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <VERB? THROW> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+                },
+                "effects": [
+                  {
+                    "operation": "move_object",
+                    "target": "PRSO",
+                    "destination": "HERE",
+                    "source_expression": "<MOVE ,PRSO ,HERE>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  }
+                ],
+                "output_text": [
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+                  " falls to the floor. He does\nnot look pleased."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <VERB? THROW> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  }
+                ],
+                "output_text": [
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and not having the most discriminating tastes, gleefully eats it."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <NOT <OR <VERB? THROW>>> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "TROLL",
+                    "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "TROLL-FLAG",
+                    "value": true,
+                    "source_expression": "<SETG TROLL-FLAG T>"
+                  }
+                ],
+                "output_text": [
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <NOT <OR <VERB? THROW>>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+                },
+                "effects": [
+                  {
+                    "operation": "move_object",
+                    "target": "PRSO",
+                    "destination": "HERE",
+                    "source_expression": "<MOVE ,PRSO ,HERE>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  }
+                ],
+                "output_text": [
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+                  " falls to the floor. He does\nnot look pleased."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <NOT <OR <VERB? THROW>>> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  }
+                ],
+                "output_text": [
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and not having the most discriminating tastes, gleefully eats it."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<VERB? TAKE MOVE>"
+                },
+                "effects": [],
+                "output_text": [
+                  "The troll spits in your face, grunting \"Better luck next time\" in a\nrather barbarous accent."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<VERB? MUNG>"
+                },
+                "effects": [],
+                "output_text": [
+                  "The troll laughs at your puny gesture."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ],
+            "indirect_object": "TROLL"
+          },
+          {
+            "id": "TROLL-FCN-LISTEN-4",
+            "verbs": [
+              "LISTEN"
+            ],
+            "direct_object": "TROLL",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? LISTEN>"
+            },
+            "handler": "TROLL-FCN",
+            "output_text": [
+              "Every so often the troll says something, probably uncomplimentary, in\nhis guttural tongue."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "id": "TROLL-FCN-HELLO-5",
+            "verbs": [
+              "HELLO"
+            ],
+            "direct_object": "TROLL",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND ,TROLL-FLAG <VERB? HELLO>>"
+            },
+            "handler": "TROLL-FCN",
+            "output_text": [
+              "Unfortunately, the troll can't hear you."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "id": "TROLL-FCN-THROW-GIVE-6",
+            "verbs": [
+              "THROW",
+              "GIVE"
+            ],
+            "direct_object": "TROLL",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? THROW GIVE>"
+            },
+            "handler": "TROLL-FCN",
+            "output_text": [
+              "The troll scratches his head in confusion, then takes the axe.",
+              "You would have to get the ",
+              " first, and that seems unlikely.",
+              "The troll, who is remarkably coordinated, catches the ",
+              "The troll, who is not overly proud, graciously accepts the gift",
+              " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog.",
+              " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+              " falls to the floor. He does\nnot look pleased.",
+              " and not having the most discriminating tastes, gleefully eats it."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <VERB? THROW> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "AXE",
+                    "destination": "TROLL",
+                    "source_expression": "<MOVE ,AXE ,TROLL>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "TROLL",
+                    "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "TROLL-FLAG",
+                    "value": true,
+                    "source_expression": "<SETG TROLL-FLAG T>"
+                  }
+                ],
+                "output_text": [
+                  "The troll scratches his head in confusion, then takes the axe.",
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <VERB? THROW> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "AXE",
+                    "destination": "TROLL",
+                    "source_expression": "<MOVE ,AXE ,TROLL>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "PRSO",
+                    "destination": "HERE",
+                    "source_expression": "<MOVE ,PRSO ,HERE>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  }
+                ],
+                "output_text": [
+                  "The troll scratches his head in confusion, then takes the axe.",
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+                  " falls to the floor. He does\nnot look pleased."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <VERB? THROW> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "AXE",
+                    "destination": "TROLL",
+                    "source_expression": "<MOVE ,AXE ,TROLL>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  }
+                ],
+                "output_text": [
+                  "The troll scratches his head in confusion, then takes the axe.",
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and not having the most discriminating tastes, gleefully eats it."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <NOT <OR <VERB? THROW>>> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "AXE",
+                    "destination": "TROLL",
+                    "source_expression": "<MOVE ,AXE ,TROLL>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "TROLL",
+                    "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "TROLL-FLAG",
+                    "value": true,
+                    "source_expression": "<SETG TROLL-FLAG T>"
+                  }
+                ],
+                "output_text": [
+                  "The troll scratches his head in confusion, then takes the axe.",
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <NOT <OR <VERB? THROW>>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "AXE",
+                    "destination": "TROLL",
+                    "source_expression": "<MOVE ,AXE ,TROLL>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "PRSO",
+                    "destination": "HERE",
+                    "source_expression": "<MOVE ,PRSO ,HERE>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  }
+                ],
+                "output_text": [
+                  "The troll scratches his head in confusion, then takes the axe.",
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+                  " falls to the floor. He does\nnot look pleased."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <NOT <OR <VERB? THROW>>> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "AXE",
+                    "destination": "TROLL",
+                    "source_expression": "<MOVE ,AXE ,TROLL>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  }
+                ],
+                "output_text": [
+                  "The troll scratches his head in confusion, then takes the axe.",
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and not having the most discriminating tastes, gleefully eats it."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <EQUAL? ,PRSO ,TROLL ,AXE> <VERB? THROW> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "TROLL",
+                    "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "TROLL-FLAG",
+                    "value": true,
+                    "source_expression": "<SETG TROLL-FLAG T>"
+                  }
+                ],
+                "output_text": [
+                  "You would have to get the ",
+                  " first, and that seems unlikely.",
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <EQUAL? ,PRSO ,TROLL ,AXE> <VERB? THROW> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+                },
+                "effects": [
+                  {
+                    "operation": "move_object",
+                    "target": "PRSO",
+                    "destination": "HERE",
+                    "source_expression": "<MOVE ,PRSO ,HERE>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  }
+                ],
+                "output_text": [
+                  "You would have to get the ",
+                  " first, and that seems unlikely.",
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+                  " falls to the floor. He does\nnot look pleased."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <EQUAL? ,PRSO ,TROLL ,AXE> <VERB? THROW> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  }
+                ],
+                "output_text": [
+                  "You would have to get the ",
+                  " first, and that seems unlikely.",
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and not having the most discriminating tastes, gleefully eats it."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <EQUAL? ,PRSO ,TROLL ,AXE> <NOT <OR <VERB? THROW>>> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "TROLL",
+                    "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "TROLL-FLAG",
+                    "value": true,
+                    "source_expression": "<SETG TROLL-FLAG T>"
+                  }
+                ],
+                "output_text": [
+                  "You would have to get the ",
+                  " first, and that seems unlikely.",
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <EQUAL? ,PRSO ,TROLL ,AXE> <NOT <OR <VERB? THROW>>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+                },
+                "effects": [
+                  {
+                    "operation": "move_object",
+                    "target": "PRSO",
+                    "destination": "HERE",
+                    "source_expression": "<MOVE ,PRSO ,HERE>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  }
+                ],
+                "output_text": [
+                  "You would have to get the ",
+                  " first, and that seems unlikely.",
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+                  " falls to the floor. He does\nnot look pleased."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <EQUAL? ,PRSO ,TROLL ,AXE> <NOT <OR <VERB? THROW>>> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  }
+                ],
+                "output_text": [
+                  "You would have to get the ",
+                  " first, and that seems unlikely.",
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and not having the most discriminating tastes, gleefully eats it."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <VERB? THROW> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "TROLL",
+                    "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "TROLL-FLAG",
+                    "value": true,
+                    "source_expression": "<SETG TROLL-FLAG T>"
+                  }
+                ],
+                "output_text": [
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <VERB? THROW> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+                },
+                "effects": [
+                  {
+                    "operation": "move_object",
+                    "target": "PRSO",
+                    "destination": "HERE",
+                    "source_expression": "<MOVE ,PRSO ,HERE>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  }
+                ],
+                "output_text": [
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+                  " falls to the floor. He does\nnot look pleased."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <VERB? THROW> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  }
+                ],
+                "output_text": [
+                  "The troll, who is remarkably coordinated, catches the ",
+                  " and not having the most discriminating tastes, gleefully eats it."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <NOT <OR <VERB? THROW>>> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "TROLL",
+                    "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "TROLL-FLAG",
+                    "value": true,
+                    "source_expression": "<SETG TROLL-FLAG T>"
+                  }
+                ],
+                "output_text": [
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <NOT <OR <VERB? THROW>>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+                },
+                "effects": [
+                  {
+                    "operation": "move_object",
+                    "target": "PRSO",
+                    "destination": "HERE",
+                    "source_expression": "<MOVE ,PRSO ,HERE>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "TROLL",
+                    "flag": "FIGHTBIT",
+                    "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+                  }
+                ],
+                "output_text": [
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+                  " falls to the floor. He does\nnot look pleased."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <NOT <OR <VERB? THROW>>> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  }
+                ],
+                "output_text": [
+                  "The troll, who is not overly proud, graciously accepts the gift",
+                  " and not having the most discriminating tastes, gleefully eats it."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "id": "TROLL-FCN-TAKE-MOVE-7",
+            "verbs": [
+              "TAKE",
+              "MOVE"
+            ],
+            "direct_object": "TROLL",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TAKE MOVE>"
+            },
+            "handler": "TROLL-FCN",
+            "output_text": [
+              "The troll spits in your face, grunting \"Better luck next time\" in a\nrather barbarous accent."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "id": "TROLL-FCN-MUNG-8",
+            "verbs": [
+              "MUNG"
+            ],
+            "direct_object": "TROLL",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? MUNG>"
+            },
+            "handler": "TROLL-FCN",
+            "output_text": [
+              "The troll laughs at your puny gesture."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "id": "TROLL-FCN-THROW-9",
+            "verbs": [
+              "THROW"
+            ],
+            "direct_object": "TROLL",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? THROW>"
+            },
+            "handler": "TROLL-FCN",
+            "output_text": [
+              "The troll, who is remarkably coordinated, catches the "
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-TROLL"
+        ]
+      },
+      {
+        "id": "AXE",
+        "kind": "object",
+        "description": "bloody axe",
+        "location": "TROLL",
+        "synonyms": [
+          "AXE",
+          "AX"
+        ],
+        "adjectives": [
+          "BLOODY"
+        ],
+        "source_flags": [
+          "WEAPONBIT",
+          "TRYTAKEBIT",
+          "TAKEBIT",
+          "NDESCBIT"
+        ],
+        "source_properties": {
+          "SIZE": 25
+        },
+        "initial_facts": [
+          {
+            "subject": "AXE",
+            "predicate": "location",
+            "value": "TROLL",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-AXE"
+            ]
+          },
+          {
+            "subject": "AXE",
+            "predicate": "flag_set",
+            "value": "WEAPONBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-AXE"
+            ]
+          },
+          {
+            "subject": "AXE",
+            "predicate": "flag_set",
+            "value": "TRYTAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-AXE"
+            ]
+          },
+          {
+            "subject": "AXE",
+            "predicate": "flag_set",
+            "value": "TAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-AXE"
+            ]
+          },
+          {
+            "subject": "AXE",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-AXE"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-AXE-TAKE",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "AXE",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-AXE"
+        ]
+      }
+    ],
+    "dependencies": [],
+    "state_variables": [
+      {
+        "id": "TROLL.FIGHTBIT",
+        "kind": "object_flag",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<FSET ,TROLL ,FIGHTBIT>",
+        "source_refs": []
+      },
+      {
+        "id": "AXE.location",
+        "kind": "object_location",
+        "value_type": "object_id",
+        "initial_value": "TROLL",
+        "source_expression": "<MOVE ,AXE ,TROLL>",
+        "source_refs": [
+          "SRC-OBJECT-AXE"
+        ]
+      },
+      {
+        "id": "TROLL.location",
+        "kind": "object_location",
+        "value_type": "object_id",
+        "initial_value": "TROLL-ROOM",
+        "source_expression": "<REMOVE-CAREFULLY ,TROLL>",
+        "source_refs": [
+          "SRC-OBJECT-TROLL"
+        ]
+      },
+      {
+        "id": "P-CONT",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL P-CONT <>>",
+        "source_refs": [
+          "SRC-GLOBAL-P-CONT"
+        ]
+      },
+      {
+        "id": "TROLL-FLAG",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL TROLL-FLAG <>>",
+        "source_refs": [
+          "SRC-GLOBAL-TROLL-FLAG"
+        ]
+      }
+    ],
+    "states": [
+      {
+        "id": "INITIAL",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "flag_clear",
+              "object": "TROLL",
+              "flag": "FIGHTBIT"
+            },
+            {
+              "op": "located_in",
+              "object": "AXE",
+              "location": "TROLL"
+            },
+            {
+              "op": "located_in",
+              "object": "TROLL",
+              "location": "TROLL-ROOM"
+            },
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "P-CONT"
+              },
+              "right": {
+                "value": false
+              }
+            },
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "TROLL-FLAG"
+              },
+              "right": {
+                "value": false
+              }
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_description",
+            "value": "This is a small room with passages to the east and south and a\nforbidding hole leading west. Bloodstains and deep scratches\n(perhaps made by an axe) mar the walls.",
+            "basis": "explicit_text",
+            "source_text": "This is a small room with passages to the east and south and a\nforbidding hole leading west. Bloodstains and deep scratches\n(perhaps made by an axe) mar the walls.",
+            "source_refs": [
+              "SRC-ROOM-TROLL-ROOM"
+            ]
+          },
+          {
+            "subject": "TROLL.FIGHTBIT",
+            "predicate": "initial_value",
+            "value": false,
+            "basis": "source_property",
+            "source_refs": []
+          },
+          {
+            "subject": "AXE.location",
+            "predicate": "initial_value",
+            "value": "TROLL",
+            "basis": "source_property",
+            "source_refs": [
+              "SRC-OBJECT-AXE"
+            ]
+          },
+          {
+            "subject": "TROLL.location",
+            "predicate": "initial_value",
+            "value": "TROLL-ROOM",
+            "basis": "source_property",
+            "source_refs": [
+              "SRC-OBJECT-TROLL"
+            ]
+          },
+          {
+            "subject": "P-CONT",
+            "predicate": "initial_value",
+            "value": false,
+            "basis": "source_property",
+            "source_refs": [
+              "SRC-GLOBAL-P-CONT"
+            ]
+          },
+          {
+            "subject": "TROLL-FLAG",
+            "predicate": "initial_value",
+            "value": false,
+            "basis": "source_property",
+            "source_refs": [
+              "SRC-GLOBAL-TROLL-FLAG"
+            ]
+          }
+        ],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROOM-TROLL-ROOM"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-2",
+        "stable": true,
+        "condition": {
+          "op": "eq",
+          "left": {
+            "state_variable": "P-CONT"
+          },
+          "right": {
+            "value": false
+          }
+        },
+        "facts": [
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": "The troll isn't much of a conversationalist.",
+            "basis": "explicit_text",
+            "source_text": "The troll isn't much of a conversationalist.",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The troll isn't much of a conversationalist."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-3",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "flag_set",
+              "object": "TROLL",
+              "flag": "FIGHTBIT"
+            },
+            {
+              "op": "located_in",
+              "object": "AXE",
+              "location": "TROLL"
+            },
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "TROLL-FLAG"
+              },
+              "right": {
+                "value": true
+              }
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": "The troll scratches his head in confusion, then takes the axe.",
+            "basis": "explicit_text",
+            "source_text": "The troll scratches his head in confusion, then takes the axe.",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": "The troll, who is remarkably coordinated, catches the ",
+            "basis": "explicit_text",
+            "source_text": "The troll, who is remarkably coordinated, catches the ",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog.",
+            "basis": "explicit_text",
+            "source_text": " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog.",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The troll scratches his head in confusion, then takes the axe.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-4",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "flag_set",
+              "object": "TROLL",
+              "flag": "FIGHTBIT"
+            },
+            {
+              "op": "located_in",
+              "object": "AXE",
+              "location": "TROLL"
+            },
+            {
+              "op": "located_in",
+              "object": "PRSO",
+              "location": "HERE"
+            },
+            {
+              "op": "flag_set",
+              "object": "TROLL",
+              "flag": "FIGHTBIT"
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": "The troll scratches his head in confusion, then takes the axe.",
+            "basis": "explicit_text",
+            "source_text": "The troll scratches his head in confusion, then takes the axe.",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": "The troll, who is remarkably coordinated, catches the ",
+            "basis": "explicit_text",
+            "source_text": "The troll, who is remarkably coordinated, catches the ",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+            "basis": "explicit_text",
+            "source_text": " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": " falls to the floor. He does\nnot look pleased.",
+            "basis": "explicit_text",
+            "source_text": " falls to the floor. He does\nnot look pleased.",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The troll scratches his head in confusion, then takes the axe.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+          " falls to the floor. He does\nnot look pleased."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-5",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "flag_set",
+              "object": "TROLL",
+              "flag": "FIGHTBIT"
+            },
+            {
+              "op": "located_in",
+              "object": "AXE",
+              "location": "TROLL"
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": "The troll scratches his head in confusion, then takes the axe.",
+            "basis": "explicit_text",
+            "source_text": "The troll scratches his head in confusion, then takes the axe.",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": "The troll, who is remarkably coordinated, catches the ",
+            "basis": "explicit_text",
+            "source_text": "The troll, who is remarkably coordinated, catches the ",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": " and not having the most discriminating tastes, gleefully eats it.",
+            "basis": "explicit_text",
+            "source_text": " and not having the most discriminating tastes, gleefully eats it.",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The troll scratches his head in confusion, then takes the axe.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and not having the most discriminating tastes, gleefully eats it."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-6",
+        "stable": true,
+        "condition": {
+          "op": "eq",
+          "left": {
+            "state_variable": "TROLL-FLAG"
+          },
+          "right": {
+            "value": true
+          }
+        },
+        "facts": [
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": "You would have to get the ",
+            "basis": "explicit_text",
+            "source_text": "You would have to get the ",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": " first, and that seems unlikely.",
+            "basis": "explicit_text",
+            "source_text": " first, and that seems unlikely.",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": "The troll, who is remarkably coordinated, catches the ",
+            "basis": "explicit_text",
+            "source_text": "The troll, who is remarkably coordinated, catches the ",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog.",
+            "basis": "explicit_text",
+            "source_text": " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog.",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You would have to get the ",
+          " first, and that seems unlikely.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-7",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "located_in",
+              "object": "PRSO",
+              "location": "HERE"
+            },
+            {
+              "op": "flag_set",
+              "object": "TROLL",
+              "flag": "FIGHTBIT"
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": "You would have to get the ",
+            "basis": "explicit_text",
+            "source_text": "You would have to get the ",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": " first, and that seems unlikely.",
+            "basis": "explicit_text",
+            "source_text": " first, and that seems unlikely.",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": "The troll, who is remarkably coordinated, catches the ",
+            "basis": "explicit_text",
+            "source_text": "The troll, who is remarkably coordinated, catches the ",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+            "basis": "explicit_text",
+            "source_text": " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": " falls to the floor. He does\nnot look pleased.",
+            "basis": "explicit_text",
+            "source_text": " falls to the floor. He does\nnot look pleased.",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You would have to get the ",
+          " first, and that seems unlikely.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+          " falls to the floor. He does\nnot look pleased."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-8",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AFTER <REMOVE-CAREFULLY ,PRSO>>"
+        },
+        "facts": [
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": "You would have to get the ",
+            "basis": "explicit_text",
+            "source_text": "You would have to get the ",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": " first, and that seems unlikely.",
+            "basis": "explicit_text",
+            "source_text": " first, and that seems unlikely.",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": "The troll, who is remarkably coordinated, catches the ",
+            "basis": "explicit_text",
+            "source_text": "The troll, who is remarkably coordinated, catches the ",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          },
+          {
+            "subject": "TROLL-ROOM",
+            "predicate": "source_text",
+            "value": " and not having the most discriminating tastes, gleefully eats it.",
+            "basis": "explicit_text",
+            "source_text": " and not having the most discriminating tastes, gleefully eats it.",
+            "source_refs": [
+              "SRC-ROUTINE-TROLL-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You would have to get the ",
+          " first, and that seems unlikely.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and not having the most discriminating tastes, gleefully eats it."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      }
+    ],
+    "transitions": [
+      {
+        "id": "TRANSITION-1-TROLL-FCN-TELL-1",
+        "trigger": {
+          "type": "action",
+          "verb": "TELL",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<VERB? TELL>"
+        },
+        "to_state": "ACTION-STATE-2",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_variable",
+            "target": "P-CONT",
+            "value": false,
+            "source_expression": "<SETG P-CONT <>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll isn't much of a conversationalist."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-2-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <VERB? THROW> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+        },
+        "to_state": "ACTION-STATE-3",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          },
+          {
+            "operation": "move_object",
+            "target": "AXE",
+            "destination": "TROLL",
+            "source_expression": "<MOVE ,AXE ,TROLL>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "TROLL",
+            "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "TROLL-FLAG",
+            "value": true,
+            "source_expression": "<SETG TROLL-FLAG T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll scratches his head in confusion, then takes the axe.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-3-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <VERB? THROW> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+        },
+        "to_state": "ACTION-STATE-4",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          },
+          {
+            "operation": "move_object",
+            "target": "AXE",
+            "destination": "TROLL",
+            "source_expression": "<MOVE ,AXE ,TROLL>"
+          },
+          {
+            "operation": "move_object",
+            "target": "PRSO",
+            "destination": "HERE",
+            "source_expression": "<MOVE ,PRSO ,HERE>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll scratches his head in confusion, then takes the axe.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+          " falls to the floor. He does\nnot look pleased."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-4-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <VERB? THROW> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+        },
+        "to_state": "ACTION-STATE-5",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          },
+          {
+            "operation": "move_object",
+            "target": "AXE",
+            "destination": "TROLL",
+            "source_expression": "<MOVE ,AXE ,TROLL>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll scratches his head in confusion, then takes the axe.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and not having the most discriminating tastes, gleefully eats it."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-5-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <NOT <OR <VERB? THROW>>> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+        },
+        "to_state": "ACTION-STATE-3",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          },
+          {
+            "operation": "move_object",
+            "target": "AXE",
+            "destination": "TROLL",
+            "source_expression": "<MOVE ,AXE ,TROLL>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "TROLL",
+            "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "TROLL-FLAG",
+            "value": true,
+            "source_expression": "<SETG TROLL-FLAG T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll scratches his head in confusion, then takes the axe.",
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-6-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <NOT <OR <VERB? THROW>>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+        },
+        "to_state": "ACTION-STATE-4",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          },
+          {
+            "operation": "move_object",
+            "target": "AXE",
+            "destination": "TROLL",
+            "source_expression": "<MOVE ,AXE ,TROLL>"
+          },
+          {
+            "operation": "move_object",
+            "target": "PRSO",
+            "destination": "HERE",
+            "source_expression": "<MOVE ,PRSO ,HERE>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll scratches his head in confusion, then takes the axe.",
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+          " falls to the floor. He does\nnot look pleased."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-7-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <NOT <OR <VERB? THROW>>> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+        },
+        "to_state": "ACTION-STATE-5",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          },
+          {
+            "operation": "move_object",
+            "target": "AXE",
+            "destination": "TROLL",
+            "source_expression": "<MOVE ,AXE ,TROLL>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll scratches his head in confusion, then takes the axe.",
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and not having the most discriminating tastes, gleefully eats it."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-8-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <VERB? THROW> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+        },
+        "to_state": "ACTION-STATE-6",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "TROLL",
+            "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "TROLL-FLAG",
+            "value": true,
+            "source_expression": "<SETG TROLL-FLAG T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "You would have to get the ",
+          " first, and that seems unlikely.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-9-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <VERB? THROW> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+        },
+        "to_state": "ACTION-STATE-7",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "move_object",
+            "target": "PRSO",
+            "destination": "HERE",
+            "source_expression": "<MOVE ,PRSO ,HERE>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "You would have to get the ",
+          " first, and that seems unlikely.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+          " falls to the floor. He does\nnot look pleased."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-10-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <VERB? THROW> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+        },
+        "to_state": "ACTION-STATE-8",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "You would have to get the ",
+          " first, and that seems unlikely.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and not having the most discriminating tastes, gleefully eats it."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-11-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <NOT <OR <VERB? THROW>>> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+        },
+        "to_state": "ACTION-STATE-6",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "TROLL",
+            "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "TROLL-FLAG",
+            "value": true,
+            "source_expression": "<SETG TROLL-FLAG T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "You would have to get the ",
+          " first, and that seems unlikely.",
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-12-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <NOT <OR <VERB? THROW>>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+        },
+        "to_state": "ACTION-STATE-7",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "move_object",
+            "target": "PRSO",
+            "destination": "HERE",
+            "source_expression": "<MOVE ,PRSO ,HERE>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "You would have to get the ",
+          " first, and that seems unlikely.",
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+          " falls to the floor. He does\nnot look pleased."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-13-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <NOT <OR <VERB? THROW>>> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+        },
+        "to_state": "ACTION-STATE-8",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "You would have to get the ",
+          " first, and that seems unlikely.",
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and not having the most discriminating tastes, gleefully eats it."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-14-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <VERB? THROW> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+        },
+        "to_state": "ACTION-STATE-6",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "TROLL",
+            "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "TROLL-FLAG",
+            "value": true,
+            "source_expression": "<SETG TROLL-FLAG T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll, who is remarkably coordinated, catches the ",
+          " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-15-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <VERB? THROW> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+        },
+        "to_state": "ACTION-STATE-7",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "move_object",
+            "target": "PRSO",
+            "destination": "HERE",
+            "source_expression": "<MOVE ,PRSO ,HERE>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll, who is remarkably coordinated, catches the ",
+          " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+          " falls to the floor. He does\nnot look pleased."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-16-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <VERB? THROW> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+        },
+        "to_state": "ACTION-STATE-8",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll, who is remarkably coordinated, catches the ",
+          " and not having the most discriminating tastes, gleefully eats it."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-17-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <NOT <OR <VERB? THROW>>> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+        },
+        "to_state": "ACTION-STATE-6",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "TROLL",
+            "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "TROLL-FLAG",
+            "value": true,
+            "source_expression": "<SETG TROLL-FLAG T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-18-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <NOT <OR <VERB? THROW>>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+        },
+        "to_state": "ACTION-STATE-7",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "move_object",
+            "target": "PRSO",
+            "destination": "HERE",
+            "source_expression": "<MOVE ,PRSO ,HERE>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+          " falls to the floor. He does\nnot look pleased."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-19-TROLL-FCN-THROW-GIVE-TAKE-MOVE-MUNG-3",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "indirect_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <AND <VERB? THROW GIVE> ,PRSO <EQUAL? ,PRSI ,TROLL>> <VERB? TAKE MOVE MUNG>> <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <NOT <OR <VERB? THROW>>> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+        },
+        "to_state": "ACTION-STATE-8",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and not having the most discriminating tastes, gleefully eats it."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-20-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <VERB? THROW> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+        },
+        "to_state": "ACTION-STATE-3",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          },
+          {
+            "operation": "move_object",
+            "target": "AXE",
+            "destination": "TROLL",
+            "source_expression": "<MOVE ,AXE ,TROLL>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "TROLL",
+            "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "TROLL-FLAG",
+            "value": true,
+            "source_expression": "<SETG TROLL-FLAG T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll scratches his head in confusion, then takes the axe.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-21-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <VERB? THROW> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+        },
+        "to_state": "ACTION-STATE-4",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          },
+          {
+            "operation": "move_object",
+            "target": "AXE",
+            "destination": "TROLL",
+            "source_expression": "<MOVE ,AXE ,TROLL>"
+          },
+          {
+            "operation": "move_object",
+            "target": "PRSO",
+            "destination": "HERE",
+            "source_expression": "<MOVE ,PRSO ,HERE>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll scratches his head in confusion, then takes the axe.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+          " falls to the floor. He does\nnot look pleased."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-22-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <VERB? THROW> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+        },
+        "to_state": "ACTION-STATE-5",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          },
+          {
+            "operation": "move_object",
+            "target": "AXE",
+            "destination": "TROLL",
+            "source_expression": "<MOVE ,AXE ,TROLL>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll scratches his head in confusion, then takes the axe.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and not having the most discriminating tastes, gleefully eats it."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-23-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <NOT <OR <VERB? THROW>>> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+        },
+        "to_state": "ACTION-STATE-3",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          },
+          {
+            "operation": "move_object",
+            "target": "AXE",
+            "destination": "TROLL",
+            "source_expression": "<MOVE ,AXE ,TROLL>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "TROLL",
+            "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "TROLL-FLAG",
+            "value": true,
+            "source_expression": "<SETG TROLL-FLAG T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll scratches his head in confusion, then takes the axe.",
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-24-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <NOT <OR <VERB? THROW>>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+        },
+        "to_state": "ACTION-STATE-4",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          },
+          {
+            "operation": "move_object",
+            "target": "AXE",
+            "destination": "TROLL",
+            "source_expression": "<MOVE ,AXE ,TROLL>"
+          },
+          {
+            "operation": "move_object",
+            "target": "PRSO",
+            "destination": "HERE",
+            "source_expression": "<MOVE ,PRSO ,HERE>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll scratches his head in confusion, then takes the axe.",
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+          " falls to the floor. He does\nnot look pleased."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-25-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <NOT <OR <VERB? THROW>>> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+        },
+        "to_state": "ACTION-STATE-5",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          },
+          {
+            "operation": "move_object",
+            "target": "AXE",
+            "destination": "TROLL",
+            "source_expression": "<MOVE ,AXE ,TROLL>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll scratches his head in confusion, then takes the axe.",
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and not having the most discriminating tastes, gleefully eats it."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-26-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <VERB? THROW> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+        },
+        "to_state": "ACTION-STATE-6",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "TROLL",
+            "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "TROLL-FLAG",
+            "value": true,
+            "source_expression": "<SETG TROLL-FLAG T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "You would have to get the ",
+          " first, and that seems unlikely.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-27-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <VERB? THROW> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+        },
+        "to_state": "ACTION-STATE-7",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "move_object",
+            "target": "PRSO",
+            "destination": "HERE",
+            "source_expression": "<MOVE ,PRSO ,HERE>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "You would have to get the ",
+          " first, and that seems unlikely.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+          " falls to the floor. He does\nnot look pleased."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-28-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <VERB? THROW> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+        },
+        "to_state": "ACTION-STATE-8",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "You would have to get the ",
+          " first, and that seems unlikely.",
+          "The troll, who is remarkably coordinated, catches the ",
+          " and not having the most discriminating tastes, gleefully eats it."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-29-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <NOT <OR <VERB? THROW>>> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+        },
+        "to_state": "ACTION-STATE-6",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "TROLL",
+            "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "TROLL-FLAG",
+            "value": true,
+            "source_expression": "<SETG TROLL-FLAG T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "You would have to get the ",
+          " first, and that seems unlikely.",
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-30-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <NOT <OR <VERB? THROW>>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+        },
+        "to_state": "ACTION-STATE-7",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "move_object",
+            "target": "PRSO",
+            "destination": "HERE",
+            "source_expression": "<MOVE ,PRSO ,HERE>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "You would have to get the ",
+          " first, and that seems unlikely.",
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+          " falls to the floor. He does\nnot look pleased."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-31-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <EQUAL? ,PRSO ,TROLL ,AXE> <NOT <OR <VERB? THROW>>> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+        },
+        "to_state": "ACTION-STATE-8",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "You would have to get the ",
+          " first, and that seems unlikely.",
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and not having the most discriminating tastes, gleefully eats it."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-32-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <VERB? THROW> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+        },
+        "to_state": "ACTION-STATE-6",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "TROLL",
+            "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "TROLL-FLAG",
+            "value": true,
+            "source_expression": "<SETG TROLL-FLAG T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll, who is remarkably coordinated, catches the ",
+          " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-33-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <VERB? THROW> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+        },
+        "to_state": "ACTION-STATE-7",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "move_object",
+            "target": "PRSO",
+            "destination": "HERE",
+            "source_expression": "<MOVE ,PRSO ,HERE>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll, who is remarkably coordinated, catches the ",
+          " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+          " falls to the floor. He does\nnot look pleased."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-34-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <VERB? THROW> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+        },
+        "to_state": "ACTION-STATE-8",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll, who is remarkably coordinated, catches the ",
+          " and not having the most discriminating tastes, gleefully eats it."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-35-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <NOT <OR <VERB? THROW>>> <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>"
+        },
+        "to_state": "ACTION-STATE-6",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "TROLL",
+            "source_expression": "<REMOVE-CAREFULLY ,TROLL>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "TROLL-FLAG",
+            "value": true,
+            "source_expression": "<SETG TROLL-FLAG T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and eats it hungrily. Poor troll, he dies from an internal hemorrhage\nand his carcass disappears in a sinister black fog."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-36-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <NOT <OR <VERB? THROW>>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>"
+        },
+        "to_state": "ACTION-STATE-7",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "move_object",
+            "target": "PRSO",
+            "destination": "HERE",
+            "source_expression": "<MOVE ,PRSO ,HERE>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TROLL",
+            "flag": "FIGHTBIT",
+            "source_expression": "<FSET ,TROLL ,FIGHTBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and, being for the moment sated, throws it back. Fortunately, the\ntroll has poor control, and the ",
+          " falls to the floor. He does\nnot look pleased."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-37-TROLL-FCN-THROW-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "TROLL",
+          "routine": "TROLL-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROW GIVE> <NOT <OR <AND <EQUAL? ,PRSO ,AXE> <IN? ,AXE ,WINNER>> <EQUAL? ,PRSO ,TROLL ,AXE>>> <NOT <OR <VERB? THROW>>> <NOT <OR <AND <PROB 20> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>> <EQUAL? ,PRSO ,KNIFE ,SWORD ,AXE>>>>"
+        },
+        "to_state": "ACTION-STATE-8",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The troll, who is not overly proud, graciously accepts the gift",
+          " and not having the most discriminating tastes, gleefully eats it."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TROLL-FCN"
+        ]
+      }
+    ],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values.",
+      "ACTION-STATE conditions describe source mutations and may overlap; arbitrary ZIL was not executed."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-GLOBAL-P-CONT",
+        "file": "gparser.zil",
+        "line_start": 58,
+        "line_end": 58,
+        "subject": "P-CONT"
+      },
+      {
+        "id": "SRC-GLOBAL-TROLL-FLAG",
+        "file": "1dungeon.zil",
+        "line_start": 1233,
+        "line_end": 1233,
+        "subject": "TROLL-FLAG"
+      },
+      {
+        "id": "SRC-OBJECT-AXE",
+        "file": "1dungeon.zil",
+        "line_start": 180,
+        "line_end": 187,
+        "subject": "AXE"
+      },
+      {
+        "id": "SRC-OBJECT-TROLL",
+        "file": "1dungeon.zil",
+        "line_start": 1036,
+        "line_end": 1046,
+        "subject": "TROLL"
+      },
+      {
+        "id": "SRC-ROOM-TROLL-ROOM",
+        "file": "1dungeon.zil",
+        "line_start": 1479,
+        "line_end": 1492,
+        "subject": "TROLL-ROOM"
+      },
+      {
+        "id": "SRC-ROUTINE-AXE-F",
+        "file": "1actions.zil",
+        "line_start": 622,
+        "line_end": 624,
+        "subject": "AXE-F"
+      },
+      {
+        "id": "SRC-ROUTINE-TROLL-FCN",
+        "file": "1actions.zil",
+        "line_start": 640,
+        "line_end": 764,
+        "subject": "TROLL-FCN"
+      },
+      {
+        "id": "SRC-ROUTINE-TROLL-ROOM-F",
+        "file": "1actions.zil",
+        "line_start": 4175,
+        "line_end": 4178,
+        "subject": "TROLL-ROOM-F"
+      }
+    ]
+  }
+}

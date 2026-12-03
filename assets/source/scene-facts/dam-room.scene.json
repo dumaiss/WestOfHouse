@@ -1,0 +1,3513 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "DAM-ROOM",
+    "title": "Dam",
+    "descriptions": [
+      {
+        "id": "M-LOOK-1",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND <AND ,LOW-TIDE ,GATES-OPEN> ,GATE-FLAG>"
+        },
+        "text": [
+          "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+          "The water level behind the dam is low: The sluice gates have been\nopened. Water rushes through the dam and downstream.",
+          "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+          " which is\nglowing serenely",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM",
+          "SRC-ROUTINE-DAM-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-2",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND <AND ,LOW-TIDE ,GATES-OPEN> <NOT <OR ,GATE-FLAG>>>"
+        },
+        "text": [
+          "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+          "The water level behind the dam is low: The sluice gates have been\nopened. Water rushes through the dam and downstream.",
+          "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM",
+          "SRC-ROUTINE-DAM-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-3",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,GATES-OPEN ,GATE-FLAG>"
+        },
+        "text": [
+          "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+          "The sluice gates are open, and water rushes through the dam. The\nwater level behind the dam is still high.",
+          "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+          " which is\nglowing serenely",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM",
+          "SRC-ROUTINE-DAM-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-4",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,GATES-OPEN <NOT <OR ,GATE-FLAG>>>"
+        },
+        "text": [
+          "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+          "The sluice gates are open, and water rushes through the dam. The\nwater level behind the dam is still high.",
+          "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM",
+          "SRC-ROUTINE-DAM-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-5",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,LOW-TIDE ,GATE-FLAG>"
+        },
+        "text": [
+          "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+          "The sluice gates are closed. The water level in the reservoir is\nquite low, but the level is rising quickly.",
+          "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+          " which is\nglowing serenely",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM",
+          "SRC-ROUTINE-DAM-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-6",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,LOW-TIDE <NOT <OR ,GATE-FLAG>>>"
+        },
+        "text": [
+          "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+          "The sluice gates are closed. The water level in the reservoir is\nquite low, but the level is rising quickly.",
+          "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM",
+          "SRC-ROUTINE-DAM-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-7",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND <NOT <OR <AND ,LOW-TIDE ,GATES-OPEN> ,GATES-OPEN ,LOW-TIDE>> ,GATE-FLAG>"
+        },
+        "text": [
+          "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+          "The sluice gates on the dam are closed. Behind the dam, there can be\nseen a wide reservoir. Water is pouring over the top of the now\nabandoned dam.",
+          "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+          " which is\nglowing serenely",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM",
+          "SRC-ROUTINE-DAM-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-8",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND <NOT <OR <AND ,LOW-TIDE ,GATES-OPEN> ,GATES-OPEN ,LOW-TIDE>> <NOT <OR ,GATE-FLAG>>>"
+        },
+        "text": [
+          "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+          "The sluice gates on the dam are closed. Behind the dam, there can be\nseen a wide reservoir. Water is pouring over the top of the now\nabandoned dam.",
+          "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM",
+          "SRC-ROUTINE-DAM-ROOM-FCN"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT",
+      "ONBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-SOUTH",
+        "directions": [
+          "south"
+        ],
+        "destination": "DEEP-CANYON",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-DOWN",
+        "directions": [
+          "down"
+        ],
+        "destination": "DAM-BASE",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-EAST",
+        "directions": [
+          "east"
+        ],
+        "destination": "DAM-BASE",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-NORTH",
+        "directions": [
+          "north"
+        ],
+        "destination": "DAM-LOBBY",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-WEST",
+        "directions": [
+          "west"
+        ],
+        "destination": "RESERVOIR-SOUTH",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM"
+        ]
+      }
+    ],
+    "objects": [
+      {
+        "id": "BOLT",
+        "kind": "object",
+        "description": "bolt",
+        "location": "DAM-ROOM",
+        "synonyms": [
+          "BOLT",
+          "NUT"
+        ],
+        "adjectives": [
+          "METAL",
+          "LARGE"
+        ],
+        "source_flags": [
+          "NDESCBIT",
+          "TURNBIT",
+          "TRYTAKEBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "BOLT",
+            "predicate": "location",
+            "value": "DAM-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-BOLT"
+            ]
+          },
+          {
+            "subject": "BOLT",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-BOLT"
+            ]
+          },
+          {
+            "subject": "BOLT",
+            "predicate": "flag_set",
+            "value": "TURNBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-BOLT"
+            ]
+          },
+          {
+            "subject": "BOLT",
+            "predicate": "flag_set",
+            "value": "TRYTAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-BOLT"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-BOLT-TURN",
+            "verbs": [
+              "TURN"
+            ],
+            "direct_object": "BOLT",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "BOLT-F-TURN-1",
+            "verbs": [
+              "TURN"
+            ],
+            "direct_object": "BOLT",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TURN>"
+            },
+            "handler": "BOLT-F",
+            "output_text": [
+              "The sluice gates close and water starts to collect behind the dam.",
+              "The sluice gates open and water pours through the dam.",
+              "The bolt won't turn with your best effort.",
+              "The bolt won't turn using the ",
+              "."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <EQUAL? ,PRSI ,WRENCH> ,GATE-FLAG ,GATES-OPEN>"
+                },
+                "effects": [
+                  {
+                    "operation": "clear_flag",
+                    "target": "RESERVOIR-SOUTH",
+                    "flag": "TOUCHBIT",
+                    "source_expression": "<FCLEAR ,RESERVOIR-SOUTH ,TOUCHBIT>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "GATES-OPEN",
+                    "value": false,
+                    "source_expression": "<SETG GATES-OPEN <>>"
+                  },
+                  {
+                    "operation": "clear_flag",
+                    "target": "LOUD-ROOM",
+                    "flag": "TOUCHBIT",
+                    "source_expression": "<FCLEAR ,LOUD-ROOM ,TOUCHBIT>"
+                  },
+                  {
+                    "operation": "enable_event",
+                    "target": "I-RFILL",
+                    "source_expression": "<ENABLE <QUEUE I-RFILL 8>>"
+                  },
+                  {
+                    "operation": "disable_event",
+                    "target": "I-REMPTY",
+                    "source_expression": "<QUEUE I-REMPTY 0>"
+                  }
+                ],
+                "output_text": [
+                  "The sluice gates close and water starts to collect behind the dam."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <EQUAL? ,PRSI ,WRENCH> ,GATE-FLAG <NOT <OR ,GATES-OPEN>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "clear_flag",
+                    "target": "RESERVOIR-SOUTH",
+                    "flag": "TOUCHBIT",
+                    "source_expression": "<FCLEAR ,RESERVOIR-SOUTH ,TOUCHBIT>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "GATES-OPEN",
+                    "value": true,
+                    "source_expression": "<SETG GATES-OPEN T>"
+                  },
+                  {
+                    "operation": "enable_event",
+                    "target": "I-REMPTY",
+                    "source_expression": "<ENABLE <QUEUE I-REMPTY 8>>"
+                  },
+                  {
+                    "operation": "disable_event",
+                    "target": "I-RFILL",
+                    "source_expression": "<QUEUE I-RFILL 0>"
+                  }
+                ],
+                "output_text": [
+                  "The sluice gates open and water pours through the dam."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <EQUAL? ,PRSI ,WRENCH> <NOT <OR ,GATE-FLAG>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "The bolt won't turn with your best effort."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "ELSE"
+                },
+                "effects": [],
+                "output_text": [
+                  "The bolt won't turn using the ",
+                  "."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-BOLT-F"
+            ]
+          },
+          {
+            "id": "BOLT-F-TAKE-2",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "BOLT",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TAKE>"
+            },
+            "handler": "BOLT-F",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-BOLT-F"
+            ]
+          },
+          {
+            "id": "BOLT-F-OIL-3",
+            "verbs": [
+              "OIL"
+            ],
+            "direct_object": "BOLT",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? OIL>"
+            },
+            "handler": "BOLT-F",
+            "output_text": [
+              "Hmm. It appears the tube contained glue, not oil. Turning the bolt\nwon't get any easier...."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-BOLT-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-BOLT"
+        ]
+      },
+      {
+        "id": "BUBBLE",
+        "kind": "object",
+        "description": "green bubble",
+        "location": "DAM-ROOM",
+        "synonyms": [
+          "BUBBLE"
+        ],
+        "adjectives": [
+          "SMALL",
+          "GREEN",
+          "PLASTIC"
+        ],
+        "source_flags": [
+          "NDESCBIT",
+          "TRYTAKEBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "BUBBLE",
+            "predicate": "location",
+            "value": "DAM-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-BUBBLE"
+            ]
+          },
+          {
+            "subject": "BUBBLE",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-BUBBLE"
+            ]
+          },
+          {
+            "subject": "BUBBLE",
+            "predicate": "flag_set",
+            "value": "TRYTAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-BUBBLE"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "BUBBLE-F-TAKE-1",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "BUBBLE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TAKE>"
+            },
+            "handler": "BUBBLE-F",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-BUBBLE-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-BUBBLE"
+        ]
+      },
+      {
+        "id": "DAM",
+        "kind": "object",
+        "description": "dam",
+        "location": "DAM-ROOM",
+        "synonyms": [
+          "DAM",
+          "GATE",
+          "GATES",
+          "FCD\\#3"
+        ],
+        "adjectives": [],
+        "source_flags": [
+          "NDESCBIT",
+          "TRYTAKEBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "DAM",
+            "predicate": "location",
+            "value": "DAM-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-DAM"
+            ]
+          },
+          {
+            "subject": "DAM",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-DAM"
+            ]
+          },
+          {
+            "subject": "DAM",
+            "predicate": "flag_set",
+            "value": "TRYTAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-DAM"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "DAM-FUNCTION-OPEN-CLOSE-1",
+            "verbs": [
+              "OPEN",
+              "CLOSE"
+            ],
+            "direct_object": "DAM",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? OPEN CLOSE>"
+            },
+            "handler": "DAM-FUNCTION",
+            "output_text": [
+              "Sounds reasonable, but this isn't how."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-DAM-FUNCTION"
+            ]
+          },
+          {
+            "id": "DAM-FUNCTION-PLUG-2",
+            "verbs": [
+              "PLUG"
+            ],
+            "direct_object": "DAM",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? PLUG>"
+            },
+            "handler": "DAM-FUNCTION",
+            "output_text": [
+              "Are you the little Dutch boy, then? Sorry, this is a big dam.",
+              "With a ",
+              "? Do you know how big this dam is? You could only\nstop a tiny leak with that."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<EQUAL? ,PRSI ,HANDS>"
+                },
+                "effects": [],
+                "output_text": [
+                  "Are you the little Dutch boy, then? Sorry, this is a big dam."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <EQUAL? ,PRSI ,HANDS>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "With a ",
+                  "? Do you know how big this dam is? You could only\nstop a tiny leak with that."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-DAM-FUNCTION"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-DAM"
+        ]
+      },
+      {
+        "id": "CONTROL-PANEL",
+        "kind": "object",
+        "description": "control panel",
+        "location": "DAM-ROOM",
+        "synonyms": [
+          "PANEL"
+        ],
+        "adjectives": [
+          "CONTROL"
+        ],
+        "source_flags": [
+          "NDESCBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "CONTROL-PANEL",
+            "predicate": "location",
+            "value": "DAM-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-CONTROL-PANEL"
+            ]
+          },
+          {
+            "subject": "CONTROL-PANEL",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-CONTROL-PANEL"
+            ]
+          }
+        ],
+        "actions": [],
+        "source_refs": [
+          "SRC-OBJECT-CONTROL-PANEL"
+        ]
+      },
+      {
+        "id": "GLOBAL-WATER",
+        "kind": "local_global",
+        "description": "water",
+        "location": "LOCAL-GLOBALS",
+        "synonyms": [
+          "WATER",
+          "QUANTITY"
+        ],
+        "adjectives": [],
+        "source_flags": [
+          "DRINKBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "GLOBAL-WATER",
+            "predicate": "location",
+            "value": "LOCAL-GLOBALS",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-GLOBAL-WATER"
+            ]
+          },
+          {
+            "subject": "GLOBAL-WATER",
+            "predicate": "flag_set",
+            "value": "DRINKBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-GLOBAL-WATER"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "WATER-F-SGIVE-1",
+            "verbs": [
+              "SGIVE"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? SGIVE>"
+            },
+            "handler": "WATER-F",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-THROUGH-BOARD-2",
+            "verbs": [
+              "THROUGH",
+              "BOARD"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? THROUGH BOARD>"
+            },
+            "handler": "WATER-F",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-FILL-3",
+            "verbs": [
+              "FILL"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? FILL>"
+            },
+            "handler": "WATER-F",
+            "output_text": [],
+            "effects": [
+              {
+                "operation": "set_variable",
+                "target": "PRSA",
+                "value": "V?PUT",
+                "source_expression": "<SETG PRSA ,V?PUT>"
+              },
+              {
+                "operation": "set_variable",
+                "target": "PRSI",
+                "value": "PRSO",
+                "source_expression": "<SETG PRSI ,PRSO>"
+              },
+              {
+                "operation": "set_variable",
+                "target": "PRSO",
+                "value": ".W",
+                "source_expression": "<SETG PRSO .W>"
+              }
+            ],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-TAKE-PUT-4",
+            "verbs": [
+              "TAKE",
+              "PUT"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TAKE PUT>"
+            },
+            "handler": "WATER-F",
+            "output_text": [],
+            "effects": [
+              {
+                "operation": "remove_object",
+                "target": "W",
+                "source_expression": "<REMOVE-CAREFULLY .W>"
+              }
+            ],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-TAKE-PUT-5",
+            "verbs": [
+              "TAKE",
+              "PUT"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? TAKE PUT> <NOT .PI?>>"
+            },
+            "handler": "WATER-F",
+            "output_text": [
+              "There is now a puddle in the bottom of the ",
+              ".",
+              "The water leaks out of the ",
+              " and evaporates immediately.",
+              "The bottle is closed.",
+              "The bottle is now full of water.",
+              "The water slips through your fingers.",
+              "It's in the bottle. Perhaps you should take that instead.",
+              "The water slips through your fingers."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND .AV <OR <EQUAL? .AV ,PRSI> <AND <NOT ,PRSI> <NOT <IN? .W .AV>>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "PRSO",
+                    "destination": "AV",
+                    "source_expression": "<MOVE ,PRSO .AV>"
+                  }
+                ],
+                "output_text": [
+                  "There is now a puddle in the bottom of the ",
+                  "."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND ,PRSI <NOT <EQUAL? ,PRSI ,BOTTLE>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "W",
+                    "source_expression": "<REMOVE-CAREFULLY .W>"
+                  }
+                ],
+                "output_text": [
+                  "The water leaks out of the ",
+                  " and evaporates immediately."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <IN? ,BOTTLE ,WINNER> <NOT <FSET? ,BOTTLE ,OPENBIT>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_parser_referent",
+                    "target": "BOTTLE",
+                    "source_expression": "<THIS-IS-IT ,BOTTLE>"
+                  }
+                ],
+                "output_text": [
+                  "The bottle is closed."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <IN? ,BOTTLE ,WINNER> <NOT <FIRST? ,BOTTLE>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "move_object",
+                    "target": "WATER",
+                    "destination": "BOTTLE",
+                    "source_expression": "<MOVE ,WATER ,BOTTLE>"
+                  }
+                ],
+                "output_text": [
+                  "The bottle is now full of water."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <IN? ,BOTTLE ,WINNER> <NOT <OR <NOT <FSET? ,BOTTLE ,OPENBIT>> <NOT <FIRST? ,BOTTLE>>>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "The water slips through your fingers."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <IN? ,PRSO ,BOTTLE> <VERB? TAKE> <NOT ,PRSI>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "It's in the bottle. Perhaps you should take that instead."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <AND .AV <OR <EQUAL? .AV ,PRSI> <AND <NOT ,PRSI> <NOT <IN? .W .AV>>>>> <AND ,PRSI <NOT <EQUAL? ,PRSI ,BOTTLE>>> <IN? ,BOTTLE ,WINNER> <AND <IN? ,PRSO ,BOTTLE> <VERB? TAKE> <NOT ,PRSI>>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "The water slips through your fingers."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-DROP-GIVE-6",
+            "verbs": [
+              "DROP",
+              "GIVE"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? DROP GIVE>"
+            },
+            "handler": "WATER-F",
+            "output_text": [
+              "The bottle is closed.",
+              "There is now a puddle in the bottom of the ",
+              ".",
+              "The water spills to the floor and evaporates immediately."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>> .AV>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "WATER",
+                    "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "WATER",
+                    "destination": "AV",
+                    "source_expression": "<MOVE ,WATER .AV>"
+                  }
+                ],
+                "output_text": [
+                  "The bottle is closed.",
+                  "There is now a puddle in the bottom of the ",
+                  "."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>> <NOT <OR .AV>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "WATER",
+                    "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "WATER",
+                    "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+                  }
+                ],
+                "output_text": [
+                  "The bottle is closed.",
+                  "The water spills to the floor and evaporates immediately."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <OR <AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>>>> .AV>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "WATER",
+                    "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "WATER",
+                    "destination": "AV",
+                    "source_expression": "<MOVE ,WATER .AV>"
+                  }
+                ],
+                "output_text": [
+                  "There is now a puddle in the bottom of the ",
+                  "."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <OR <AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>>>> <NOT <OR .AV>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "WATER",
+                    "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "WATER",
+                    "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+                  }
+                ],
+                "output_text": [
+                  "The water spills to the floor and evaporates immediately."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-THROW-7",
+            "verbs": [
+              "THROW"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? THROW>"
+            },
+            "handler": "WATER-F",
+            "output_text": [
+              "The water splashes on the walls and evaporates immediately."
+            ],
+            "effects": [
+              {
+                "operation": "remove_object",
+                "target": "WATER",
+                "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+              }
+            ],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-TAKE-8",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <IN? ,PRSO ,BOTTLE> <VERB? TAKE> <NOT ,PRSI>>"
+            },
+            "handler": "WATER-F",
+            "output_text": [
+              "It's in the bottle. Perhaps you should take that instead."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-PUT-9",
+            "verbs": [
+              "PUT"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? PUT> <GLOBAL-IN? ,RIVER ,HERE>>"
+            },
+            "handler": "WATER-F",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-DROP-10",
+            "verbs": [
+              "DROP"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>>"
+            },
+            "handler": "WATER-F",
+            "output_text": [
+              "The bottle is closed."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-GLOBAL-WATER"
+        ]
+      }
+    ],
+    "dependencies": [
+      {
+        "id": "I-RFILL",
+        "kind": "event",
+        "description": null,
+        "initial_location": null,
+        "source_flags": [],
+        "reason": "Enabled by transition TRANSITION-1-BOLT-F-TURN-1.",
+        "source_refs": [
+          "SRC-ROUTINE-I-RFILL"
+        ]
+      },
+      {
+        "id": "I-REMPTY",
+        "kind": "event",
+        "description": null,
+        "initial_location": null,
+        "source_flags": [],
+        "reason": "Enabled by transition TRANSITION-2-BOLT-F-TURN-1.",
+        "source_refs": [
+          "SRC-ROUTINE-I-REMPTY"
+        ]
+      }
+    ],
+    "state_variables": [
+      {
+        "id": "RESERVOIR-SOUTH.TOUCHBIT",
+        "kind": "object_flag",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<FCLEAR ,RESERVOIR-SOUTH ,TOUCHBIT>",
+        "source_refs": []
+      },
+      {
+        "id": "LOUD-ROOM.TOUCHBIT",
+        "kind": "object_flag",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<FCLEAR ,LOUD-ROOM ,TOUCHBIT>",
+        "source_refs": []
+      },
+      {
+        "id": "RESERVOIR.RLANDBIT",
+        "kind": "object_flag",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<FCLEAR ,RESERVOIR ,RLANDBIT>",
+        "source_refs": []
+      },
+      {
+        "id": "RESERVOIR.NONLANDBIT",
+        "kind": "object_flag",
+        "value_type": "boolean",
+        "initial_value": true,
+        "source_expression": "<FSET ,RESERVOIR ,NONLANDBIT>",
+        "source_refs": []
+      },
+      {
+        "id": "DEEP-CANYON.TOUCHBIT",
+        "kind": "object_flag",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<FCLEAR ,DEEP-CANYON ,TOUCHBIT>",
+        "source_refs": []
+      },
+      {
+        "id": "TRUNK.INVISIBLE",
+        "kind": "object_flag",
+        "value_type": "boolean",
+        "initial_value": true,
+        "source_expression": "<FSET ,TRUNK ,INVISIBLE>",
+        "source_refs": []
+      },
+      {
+        "id": "GATE-FLAG",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL GATE-FLAG <>>",
+        "source_refs": [
+          "SRC-GLOBAL-GATE-FLAG"
+        ]
+      },
+      {
+        "id": "GATES-OPEN",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL GATES-OPEN <>>",
+        "source_refs": [
+          "SRC-GLOBAL-GATES-OPEN"
+        ]
+      },
+      {
+        "id": "LOW-TIDE",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL LOW-TIDE <>>",
+        "source_refs": [
+          "SRC-GLOBAL-LOW-TIDE"
+        ]
+      },
+      {
+        "id": "PRSA",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL PRSA <>>",
+        "source_refs": [
+          "SRC-GLOBAL-PRSA"
+        ]
+      },
+      {
+        "id": "PRSI",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL PRSI <>>",
+        "source_refs": [
+          "SRC-GLOBAL-PRSI"
+        ]
+      },
+      {
+        "id": "PRSO",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL PRSO <>>",
+        "source_refs": [
+          "SRC-GLOBAL-PRSO"
+        ]
+      }
+    ],
+    "states": [
+      {
+        "id": "LOOK-STATE-1",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND <AND ,LOW-TIDE ,GATES-OPEN> ,GATE-FLAG>"
+        },
+        "facts": [
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+            "basis": "explicit_text",
+            "source_text": "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "The water level behind the dam is low: The sluice gates have been\nopened. Water rushes through the dam and downstream.",
+            "basis": "explicit_text",
+            "source_text": "The water level behind the dam is low: The sluice gates have been\nopened. Water rushes through the dam and downstream.",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+            "basis": "explicit_text",
+            "source_text": "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": " which is\nglowing serenely",
+            "basis": "explicit_text",
+            "source_text": " which is\nglowing serenely",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": ".",
+            "basis": "explicit_text",
+            "source_text": ".",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+          "The water level behind the dam is low: The sluice gates have been\nopened. Water rushes through the dam and downstream.",
+          "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+          " which is\nglowing serenely",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM",
+          "SRC-ROUTINE-DAM-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-2",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND <AND ,LOW-TIDE ,GATES-OPEN> <NOT <OR ,GATE-FLAG>>>"
+        },
+        "facts": [
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+            "basis": "explicit_text",
+            "source_text": "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "The water level behind the dam is low: The sluice gates have been\nopened. Water rushes through the dam and downstream.",
+            "basis": "explicit_text",
+            "source_text": "The water level behind the dam is low: The sluice gates have been\nopened. Water rushes through the dam and downstream.",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+            "basis": "explicit_text",
+            "source_text": "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": ".",
+            "basis": "explicit_text",
+            "source_text": ".",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+          "The water level behind the dam is low: The sluice gates have been\nopened. Water rushes through the dam and downstream.",
+          "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM",
+          "SRC-ROUTINE-DAM-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-3",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,GATES-OPEN ,GATE-FLAG>"
+        },
+        "facts": [
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+            "basis": "explicit_text",
+            "source_text": "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "The sluice gates are open, and water rushes through the dam. The\nwater level behind the dam is still high.",
+            "basis": "explicit_text",
+            "source_text": "The sluice gates are open, and water rushes through the dam. The\nwater level behind the dam is still high.",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+            "basis": "explicit_text",
+            "source_text": "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": " which is\nglowing serenely",
+            "basis": "explicit_text",
+            "source_text": " which is\nglowing serenely",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": ".",
+            "basis": "explicit_text",
+            "source_text": ".",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+          "The sluice gates are open, and water rushes through the dam. The\nwater level behind the dam is still high.",
+          "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+          " which is\nglowing serenely",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM",
+          "SRC-ROUTINE-DAM-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-4",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,GATES-OPEN <NOT <OR ,GATE-FLAG>>>"
+        },
+        "facts": [
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+            "basis": "explicit_text",
+            "source_text": "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "The sluice gates are open, and water rushes through the dam. The\nwater level behind the dam is still high.",
+            "basis": "explicit_text",
+            "source_text": "The sluice gates are open, and water rushes through the dam. The\nwater level behind the dam is still high.",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+            "basis": "explicit_text",
+            "source_text": "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": ".",
+            "basis": "explicit_text",
+            "source_text": ".",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+          "The sluice gates are open, and water rushes through the dam. The\nwater level behind the dam is still high.",
+          "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM",
+          "SRC-ROUTINE-DAM-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-5",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,LOW-TIDE ,GATE-FLAG>"
+        },
+        "facts": [
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+            "basis": "explicit_text",
+            "source_text": "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "The sluice gates are closed. The water level in the reservoir is\nquite low, but the level is rising quickly.",
+            "basis": "explicit_text",
+            "source_text": "The sluice gates are closed. The water level in the reservoir is\nquite low, but the level is rising quickly.",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+            "basis": "explicit_text",
+            "source_text": "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": " which is\nglowing serenely",
+            "basis": "explicit_text",
+            "source_text": " which is\nglowing serenely",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": ".",
+            "basis": "explicit_text",
+            "source_text": ".",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+          "The sluice gates are closed. The water level in the reservoir is\nquite low, but the level is rising quickly.",
+          "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+          " which is\nglowing serenely",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM",
+          "SRC-ROUTINE-DAM-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-6",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,LOW-TIDE <NOT <OR ,GATE-FLAG>>>"
+        },
+        "facts": [
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+            "basis": "explicit_text",
+            "source_text": "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "The sluice gates are closed. The water level in the reservoir is\nquite low, but the level is rising quickly.",
+            "basis": "explicit_text",
+            "source_text": "The sluice gates are closed. The water level in the reservoir is\nquite low, but the level is rising quickly.",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+            "basis": "explicit_text",
+            "source_text": "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": ".",
+            "basis": "explicit_text",
+            "source_text": ".",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+          "The sluice gates are closed. The water level in the reservoir is\nquite low, but the level is rising quickly.",
+          "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM",
+          "SRC-ROUTINE-DAM-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-7",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND <NOT <OR <AND ,LOW-TIDE ,GATES-OPEN> ,GATES-OPEN ,LOW-TIDE>> ,GATE-FLAG>"
+        },
+        "facts": [
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+            "basis": "explicit_text",
+            "source_text": "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "The sluice gates on the dam are closed. Behind the dam, there can be\nseen a wide reservoir. Water is pouring over the top of the now\nabandoned dam.",
+            "basis": "explicit_text",
+            "source_text": "The sluice gates on the dam are closed. Behind the dam, there can be\nseen a wide reservoir. Water is pouring over the top of the now\nabandoned dam.",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+            "basis": "explicit_text",
+            "source_text": "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": " which is\nglowing serenely",
+            "basis": "explicit_text",
+            "source_text": " which is\nglowing serenely",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": ".",
+            "basis": "explicit_text",
+            "source_text": ".",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+          "The sluice gates on the dam are closed. Behind the dam, there can be\nseen a wide reservoir. Water is pouring over the top of the now\nabandoned dam.",
+          "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+          " which is\nglowing serenely",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM",
+          "SRC-ROUTINE-DAM-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-8",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND <NOT <OR <AND ,LOW-TIDE ,GATES-OPEN> ,GATES-OPEN ,LOW-TIDE>> <NOT <OR ,GATE-FLAG>>>"
+        },
+        "facts": [
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+            "basis": "explicit_text",
+            "source_text": "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "The sluice gates on the dam are closed. Behind the dam, there can be\nseen a wide reservoir. Water is pouring over the top of the now\nabandoned dam.",
+            "basis": "explicit_text",
+            "source_text": "The sluice gates on the dam are closed. Behind the dam, there can be\nseen a wide reservoir. Water is pouring over the top of the now\nabandoned dam.",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+            "basis": "explicit_text",
+            "source_text": "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_description",
+            "value": ".",
+            "basis": "explicit_text",
+            "source_text": ".",
+            "source_refs": [
+              "SRC-ROOM-DAM-ROOM",
+              "SRC-ROUTINE-DAM-ROOM-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are standing on the top of the Flood Control Dam #3, which was\nquite a tourist attraction in times far distant. There are paths to\nthe north, south, and west, and a scramble down.",
+          "The sluice gates on the dam are closed. Behind the dam, there can be\nseen a wide reservoir. Water is pouring over the top of the now\nabandoned dam.",
+          "There is a control panel here, on which a large metal bolt is mounted.\nDirectly above the bolt is a small green plastic bubble",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DAM-ROOM",
+          "SRC-ROUTINE-DAM-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-9",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "flag_clear",
+              "object": "RESERVOIR-SOUTH",
+              "flag": "TOUCHBIT"
+            },
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "GATES-OPEN"
+              },
+              "right": {
+                "value": false
+              }
+            },
+            {
+              "op": "flag_clear",
+              "object": "LOUD-ROOM",
+              "flag": "TOUCHBIT"
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_text",
+            "value": "The sluice gates close and water starts to collect behind the dam.",
+            "basis": "explicit_text",
+            "source_text": "The sluice gates close and water starts to collect behind the dam.",
+            "source_refs": [
+              "SRC-ROUTINE-BOLT-F"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The sluice gates close and water starts to collect behind the dam."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-BOLT-F"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-10",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "flag_clear",
+              "object": "RESERVOIR-SOUTH",
+              "flag": "TOUCHBIT"
+            },
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "GATES-OPEN"
+              },
+              "right": {
+                "value": true
+              }
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_text",
+            "value": "The sluice gates open and water pours through the dam.",
+            "basis": "explicit_text",
+            "source_text": "The sluice gates open and water pours through the dam.",
+            "source_refs": [
+              "SRC-ROUTINE-BOLT-F"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The sluice gates open and water pours through the dam."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-BOLT-F"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-11",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "PRSA"
+              },
+              "right": {
+                "value": "V?PUT"
+              }
+            },
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "PRSI"
+              },
+              "right": {
+                "value": "PRSO"
+              }
+            },
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "PRSO"
+              },
+              "right": {
+                "value": ".W"
+              }
+            }
+          ]
+        },
+        "facts": [],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-12",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AFTER <REMOVE-CAREFULLY .W>>"
+        },
+        "facts": [],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-13",
+        "stable": true,
+        "condition": {
+          "op": "located_in",
+          "object": "PRSO",
+          "location": "AV"
+        },
+        "facts": [
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_text",
+            "value": "There is now a puddle in the bottom of the ",
+            "basis": "explicit_text",
+            "source_text": "There is now a puddle in the bottom of the ",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_text",
+            "value": ".",
+            "basis": "explicit_text",
+            "source_text": ".",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          }
+        ],
+        "entry_text": [
+          "There is now a puddle in the bottom of the ",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-14",
+        "stable": true,
+        "condition": {
+          "op": "located_in",
+          "object": "WATER",
+          "location": "BOTTLE"
+        },
+        "facts": [
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_text",
+            "value": "The bottle is now full of water.",
+            "basis": "explicit_text",
+            "source_text": "The bottle is now full of water.",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The bottle is now full of water."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-15",
+        "stable": true,
+        "condition": {
+          "op": "located_in",
+          "object": "WATER",
+          "location": "AV"
+        },
+        "facts": [
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_text",
+            "value": "The bottle is closed.",
+            "basis": "explicit_text",
+            "source_text": "The bottle is closed.",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_text",
+            "value": "There is now a puddle in the bottom of the ",
+            "basis": "explicit_text",
+            "source_text": "There is now a puddle in the bottom of the ",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_text",
+            "value": ".",
+            "basis": "explicit_text",
+            "source_text": ".",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The bottle is closed.",
+          "There is now a puddle in the bottom of the ",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-16",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AFTER <REMOVE-CAREFULLY ,WATER> <REMOVE-CAREFULLY ,WATER>>"
+        },
+        "facts": [
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_text",
+            "value": "The bottle is closed.",
+            "basis": "explicit_text",
+            "source_text": "The bottle is closed.",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_text",
+            "value": "The water spills to the floor and evaporates immediately.",
+            "basis": "explicit_text",
+            "source_text": "The water spills to the floor and evaporates immediately.",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The bottle is closed.",
+          "The water spills to the floor and evaporates immediately."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-17",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AFTER <REMOVE-CAREFULLY ,WATER>>"
+        },
+        "facts": [
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_text",
+            "value": "The water splashes on the walls and evaporates immediately.",
+            "basis": "explicit_text",
+            "source_text": "The water splashes on the walls and evaporates immediately.",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The water splashes on the walls and evaporates immediately."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "EVENT-STATE-18",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "flag_set",
+              "object": "RESERVOIR",
+              "flag": "RLANDBIT"
+            },
+            {
+              "op": "flag_clear",
+              "object": "RESERVOIR",
+              "flag": "NONLANDBIT"
+            },
+            {
+              "op": "flag_clear",
+              "object": "DEEP-CANYON",
+              "flag": "TOUCHBIT"
+            },
+            {
+              "op": "flag_clear",
+              "object": "LOUD-ROOM",
+              "flag": "TOUCHBIT"
+            },
+            {
+              "op": "flag_clear",
+              "object": "TRUNK",
+              "flag": "INVISIBLE"
+            },
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "LOW-TIDE"
+              },
+              "right": {
+                "value": true
+              }
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_text",
+            "value": "The water level has dropped to the point at which the boat can no\nlonger stay afloat. It sinks into the mud.",
+            "basis": "explicit_text",
+            "source_text": "The water level has dropped to the point at which the boat can no\nlonger stay afloat. It sinks into the mud.",
+            "source_refs": [
+              "SRC-ROUTINE-I-REMPTY"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The water level has dropped to the point at which the boat can no\nlonger stay afloat. It sinks into the mud."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-I-REMPTY"
+        ]
+      },
+      {
+        "id": "EVENT-STATE-19",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "flag_set",
+              "object": "RESERVOIR",
+              "flag": "NONLANDBIT"
+            },
+            {
+              "op": "flag_clear",
+              "object": "RESERVOIR",
+              "flag": "RLANDBIT"
+            },
+            {
+              "op": "flag_clear",
+              "object": "DEEP-CANYON",
+              "flag": "TOUCHBIT"
+            },
+            {
+              "op": "flag_clear",
+              "object": "LOUD-ROOM",
+              "flag": "TOUCHBIT"
+            },
+            {
+              "op": "flag_set",
+              "object": "TRUNK",
+              "flag": "INVISIBLE"
+            },
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "LOW-TIDE"
+              },
+              "right": {
+                "value": false
+              }
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "DAM-ROOM",
+            "predicate": "source_text",
+            "value": "The boat lifts gently out of the mud and is now floating on\nthe reservoir.",
+            "basis": "explicit_text",
+            "source_text": "The boat lifts gently out of the mud and is now floating on\nthe reservoir.",
+            "source_refs": [
+              "SRC-ROUTINE-I-RFILL"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The boat lifts gently out of the mud and is now floating on\nthe reservoir."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-I-RFILL"
+        ]
+      }
+    ],
+    "transitions": [
+      {
+        "id": "TRANSITION-1-BOLT-F-TURN-1",
+        "trigger": {
+          "type": "action",
+          "verb": "TURN",
+          "direct_object": "BOLT",
+          "routine": "BOLT-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? TURN> <EQUAL? ,PRSI ,WRENCH> ,GATE-FLAG ,GATES-OPEN>"
+        },
+        "to_state": "ACTION-STATE-9",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "clear_flag",
+            "target": "RESERVOIR-SOUTH",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,RESERVOIR-SOUTH ,TOUCHBIT>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "GATES-OPEN",
+            "value": false,
+            "source_expression": "<SETG GATES-OPEN <>>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "LOUD-ROOM",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,LOUD-ROOM ,TOUCHBIT>"
+          },
+          {
+            "operation": "enable_event",
+            "target": "I-RFILL",
+            "source_expression": "<ENABLE <QUEUE I-RFILL 8>>"
+          },
+          {
+            "operation": "disable_event",
+            "target": "I-REMPTY",
+            "source_expression": "<QUEUE I-REMPTY 0>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The sluice gates close and water starts to collect behind the dam."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-BOLT-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-2-BOLT-F-TURN-1",
+        "trigger": {
+          "type": "action",
+          "verb": "TURN",
+          "direct_object": "BOLT",
+          "routine": "BOLT-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? TURN> <EQUAL? ,PRSI ,WRENCH> ,GATE-FLAG <NOT <OR ,GATES-OPEN>>>"
+        },
+        "to_state": "ACTION-STATE-10",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "clear_flag",
+            "target": "RESERVOIR-SOUTH",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,RESERVOIR-SOUTH ,TOUCHBIT>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "GATES-OPEN",
+            "value": true,
+            "source_expression": "<SETG GATES-OPEN T>"
+          },
+          {
+            "operation": "enable_event",
+            "target": "I-REMPTY",
+            "source_expression": "<ENABLE <QUEUE I-REMPTY 8>>"
+          },
+          {
+            "operation": "disable_event",
+            "target": "I-RFILL",
+            "source_expression": "<QUEUE I-RFILL 0>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The sluice gates open and water pours through the dam."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-BOLT-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-3-WATER-F-FILL-3",
+        "trigger": {
+          "type": "action",
+          "verb": "FILL",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<VERB? FILL>"
+        },
+        "to_state": "ACTION-STATE-11",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_variable",
+            "target": "PRSA",
+            "value": "V?PUT",
+            "source_expression": "<SETG PRSA ,V?PUT>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "PRSI",
+            "value": "PRSO",
+            "source_expression": "<SETG PRSI ,PRSO>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "PRSO",
+            "value": ".W",
+            "source_expression": "<SETG PRSO .W>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-4-WATER-F-TAKE-PUT-4",
+        "trigger": {
+          "type": "action",
+          "verb": "TAKE",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<VERB? TAKE PUT>"
+        },
+        "to_state": "ACTION-STATE-12",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "W",
+            "source_expression": "<REMOVE-CAREFULLY .W>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-5-WATER-F-TAKE-PUT-5",
+        "trigger": {
+          "type": "action",
+          "verb": "TAKE",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? TAKE PUT> <NOT .PI?>> <AND .AV <OR <EQUAL? .AV ,PRSI> <AND <NOT ,PRSI> <NOT <IN? .W .AV>>>>>>"
+        },
+        "to_state": "ACTION-STATE-13",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          },
+          {
+            "operation": "move_object",
+            "target": "PRSO",
+            "destination": "AV",
+            "source_expression": "<MOVE ,PRSO .AV>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "There is now a puddle in the bottom of the ",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-6-WATER-F-TAKE-PUT-5",
+        "trigger": {
+          "type": "action",
+          "verb": "TAKE",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? TAKE PUT> <NOT .PI?>> <AND ,PRSI <NOT <EQUAL? ,PRSI ,BOTTLE>>>>"
+        },
+        "to_state": "ACTION-STATE-12",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "W",
+            "source_expression": "<REMOVE-CAREFULLY .W>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The water leaks out of the ",
+          " and evaporates immediately."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-7-WATER-F-TAKE-PUT-5",
+        "trigger": {
+          "type": "action",
+          "verb": "TAKE",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? TAKE PUT> <NOT .PI?>> <IN? ,BOTTLE ,WINNER> <NOT <FSET? ,BOTTLE ,OPENBIT>>>"
+        },
+        "to_state": null,
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_parser_referent",
+            "target": "BOTTLE",
+            "source_expression": "<THIS-IS-IT ,BOTTLE>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The bottle is closed."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-8-WATER-F-TAKE-PUT-5",
+        "trigger": {
+          "type": "action",
+          "verb": "TAKE",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? TAKE PUT> <NOT .PI?>> <IN? ,BOTTLE ,WINNER> <NOT <FIRST? ,BOTTLE>>>"
+        },
+        "to_state": "ACTION-STATE-14",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "move_object",
+            "target": "WATER",
+            "destination": "BOTTLE",
+            "source_expression": "<MOVE ,WATER ,BOTTLE>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The bottle is now full of water."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-9-WATER-F-DROP-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "DROP",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? DROP GIVE> <AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>> .AV>"
+        },
+        "to_state": "ACTION-STATE-15",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "WATER",
+            "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+          },
+          {
+            "operation": "move_object",
+            "target": "WATER",
+            "destination": "AV",
+            "source_expression": "<MOVE ,WATER .AV>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The bottle is closed.",
+          "There is now a puddle in the bottom of the ",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-10-WATER-F-DROP-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "DROP",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? DROP GIVE> <AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>> <NOT <OR .AV>>>"
+        },
+        "to_state": "ACTION-STATE-16",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "WATER",
+            "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "WATER",
+            "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The bottle is closed.",
+          "The water spills to the floor and evaporates immediately."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-11-WATER-F-DROP-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "DROP",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? DROP GIVE> <NOT <OR <AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>>>> .AV>"
+        },
+        "to_state": "ACTION-STATE-15",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "WATER",
+            "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+          },
+          {
+            "operation": "move_object",
+            "target": "WATER",
+            "destination": "AV",
+            "source_expression": "<MOVE ,WATER .AV>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "There is now a puddle in the bottom of the ",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-12-WATER-F-DROP-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "DROP",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? DROP GIVE> <NOT <OR <AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>>>> <NOT <OR .AV>>>"
+        },
+        "to_state": "ACTION-STATE-16",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "WATER",
+            "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "WATER",
+            "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The water spills to the floor and evaporates immediately."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-13-WATER-F-THROW-7",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<VERB? THROW>"
+        },
+        "to_state": "ACTION-STATE-17",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "WATER",
+            "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The water splashes on the walls and evaporates immediately."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "EVENT-14-I-REMPTY",
+        "trigger": {
+          "type": "clock",
+          "routine": "I-REMPTY",
+          "event": "I-REMPTY"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <EQUAL? ,HERE ,RESERVOIR> <FSET? <LOC ,WINNER> ,VEHBIT>>"
+        },
+        "to_state": "EVENT-STATE-18",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "RESERVOIR",
+            "flag": "RLANDBIT",
+            "source_expression": "<FSET ,RESERVOIR ,RLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "RESERVOIR",
+            "flag": "NONLANDBIT",
+            "source_expression": "<FCLEAR ,RESERVOIR ,NONLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "DEEP-CANYON",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,DEEP-CANYON ,TOUCHBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "LOUD-ROOM",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,LOUD-ROOM ,TOUCHBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "TRUNK",
+            "flag": "INVISIBLE",
+            "source_expression": "<FCLEAR ,TRUNK ,INVISIBLE>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "LOW-TIDE",
+            "value": true,
+            "source_expression": "<SETG LOW-TIDE T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The water level has dropped to the point at which the boat can no\nlonger stay afloat. It sinks into the mud."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-I-REMPTY"
+        ]
+      },
+      {
+        "id": "EVENT-15-I-REMPTY",
+        "trigger": {
+          "type": "clock",
+          "routine": "I-REMPTY",
+          "event": "I-REMPTY"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<EQUAL? ,HERE ,DEEP-CANYON>"
+        },
+        "to_state": "EVENT-STATE-18",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "RESERVOIR",
+            "flag": "RLANDBIT",
+            "source_expression": "<FSET ,RESERVOIR ,RLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "RESERVOIR",
+            "flag": "NONLANDBIT",
+            "source_expression": "<FCLEAR ,RESERVOIR ,NONLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "DEEP-CANYON",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,DEEP-CANYON ,TOUCHBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "LOUD-ROOM",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,LOUD-ROOM ,TOUCHBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "TRUNK",
+            "flag": "INVISIBLE",
+            "source_expression": "<FCLEAR ,TRUNK ,INVISIBLE>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "LOW-TIDE",
+            "value": true,
+            "source_expression": "<SETG LOW-TIDE T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The roar of rushing water is quieter now."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-I-REMPTY"
+        ]
+      },
+      {
+        "id": "EVENT-16-I-REMPTY",
+        "trigger": {
+          "type": "clock",
+          "routine": "I-REMPTY",
+          "event": "I-REMPTY"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<EQUAL? ,HERE ,RESERVOIR-NORTH ,RESERVOIR-SOUTH>"
+        },
+        "to_state": "EVENT-STATE-18",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "RESERVOIR",
+            "flag": "RLANDBIT",
+            "source_expression": "<FSET ,RESERVOIR ,RLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "RESERVOIR",
+            "flag": "NONLANDBIT",
+            "source_expression": "<FCLEAR ,RESERVOIR ,NONLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "DEEP-CANYON",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,DEEP-CANYON ,TOUCHBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "LOUD-ROOM",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,LOUD-ROOM ,TOUCHBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "TRUNK",
+            "flag": "INVISIBLE",
+            "source_expression": "<FCLEAR ,TRUNK ,INVISIBLE>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "LOW-TIDE",
+            "value": true,
+            "source_expression": "<SETG LOW-TIDE T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The water level is now quite low here and you could easily cross over\nto the other side."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-I-REMPTY"
+        ]
+      },
+      {
+        "id": "EVENT-17-I-REMPTY",
+        "trigger": {
+          "type": "clock",
+          "routine": "I-REMPTY",
+          "event": "I-REMPTY"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<NOT <OR <AND <EQUAL? ,HERE ,RESERVOIR> <FSET? <LOC ,WINNER> ,VEHBIT>> <EQUAL? ,HERE ,DEEP-CANYON> <EQUAL? ,HERE ,RESERVOIR-NORTH ,RESERVOIR-SOUTH>>>"
+        },
+        "to_state": "EVENT-STATE-18",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "RESERVOIR",
+            "flag": "RLANDBIT",
+            "source_expression": "<FSET ,RESERVOIR ,RLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "RESERVOIR",
+            "flag": "NONLANDBIT",
+            "source_expression": "<FCLEAR ,RESERVOIR ,NONLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "DEEP-CANYON",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,DEEP-CANYON ,TOUCHBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "LOUD-ROOM",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,LOUD-ROOM ,TOUCHBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "TRUNK",
+            "flag": "INVISIBLE",
+            "source_expression": "<FCLEAR ,TRUNK ,INVISIBLE>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "LOW-TIDE",
+            "value": true,
+            "source_expression": "<SETG LOW-TIDE T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-I-REMPTY"
+        ]
+      },
+      {
+        "id": "EVENT-18-I-RFILL",
+        "trigger": {
+          "type": "clock",
+          "routine": "I-RFILL",
+          "event": "I-RFILL"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <EQUAL? ,HERE ,RESERVOIR> <FSET? <LOC ,WINNER> ,VEHBIT>>"
+        },
+        "to_state": "EVENT-STATE-19",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "RESERVOIR",
+            "flag": "NONLANDBIT",
+            "source_expression": "<FSET ,RESERVOIR ,NONLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "RESERVOIR",
+            "flag": "RLANDBIT",
+            "source_expression": "<FCLEAR ,RESERVOIR ,RLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "DEEP-CANYON",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,DEEP-CANYON ,TOUCHBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "LOUD-ROOM",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,LOUD-ROOM ,TOUCHBIT>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TRUNK",
+            "flag": "INVISIBLE",
+            "source_expression": "<FSET ,TRUNK ,INVISIBLE>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "LOW-TIDE",
+            "value": false,
+            "source_expression": "<SETG LOW-TIDE <>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The boat lifts gently out of the mud and is now floating on\nthe reservoir."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-I-RFILL"
+        ]
+      },
+      {
+        "id": "EVENT-19-I-RFILL",
+        "trigger": {
+          "type": "clock",
+          "routine": "I-RFILL",
+          "event": "I-RFILL"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <EQUAL? ,HERE ,RESERVOIR> <NOT <OR <FSET? <LOC ,WINNER> ,VEHBIT>>>>"
+        },
+        "to_state": null,
+        "terminal": true,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "RESERVOIR",
+            "flag": "NONLANDBIT",
+            "source_expression": "<FSET ,RESERVOIR ,NONLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "RESERVOIR",
+            "flag": "RLANDBIT",
+            "source_expression": "<FCLEAR ,RESERVOIR ,RLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "DEEP-CANYON",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,DEEP-CANYON ,TOUCHBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "LOUD-ROOM",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,LOUD-ROOM ,TOUCHBIT>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TRUNK",
+            "flag": "INVISIBLE",
+            "source_expression": "<FSET ,TRUNK ,INVISIBLE>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "LOW-TIDE",
+            "value": false,
+            "source_expression": "<SETG LOW-TIDE <>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "You are lifted up by the rising river! You try to swim, but the\ncurrents are too strong. You come closer, closer to the awesome\nstructure of Flood Control Dam #3. The dam beckons to you.\nThe roar of the water nearly deafens you, but you remain conscious\nas you tumble over the dam toward your certain doom among the rocks\nat its base."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-I-RFILL"
+        ]
+      },
+      {
+        "id": "EVENT-20-I-RFILL",
+        "trigger": {
+          "type": "clock",
+          "routine": "I-RFILL",
+          "event": "I-RFILL"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<EQUAL? ,HERE ,DEEP-CANYON>"
+        },
+        "to_state": "EVENT-STATE-19",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "RESERVOIR",
+            "flag": "NONLANDBIT",
+            "source_expression": "<FSET ,RESERVOIR ,NONLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "RESERVOIR",
+            "flag": "RLANDBIT",
+            "source_expression": "<FCLEAR ,RESERVOIR ,RLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "DEEP-CANYON",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,DEEP-CANYON ,TOUCHBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "LOUD-ROOM",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,LOUD-ROOM ,TOUCHBIT>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TRUNK",
+            "flag": "INVISIBLE",
+            "source_expression": "<FSET ,TRUNK ,INVISIBLE>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "LOW-TIDE",
+            "value": false,
+            "source_expression": "<SETG LOW-TIDE <>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "A sound, like that of flowing water, starts to come from below."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-I-RFILL"
+        ]
+      },
+      {
+        "id": "EVENT-21-I-RFILL",
+        "trigger": {
+          "type": "clock",
+          "routine": "I-RFILL",
+          "event": "I-RFILL"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<EQUAL? ,HERE ,LOUD-ROOM>"
+        },
+        "to_state": "EVENT-STATE-19",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "RESERVOIR",
+            "flag": "NONLANDBIT",
+            "source_expression": "<FSET ,RESERVOIR ,NONLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "RESERVOIR",
+            "flag": "RLANDBIT",
+            "source_expression": "<FCLEAR ,RESERVOIR ,RLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "DEEP-CANYON",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,DEEP-CANYON ,TOUCHBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "LOUD-ROOM",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,LOUD-ROOM ,TOUCHBIT>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TRUNK",
+            "flag": "INVISIBLE",
+            "source_expression": "<FSET ,TRUNK ,INVISIBLE>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "LOW-TIDE",
+            "value": false,
+            "source_expression": "<SETG LOW-TIDE <>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "All of a sudden, an alarmingly loud roaring sound fills the room.\nFilled with fear, you scramble away."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-I-RFILL"
+        ]
+      },
+      {
+        "id": "EVENT-22-I-RFILL",
+        "trigger": {
+          "type": "clock",
+          "routine": "I-RFILL",
+          "event": "I-RFILL"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<EQUAL? ,HERE ,RESERVOIR-NORTH ,RESERVOIR-SOUTH>"
+        },
+        "to_state": "EVENT-STATE-19",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "RESERVOIR",
+            "flag": "NONLANDBIT",
+            "source_expression": "<FSET ,RESERVOIR ,NONLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "RESERVOIR",
+            "flag": "RLANDBIT",
+            "source_expression": "<FCLEAR ,RESERVOIR ,RLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "DEEP-CANYON",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,DEEP-CANYON ,TOUCHBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "LOUD-ROOM",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,LOUD-ROOM ,TOUCHBIT>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TRUNK",
+            "flag": "INVISIBLE",
+            "source_expression": "<FSET ,TRUNK ,INVISIBLE>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "LOW-TIDE",
+            "value": false,
+            "source_expression": "<SETG LOW-TIDE <>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "You notice that the water level has risen to the point that it\nis impossible to cross."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-I-RFILL"
+        ]
+      },
+      {
+        "id": "EVENT-23-I-RFILL",
+        "trigger": {
+          "type": "clock",
+          "routine": "I-RFILL",
+          "event": "I-RFILL"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<NOT <OR <EQUAL? ,HERE ,RESERVOIR> <EQUAL? ,HERE ,DEEP-CANYON> <EQUAL? ,HERE ,LOUD-ROOM> <EQUAL? ,HERE ,RESERVOIR-NORTH ,RESERVOIR-SOUTH>>>"
+        },
+        "to_state": "EVENT-STATE-19",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "RESERVOIR",
+            "flag": "NONLANDBIT",
+            "source_expression": "<FSET ,RESERVOIR ,NONLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "RESERVOIR",
+            "flag": "RLANDBIT",
+            "source_expression": "<FCLEAR ,RESERVOIR ,RLANDBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "DEEP-CANYON",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,DEEP-CANYON ,TOUCHBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "LOUD-ROOM",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,LOUD-ROOM ,TOUCHBIT>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "TRUNK",
+            "flag": "INVISIBLE",
+            "source_expression": "<FSET ,TRUNK ,INVISIBLE>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "LOW-TIDE",
+            "value": false,
+            "source_expression": "<SETG LOW-TIDE <>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-I-RFILL"
+        ]
+      }
+    ],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values.",
+      "ACTION-STATE conditions describe source mutations and may overlap; arbitrary ZIL was not executed."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-GLOBAL-GATE-FLAG",
+        "file": "1actions.zil",
+        "line_start": 1153,
+        "line_end": 1153,
+        "subject": "GATE-FLAG"
+      },
+      {
+        "id": "SRC-GLOBAL-GATES-OPEN",
+        "file": "1actions.zil",
+        "line_start": 1154,
+        "line_end": 1154,
+        "subject": "GATES-OPEN"
+      },
+      {
+        "id": "SRC-GLOBAL-LOW-TIDE",
+        "file": "1dungeon.zil",
+        "line_start": 1230,
+        "line_end": 1230,
+        "subject": "LOW-TIDE"
+      },
+      {
+        "id": "SRC-GLOBAL-PRSA",
+        "file": "gparser.zil",
+        "line_start": 14,
+        "line_end": 14,
+        "subject": "PRSA"
+      },
+      {
+        "id": "SRC-GLOBAL-PRSI",
+        "file": "gparser.zil",
+        "line_start": 15,
+        "line_end": 15,
+        "subject": "PRSI"
+      },
+      {
+        "id": "SRC-GLOBAL-PRSO",
+        "file": "gparser.zil",
+        "line_start": 16,
+        "line_end": 16,
+        "subject": "PRSO"
+      },
+      {
+        "id": "SRC-OBJECT-BOLT",
+        "file": "1dungeon.zil",
+        "line_start": 189,
+        "line_end": 195,
+        "subject": "BOLT"
+      },
+      {
+        "id": "SRC-OBJECT-BUBBLE",
+        "file": "1dungeon.zil",
+        "line_start": 197,
+        "line_end": 203,
+        "subject": "BUBBLE"
+      },
+      {
+        "id": "SRC-OBJECT-CONTROL-PANEL",
+        "file": "1dungeon.zil",
+        "line_start": 1138,
+        "line_end": 1143,
+        "subject": "CONTROL-PANEL"
+      },
+      {
+        "id": "SRC-OBJECT-DAM",
+        "file": "1dungeon.zil",
+        "line_start": 396,
+        "line_end": 401,
+        "subject": "DAM"
+      },
+      {
+        "id": "SRC-OBJECT-GLOBAL-WATER",
+        "file": "1dungeon.zil",
+        "line_start": 78,
+        "line_end": 83,
+        "subject": "GLOBAL-WATER"
+      },
+      {
+        "id": "SRC-ROOM-DAM-ROOM",
+        "file": "1dungeon.zil",
+        "line_start": 2135,
+        "line_end": 2145,
+        "subject": "DAM-ROOM"
+      },
+      {
+        "id": "SRC-ROUTINE-BOLT-F",
+        "file": "1actions.zil",
+        "line_start": 1187,
+        "line_end": 1217,
+        "subject": "BOLT-F"
+      },
+      {
+        "id": "SRC-ROUTINE-BUBBLE-F",
+        "file": "1actions.zil",
+        "line_start": 1219,
+        "line_end": 1221,
+        "subject": "BUBBLE-F"
+      },
+      {
+        "id": "SRC-ROUTINE-DAM-FUNCTION",
+        "file": "1actions.zil",
+        "line_start": 1400,
+        "line_end": 1410,
+        "subject": "DAM-FUNCTION"
+      },
+      {
+        "id": "SRC-ROUTINE-DAM-ROOM-FCN",
+        "file": "1actions.zil",
+        "line_start": 1156,
+        "line_end": 1185,
+        "subject": "DAM-ROOM-FCN"
+      },
+      {
+        "id": "SRC-ROUTINE-I-REMPTY",
+        "file": "1actions.zil",
+        "line_start": 1263,
+        "line_end": 1282,
+        "subject": "I-REMPTY"
+      },
+      {
+        "id": "SRC-ROUTINE-I-RFILL",
+        "file": "1actions.zil",
+        "line_start": 1226,
+        "line_end": 1259,
+        "subject": "I-RFILL"
+      },
+      {
+        "id": "SRC-ROUTINE-WATER-F",
+        "file": "1actions.zil",
+        "line_start": 157,
+        "line_end": 237,
+        "subject": "WATER-F"
+      }
+    ]
+  }
+}

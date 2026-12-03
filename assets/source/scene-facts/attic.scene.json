@@ -1,0 +1,1239 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "ATTIC",
+    "title": "Attic",
+    "descriptions": [
+      {
+        "id": "LDESC",
+        "trigger": "look",
+        "condition": {
+          "op": "true"
+        },
+        "text": [
+          "This is the attic. The only exit is a stairway leading down."
+        ],
+        "source_refs": [
+          "SRC-ROOM-ATTIC"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT",
+      "SACREDBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-ATTIC"
+        ]
+      },
+      {
+        "id": "EXIT-DOWN",
+        "directions": [
+          "down"
+        ],
+        "destination": "KITCHEN",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-ATTIC"
+        ]
+      }
+    ],
+    "objects": [
+      {
+        "id": "ATTIC-TABLE",
+        "kind": "object",
+        "description": "table",
+        "location": "ATTIC",
+        "synonyms": [
+          "TABLE"
+        ],
+        "adjectives": [],
+        "source_flags": [
+          "NDESCBIT",
+          "CONTBIT",
+          "OPENBIT",
+          "SURFACEBIT"
+        ],
+        "source_properties": {
+          "CAPACITY": 40
+        },
+        "initial_facts": [
+          {
+            "subject": "ATTIC-TABLE",
+            "predicate": "location",
+            "value": "ATTIC",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-ATTIC-TABLE"
+            ]
+          },
+          {
+            "subject": "ATTIC-TABLE",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-ATTIC-TABLE"
+            ]
+          },
+          {
+            "subject": "ATTIC-TABLE",
+            "predicate": "flag_set",
+            "value": "CONTBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-ATTIC-TABLE"
+            ]
+          },
+          {
+            "subject": "ATTIC-TABLE",
+            "predicate": "flag_set",
+            "value": "OPENBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-ATTIC-TABLE"
+            ]
+          },
+          {
+            "subject": "ATTIC-TABLE",
+            "predicate": "flag_set",
+            "value": "SURFACEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-ATTIC-TABLE"
+            ]
+          }
+        ],
+        "actions": [],
+        "source_refs": [
+          "SRC-OBJECT-ATTIC-TABLE"
+        ]
+      },
+      {
+        "id": "KNIFE",
+        "kind": "object",
+        "description": "nasty knife",
+        "location": "ATTIC-TABLE",
+        "synonyms": [
+          "KNIVES",
+          "KNIFE",
+          "BLADE"
+        ],
+        "adjectives": [
+          "NASTY",
+          "UNRUSTY"
+        ],
+        "source_flags": [
+          "TAKEBIT",
+          "WEAPONBIT",
+          "TRYTAKEBIT"
+        ],
+        "source_properties": {
+          "FDESC": "On a table is a nasty-looking knife."
+        },
+        "initial_facts": [
+          {
+            "subject": "KNIFE",
+            "predicate": "location",
+            "value": "ATTIC-TABLE",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-KNIFE"
+            ]
+          },
+          {
+            "subject": "KNIFE",
+            "predicate": "flag_set",
+            "value": "TAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-KNIFE"
+            ]
+          },
+          {
+            "subject": "KNIFE",
+            "predicate": "flag_set",
+            "value": "WEAPONBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-KNIFE"
+            ]
+          },
+          {
+            "subject": "KNIFE",
+            "predicate": "flag_set",
+            "value": "TRYTAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-KNIFE"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-KNIFE-TAKE",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "KNIFE",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "KNIFE-F-TAKE-1",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "KNIFE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TAKE>"
+            },
+            "handler": "KNIFE-F",
+            "output_text": [],
+            "effects": [
+              {
+                "operation": "clear_flag",
+                "target": "ATTIC-TABLE",
+                "flag": "NDESCBIT",
+                "source_expression": "<FCLEAR ,ATTIC-TABLE ,NDESCBIT>"
+              }
+            ],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-KNIFE-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-KNIFE"
+        ]
+      },
+      {
+        "id": "ROPE",
+        "kind": "object",
+        "description": "rope",
+        "location": "ATTIC",
+        "synonyms": [
+          "ROPE",
+          "HEMP",
+          "COIL"
+        ],
+        "adjectives": [
+          "LARGE"
+        ],
+        "source_flags": [
+          "TAKEBIT",
+          "SACREDBIT",
+          "TRYTAKEBIT"
+        ],
+        "source_properties": {
+          "SIZE": 10,
+          "FDESC": "A large coil of rope is lying in the corner."
+        },
+        "initial_facts": [
+          {
+            "subject": "ROPE",
+            "predicate": "location",
+            "value": "ATTIC",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-ROPE"
+            ]
+          },
+          {
+            "subject": "ROPE",
+            "predicate": "flag_set",
+            "value": "TAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-ROPE"
+            ]
+          },
+          {
+            "subject": "ROPE",
+            "predicate": "flag_set",
+            "value": "SACREDBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-ROPE"
+            ]
+          },
+          {
+            "subject": "ROPE",
+            "predicate": "flag_set",
+            "value": "TRYTAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-ROPE"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-ROPE-TAKE",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "ROPE",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "ROPE-FUNCTION-TIE-1",
+            "verbs": [
+              "TIE"
+            ],
+            "direct_object": "ROPE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TIE>"
+            },
+            "handler": "ROPE-FUNCTION",
+            "output_text": [
+              "The rope is already tied to it.",
+              "The rope drops over the side and comes within ten feet of the floor."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <EQUAL? ,PRSI ,RAILING> ,DOME-FLAG>"
+                },
+                "effects": [],
+                "output_text": [
+                  "The rope is already tied to it."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <EQUAL? ,PRSI ,RAILING> <NOT <OR ,DOME-FLAG>> <OR <NOT .RLOC> <NOT <IN? .RLOC ,ROOMS>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_variable",
+                    "target": "DOME-FLAG",
+                    "value": true,
+                    "source_expression": "<SETG DOME-FLAG T>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "ROPE",
+                    "flag": "NDESCBIT",
+                    "source_expression": "<FSET ,ROPE ,NDESCBIT>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "ROPE",
+                    "destination": "HERE",
+                    "source_expression": "<MOVE ,ROPE ,HERE>"
+                  }
+                ],
+                "output_text": [
+                  "The rope drops over the side and comes within ten feet of the floor."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <EQUAL? ,PRSI ,RAILING> <NOT <OR ,DOME-FLAG>> <NOT <OR <OR <NOT .RLOC> <NOT <IN? .RLOC ,ROOMS>>>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_variable",
+                    "target": "DOME-FLAG",
+                    "value": true,
+                    "source_expression": "<SETG DOME-FLAG T>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "ROPE",
+                    "flag": "NDESCBIT",
+                    "source_expression": "<FSET ,ROPE ,NDESCBIT>"
+                  }
+                ],
+                "output_text": [
+                  "The rope drops over the side and comes within ten feet of the floor."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-ROPE-FUNCTION"
+            ]
+          },
+          {
+            "id": "ROPE-FUNCTION-CLIMB-DOWN-2",
+            "verbs": [
+              "CLIMB-DOWN"
+            ],
+            "direct_object": "ROPE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? CLIMB-DOWN> <EQUAL? ,PRSO ,ROPE ,ROOMS> ,DOME-FLAG>"
+            },
+            "handler": "ROPE-FUNCTION",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-ROPE-FUNCTION"
+            ]
+          },
+          {
+            "id": "ROPE-FUNCTION-TIE-UP-3",
+            "verbs": [
+              "TIE-UP"
+            ],
+            "direct_object": "ROPE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? TIE-UP> <EQUAL? ,ROPE ,PRSI>>"
+            },
+            "handler": "ROPE-FUNCTION",
+            "output_text": [
+              "Your attempt to tie up the ",
+              " awakens him.",
+              "The ",
+              " struggles and you cannot tie him up.",
+              "Why would you tie up a ",
+              "?"
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <FSET? ,PRSO ,ACTORBIT> <L? <GETP ,PRSO ,P?STRENGTH> 0>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "Your attempt to tie up the ",
+                  " awakens him."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <FSET? ,PRSO ,ACTORBIT> <NOT <OR <L? <GETP ,PRSO ,P?STRENGTH> 0>>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "The ",
+                  " struggles and you cannot tie him up."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <FSET? ,PRSO ,ACTORBIT>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "Why would you tie up a ",
+                  "?"
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-ROPE-FUNCTION"
+            ],
+            "indirect_object": "ROPE"
+          },
+          {
+            "id": "ROPE-FUNCTION-UNTIE-4",
+            "verbs": [
+              "UNTIE"
+            ],
+            "direct_object": "ROPE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? UNTIE>"
+            },
+            "handler": "ROPE-FUNCTION",
+            "output_text": [
+              "The rope is now untied.",
+              "It is not tied to anything."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": ",DOME-FLAG"
+                },
+                "effects": [
+                  {
+                    "operation": "set_variable",
+                    "target": "DOME-FLAG",
+                    "value": false,
+                    "source_expression": "<SETG DOME-FLAG <>>"
+                  },
+                  {
+                    "operation": "clear_flag",
+                    "target": "ROPE",
+                    "flag": "NDESCBIT",
+                    "source_expression": "<FCLEAR ,ROPE ,NDESCBIT>"
+                  }
+                ],
+                "output_text": [
+                  "The rope is now untied."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR ,DOME-FLAG>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "It is not tied to anything."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-ROPE-FUNCTION"
+            ]
+          },
+          {
+            "id": "ROPE-FUNCTION-DROP-5",
+            "verbs": [
+              "DROP"
+            ],
+            "direct_object": "ROPE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? DROP> <EQUAL? ,HERE ,DOME-ROOM> <NOT ,DOME-FLAG>>"
+            },
+            "handler": "ROPE-FUNCTION",
+            "output_text": [
+              "The rope drops gently to the floor below."
+            ],
+            "effects": [
+              {
+                "operation": "move_object",
+                "target": "ROPE",
+                "destination": "TORCH-ROOM",
+                "source_expression": "<MOVE ,ROPE ,TORCH-ROOM>"
+              }
+            ],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-ROPE-FUNCTION"
+            ]
+          },
+          {
+            "id": "ROPE-FUNCTION-TAKE-6",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "ROPE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TAKE>"
+            },
+            "handler": "ROPE-FUNCTION",
+            "output_text": [
+              "The rope is tied to the railing."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": ",DOME-FLAG"
+                },
+                "effects": [],
+                "output_text": [
+                  "The rope is tied to the railing."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-ROPE-FUNCTION"
+            ]
+          },
+          {
+            "id": "ROPE-FUNCTION-TIE-7",
+            "verbs": [
+              "TIE"
+            ],
+            "direct_object": "ROPE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TIE>"
+            },
+            "handler": "ROPE-FUNCTION",
+            "output_text": [
+              "You can't tie the rope to that."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-ROPE-FUNCTION"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-ROPE"
+        ]
+      },
+      {
+        "id": "STAIRS",
+        "kind": "local_global",
+        "description": "stairs",
+        "location": "LOCAL-GLOBALS",
+        "synonyms": [
+          "STAIRS",
+          "STEPS",
+          "STAIRCASE",
+          "STAIRWAY"
+        ],
+        "adjectives": [
+          "STONE",
+          "DARK",
+          "MARBLE",
+          "FORBIDDING",
+          "STEEP"
+        ],
+        "source_flags": [
+          "NDESCBIT",
+          "CLIMBBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "STAIRS",
+            "predicate": "location",
+            "value": "LOCAL-GLOBALS",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          },
+          {
+            "subject": "STAIRS",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          },
+          {
+            "subject": "STAIRS",
+            "predicate": "flag_set",
+            "value": "CLIMBBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-STAIRS-CLIMB",
+            "verbs": [
+              "CLIMB"
+            ],
+            "direct_object": "STAIRS",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "STAIRS-F-THROUGH-1",
+            "verbs": [
+              "THROUGH"
+            ],
+            "direct_object": "STAIRS",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? THROUGH>"
+            },
+            "handler": "STAIRS-F",
+            "output_text": [
+              "You should say whether you want to go up or down."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-STAIRS-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-STAIRS"
+        ]
+      }
+    ],
+    "dependencies": [],
+    "state_variables": [
+      {
+        "id": "ATTIC-TABLE.NDESCBIT",
+        "kind": "object_flag",
+        "value_type": "boolean",
+        "initial_value": true,
+        "source_expression": "<FCLEAR ,ATTIC-TABLE ,NDESCBIT>",
+        "source_refs": []
+      },
+      {
+        "id": "ROPE.NDESCBIT",
+        "kind": "object_flag",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<FCLEAR ,ROPE ,NDESCBIT>",
+        "source_refs": []
+      },
+      {
+        "id": "ROPE.location",
+        "kind": "object_location",
+        "value_type": "object_id",
+        "initial_value": "ATTIC",
+        "source_expression": "<MOVE ,ROPE ,TORCH-ROOM>",
+        "source_refs": [
+          "SRC-OBJECT-ROPE"
+        ]
+      },
+      {
+        "id": "DOME-FLAG",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL DOME-FLAG <>>",
+        "source_refs": [
+          "SRC-GLOBAL-DOME-FLAG"
+        ]
+      }
+    ],
+    "states": [
+      {
+        "id": "INITIAL",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "flag_set",
+              "object": "ATTIC-TABLE",
+              "flag": "NDESCBIT"
+            },
+            {
+              "op": "flag_clear",
+              "object": "ROPE",
+              "flag": "NDESCBIT"
+            },
+            {
+              "op": "located_in",
+              "object": "ROPE",
+              "location": "ATTIC"
+            },
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "DOME-FLAG"
+              },
+              "right": {
+                "value": false
+              }
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "ATTIC",
+            "predicate": "source_description",
+            "value": "This is the attic. The only exit is a stairway leading down.",
+            "basis": "explicit_text",
+            "source_text": "This is the attic. The only exit is a stairway leading down.",
+            "source_refs": [
+              "SRC-ROOM-ATTIC"
+            ]
+          },
+          {
+            "subject": "ATTIC-TABLE.NDESCBIT",
+            "predicate": "initial_value",
+            "value": true,
+            "basis": "source_property",
+            "source_refs": []
+          },
+          {
+            "subject": "ROPE.NDESCBIT",
+            "predicate": "initial_value",
+            "value": false,
+            "basis": "source_property",
+            "source_refs": []
+          },
+          {
+            "subject": "ROPE.location",
+            "predicate": "initial_value",
+            "value": "ATTIC",
+            "basis": "source_property",
+            "source_refs": [
+              "SRC-OBJECT-ROPE"
+            ]
+          },
+          {
+            "subject": "DOME-FLAG",
+            "predicate": "initial_value",
+            "value": false,
+            "basis": "source_property",
+            "source_refs": [
+              "SRC-GLOBAL-DOME-FLAG"
+            ]
+          }
+        ],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROOM-ATTIC"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-2",
+        "stable": true,
+        "condition": {
+          "op": "flag_clear",
+          "object": "ATTIC-TABLE",
+          "flag": "NDESCBIT"
+        },
+        "facts": [],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-KNIFE-F"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-3",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "DOME-FLAG"
+              },
+              "right": {
+                "value": true
+              }
+            },
+            {
+              "op": "flag_set",
+              "object": "ROPE",
+              "flag": "NDESCBIT"
+            },
+            {
+              "op": "located_in",
+              "object": "ROPE",
+              "location": "HERE"
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "ATTIC",
+            "predicate": "source_text",
+            "value": "The rope drops over the side and comes within ten feet of the floor.",
+            "basis": "explicit_text",
+            "source_text": "The rope drops over the side and comes within ten feet of the floor.",
+            "source_refs": [
+              "SRC-ROUTINE-ROPE-FUNCTION"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The rope drops over the side and comes within ten feet of the floor."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-ROPE-FUNCTION"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-4",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "DOME-FLAG"
+              },
+              "right": {
+                "value": true
+              }
+            },
+            {
+              "op": "flag_set",
+              "object": "ROPE",
+              "flag": "NDESCBIT"
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "ATTIC",
+            "predicate": "source_text",
+            "value": "The rope drops over the side and comes within ten feet of the floor.",
+            "basis": "explicit_text",
+            "source_text": "The rope drops over the side and comes within ten feet of the floor.",
+            "source_refs": [
+              "SRC-ROUTINE-ROPE-FUNCTION"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The rope drops over the side and comes within ten feet of the floor."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-ROPE-FUNCTION"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-5",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "DOME-FLAG"
+              },
+              "right": {
+                "value": false
+              }
+            },
+            {
+              "op": "flag_clear",
+              "object": "ROPE",
+              "flag": "NDESCBIT"
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "ATTIC",
+            "predicate": "source_text",
+            "value": "The rope is now untied.",
+            "basis": "explicit_text",
+            "source_text": "The rope is now untied.",
+            "source_refs": [
+              "SRC-ROUTINE-ROPE-FUNCTION"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The rope is now untied."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-ROPE-FUNCTION"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-6",
+        "stable": true,
+        "condition": {
+          "op": "located_in",
+          "object": "ROPE",
+          "location": "TORCH-ROOM"
+        },
+        "facts": [
+          {
+            "subject": "ATTIC",
+            "predicate": "source_text",
+            "value": "The rope drops gently to the floor below.",
+            "basis": "explicit_text",
+            "source_text": "The rope drops gently to the floor below.",
+            "source_refs": [
+              "SRC-ROUTINE-ROPE-FUNCTION"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The rope drops gently to the floor below."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-ROPE-FUNCTION"
+        ]
+      }
+    ],
+    "transitions": [
+      {
+        "id": "TRANSITION-1-KNIFE-F-TAKE-1",
+        "trigger": {
+          "type": "action",
+          "verb": "TAKE",
+          "direct_object": "KNIFE",
+          "routine": "KNIFE-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<VERB? TAKE>"
+        },
+        "to_state": "ACTION-STATE-2",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "clear_flag",
+            "target": "ATTIC-TABLE",
+            "flag": "NDESCBIT",
+            "source_expression": "<FCLEAR ,ATTIC-TABLE ,NDESCBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-KNIFE-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-2-ROPE-FUNCTION-TIE-1",
+        "trigger": {
+          "type": "action",
+          "verb": "TIE",
+          "direct_object": "ROPE",
+          "routine": "ROPE-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? TIE> <EQUAL? ,PRSI ,RAILING> <NOT <OR ,DOME-FLAG>> <OR <NOT .RLOC> <NOT <IN? .RLOC ,ROOMS>>>>"
+        },
+        "to_state": "ACTION-STATE-3",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_variable",
+            "target": "DOME-FLAG",
+            "value": true,
+            "source_expression": "<SETG DOME-FLAG T>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "ROPE",
+            "flag": "NDESCBIT",
+            "source_expression": "<FSET ,ROPE ,NDESCBIT>"
+          },
+          {
+            "operation": "move_object",
+            "target": "ROPE",
+            "destination": "HERE",
+            "source_expression": "<MOVE ,ROPE ,HERE>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The rope drops over the side and comes within ten feet of the floor."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-ROPE-FUNCTION"
+        ]
+      },
+      {
+        "id": "TRANSITION-3-ROPE-FUNCTION-TIE-1",
+        "trigger": {
+          "type": "action",
+          "verb": "TIE",
+          "direct_object": "ROPE",
+          "routine": "ROPE-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? TIE> <EQUAL? ,PRSI ,RAILING> <NOT <OR ,DOME-FLAG>> <NOT <OR <OR <NOT .RLOC> <NOT <IN? .RLOC ,ROOMS>>>>>>"
+        },
+        "to_state": "ACTION-STATE-4",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_variable",
+            "target": "DOME-FLAG",
+            "value": true,
+            "source_expression": "<SETG DOME-FLAG T>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "ROPE",
+            "flag": "NDESCBIT",
+            "source_expression": "<FSET ,ROPE ,NDESCBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The rope drops over the side and comes within ten feet of the floor."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-ROPE-FUNCTION"
+        ]
+      },
+      {
+        "id": "TRANSITION-4-ROPE-FUNCTION-UNTIE-4",
+        "trigger": {
+          "type": "action",
+          "verb": "UNTIE",
+          "direct_object": "ROPE",
+          "routine": "ROPE-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? UNTIE> ,DOME-FLAG>"
+        },
+        "to_state": "ACTION-STATE-5",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_variable",
+            "target": "DOME-FLAG",
+            "value": false,
+            "source_expression": "<SETG DOME-FLAG <>>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "ROPE",
+            "flag": "NDESCBIT",
+            "source_expression": "<FCLEAR ,ROPE ,NDESCBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The rope is now untied."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-ROPE-FUNCTION"
+        ]
+      },
+      {
+        "id": "TRANSITION-5-ROPE-FUNCTION-DROP-5",
+        "trigger": {
+          "type": "action",
+          "verb": "DROP",
+          "direct_object": "ROPE",
+          "routine": "ROPE-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? DROP> <EQUAL? ,HERE ,DOME-ROOM> <NOT ,DOME-FLAG>>"
+        },
+        "to_state": "ACTION-STATE-6",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "move_object",
+            "target": "ROPE",
+            "destination": "TORCH-ROOM",
+            "source_expression": "<MOVE ,ROPE ,TORCH-ROOM>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The rope drops gently to the floor below."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-ROPE-FUNCTION"
+        ]
+      }
+    ],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-GLOBAL-DOME-FLAG",
+        "file": "1dungeon.zil",
+        "line_start": 1227,
+        "line_end": 1227,
+        "subject": "DOME-FLAG"
+      },
+      {
+        "id": "SRC-OBJECT-ATTIC-TABLE",
+        "file": "1dungeon.zil",
+        "line_start": 279,
+        "line_end": 284,
+        "subject": "ATTIC-TABLE"
+      },
+      {
+        "id": "SRC-OBJECT-KNIFE",
+        "file": "1dungeon.zil",
+        "line_start": 508,
+        "line_end": 515,
+        "subject": "KNIFE"
+      },
+      {
+        "id": "SRC-OBJECT-ROPE",
+        "file": "1dungeon.zil",
+        "line_start": 797,
+        "line_end": 805,
+        "subject": "ROPE"
+      },
+      {
+        "id": "SRC-OBJECT-STAIRS",
+        "file": "gglobals.zil",
+        "line_start": 102,
+        "line_end": 108,
+        "subject": "STAIRS"
+      },
+      {
+        "id": "SRC-ROOM-ATTIC",
+        "file": "1dungeon.zil",
+        "line_start": 1443,
+        "line_end": 1449,
+        "subject": "ATTIC"
+      },
+      {
+        "id": "SRC-ROUTINE-KNIFE-F",
+        "file": "1actions.zil",
+        "line_start": 926,
+        "line_end": 929,
+        "subject": "KNIFE-F"
+      },
+      {
+        "id": "SRC-ROUTINE-ROPE-FUNCTION",
+        "file": "1actions.zil",
+        "line_start": 3030,
+        "line_end": 3078,
+        "subject": "ROPE-FUNCTION"
+      },
+      {
+        "id": "SRC-ROUTINE-STAIRS-F",
+        "file": "gglobals.zil",
+        "line_start": 110,
+        "line_end": 113,
+        "subject": "STAIRS-F"
+      }
+    ]
+  }
+}

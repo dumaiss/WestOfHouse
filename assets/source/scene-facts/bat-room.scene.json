@@ -1,0 +1,388 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "BAT-ROOM",
+    "title": "Bat Room",
+    "descriptions": [
+      {
+        "id": "M-LOOK-1",
+        "trigger": "look",
+        "condition": {
+          "op": "true"
+        },
+        "text": [
+          "You are in a small room which has doors only to the east and south."
+        ],
+        "source_refs": [
+          "SRC-ROOM-BAT-ROOM",
+          "SRC-ROUTINE-BATS-ROOM"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT",
+      "SACREDBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-BAT-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-SOUTH",
+        "directions": [
+          "south"
+        ],
+        "destination": "SQUEEKY-ROOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-BAT-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-EAST",
+        "directions": [
+          "east"
+        ],
+        "destination": "SHAFT-ROOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-BAT-ROOM"
+        ]
+      }
+    ],
+    "objects": [
+      {
+        "id": "BAT",
+        "kind": "object",
+        "description": "bat",
+        "location": "BAT-ROOM",
+        "synonyms": [
+          "BAT",
+          "VAMPIRE"
+        ],
+        "adjectives": [
+          "VAMPIRE",
+          "DERANGED"
+        ],
+        "source_flags": [
+          "ACTORBIT",
+          "TRYTAKEBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "BAT",
+            "predicate": "location",
+            "value": "BAT-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-BAT"
+            ]
+          },
+          {
+            "subject": "BAT",
+            "predicate": "flag_set",
+            "value": "ACTORBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-BAT"
+            ]
+          },
+          {
+            "subject": "BAT",
+            "predicate": "flag_set",
+            "value": "TRYTAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-BAT"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "BAT-F-TELL-1",
+            "verbs": [
+              "TELL"
+            ],
+            "direct_object": "BAT",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TELL>"
+            },
+            "handler": "BAT-F",
+            "output_text": [],
+            "effects": [
+              {
+                "operation": "set_variable",
+                "target": "P-CONT",
+                "value": false,
+                "source_expression": "<SETG P-CONT <>>"
+              }
+            ],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-BAT-F"
+            ]
+          },
+          {
+            "id": "BAT-F-TAKE-ATTACK-MUNG-2",
+            "verbs": [
+              "TAKE",
+              "ATTACK",
+              "MUNG"
+            ],
+            "direct_object": "BAT",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TAKE ATTACK MUNG>"
+            },
+            "handler": "BAT-F",
+            "output_text": [
+              "You can't reach him; he's on the ceiling."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<EQUAL? <LOC ,GARLIC> ,WINNER ,HERE>"
+                },
+                "effects": [],
+                "output_text": [
+                  "You can't reach him; he's on the ceiling."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-BAT-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-BAT"
+        ]
+      },
+      {
+        "id": "JADE",
+        "kind": "object",
+        "description": "jade figurine",
+        "location": "BAT-ROOM",
+        "synonyms": [
+          "FIGURINE",
+          "TREASURE"
+        ],
+        "adjectives": [
+          "EXQUISITE",
+          "JADE"
+        ],
+        "source_flags": [
+          "TAKEBIT"
+        ],
+        "source_properties": {
+          "TVALUE": 5,
+          "SIZE": 10,
+          "VALUE": 5,
+          "LDESC": "There is an exquisite jade figurine here."
+        },
+        "initial_facts": [
+          {
+            "subject": "JADE",
+            "predicate": "location",
+            "value": "BAT-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-JADE"
+            ]
+          },
+          {
+            "subject": "JADE",
+            "predicate": "flag_set",
+            "value": "TAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-JADE"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-JADE-TAKE",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "JADE",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-JADE"
+        ]
+      }
+    ],
+    "dependencies": [],
+    "state_variables": [
+      {
+        "id": "P-CONT",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL P-CONT <>>",
+        "source_refs": [
+          "SRC-GLOBAL-P-CONT"
+        ]
+      }
+    ],
+    "states": [
+      {
+        "id": "LOOK-STATE-1",
+        "stable": true,
+        "condition": {
+          "op": "true"
+        },
+        "facts": [
+          {
+            "subject": "BAT-ROOM",
+            "predicate": "source_description",
+            "value": "You are in a small room which has doors only to the east and south.",
+            "basis": "explicit_text",
+            "source_text": "You are in a small room which has doors only to the east and south.",
+            "source_refs": [
+              "SRC-ROOM-BAT-ROOM",
+              "SRC-ROUTINE-BATS-ROOM"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are in a small room which has doors only to the east and south."
+        ],
+        "source_refs": [
+          "SRC-ROOM-BAT-ROOM",
+          "SRC-ROUTINE-BATS-ROOM"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-2",
+        "stable": true,
+        "condition": {
+          "op": "eq",
+          "left": {
+            "state_variable": "P-CONT"
+          },
+          "right": {
+            "value": false
+          }
+        },
+        "facts": [],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-BAT-F"
+        ]
+      }
+    ],
+    "transitions": [
+      {
+        "id": "TRANSITION-1-BAT-F-TELL-1",
+        "trigger": {
+          "type": "action",
+          "verb": "TELL",
+          "direct_object": "BAT",
+          "routine": "BAT-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<VERB? TELL>"
+        },
+        "to_state": "ACTION-STATE-2",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_variable",
+            "target": "P-CONT",
+            "value": false,
+            "source_expression": "<SETG P-CONT <>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-BAT-F"
+        ]
+      }
+    ],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-GLOBAL-P-CONT",
+        "file": "gparser.zil",
+        "line_start": 58,
+        "line_end": 58,
+        "subject": "P-CONT"
+      },
+      {
+        "id": "SRC-OBJECT-BAT",
+        "file": "1dungeon.zil",
+        "line_start": 155,
+        "line_end": 162,
+        "subject": "BAT"
+      },
+      {
+        "id": "SRC-OBJECT-JADE",
+        "file": "1dungeon.zil",
+        "line_start": 497,
+        "line_end": 506,
+        "subject": "JADE"
+      },
+      {
+        "id": "SRC-ROOM-BAT-ROOM",
+        "file": "1dungeon.zil",
+        "line_start": 2441,
+        "line_end": 2447,
+        "subject": "BAT-ROOM"
+      },
+      {
+        "id": "SRC-ROUTINE-BAT-F",
+        "file": "1actions.zil",
+        "line_start": 308,
+        "line_end": 315,
+        "subject": "BAT-F"
+      },
+      {
+        "id": "SRC-ROUTINE-BATS-ROOM",
+        "file": "1actions.zil",
+        "line_start": 2478,
+        "line_end": 2486,
+        "subject": "BATS-ROOM"
+      }
+    ]
+  }
+}

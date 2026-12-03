@@ -1,0 +1,2992 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "LIVING-ROOM",
+    "title": "Living Room",
+    "descriptions": [
+      {
+        "id": "M-LOOK-1",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,MAGIC-FLAG <AND .RUG? <FSET? ,TRAP-DOOR ,OPENBIT>>>"
+        },
+        "text": [
+          "You are in the living room. There is a doorway to the east",
+          ". To the\nwest is a cyclops-shaped opening in an old wooden door, above which is\nsome strange gothic lettering, ",
+          "a trophy case, ",
+          "and a rug lying beside an open trap door."
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-2",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,MAGIC-FLAG .RUG?>"
+        },
+        "text": [
+          "You are in the living room. There is a doorway to the east",
+          ". To the\nwest is a cyclops-shaped opening in an old wooden door, above which is\nsome strange gothic lettering, ",
+          "a trophy case, ",
+          "and a closed trap door at your feet."
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-3",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,MAGIC-FLAG <FSET? ,TRAP-DOOR ,OPENBIT>>"
+        },
+        "text": [
+          "You are in the living room. There is a doorway to the east",
+          ". To the\nwest is a cyclops-shaped opening in an old wooden door, above which is\nsome strange gothic lettering, ",
+          "a trophy case, ",
+          "and an open trap door at your feet."
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-4",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,MAGIC-FLAG <NOT <OR <AND .RUG? <FSET? ,TRAP-DOOR ,OPENBIT>> .RUG? <FSET? ,TRAP-DOOR ,OPENBIT>>>>"
+        },
+        "text": [
+          "You are in the living room. There is a doorway to the east",
+          ". To the\nwest is a cyclops-shaped opening in an old wooden door, above which is\nsome strange gothic lettering, ",
+          "a trophy case, ",
+          "and a large oriental rug in the center of the room."
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-5",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND <NOT <OR ,MAGIC-FLAG>> <AND .RUG? <FSET? ,TRAP-DOOR ,OPENBIT>>>"
+        },
+        "text": [
+          "You are in the living room. There is a doorway to the east",
+          ", a wooden\ndoor with strange gothic lettering to the west, which appears to be\nnailed shut, ",
+          "a trophy case, ",
+          "and a rug lying beside an open trap door."
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-6",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND <NOT <OR ,MAGIC-FLAG>> .RUG?>"
+        },
+        "text": [
+          "You are in the living room. There is a doorway to the east",
+          ", a wooden\ndoor with strange gothic lettering to the west, which appears to be\nnailed shut, ",
+          "a trophy case, ",
+          "and a closed trap door at your feet."
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-7",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND <NOT <OR ,MAGIC-FLAG>> <FSET? ,TRAP-DOOR ,OPENBIT>>"
+        },
+        "text": [
+          "You are in the living room. There is a doorway to the east",
+          ", a wooden\ndoor with strange gothic lettering to the west, which appears to be\nnailed shut, ",
+          "a trophy case, ",
+          "and an open trap door at your feet."
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-8",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND <NOT <OR ,MAGIC-FLAG>> <NOT <OR <AND .RUG? <FSET? ,TRAP-DOOR ,OPENBIT>> .RUG? <FSET? ,TRAP-DOOR ,OPENBIT>>>>"
+        },
+        "text": [
+          "You are in the living room. There is a doorway to the east",
+          ", a wooden\ndoor with strange gothic lettering to the west, which appears to be\nnailed shut, ",
+          "a trophy case, ",
+          "and a large oriental rug in the center of the room."
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT",
+      "ONBIT",
+      "SACREDBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-EAST",
+        "directions": [
+          "east"
+        ],
+        "destination": "KITCHEN",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-WEST",
+        "directions": [
+          "west"
+        ],
+        "destination": "STRANGE-PASSAGE",
+        "condition": {
+          "op": "source_expression",
+          "expression": "MAGIC-FLAG"
+        },
+        "blocked_text": [
+          "The door is nailed shut."
+        ],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-DOWN",
+        "directions": [
+          "down"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(DOWN PER TRAP-DOOR-EXIT)"
+        },
+        "blocked_text": [],
+        "effects": [
+          {
+            "operation": "call_routine",
+            "routine": "TRAP-DOOR-EXIT",
+            "arguments": [],
+            "source_expression": "(DOWN PER TRAP-DOOR-EXIT)"
+          }
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM"
+        ]
+      }
+    ],
+    "objects": [
+      {
+        "id": "TROPHY-CASE",
+        "kind": "object",
+        "description": "trophy case",
+        "location": "LIVING-ROOM",
+        "synonyms": [
+          "CASE"
+        ],
+        "adjectives": [
+          "TROPHY"
+        ],
+        "source_flags": [
+          "TRANSBIT",
+          "CONTBIT",
+          "NDESCBIT",
+          "TRYTAKEBIT",
+          "SEARCHBIT"
+        ],
+        "source_properties": {
+          "CAPACITY": 10000
+        },
+        "initial_facts": [
+          {
+            "subject": "TROPHY-CASE",
+            "predicate": "location",
+            "value": "LIVING-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-TROPHY-CASE"
+            ]
+          },
+          {
+            "subject": "TROPHY-CASE",
+            "predicate": "flag_set",
+            "value": "TRANSBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-TROPHY-CASE"
+            ]
+          },
+          {
+            "subject": "TROPHY-CASE",
+            "predicate": "flag_set",
+            "value": "CONTBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-TROPHY-CASE"
+            ]
+          },
+          {
+            "subject": "TROPHY-CASE",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-TROPHY-CASE"
+            ]
+          },
+          {
+            "subject": "TROPHY-CASE",
+            "predicate": "flag_set",
+            "value": "TRYTAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-TROPHY-CASE"
+            ]
+          },
+          {
+            "subject": "TROPHY-CASE",
+            "predicate": "flag_set",
+            "value": "SEARCHBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-TROPHY-CASE"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "TROPHY-CASE-FCN-TAKE-1",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "TROPHY-CASE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? TAKE> <EQUAL? ,PRSO ,TROPHY-CASE>>"
+            },
+            "handler": "TROPHY-CASE-FCN",
+            "output_text": [
+              "The trophy case is securely fastened to the wall."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-TROPHY-CASE-FCN"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-TROPHY-CASE"
+        ]
+      },
+      {
+        "id": "RUG",
+        "kind": "object",
+        "description": "carpet",
+        "location": "LIVING-ROOM",
+        "synonyms": [
+          "RUG",
+          "CARPET"
+        ],
+        "adjectives": [
+          "LARGE",
+          "ORIENTAL"
+        ],
+        "source_flags": [
+          "NDESCBIT",
+          "TRYTAKEBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "RUG",
+            "predicate": "location",
+            "value": "LIVING-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-RUG"
+            ]
+          },
+          {
+            "subject": "RUG",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-RUG"
+            ]
+          },
+          {
+            "subject": "RUG",
+            "predicate": "flag_set",
+            "value": "TRYTAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-RUG"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "RUG-FCN-RAISE-1",
+            "verbs": [
+              "RAISE"
+            ],
+            "direct_object": "RUG",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? RAISE>"
+            },
+            "handler": "RUG-FCN",
+            "output_text": [
+              "The rug is too heavy to lift",
+              ".",
+              ", but in trying to take it you have\nnoticed an irregularity beneath it."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": ",RUG-MOVED"
+                },
+                "effects": [],
+                "output_text": [
+                  "The rug is too heavy to lift",
+                  "."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR ,RUG-MOVED>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "The rug is too heavy to lift",
+                  ", but in trying to take it you have\nnoticed an irregularity beneath it."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-RUG-FCN"
+            ]
+          },
+          {
+            "id": "RUG-FCN-MOVE-PUSH-2",
+            "verbs": [
+              "MOVE",
+              "PUSH"
+            ],
+            "direct_object": "RUG",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? MOVE PUSH>"
+            },
+            "handler": "RUG-FCN",
+            "output_text": [
+              "Having moved the carpet previously, you find it impossible to move\nit again.",
+              "With a great effort, the rug is moved to one side of the room, revealing\nthe dusty cover of a closed trap door."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": ",RUG-MOVED"
+                },
+                "effects": [],
+                "output_text": [
+                  "Having moved the carpet previously, you find it impossible to move\nit again."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR ,RUG-MOVED>>"
+                },
+                "effects": [
+                  {
+                    "operation": "clear_flag",
+                    "target": "TRAP-DOOR",
+                    "flag": "INVISIBLE",
+                    "source_expression": "<FCLEAR ,TRAP-DOOR ,INVISIBLE>"
+                  },
+                  {
+                    "operation": "set_parser_referent",
+                    "target": "TRAP-DOOR",
+                    "source_expression": "<THIS-IS-IT ,TRAP-DOOR>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "RUG-MOVED",
+                    "value": true,
+                    "source_expression": "<SETG RUG-MOVED T>"
+                  }
+                ],
+                "output_text": [
+                  "With a great effort, the rug is moved to one side of the room, revealing\nthe dusty cover of a closed trap door."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-RUG-FCN"
+            ]
+          },
+          {
+            "id": "RUG-FCN-TAKE-3",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "RUG",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TAKE>"
+            },
+            "handler": "RUG-FCN",
+            "output_text": [
+              "The rug is extremely heavy and cannot be carried."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-RUG-FCN"
+            ]
+          },
+          {
+            "id": "RUG-FCN-LOOK-UNDER-4",
+            "verbs": [
+              "LOOK-UNDER"
+            ],
+            "direct_object": "RUG",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? LOOK-UNDER> <NOT ,RUG-MOVED> <NOT <FSET? ,TRAP-DOOR ,OPENBIT>>>"
+            },
+            "handler": "RUG-FCN",
+            "output_text": [
+              "Underneath the rug is a closed trap door. As you drop the corner of the\nrug, the trap door is once again concealed from view."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-RUG-FCN"
+            ]
+          },
+          {
+            "id": "RUG-FCN-CLIMB-ON-5",
+            "verbs": [
+              "CLIMB-ON"
+            ],
+            "direct_object": "RUG",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? CLIMB-ON>"
+            },
+            "handler": "RUG-FCN",
+            "output_text": [
+              "As you sit, you notice an irregularity underneath it. Rather than be\nuncomfortable, you stand up again.",
+              "I suppose you think it's a magic carpet?"
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT ,RUG-MOVED> <NOT <FSET? ,TRAP-DOOR ,OPENBIT>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "As you sit, you notice an irregularity underneath it. Rather than be\nuncomfortable, you stand up again."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "ELSE"
+                },
+                "effects": [],
+                "output_text": [
+                  "I suppose you think it's a magic carpet?"
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-RUG-FCN"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-RUG"
+        ]
+      },
+      {
+        "id": "TRAP-DOOR",
+        "kind": "object",
+        "description": "trap door",
+        "location": "LIVING-ROOM",
+        "synonyms": [
+          "DOOR",
+          "TRAPDOOR",
+          "TRAP-DOOR",
+          "COVER"
+        ],
+        "adjectives": [
+          "TRAP",
+          "DUSTY"
+        ],
+        "source_flags": [
+          "DOORBIT",
+          "NDESCBIT",
+          "INVISIBLE"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "TRAP-DOOR",
+            "predicate": "location",
+            "value": "LIVING-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-TRAP-DOOR"
+            ]
+          },
+          {
+            "subject": "TRAP-DOOR",
+            "predicate": "flag_set",
+            "value": "DOORBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-TRAP-DOOR"
+            ]
+          },
+          {
+            "subject": "TRAP-DOOR",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-TRAP-DOOR"
+            ]
+          },
+          {
+            "subject": "TRAP-DOOR",
+            "predicate": "flag_set",
+            "value": "INVISIBLE",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-TRAP-DOOR"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-TRAP-DOOR-OPEN-CLOSE",
+            "verbs": [
+              "OPEN",
+              "CLOSE"
+            ],
+            "direct_object": "TRAP-DOOR",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "TRAP-DOOR-FCN-RAISE-1",
+            "verbs": [
+              "RAISE"
+            ],
+            "direct_object": "TRAP-DOOR",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? RAISE>"
+            },
+            "handler": "TRAP-DOOR-FCN",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-TRAP-DOOR-FCN"
+            ]
+          },
+          {
+            "id": "TRAP-DOOR-FCN-OPEN-CLOSE-2",
+            "verbs": [
+              "OPEN",
+              "CLOSE"
+            ],
+            "direct_object": "TRAP-DOOR",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? OPEN CLOSE> <EQUAL? ,HERE ,LIVING-ROOM>>"
+            },
+            "handler": "TRAP-DOOR-FCN",
+            "output_text": [
+              "The door reluctantly opens to reveal a rickety staircase descending into\ndarkness.",
+              "The door swings shut and closes."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-TRAP-DOOR-FCN"
+            ]
+          },
+          {
+            "id": "TRAP-DOOR-FCN-LOOK-UNDER-3",
+            "verbs": [
+              "LOOK-UNDER"
+            ],
+            "direct_object": "TRAP-DOOR",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? LOOK-UNDER> <EQUAL? ,HERE LIVING-ROOM>>"
+            },
+            "handler": "TRAP-DOOR-FCN",
+            "output_text": [
+              "You see a rickety staircase descending into darkness.",
+              "It's closed."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<FSET? ,TRAP-DOOR ,OPENBIT>"
+                },
+                "effects": [],
+                "output_text": [
+                  "You see a rickety staircase descending into darkness."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <FSET? ,TRAP-DOOR ,OPENBIT>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "It's closed."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-TRAP-DOOR-FCN"
+            ]
+          },
+          {
+            "id": "TRAP-DOOR-FCN-OPEN-UNLOCK-4",
+            "verbs": [
+              "OPEN",
+              "UNLOCK"
+            ],
+            "direct_object": "TRAP-DOOR",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? OPEN UNLOCK> <NOT <FSET? ,TRAP-DOOR ,OPENBIT>>>"
+            },
+            "handler": "TRAP-DOOR-FCN",
+            "output_text": [
+              "The door is locked from above."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-TRAP-DOOR-FCN"
+            ]
+          },
+          {
+            "id": "TRAP-DOOR-FCN-CLOSE-5",
+            "verbs": [
+              "CLOSE"
+            ],
+            "direct_object": "TRAP-DOOR",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? CLOSE> <NOT <FSET? ,TRAP-DOOR ,OPENBIT>>>"
+            },
+            "handler": "TRAP-DOOR-FCN",
+            "output_text": [
+              "The door closes and locks."
+            ],
+            "effects": [
+              {
+                "operation": "clear_flag",
+                "target": "TRAP-DOOR",
+                "flag": "TOUCHBIT",
+                "source_expression": "<FCLEAR ,TRAP-DOOR ,TOUCHBIT>"
+              },
+              {
+                "operation": "clear_flag",
+                "target": "TRAP-DOOR",
+                "flag": "OPENBIT",
+                "source_expression": "<FCLEAR ,TRAP-DOOR ,OPENBIT>"
+              }
+            ],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-TRAP-DOOR-FCN"
+            ]
+          },
+          {
+            "id": "TRAP-DOOR-FCN-OPEN-CLOSE-6",
+            "verbs": [
+              "OPEN",
+              "CLOSE"
+            ],
+            "direct_object": "TRAP-DOOR",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? OPEN CLOSE>"
+            },
+            "handler": "TRAP-DOOR-FCN",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-TRAP-DOOR-FCN"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-TRAP-DOOR"
+        ]
+      },
+      {
+        "id": "LAMP",
+        "kind": "object",
+        "description": "brass lantern",
+        "location": "LIVING-ROOM",
+        "synonyms": [
+          "LAMP",
+          "LANTERN",
+          "LIGHT"
+        ],
+        "adjectives": [
+          "BRASS"
+        ],
+        "source_flags": [
+          "TAKEBIT",
+          "LIGHTBIT"
+        ],
+        "source_properties": {
+          "SIZE": 15,
+          "FDESC": "A battery-powered brass lantern is on the trophy case.",
+          "LDESC": "There is a brass lantern (battery-powered) here."
+        },
+        "initial_facts": [
+          {
+            "subject": "LAMP",
+            "predicate": "location",
+            "value": "LIVING-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-LAMP"
+            ]
+          },
+          {
+            "subject": "LAMP",
+            "predicate": "flag_set",
+            "value": "TAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-LAMP"
+            ]
+          },
+          {
+            "subject": "LAMP",
+            "predicate": "flag_set",
+            "value": "LIGHTBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-LAMP"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-LAMP-TAKE",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "LAMP",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "LANTERN-THROW-1",
+            "verbs": [
+              "THROW"
+            ],
+            "direct_object": "LAMP",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? THROW>"
+            },
+            "handler": "LANTERN",
+            "output_text": [
+              "The lamp has smashed into the floor, and the light has gone out."
+            ],
+            "effects": [
+              {
+                "operation": "disable_event",
+                "target": "<DISABLE <INT I-LANTERN>>",
+                "source_expression": "<DISABLE <INT I-LANTERN>>"
+              },
+              {
+                "operation": "remove_object",
+                "target": "LAMP",
+                "source_expression": "<REMOVE-CAREFULLY ,LAMP>"
+              },
+              {
+                "operation": "move_object",
+                "target": "BROKEN-LAMP",
+                "destination": "HERE",
+                "source_expression": "<MOVE ,BROKEN-LAMP ,HERE>"
+              }
+            ],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-LANTERN"
+            ]
+          },
+          {
+            "id": "LANTERN-LAMP-ON-2",
+            "verbs": [
+              "LAMP-ON"
+            ],
+            "direct_object": "LAMP",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? LAMP-ON>"
+            },
+            "handler": "LANTERN",
+            "output_text": [
+              "A burned-out lamp won't light."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<FSET? ,LAMP ,RMUNGBIT>"
+                },
+                "effects": [],
+                "output_text": [
+                  "A burned-out lamp won't light."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <FSET? ,LAMP ,RMUNGBIT>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "enable_event",
+                    "target": "<ENABLE <INT I-LANTERN>>",
+                    "source_expression": "<ENABLE <INT I-LANTERN>>"
+                  }
+                ],
+                "output_text": []
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-LANTERN"
+            ]
+          },
+          {
+            "id": "LANTERN-LAMP-OFF-3",
+            "verbs": [
+              "LAMP-OFF"
+            ],
+            "direct_object": "LAMP",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? LAMP-OFF>"
+            },
+            "handler": "LANTERN",
+            "output_text": [
+              "The lamp has already burned out."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<FSET? ,LAMP ,RMUNGBIT>"
+                },
+                "effects": [],
+                "output_text": [
+                  "The lamp has already burned out."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <FSET? ,LAMP ,RMUNGBIT>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "disable_event",
+                    "target": "<DISABLE <INT I-LANTERN>>",
+                    "source_expression": "<DISABLE <INT I-LANTERN>>"
+                  }
+                ],
+                "output_text": []
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-LANTERN"
+            ]
+          },
+          {
+            "id": "LANTERN-EXAMINE-4",
+            "verbs": [
+              "EXAMINE"
+            ],
+            "direct_object": "LAMP",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? EXAMINE>"
+            },
+            "handler": "LANTERN",
+            "output_text": [
+              "The lamp ",
+              "has burned out.",
+              "is on.",
+              "is turned off."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<FSET? ,LAMP ,RMUNGBIT>"
+                },
+                "effects": [],
+                "output_text": [
+                  "The lamp ",
+                  "has burned out."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<FSET? ,LAMP ,ONBIT>"
+                },
+                "effects": [],
+                "output_text": [
+                  "The lamp ",
+                  "is on."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <FSET? ,LAMP ,RMUNGBIT> <FSET? ,LAMP ,ONBIT>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "The lamp ",
+                  "is turned off."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-LANTERN"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-LAMP"
+        ]
+      },
+      {
+        "id": "WOODEN-DOOR",
+        "kind": "object",
+        "description": "wooden door",
+        "location": "LIVING-ROOM",
+        "synonyms": [
+          "DOOR",
+          "LETTERING",
+          "WRITING"
+        ],
+        "adjectives": [
+          "WOODEN",
+          "GOTHIC",
+          "STRANGE",
+          "WEST"
+        ],
+        "source_flags": [
+          "READBIT",
+          "DOORBIT",
+          "NDESCBIT",
+          "TRANSBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "WOODEN-DOOR",
+            "predicate": "location",
+            "value": "LIVING-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-WOODEN-DOOR"
+            ]
+          },
+          {
+            "subject": "WOODEN-DOOR",
+            "predicate": "flag_set",
+            "value": "READBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-WOODEN-DOOR"
+            ]
+          },
+          {
+            "subject": "WOODEN-DOOR",
+            "predicate": "flag_set",
+            "value": "DOORBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-WOODEN-DOOR"
+            ]
+          },
+          {
+            "subject": "WOODEN-DOOR",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-WOODEN-DOOR"
+            ]
+          },
+          {
+            "subject": "WOODEN-DOOR",
+            "predicate": "flag_set",
+            "value": "TRANSBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-WOODEN-DOOR"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-WOODEN-DOOR-READ",
+            "verbs": [
+              "READ"
+            ],
+            "direct_object": "WOODEN-DOOR",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "GENERIC-WOODEN-DOOR-OPEN-CLOSE",
+            "verbs": [
+              "OPEN",
+              "CLOSE"
+            ],
+            "direct_object": "WOODEN-DOOR",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "FRONT-DOOR-FCN-OPEN-1",
+            "verbs": [
+              "OPEN"
+            ],
+            "direct_object": "WOODEN-DOOR",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? OPEN>"
+            },
+            "handler": "FRONT-DOOR-FCN",
+            "output_text": [
+              "The door cannot be opened."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-FRONT-DOOR-FCN"
+            ]
+          },
+          {
+            "id": "FRONT-DOOR-FCN-BURN-2",
+            "verbs": [
+              "BURN"
+            ],
+            "direct_object": "WOODEN-DOOR",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? BURN>"
+            },
+            "handler": "FRONT-DOOR-FCN",
+            "output_text": [
+              "You cannot burn this door."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-FRONT-DOOR-FCN"
+            ]
+          },
+          {
+            "id": "FRONT-DOOR-FCN-MUNG-3",
+            "verbs": [
+              "MUNG"
+            ],
+            "direct_object": "WOODEN-DOOR",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? MUNG>"
+            },
+            "handler": "FRONT-DOOR-FCN",
+            "output_text": [
+              "You can't seem to damage the door."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-FRONT-DOOR-FCN"
+            ]
+          },
+          {
+            "id": "FRONT-DOOR-FCN-LOOK-BEHIND-4",
+            "verbs": [
+              "LOOK-BEHIND"
+            ],
+            "direct_object": "WOODEN-DOOR",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? LOOK-BEHIND>"
+            },
+            "handler": "FRONT-DOOR-FCN",
+            "output_text": [
+              "It won't open."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-FRONT-DOOR-FCN"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-WOODEN-DOOR"
+        ]
+      },
+      {
+        "id": "SWORD",
+        "kind": "object",
+        "description": "sword",
+        "location": "LIVING-ROOM",
+        "synonyms": [
+          "SWORD",
+          "ORCRIST",
+          "GLAMDRING",
+          "BLADE"
+        ],
+        "adjectives": [
+          "ELVISH",
+          "OLD",
+          "ANTIQUE"
+        ],
+        "source_flags": [
+          "TAKEBIT",
+          "WEAPONBIT",
+          "TRYTAKEBIT"
+        ],
+        "source_properties": {
+          "TVALUE": 0,
+          "SIZE": 30,
+          "FDESC": "Above the trophy case hangs an elvish sword of great antiquity."
+        },
+        "initial_facts": [
+          {
+            "subject": "SWORD",
+            "predicate": "location",
+            "value": "LIVING-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-SWORD"
+            ]
+          },
+          {
+            "subject": "SWORD",
+            "predicate": "flag_set",
+            "value": "TAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-SWORD"
+            ]
+          },
+          {
+            "subject": "SWORD",
+            "predicate": "flag_set",
+            "value": "WEAPONBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-SWORD"
+            ]
+          },
+          {
+            "subject": "SWORD",
+            "predicate": "flag_set",
+            "value": "TRYTAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-SWORD"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-SWORD-TAKE",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "SWORD",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "SWORD-FCN-TAKE-1",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "SWORD",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? TAKE> <EQUAL? ,WINNER ,ADVENTURER>>"
+            },
+            "handler": "SWORD-FCN",
+            "output_text": [],
+            "effects": [
+              {
+                "operation": "enable_event",
+                "target": "I-SWORD",
+                "source_expression": "<ENABLE <QUEUE I-SWORD -1>>"
+              }
+            ],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-SWORD-FCN"
+            ]
+          },
+          {
+            "id": "SWORD-FCN-EXAMINE-2",
+            "verbs": [
+              "EXAMINE"
+            ],
+            "direct_object": "SWORD",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? EXAMINE>"
+            },
+            "handler": "SWORD-FCN",
+            "output_text": [
+              "Your sword is glowing with a faint blue glow.",
+              "Your sword is glowing very brightly."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<EQUAL? <SET G <GETP ,SWORD ,P?TVALUE>> 1>"
+                },
+                "effects": [],
+                "output_text": [
+                  "Your sword is glowing with a faint blue glow."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<EQUAL? .G 2>"
+                },
+                "effects": [],
+                "output_text": [
+                  "Your sword is glowing very brightly."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-SWORD-FCN"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-SWORD"
+        ]
+      },
+      {
+        "id": "MAP",
+        "kind": "object",
+        "description": "ancient map",
+        "location": "TROPHY-CASE",
+        "synonyms": [
+          "PARCHMENT",
+          "MAP"
+        ],
+        "adjectives": [
+          "ANTIQUE",
+          "OLD",
+          "ANCIENT"
+        ],
+        "source_flags": [
+          "INVISIBLE",
+          "READBIT",
+          "TAKEBIT"
+        ],
+        "source_properties": {
+          "SIZE": 2,
+          "FDESC": "In the trophy case is an ancient parchment which appears to be a map."
+        },
+        "initial_facts": [
+          {
+            "subject": "MAP",
+            "predicate": "location",
+            "value": "TROPHY-CASE",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-MAP"
+            ]
+          },
+          {
+            "subject": "MAP",
+            "predicate": "flag_set",
+            "value": "INVISIBLE",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-MAP"
+            ]
+          },
+          {
+            "subject": "MAP",
+            "predicate": "flag_set",
+            "value": "READBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-MAP"
+            ]
+          },
+          {
+            "subject": "MAP",
+            "predicate": "flag_set",
+            "value": "TAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-MAP"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-MAP-TAKE",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "MAP",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "GENERIC-MAP-READ",
+            "verbs": [
+              "READ"
+            ],
+            "direct_object": "MAP",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-MAP"
+        ]
+      },
+      {
+        "id": "STAIRS",
+        "kind": "local_global",
+        "description": "stairs",
+        "location": "LOCAL-GLOBALS",
+        "synonyms": [
+          "STAIRS",
+          "STEPS",
+          "STAIRCASE",
+          "STAIRWAY"
+        ],
+        "adjectives": [
+          "STONE",
+          "DARK",
+          "MARBLE",
+          "FORBIDDING",
+          "STEEP"
+        ],
+        "source_flags": [
+          "NDESCBIT",
+          "CLIMBBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "STAIRS",
+            "predicate": "location",
+            "value": "LOCAL-GLOBALS",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          },
+          {
+            "subject": "STAIRS",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          },
+          {
+            "subject": "STAIRS",
+            "predicate": "flag_set",
+            "value": "CLIMBBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-STAIRS-CLIMB",
+            "verbs": [
+              "CLIMB"
+            ],
+            "direct_object": "STAIRS",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "STAIRS-F-THROUGH-1",
+            "verbs": [
+              "THROUGH"
+            ],
+            "direct_object": "STAIRS",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? THROUGH>"
+            },
+            "handler": "STAIRS-F",
+            "output_text": [
+              "You should say whether you want to go up or down."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-STAIRS-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-STAIRS"
+        ]
+      },
+      {
+        "id": "PSEUDO-NAILS",
+        "kind": "pseudo_object",
+        "description": "nails",
+        "location": "LIVING-ROOM",
+        "synonyms": [
+          "NAILS"
+        ],
+        "adjectives": [],
+        "source_flags": [],
+        "source_properties": {
+          "ACTION": "NAILS-PSEUDO"
+        },
+        "initial_facts": [
+          {
+            "subject": "PSEUDO-NAILS",
+            "predicate": "location",
+            "value": "LIVING-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "NAILS-PSEUDO-TAKE-1",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "PSEUDO-NAILS",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TAKE>"
+            },
+            "handler": "NAILS-PSEUDO",
+            "output_text": [
+              "The nails, deeply imbedded in the door, cannot be removed."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-NAILS-PSEUDO"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-NAILS-PSEUDO"
+        ]
+      },
+      {
+        "id": "PSEUDO-NAIL",
+        "kind": "pseudo_object",
+        "description": "nail",
+        "location": "LIVING-ROOM",
+        "synonyms": [
+          "NAIL"
+        ],
+        "adjectives": [],
+        "source_flags": [],
+        "source_properties": {
+          "ACTION": "NAILS-PSEUDO"
+        },
+        "initial_facts": [
+          {
+            "subject": "PSEUDO-NAIL",
+            "predicate": "location",
+            "value": "LIVING-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "NAILS-PSEUDO-TAKE-1",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "PSEUDO-NAIL",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TAKE>"
+            },
+            "handler": "NAILS-PSEUDO",
+            "output_text": [
+              "The nails, deeply imbedded in the door, cannot be removed."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-NAILS-PSEUDO"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-NAILS-PSEUDO"
+        ]
+      }
+    ],
+    "dependencies": [
+      {
+        "id": "<ENABLE <INT I-LANTERN>>",
+        "kind": "event",
+        "description": null,
+        "initial_location": null,
+        "source_flags": [],
+        "reason": "Enabled by transition TRANSITION-4-LANTERN-LAMP-ON-2.",
+        "source_refs": []
+      },
+      {
+        "id": "I-SWORD",
+        "kind": "event",
+        "description": null,
+        "initial_location": null,
+        "source_flags": [],
+        "reason": "Enabled by transition TRANSITION-6-SWORD-FCN-TAKE-1.",
+        "source_refs": [
+          "SRC-ROUTINE-I-SWORD"
+        ]
+      },
+      {
+        "id": "TRAP-DOOR-EXIT",
+        "kind": "routine",
+        "description": null,
+        "initial_location": null,
+        "source_flags": [],
+        "reason": "Controls EXIT-DOWN.",
+        "source_refs": [
+          "SRC-ROUTINE-TRAP-DOOR-EXIT"
+        ]
+      }
+    ],
+    "state_variables": [
+      {
+        "id": "TRAP-DOOR.INVISIBLE",
+        "kind": "object_flag",
+        "value_type": "boolean",
+        "initial_value": true,
+        "source_expression": "<FCLEAR ,TRAP-DOOR ,INVISIBLE>",
+        "source_refs": []
+      },
+      {
+        "id": "TRAP-DOOR.TOUCHBIT",
+        "kind": "object_flag",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<FCLEAR ,TRAP-DOOR ,TOUCHBIT>",
+        "source_refs": []
+      },
+      {
+        "id": "TRAP-DOOR.OPENBIT",
+        "kind": "object_flag",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<FCLEAR ,TRAP-DOOR ,OPENBIT>",
+        "source_refs": []
+      },
+      {
+        "id": "LAMP.location",
+        "kind": "object_location",
+        "value_type": "object_id",
+        "initial_value": "LIVING-ROOM",
+        "source_expression": "<REMOVE-CAREFULLY ,LAMP>",
+        "source_refs": [
+          "SRC-OBJECT-LAMP"
+        ]
+      },
+      {
+        "id": "MAGIC-FLAG",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL MAGIC-FLAG <>>",
+        "source_refs": [
+          "SRC-GLOBAL-MAGIC-FLAG"
+        ]
+      },
+      {
+        "id": "RUG-MOVED",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL RUG-MOVED <>>",
+        "source_refs": [
+          "SRC-GLOBAL-RUG-MOVED"
+        ]
+      },
+      {
+        "id": "SCORE",
+        "kind": "global",
+        "value_type": "integer",
+        "initial_value": 0,
+        "source_expression": "<GLOBAL SCORE 0>",
+        "source_refs": [
+          "SRC-GLOBAL-SCORE"
+        ]
+      }
+    ],
+    "states": [
+      {
+        "id": "LOOK-STATE-1",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,MAGIC-FLAG <AND .RUG? <FSET? ,TRAP-DOOR ,OPENBIT>>>"
+        },
+        "facts": [
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "You are in the living room. There is a doorway to the east",
+            "basis": "explicit_text",
+            "source_text": "You are in the living room. There is a doorway to the east",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": ". To the\nwest is a cyclops-shaped opening in an old wooden door, above which is\nsome strange gothic lettering, ",
+            "basis": "explicit_text",
+            "source_text": ". To the\nwest is a cyclops-shaped opening in an old wooden door, above which is\nsome strange gothic lettering, ",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "a trophy case, ",
+            "basis": "explicit_text",
+            "source_text": "a trophy case, ",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "and a rug lying beside an open trap door.",
+            "basis": "explicit_text",
+            "source_text": "and a rug lying beside an open trap door.",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are in the living room. There is a doorway to the east",
+          ". To the\nwest is a cyclops-shaped opening in an old wooden door, above which is\nsome strange gothic lettering, ",
+          "a trophy case, ",
+          "and a rug lying beside an open trap door."
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-2",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,MAGIC-FLAG .RUG?>"
+        },
+        "facts": [
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "You are in the living room. There is a doorway to the east",
+            "basis": "explicit_text",
+            "source_text": "You are in the living room. There is a doorway to the east",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": ". To the\nwest is a cyclops-shaped opening in an old wooden door, above which is\nsome strange gothic lettering, ",
+            "basis": "explicit_text",
+            "source_text": ". To the\nwest is a cyclops-shaped opening in an old wooden door, above which is\nsome strange gothic lettering, ",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "a trophy case, ",
+            "basis": "explicit_text",
+            "source_text": "a trophy case, ",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "and a closed trap door at your feet.",
+            "basis": "explicit_text",
+            "source_text": "and a closed trap door at your feet.",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are in the living room. There is a doorway to the east",
+          ". To the\nwest is a cyclops-shaped opening in an old wooden door, above which is\nsome strange gothic lettering, ",
+          "a trophy case, ",
+          "and a closed trap door at your feet."
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-3",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,MAGIC-FLAG <FSET? ,TRAP-DOOR ,OPENBIT>>"
+        },
+        "facts": [
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "You are in the living room. There is a doorway to the east",
+            "basis": "explicit_text",
+            "source_text": "You are in the living room. There is a doorway to the east",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": ". To the\nwest is a cyclops-shaped opening in an old wooden door, above which is\nsome strange gothic lettering, ",
+            "basis": "explicit_text",
+            "source_text": ". To the\nwest is a cyclops-shaped opening in an old wooden door, above which is\nsome strange gothic lettering, ",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "a trophy case, ",
+            "basis": "explicit_text",
+            "source_text": "a trophy case, ",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "and an open trap door at your feet.",
+            "basis": "explicit_text",
+            "source_text": "and an open trap door at your feet.",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are in the living room. There is a doorway to the east",
+          ". To the\nwest is a cyclops-shaped opening in an old wooden door, above which is\nsome strange gothic lettering, ",
+          "a trophy case, ",
+          "and an open trap door at your feet."
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-4",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,MAGIC-FLAG <NOT <OR <AND .RUG? <FSET? ,TRAP-DOOR ,OPENBIT>> .RUG? <FSET? ,TRAP-DOOR ,OPENBIT>>>>"
+        },
+        "facts": [
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "You are in the living room. There is a doorway to the east",
+            "basis": "explicit_text",
+            "source_text": "You are in the living room. There is a doorway to the east",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": ". To the\nwest is a cyclops-shaped opening in an old wooden door, above which is\nsome strange gothic lettering, ",
+            "basis": "explicit_text",
+            "source_text": ". To the\nwest is a cyclops-shaped opening in an old wooden door, above which is\nsome strange gothic lettering, ",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "a trophy case, ",
+            "basis": "explicit_text",
+            "source_text": "a trophy case, ",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "and a large oriental rug in the center of the room.",
+            "basis": "explicit_text",
+            "source_text": "and a large oriental rug in the center of the room.",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are in the living room. There is a doorway to the east",
+          ". To the\nwest is a cyclops-shaped opening in an old wooden door, above which is\nsome strange gothic lettering, ",
+          "a trophy case, ",
+          "and a large oriental rug in the center of the room."
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-5",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND <NOT <OR ,MAGIC-FLAG>> <AND .RUG? <FSET? ,TRAP-DOOR ,OPENBIT>>>"
+        },
+        "facts": [
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "You are in the living room. There is a doorway to the east",
+            "basis": "explicit_text",
+            "source_text": "You are in the living room. There is a doorway to the east",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": ", a wooden\ndoor with strange gothic lettering to the west, which appears to be\nnailed shut, ",
+            "basis": "explicit_text",
+            "source_text": ", a wooden\ndoor with strange gothic lettering to the west, which appears to be\nnailed shut, ",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "a trophy case, ",
+            "basis": "explicit_text",
+            "source_text": "a trophy case, ",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "and a rug lying beside an open trap door.",
+            "basis": "explicit_text",
+            "source_text": "and a rug lying beside an open trap door.",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are in the living room. There is a doorway to the east",
+          ", a wooden\ndoor with strange gothic lettering to the west, which appears to be\nnailed shut, ",
+          "a trophy case, ",
+          "and a rug lying beside an open trap door."
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-6",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND <NOT <OR ,MAGIC-FLAG>> .RUG?>"
+        },
+        "facts": [
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "You are in the living room. There is a doorway to the east",
+            "basis": "explicit_text",
+            "source_text": "You are in the living room. There is a doorway to the east",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": ", a wooden\ndoor with strange gothic lettering to the west, which appears to be\nnailed shut, ",
+            "basis": "explicit_text",
+            "source_text": ", a wooden\ndoor with strange gothic lettering to the west, which appears to be\nnailed shut, ",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "a trophy case, ",
+            "basis": "explicit_text",
+            "source_text": "a trophy case, ",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "and a closed trap door at your feet.",
+            "basis": "explicit_text",
+            "source_text": "and a closed trap door at your feet.",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are in the living room. There is a doorway to the east",
+          ", a wooden\ndoor with strange gothic lettering to the west, which appears to be\nnailed shut, ",
+          "a trophy case, ",
+          "and a closed trap door at your feet."
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-7",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND <NOT <OR ,MAGIC-FLAG>> <FSET? ,TRAP-DOOR ,OPENBIT>>"
+        },
+        "facts": [
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "You are in the living room. There is a doorway to the east",
+            "basis": "explicit_text",
+            "source_text": "You are in the living room. There is a doorway to the east",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": ", a wooden\ndoor with strange gothic lettering to the west, which appears to be\nnailed shut, ",
+            "basis": "explicit_text",
+            "source_text": ", a wooden\ndoor with strange gothic lettering to the west, which appears to be\nnailed shut, ",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "a trophy case, ",
+            "basis": "explicit_text",
+            "source_text": "a trophy case, ",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "and an open trap door at your feet.",
+            "basis": "explicit_text",
+            "source_text": "and an open trap door at your feet.",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are in the living room. There is a doorway to the east",
+          ", a wooden\ndoor with strange gothic lettering to the west, which appears to be\nnailed shut, ",
+          "a trophy case, ",
+          "and an open trap door at your feet."
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-8",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND <NOT <OR ,MAGIC-FLAG>> <NOT <OR <AND .RUG? <FSET? ,TRAP-DOOR ,OPENBIT>> .RUG? <FSET? ,TRAP-DOOR ,OPENBIT>>>>"
+        },
+        "facts": [
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "You are in the living room. There is a doorway to the east",
+            "basis": "explicit_text",
+            "source_text": "You are in the living room. There is a doorway to the east",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": ", a wooden\ndoor with strange gothic lettering to the west, which appears to be\nnailed shut, ",
+            "basis": "explicit_text",
+            "source_text": ", a wooden\ndoor with strange gothic lettering to the west, which appears to be\nnailed shut, ",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "a trophy case, ",
+            "basis": "explicit_text",
+            "source_text": "a trophy case, ",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          },
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_description",
+            "value": "and a large oriental rug in the center of the room.",
+            "basis": "explicit_text",
+            "source_text": "and a large oriental rug in the center of the room.",
+            "source_refs": [
+              "SRC-ROOM-LIVING-ROOM",
+              "SRC-ROUTINE-LIVING-ROOM-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are in the living room. There is a doorway to the east",
+          ", a wooden\ndoor with strange gothic lettering to the west, which appears to be\nnailed shut, ",
+          "a trophy case, ",
+          "and a large oriental rug in the center of the room."
+        ],
+        "source_refs": [
+          "SRC-ROOM-LIVING-ROOM",
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-9",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "flag_clear",
+              "object": "TRAP-DOOR",
+              "flag": "INVISIBLE"
+            },
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "RUG-MOVED"
+              },
+              "right": {
+                "value": true
+              }
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_text",
+            "value": "With a great effort, the rug is moved to one side of the room, revealing\nthe dusty cover of a closed trap door.",
+            "basis": "explicit_text",
+            "source_text": "With a great effort, the rug is moved to one side of the room, revealing\nthe dusty cover of a closed trap door.",
+            "source_refs": [
+              "SRC-ROUTINE-RUG-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "With a great effort, the rug is moved to one side of the room, revealing\nthe dusty cover of a closed trap door."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-RUG-FCN"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-10",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "flag_clear",
+              "object": "TRAP-DOOR",
+              "flag": "TOUCHBIT"
+            },
+            {
+              "op": "flag_clear",
+              "object": "TRAP-DOOR",
+              "flag": "OPENBIT"
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_text",
+            "value": "The door closes and locks.",
+            "basis": "explicit_text",
+            "source_text": "The door closes and locks.",
+            "source_refs": [
+              "SRC-ROUTINE-TRAP-DOOR-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The door closes and locks."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TRAP-DOOR-FCN"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-11",
+        "stable": true,
+        "condition": {
+          "op": "located_in",
+          "object": "BROKEN-LAMP",
+          "location": "HERE"
+        },
+        "facts": [
+          {
+            "subject": "LIVING-ROOM",
+            "predicate": "source_text",
+            "value": "The lamp has smashed into the floor, and the light has gone out.",
+            "basis": "explicit_text",
+            "source_text": "The lamp has smashed into the floor, and the light has gone out.",
+            "source_refs": [
+              "SRC-ROUTINE-LANTERN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The lamp has smashed into the floor, and the light has gone out."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-LANTERN"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-12",
+        "stable": true,
+        "condition": {
+          "op": "eq",
+          "left": {
+            "state_variable": "SCORE"
+          },
+          "right": {
+            "value": "<+ ,BASE-SCORE <OTVAL-FROB>>"
+          }
+        },
+        "facts": [],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      }
+    ],
+    "transitions": [
+      {
+        "id": "TRANSITION-1-RUG-FCN-MOVE-PUSH-2",
+        "trigger": {
+          "type": "action",
+          "verb": "MOVE",
+          "direct_object": "RUG",
+          "routine": "RUG-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? MOVE PUSH> <NOT <OR ,RUG-MOVED>>>"
+        },
+        "to_state": "ACTION-STATE-9",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "clear_flag",
+            "target": "TRAP-DOOR",
+            "flag": "INVISIBLE",
+            "source_expression": "<FCLEAR ,TRAP-DOOR ,INVISIBLE>"
+          },
+          {
+            "operation": "set_parser_referent",
+            "target": "TRAP-DOOR",
+            "source_expression": "<THIS-IS-IT ,TRAP-DOOR>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "RUG-MOVED",
+            "value": true,
+            "source_expression": "<SETG RUG-MOVED T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "With a great effort, the rug is moved to one side of the room, revealing\nthe dusty cover of a closed trap door."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-RUG-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-2-TRAP-DOOR-FCN-CLOSE-5",
+        "trigger": {
+          "type": "action",
+          "verb": "CLOSE",
+          "direct_object": "TRAP-DOOR",
+          "routine": "TRAP-DOOR-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? CLOSE> <NOT <FSET? ,TRAP-DOOR ,OPENBIT>>>"
+        },
+        "to_state": "ACTION-STATE-10",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "clear_flag",
+            "target": "TRAP-DOOR",
+            "flag": "TOUCHBIT",
+            "source_expression": "<FCLEAR ,TRAP-DOOR ,TOUCHBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "TRAP-DOOR",
+            "flag": "OPENBIT",
+            "source_expression": "<FCLEAR ,TRAP-DOOR ,OPENBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The door closes and locks."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-TRAP-DOOR-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-3-LANTERN-THROW-1",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "LAMP",
+          "routine": "LANTERN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<VERB? THROW>"
+        },
+        "to_state": "ACTION-STATE-11",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "disable_event",
+            "target": "<DISABLE <INT I-LANTERN>>",
+            "source_expression": "<DISABLE <INT I-LANTERN>>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "LAMP",
+            "source_expression": "<REMOVE-CAREFULLY ,LAMP>"
+          },
+          {
+            "operation": "move_object",
+            "target": "BROKEN-LAMP",
+            "destination": "HERE",
+            "source_expression": "<MOVE ,BROKEN-LAMP ,HERE>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The lamp has smashed into the floor, and the light has gone out."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-LANTERN"
+        ]
+      },
+      {
+        "id": "TRANSITION-4-LANTERN-LAMP-ON-2",
+        "trigger": {
+          "type": "action",
+          "verb": "LAMP-ON",
+          "direct_object": "LAMP",
+          "routine": "LANTERN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? LAMP-ON> <NOT <OR <FSET? ,LAMP ,RMUNGBIT>>>>"
+        },
+        "to_state": null,
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "enable_event",
+            "target": "<ENABLE <INT I-LANTERN>>",
+            "source_expression": "<ENABLE <INT I-LANTERN>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-LANTERN"
+        ]
+      },
+      {
+        "id": "TRANSITION-5-LANTERN-LAMP-OFF-3",
+        "trigger": {
+          "type": "action",
+          "verb": "LAMP-OFF",
+          "direct_object": "LAMP",
+          "routine": "LANTERN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? LAMP-OFF> <NOT <OR <FSET? ,LAMP ,RMUNGBIT>>>>"
+        },
+        "to_state": null,
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "disable_event",
+            "target": "<DISABLE <INT I-LANTERN>>",
+            "source_expression": "<DISABLE <INT I-LANTERN>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-LANTERN"
+        ]
+      },
+      {
+        "id": "TRANSITION-6-SWORD-FCN-TAKE-1",
+        "trigger": {
+          "type": "action",
+          "verb": "TAKE",
+          "direct_object": "SWORD",
+          "routine": "SWORD-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? TAKE> <EQUAL? ,WINNER ,ADVENTURER>>"
+        },
+        "to_state": null,
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "enable_event",
+            "target": "I-SWORD",
+            "source_expression": "<ENABLE <QUEUE I-SWORD -1>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-SWORD-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-7-LIVING-ROOM-FCN-TAKE-PUT-1",
+        "trigger": {
+          "type": "action",
+          "verb": "TAKE",
+          "direct_object": "LIVING-ROOM",
+          "indirect_object": "TROPHY-CASE",
+          "routine": "LIVING-ROOM-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <VERB? TAKE> <AND <VERB? PUT> <EQUAL? ,PRSI ,TROPHY-CASE>>> <IN? ,PRSO ,TROPHY-CASE>>"
+        },
+        "to_state": "ACTION-STATE-12",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_variable",
+            "target": "SCORE",
+            "value": "<+ ,BASE-SCORE <OTVAL-FROB>>",
+            "source_expression": "<SETG SCORE <+ ,BASE-SCORE <OTVAL-FROB>>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "TRANSITION-8-LIVING-ROOM-FCN-TAKE-PUT-1",
+        "trigger": {
+          "type": "action",
+          "verb": "TAKE",
+          "direct_object": "LIVING-ROOM",
+          "indirect_object": "TROPHY-CASE",
+          "routine": "LIVING-ROOM-FCN"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <OR <VERB? TAKE> <AND <VERB? PUT> <EQUAL? ,PRSI ,TROPHY-CASE>>> <NOT <OR <IN? ,PRSO ,TROPHY-CASE>>>>"
+        },
+        "to_state": "ACTION-STATE-12",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_variable",
+            "target": "SCORE",
+            "value": "<+ ,BASE-SCORE <OTVAL-FROB>>",
+            "source_expression": "<SETG SCORE <+ ,BASE-SCORE <OTVAL-FROB>>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-LIVING-ROOM-FCN"
+        ]
+      },
+      {
+        "id": "EVENT-10-I-SWORD",
+        "trigger": {
+          "type": "clock",
+          "routine": "I-SWORD",
+          "event": "I-SWORD"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <IN? ,SWORD ,ADVENTURER> <INFESTED? ,HERE> <EQUAL? .NG 2>>"
+        },
+        "to_state": null,
+        "terminal": false,
+        "effects": [],
+        "conditional_effects": [],
+        "output_text": [
+          "Your sword has begun to glow very brightly."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-I-SWORD"
+        ]
+      },
+      {
+        "id": "EVENT-11-I-SWORD",
+        "trigger": {
+          "type": "clock",
+          "routine": "I-SWORD",
+          "event": "I-SWORD"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <IN? ,SWORD ,ADVENTURER> <INFESTED? ,HERE> <1? .NG>>"
+        },
+        "to_state": null,
+        "terminal": false,
+        "effects": [],
+        "conditional_effects": [],
+        "output_text": [
+          "Your sword is glowing with a faint blue glow."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-I-SWORD"
+        ]
+      },
+      {
+        "id": "EVENT-12-I-SWORD",
+        "trigger": {
+          "type": "clock",
+          "routine": "I-SWORD",
+          "event": "I-SWORD"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <IN? ,SWORD ,ADVENTURER> <INFESTED? ,HERE> <0? .NG>>"
+        },
+        "to_state": null,
+        "terminal": false,
+        "effects": [],
+        "conditional_effects": [],
+        "output_text": [
+          "Your sword is no longer glowing."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-I-SWORD"
+        ]
+      },
+      {
+        "id": "EVENT-15-I-SWORD",
+        "trigger": {
+          "type": "clock",
+          "routine": "I-SWORD",
+          "event": "I-SWORD"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <IN? ,SWORD ,ADVENTURER> <NOT <OR <INFESTED? ,HERE>>> <EQUAL? .NG 2>>"
+        },
+        "to_state": null,
+        "terminal": false,
+        "effects": [],
+        "conditional_effects": [],
+        "output_text": [
+          "Your sword has begun to glow very brightly."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-I-SWORD"
+        ]
+      },
+      {
+        "id": "EVENT-16-I-SWORD",
+        "trigger": {
+          "type": "clock",
+          "routine": "I-SWORD",
+          "event": "I-SWORD"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <IN? ,SWORD ,ADVENTURER> <NOT <OR <INFESTED? ,HERE>>> <1? .NG>>"
+        },
+        "to_state": null,
+        "terminal": false,
+        "effects": [],
+        "conditional_effects": [],
+        "output_text": [
+          "Your sword is glowing with a faint blue glow."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-I-SWORD"
+        ]
+      },
+      {
+        "id": "EVENT-17-I-SWORD",
+        "trigger": {
+          "type": "clock",
+          "routine": "I-SWORD",
+          "event": "I-SWORD"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <IN? ,SWORD ,ADVENTURER> <NOT <OR <INFESTED? ,HERE>>> <0? .NG>>"
+        },
+        "to_state": null,
+        "terminal": false,
+        "effects": [],
+        "conditional_effects": [],
+        "output_text": [
+          "Your sword is no longer glowing."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-I-SWORD"
+        ]
+      }
+    ],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-GLOBAL-MAGIC-FLAG",
+        "file": "1dungeon.zil",
+        "line_start": 1231,
+        "line_end": 1231,
+        "subject": "MAGIC-FLAG"
+      },
+      {
+        "id": "SRC-GLOBAL-RUG-MOVED",
+        "file": "1actions.zil",
+        "line_start": 447,
+        "line_end": 447,
+        "subject": "RUG-MOVED"
+      },
+      {
+        "id": "SRC-GLOBAL-SCORE",
+        "file": "gverbs.zil",
+        "line_start": 1845,
+        "line_end": 1845,
+        "subject": "SCORE"
+      },
+      {
+        "id": "SRC-OBJECT-LAMP",
+        "file": "1dungeon.zil",
+        "line_start": 545,
+        "line_end": 554,
+        "subject": "LAMP"
+      },
+      {
+        "id": "SRC-OBJECT-MAP",
+        "file": "1dungeon.zil",
+        "line_start": 927,
+        "line_end": 939,
+        "subject": "MAP"
+      },
+      {
+        "id": "SRC-OBJECT-RUG",
+        "file": "1dungeon.zil",
+        "line_start": 347,
+        "line_end": 353,
+        "subject": "RUG"
+      },
+      {
+        "id": "SRC-OBJECT-STAIRS",
+        "file": "gglobals.zil",
+        "line_start": 102,
+        "line_end": 108,
+        "subject": "STAIRS"
+      },
+      {
+        "id": "SRC-OBJECT-SWORD",
+        "file": "1dungeon.zil",
+        "line_start": 915,
+        "line_end": 925,
+        "subject": "SWORD"
+      },
+      {
+        "id": "SRC-OBJECT-TRAP-DOOR",
+        "file": "1dungeon.zil",
+        "line_start": 403,
+        "line_end": 409,
+        "subject": "TRAP-DOOR"
+      },
+      {
+        "id": "SRC-OBJECT-TROPHY-CASE",
+        "file": "1dungeon.zil",
+        "line_start": 338,
+        "line_end": 345,
+        "subject": "TROPHY-CASE"
+      },
+      {
+        "id": "SRC-OBJECT-WOODEN-DOOR",
+        "file": "1dungeon.zil",
+        "line_start": 905,
+        "line_end": 913,
+        "subject": "WOODEN-DOOR"
+      },
+      {
+        "id": "SRC-ROOM-LIVING-ROOM",
+        "file": "1dungeon.zil",
+        "line_start": 1451,
+        "line_end": 1460,
+        "subject": "LIVING-ROOM"
+      },
+      {
+        "id": "SRC-ROUTINE-FRONT-DOOR-FCN",
+        "file": "1actions.zil",
+        "line_start": 2163,
+        "line_end": 2172,
+        "subject": "FRONT-DOOR-FCN"
+      },
+      {
+        "id": "SRC-ROUTINE-I-SWORD",
+        "file": "1actions.zil",
+        "line_start": 3851,
+        "line_end": 3879,
+        "subject": "I-SWORD"
+      },
+      {
+        "id": "SRC-ROUTINE-LANTERN",
+        "file": "1actions.zil",
+        "line_start": 2230,
+        "line_end": 2257,
+        "subject": "LANTERN"
+      },
+      {
+        "id": "SRC-ROUTINE-LIVING-ROOM-FCN",
+        "file": "1actions.zil",
+        "line_start": 449,
+        "line_end": 485,
+        "subject": "LIVING-ROOM-FCN"
+      },
+      {
+        "id": "SRC-ROUTINE-NAILS-PSEUDO",
+        "file": "1actions.zil",
+        "line_start": 376,
+        "line_end": 379,
+        "subject": "NAILS-PSEUDO"
+      },
+      {
+        "id": "SRC-ROUTINE-RUG-FCN",
+        "file": "1actions.zil",
+        "line_start": 579,
+        "line_end": 616,
+        "subject": "RUG-FCN"
+      },
+      {
+        "id": "SRC-ROUTINE-STAIRS-F",
+        "file": "gglobals.zil",
+        "line_start": 110,
+        "line_end": 113,
+        "subject": "STAIRS-F"
+      },
+      {
+        "id": "SRC-ROUTINE-SWORD-FCN",
+        "file": "1actions.zil",
+        "line_start": 2432,
+        "line_end": 2442,
+        "subject": "SWORD-FCN"
+      },
+      {
+        "id": "SRC-ROUTINE-TRAP-DOOR-EXIT",
+        "file": "1actions.zil",
+        "line_start": 567,
+        "line_end": 577,
+        "subject": "TRAP-DOOR-EXIT"
+      },
+      {
+        "id": "SRC-ROUTINE-TRAP-DOOR-FCN",
+        "file": "1actions.zil",
+        "line_start": 504,
+        "line_end": 529,
+        "subject": "TRAP-DOOR-FCN"
+      },
+      {
+        "id": "SRC-ROUTINE-TROPHY-CASE-FCN",
+        "file": "1actions.zil",
+        "line_start": 442,
+        "line_end": 445,
+        "subject": "TROPHY-CASE-FCN"
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "NS-PASSAGE",
+    "title": "North-South Passage",
+    "descriptions": [
+      {
+        "id": "LDESC",
+        "trigger": "look",
+        "condition": {
+          "op": "true"
+        },
+        "text": [
+          "This is a high north-south passage, which forks to the northeast."
+        ],
+        "source_refs": [
+          "SRC-ROOM-NS-PASSAGE"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-NS-PASSAGE"
+        ]
+      },
+      {
+        "id": "EXIT-NORTH",
+        "directions": [
+          "north"
+        ],
+        "destination": "CHASM-ROOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-NS-PASSAGE"
+        ]
+      },
+      {
+        "id": "EXIT-NE",
+        "directions": [
+          "ne"
+        ],
+        "destination": "DEEP-CANYON",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-NS-PASSAGE"
+        ]
+      },
+      {
+        "id": "EXIT-SOUTH",
+        "directions": [
+          "south"
+        ],
+        "destination": "ROUND-ROOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-NS-PASSAGE"
+        ]
+      }
+    ],
+    "objects": [],
+    "dependencies": [],
+    "state_variables": [],
+    "states": [
+      {
+        "id": "INITIAL",
+        "stable": true,
+        "condition": {
+          "op": "true"
+        },
+        "facts": [
+          {
+            "subject": "NS-PASSAGE",
+            "predicate": "source_description",
+            "value": "This is a high north-south passage, which forks to the northeast.",
+            "basis": "explicit_text",
+            "source_text": "This is a high north-south passage, which forks to the northeast.",
+            "source_refs": [
+              "SRC-ROOM-NS-PASSAGE"
+            ]
+          }
+        ],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROOM-NS-PASSAGE"
+        ]
+      }
+    ],
+    "transitions": [],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-ROOM-NS-PASSAGE",
+        "file": "1dungeon.zil",
+        "line_start": 1998,
+        "line_end": 2006,
+        "subject": "NS-PASSAGE"
+      }
+    ]
+  }
+}

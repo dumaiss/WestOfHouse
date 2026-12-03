@@ -1,0 +1,100 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "DEAD-END-2",
+    "title": "Dead End",
+    "descriptions": [
+      {
+        "id": "LDESC",
+        "trigger": "look",
+        "condition": {
+          "op": "true"
+        },
+        "text": [
+          "You have come to a dead end in the maze."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DEAD-END-2"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT",
+      "MAZEBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-DEAD-END-2"
+        ]
+      },
+      {
+        "id": "EXIT-WEST",
+        "directions": [
+          "west"
+        ],
+        "destination": "MAZE-5",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-DEAD-END-2"
+        ]
+      }
+    ],
+    "objects": [],
+    "dependencies": [],
+    "state_variables": [],
+    "states": [
+      {
+        "id": "INITIAL",
+        "stable": true,
+        "condition": {
+          "op": "true"
+        },
+        "facts": [
+          {
+            "subject": "DEAD-END-2",
+            "predicate": "source_description",
+            "value": "You have come to a dead end in the maze.",
+            "basis": "explicit_text",
+            "source_text": "You have come to a dead end in the maze.",
+            "source_refs": [
+              "SRC-ROOM-DEAD-END-2"
+            ]
+          }
+        ],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROOM-DEAD-END-2"
+        ]
+      }
+    ],
+    "transitions": [],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-ROOM-DEAD-END-2",
+        "file": "1dungeon.zil",
+        "line_start": 1592,
+        "line_end": 1597,
+        "subject": "DEAD-END-2"
+      }
+    ]
+  }
+}

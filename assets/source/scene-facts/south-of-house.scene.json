@@ -1,0 +1,791 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "SOUTH-OF-HOUSE",
+    "title": "South of House",
+    "descriptions": [
+      {
+        "id": "LDESC",
+        "trigger": "look",
+        "condition": {
+          "op": "true"
+        },
+        "text": [
+          "You are facing the south side of a white house. There is no door here,\nand all the windows are boarded."
+        ],
+        "source_refs": [
+          "SRC-ROOM-SOUTH-OF-HOUSE"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT",
+      "ONBIT",
+      "SACREDBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-SOUTH-OF-HOUSE"
+        ]
+      },
+      {
+        "id": "EXIT-WEST",
+        "directions": [
+          "west"
+        ],
+        "destination": "WEST-OF-HOUSE",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-SOUTH-OF-HOUSE"
+        ]
+      },
+      {
+        "id": "EXIT-EAST",
+        "directions": [
+          "east"
+        ],
+        "destination": "EAST-OF-HOUSE",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-SOUTH-OF-HOUSE"
+        ]
+      },
+      {
+        "id": "EXIT-NE",
+        "directions": [
+          "ne"
+        ],
+        "destination": "EAST-OF-HOUSE",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-SOUTH-OF-HOUSE"
+        ]
+      },
+      {
+        "id": "EXIT-NW",
+        "directions": [
+          "nw"
+        ],
+        "destination": "WEST-OF-HOUSE",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-SOUTH-OF-HOUSE"
+        ]
+      },
+      {
+        "id": "EXIT-SOUTH",
+        "directions": [
+          "south"
+        ],
+        "destination": "FOREST-3",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-SOUTH-OF-HOUSE"
+        ]
+      },
+      {
+        "id": "EXIT-NORTH",
+        "directions": [
+          "north"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(NORTH \"The windows are all boarded.\")"
+        },
+        "blocked_text": [
+          "The windows are all boarded."
+        ],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-SOUTH-OF-HOUSE"
+        ]
+      }
+    ],
+    "objects": [
+      {
+        "id": "BOARDED-WINDOW",
+        "kind": "local_global",
+        "description": "boarded window",
+        "location": "LOCAL-GLOBALS",
+        "synonyms": [
+          "WINDOW"
+        ],
+        "adjectives": [
+          "BOARDED"
+        ],
+        "source_flags": [
+          "NDESCBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "BOARDED-WINDOW",
+            "predicate": "location",
+            "value": "LOCAL-GLOBALS",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-BOARDED-WINDOW"
+            ]
+          },
+          {
+            "subject": "BOARDED-WINDOW",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-BOARDED-WINDOW"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "BOARDED-WINDOW-FCN-OPEN-1",
+            "verbs": [
+              "OPEN"
+            ],
+            "direct_object": "BOARDED-WINDOW",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? OPEN>"
+            },
+            "handler": "BOARDED-WINDOW-FCN",
+            "output_text": [
+              "The windows are boarded and can't be opened."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-BOARDED-WINDOW-FCN"
+            ]
+          },
+          {
+            "id": "BOARDED-WINDOW-FCN-MUNG-2",
+            "verbs": [
+              "MUNG"
+            ],
+            "direct_object": "BOARDED-WINDOW",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? MUNG>"
+            },
+            "handler": "BOARDED-WINDOW-FCN",
+            "output_text": [
+              "You can't break the windows open."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-BOARDED-WINDOW-FCN"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-BOARDED-WINDOW"
+        ]
+      },
+      {
+        "id": "BOARD",
+        "kind": "local_global",
+        "description": "board",
+        "location": "LOCAL-GLOBALS",
+        "synonyms": [
+          "BOARDS",
+          "BOARD"
+        ],
+        "adjectives": [],
+        "source_flags": [
+          "NDESCBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "BOARD",
+            "predicate": "location",
+            "value": "LOCAL-GLOBALS",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-BOARD"
+            ]
+          },
+          {
+            "subject": "BOARD",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-BOARD"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "BOARD-F-TAKE-EXAMINE-1",
+            "verbs": [
+              "TAKE",
+              "EXAMINE"
+            ],
+            "direct_object": "BOARD",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TAKE EXAMINE>"
+            },
+            "handler": "BOARD-F",
+            "output_text": [
+              "The boards are securely fastened."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-BOARD-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-BOARD"
+        ]
+      },
+      {
+        "id": "WHITE-HOUSE",
+        "kind": "local_global",
+        "description": "white house",
+        "location": "LOCAL-GLOBALS",
+        "synonyms": [
+          "HOUSE"
+        ],
+        "adjectives": [
+          "WHITE",
+          "BEAUTI",
+          "COLONI"
+        ],
+        "source_flags": [
+          "NDESCBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "WHITE-HOUSE",
+            "predicate": "location",
+            "value": "LOCAL-GLOBALS",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-WHITE-HOUSE"
+            ]
+          },
+          {
+            "subject": "WHITE-HOUSE",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-WHITE-HOUSE"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "WHITE-HOUSE-F-FIND-1",
+            "verbs": [
+              "FIND"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? FIND>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "It's right here! Are you blind or something?"
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-WALK-AROUND-2",
+            "verbs": [
+              "WALK-AROUND"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? WALK-AROUND>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-EXAMINE-3",
+            "verbs": [
+              "EXAMINE"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? EXAMINE>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "The house is a beautiful colonial house which is painted white.\nIt is clear that the owners must have been extremely wealthy."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-THROUGH-OPEN-4",
+            "verbs": [
+              "THROUGH",
+              "OPEN"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? THROUGH OPEN>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "The window is closed.",
+              "I can't see how to get in from here."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <EQUAL? ,HERE ,EAST-OF-HOUSE> <NOT <OR <FSET? ,KITCHEN-WINDOW ,OPENBIT>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_parser_referent",
+                    "target": "KITCHEN-WINDOW",
+                    "source_expression": "<THIS-IS-IT ,KITCHEN-WINDOW>"
+                  }
+                ],
+                "output_text": [
+                  "The window is closed."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <EQUAL? ,HERE ,EAST-OF-HOUSE>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "I can't see how to get in from here."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-BURN-5",
+            "verbs": [
+              "BURN"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? BURN>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "You must be joking."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-FIND-6",
+            "verbs": [
+              "FIND"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? FIND>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "Why not find your brains?"
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-WALK-AROUND-7",
+            "verbs": [
+              "WALK-AROUND"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? WALK-AROUND>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-FIND-8",
+            "verbs": [
+              "FIND"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? FIND>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "It seems to be to the west.",
+              "It was here just a minute ago...."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<EQUAL? ,HERE ,CLEARING>"
+                },
+                "effects": [],
+                "output_text": [
+                  "It seems to be to the west."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <EQUAL? ,HERE ,CLEARING>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "It was here just a minute ago...."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-WHITE-HOUSE"
+        ]
+      },
+      {
+        "id": "FOREST",
+        "kind": "local_global",
+        "description": "forest",
+        "location": "LOCAL-GLOBALS",
+        "synonyms": [
+          "FOREST",
+          "TREES",
+          "PINES",
+          "HEMLOCKS"
+        ],
+        "adjectives": [],
+        "source_flags": [
+          "NDESCBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "FOREST",
+            "predicate": "location",
+            "value": "LOCAL-GLOBALS",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-FOREST"
+            ]
+          },
+          {
+            "subject": "FOREST",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-FOREST"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "FOREST-F-WALK-AROUND-1",
+            "verbs": [
+              "WALK-AROUND"
+            ],
+            "direct_object": "FOREST",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? WALK-AROUND>"
+            },
+            "handler": "FOREST-F",
+            "output_text": [
+              "You aren't even in the forest."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<OR <EQUAL? ,HERE ,WEST-OF-HOUSE ,NORTH-OF-HOUSE ,SOUTH-OF-HOUSE> <EQUAL? ,HERE ,EAST-OF-HOUSE>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "You aren't even in the forest."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-FOREST-F"
+            ]
+          },
+          {
+            "id": "FOREST-F-DISEMBARK-2",
+            "verbs": [
+              "DISEMBARK"
+            ],
+            "direct_object": "FOREST",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? DISEMBARK>"
+            },
+            "handler": "FOREST-F",
+            "output_text": [
+              "You will have to specify a direction."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-FOREST-F"
+            ]
+          },
+          {
+            "id": "FOREST-F-FIND-3",
+            "verbs": [
+              "FIND"
+            ],
+            "direct_object": "FOREST",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? FIND>"
+            },
+            "handler": "FOREST-F",
+            "output_text": [
+              "You cannot see the forest for the trees."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-FOREST-F"
+            ]
+          },
+          {
+            "id": "FOREST-F-LISTEN-4",
+            "verbs": [
+              "LISTEN"
+            ],
+            "direct_object": "FOREST",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? LISTEN>"
+            },
+            "handler": "FOREST-F",
+            "output_text": [
+              "The pines and the hemlocks seem to be murmuring."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-FOREST-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-FOREST"
+        ]
+      }
+    ],
+    "dependencies": [],
+    "state_variables": [],
+    "states": [
+      {
+        "id": "INITIAL",
+        "stable": true,
+        "condition": {
+          "op": "true"
+        },
+        "facts": [
+          {
+            "subject": "SOUTH-OF-HOUSE",
+            "predicate": "source_description",
+            "value": "You are facing the south side of a white house. There is no door here,\nand all the windows are boarded.",
+            "basis": "explicit_text",
+            "source_text": "You are facing the south side of a white house. There is no door here,\nand all the windows are boarded.",
+            "source_refs": [
+              "SRC-ROOM-SOUTH-OF-HOUSE"
+            ]
+          }
+        ],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROOM-SOUTH-OF-HOUSE"
+        ]
+      }
+    ],
+    "transitions": [
+      {
+        "id": "TRANSITION-1-WHITE-HOUSE-F-THROUGH-OPEN-4",
+        "trigger": {
+          "type": "action",
+          "verb": "THROUGH",
+          "direct_object": "WHITE-HOUSE",
+          "routine": "WHITE-HOUSE-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROUGH OPEN> <EQUAL? ,HERE ,EAST-OF-HOUSE> <NOT <OR <FSET? ,KITCHEN-WINDOW ,OPENBIT>>>>"
+        },
+        "to_state": null,
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_parser_referent",
+            "target": "KITCHEN-WINDOW",
+            "source_expression": "<THIS-IS-IT ,KITCHEN-WINDOW>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The window is closed."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WHITE-HOUSE-F"
+        ]
+      }
+    ],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-OBJECT-BOARD",
+        "file": "1dungeon.zil",
+        "line_start": 13,
+        "line_end": 18,
+        "subject": "BOARD"
+      },
+      {
+        "id": "SRC-OBJECT-BOARDED-WINDOW",
+        "file": "1dungeon.zil",
+        "line_start": 411,
+        "line_end": 417,
+        "subject": "BOARDED-WINDOW"
+      },
+      {
+        "id": "SRC-OBJECT-FOREST",
+        "file": "1dungeon.zil",
+        "line_start": 56,
+        "line_end": 61,
+        "subject": "FOREST"
+      },
+      {
+        "id": "SRC-OBJECT-WHITE-HOUSE",
+        "file": "1dungeon.zil",
+        "line_start": 48,
+        "line_end": 54,
+        "subject": "WHITE-HOUSE"
+      },
+      {
+        "id": "SRC-ROOM-SOUTH-OF-HOUSE",
+        "file": "1dungeon.zil",
+        "line_start": 1280,
+        "line_end": 1293,
+        "subject": "SOUTH-OF-HOUSE"
+      },
+      {
+        "id": "SRC-ROUTINE-BOARD-F",
+        "file": "1actions.zil",
+        "line_start": 44,
+        "line_end": 46,
+        "subject": "BOARD-F"
+      },
+      {
+        "id": "SRC-ROUTINE-BOARDED-WINDOW-FCN",
+        "file": "1actions.zil",
+        "line_start": 370,
+        "line_end": 374,
+        "subject": "BOARDED-WINDOW-FCN"
+      },
+      {
+        "id": "SRC-ROUTINE-FOREST-F",
+        "file": "1actions.zil",
+        "line_start": 136,
+        "line_end": 150,
+        "subject": "FOREST-F"
+      },
+      {
+        "id": "SRC-ROUTINE-WHITE-HOUSE-F",
+        "file": "1actions.zil",
+        "line_start": 92,
+        "line_end": 127,
+        "subject": "WHITE-HOUSE-F"
+      }
+    ]
+  }
+}

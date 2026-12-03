@@ -1,0 +1,449 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "GAS-ROOM",
+    "title": "Gas Room",
+    "descriptions": [
+      {
+        "id": "LDESC",
+        "trigger": "look",
+        "condition": {
+          "op": "true"
+        },
+        "text": [
+          "This is a small room which smells strongly of coal gas. There is a\nshort climb up some stairs and a narrow tunnel leading east."
+        ],
+        "source_refs": [
+          "SRC-ROOM-GAS-ROOM"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT",
+      "SACREDBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-GAS-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-UP",
+        "directions": [
+          "up"
+        ],
+        "destination": "SMELLY-ROOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-GAS-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-EAST",
+        "directions": [
+          "east"
+        ],
+        "destination": "MINE-1",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-GAS-ROOM"
+        ]
+      }
+    ],
+    "objects": [
+      {
+        "id": "BRACELET",
+        "kind": "object",
+        "description": "sapphire-encrusted bracelet",
+        "location": "GAS-ROOM",
+        "synonyms": [
+          "BRACELET",
+          "JEWEL",
+          "SAPPHIRE",
+          "TREASURE"
+        ],
+        "adjectives": [
+          "SAPPHIRE"
+        ],
+        "source_flags": [
+          "TAKEBIT"
+        ],
+        "source_properties": {
+          "TVALUE": 5,
+          "SIZE": 10,
+          "VALUE": 5
+        },
+        "initial_facts": [
+          {
+            "subject": "BRACELET",
+            "predicate": "location",
+            "value": "GAS-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-BRACELET"
+            ]
+          },
+          {
+            "subject": "BRACELET",
+            "predicate": "flag_set",
+            "value": "TAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-BRACELET"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-BRACELET-TAKE",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "BRACELET",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-BRACELET"
+        ]
+      },
+      {
+        "id": "STAIRS",
+        "kind": "local_global",
+        "description": "stairs",
+        "location": "LOCAL-GLOBALS",
+        "synonyms": [
+          "STAIRS",
+          "STEPS",
+          "STAIRCASE",
+          "STAIRWAY"
+        ],
+        "adjectives": [
+          "STONE",
+          "DARK",
+          "MARBLE",
+          "FORBIDDING",
+          "STEEP"
+        ],
+        "source_flags": [
+          "NDESCBIT",
+          "CLIMBBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "STAIRS",
+            "predicate": "location",
+            "value": "LOCAL-GLOBALS",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          },
+          {
+            "subject": "STAIRS",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          },
+          {
+            "subject": "STAIRS",
+            "predicate": "flag_set",
+            "value": "CLIMBBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-STAIRS-CLIMB",
+            "verbs": [
+              "CLIMB"
+            ],
+            "direct_object": "STAIRS",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "STAIRS-F-THROUGH-1",
+            "verbs": [
+              "THROUGH"
+            ],
+            "direct_object": "STAIRS",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? THROUGH>"
+            },
+            "handler": "STAIRS-F",
+            "output_text": [
+              "You should say whether you want to go up or down."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-STAIRS-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-STAIRS"
+        ]
+      },
+      {
+        "id": "PSEUDO-GAS",
+        "kind": "pseudo_object",
+        "description": "gas",
+        "location": "GAS-ROOM",
+        "synonyms": [
+          "GAS"
+        ],
+        "adjectives": [],
+        "source_flags": [],
+        "source_properties": {
+          "ACTION": "GAS-PSEUDO"
+        },
+        "initial_facts": [
+          {
+            "subject": "PSEUDO-GAS",
+            "predicate": "location",
+            "value": "GAS-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-ROOM-GAS-ROOM"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GAS-PSEUDO-BREATHE-1",
+            "verbs": [
+              "BREATHE"
+            ],
+            "direct_object": "PSEUDO-GAS",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? BREATHE>"
+            },
+            "handler": "GAS-PSEUDO",
+            "output_text": [
+              "There is too much gas to blow away."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-GAS-PSEUDO"
+            ]
+          },
+          {
+            "id": "GAS-PSEUDO-SMELL-2",
+            "verbs": [
+              "SMELL"
+            ],
+            "direct_object": "PSEUDO-GAS",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? SMELL>"
+            },
+            "handler": "GAS-PSEUDO",
+            "output_text": [
+              "It smells like coal gas in here."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-GAS-PSEUDO"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-ROOM-GAS-ROOM",
+          "SRC-ROUTINE-GAS-PSEUDO"
+        ]
+      },
+      {
+        "id": "PSEUDO-ODOR",
+        "kind": "pseudo_object",
+        "description": "odor",
+        "location": "GAS-ROOM",
+        "synonyms": [
+          "ODOR"
+        ],
+        "adjectives": [],
+        "source_flags": [],
+        "source_properties": {
+          "ACTION": "GAS-PSEUDO"
+        },
+        "initial_facts": [
+          {
+            "subject": "PSEUDO-ODOR",
+            "predicate": "location",
+            "value": "GAS-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-ROOM-GAS-ROOM"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GAS-PSEUDO-BREATHE-1",
+            "verbs": [
+              "BREATHE"
+            ],
+            "direct_object": "PSEUDO-ODOR",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? BREATHE>"
+            },
+            "handler": "GAS-PSEUDO",
+            "output_text": [
+              "There is too much gas to blow away."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-GAS-PSEUDO"
+            ]
+          },
+          {
+            "id": "GAS-PSEUDO-SMELL-2",
+            "verbs": [
+              "SMELL"
+            ],
+            "direct_object": "PSEUDO-ODOR",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? SMELL>"
+            },
+            "handler": "GAS-PSEUDO",
+            "output_text": [
+              "It smells like coal gas in here."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-GAS-PSEUDO"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-ROOM-GAS-ROOM",
+          "SRC-ROUTINE-GAS-PSEUDO"
+        ]
+      }
+    ],
+    "dependencies": [],
+    "state_variables": [],
+    "states": [
+      {
+        "id": "INITIAL",
+        "stable": true,
+        "condition": {
+          "op": "true"
+        },
+        "facts": [
+          {
+            "subject": "GAS-ROOM",
+            "predicate": "source_description",
+            "value": "This is a small room which smells strongly of coal gas. There is a\nshort climb up some stairs and a narrow tunnel leading east.",
+            "basis": "explicit_text",
+            "source_text": "This is a small room which smells strongly of coal gas. There is a\nshort climb up some stairs and a narrow tunnel leading east.",
+            "source_refs": [
+              "SRC-ROOM-GAS-ROOM"
+            ]
+          }
+        ],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROOM-GAS-ROOM"
+        ]
+      }
+    ],
+    "transitions": [],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-OBJECT-BRACELET",
+        "file": "1dungeon.zil",
+        "line_start": 824,
+        "line_end": 832,
+        "subject": "BRACELET"
+      },
+      {
+        "id": "SRC-OBJECT-STAIRS",
+        "file": "gglobals.zil",
+        "line_start": 102,
+        "line_end": 108,
+        "subject": "STAIRS"
+      },
+      {
+        "id": "SRC-ROOM-GAS-ROOM",
+        "file": "1dungeon.zil",
+        "line_start": 2476,
+        "line_end": 2487,
+        "subject": "GAS-ROOM"
+      },
+      {
+        "id": "SRC-ROUTINE-BOOM-ROOM",
+        "file": "1actions.zil",
+        "line_start": 2446,
+        "line_end": 2467,
+        "subject": "BOOM-ROOM"
+      },
+      {
+        "id": "SRC-ROUTINE-GAS-PSEUDO",
+        "file": "1actions.zil",
+        "line_start": 3226,
+        "line_end": 3230,
+        "subject": "GAS-PSEUDO"
+      },
+      {
+        "id": "SRC-ROUTINE-STAIRS-F",
+        "file": "gglobals.zil",
+        "line_start": 110,
+        "line_end": 113,
+        "subject": "STAIRS-F"
+      }
+    ]
+  }
+}

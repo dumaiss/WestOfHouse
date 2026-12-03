@@ -1,0 +1,1441 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "DAM-LOBBY",
+    "title": "Dam Lobby",
+    "descriptions": [
+      {
+        "id": "LDESC",
+        "trigger": "look",
+        "condition": {
+          "op": "true"
+        },
+        "text": [
+          "This room appears to have been the waiting room for groups touring\nthe dam. There are open doorways here to the north and east marked\n\"Private\", and there is a path leading south over the top of the dam."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DAM-LOBBY"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT",
+      "ONBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-DAM-LOBBY"
+        ]
+      },
+      {
+        "id": "EXIT-SOUTH",
+        "directions": [
+          "south"
+        ],
+        "destination": "DAM-ROOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-DAM-LOBBY"
+        ]
+      },
+      {
+        "id": "EXIT-NORTH",
+        "directions": [
+          "north"
+        ],
+        "destination": "MAINTENANCE-ROOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-DAM-LOBBY"
+        ]
+      },
+      {
+        "id": "EXIT-EAST",
+        "directions": [
+          "east"
+        ],
+        "destination": "MAINTENANCE-ROOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-DAM-LOBBY"
+        ]
+      }
+    ],
+    "objects": [
+      {
+        "id": "MATCH",
+        "kind": "object",
+        "description": "matchbook",
+        "location": "DAM-LOBBY",
+        "synonyms": [
+          "MATCH",
+          "MATCHES",
+          "MATCHBOOK"
+        ],
+        "adjectives": [
+          "MATCH"
+        ],
+        "source_flags": [
+          "READBIT",
+          "TAKEBIT"
+        ],
+        "source_properties": {
+          "SIZE": 2,
+          "LDESC": "There is a matchbook whose cover says \"Visit Beautiful FCD#3\" here."
+        },
+        "initial_facts": [
+          {
+            "subject": "MATCH",
+            "predicate": "location",
+            "value": "DAM-LOBBY",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-MATCH"
+            ]
+          },
+          {
+            "subject": "MATCH",
+            "predicate": "flag_set",
+            "value": "READBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-MATCH"
+            ]
+          },
+          {
+            "subject": "MATCH",
+            "predicate": "flag_set",
+            "value": "TAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-MATCH"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-MATCH-TAKE",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "MATCH",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "GENERIC-MATCH-READ",
+            "verbs": [
+              "READ"
+            ],
+            "direct_object": "MATCH",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "MATCH-FUNCTION-LAMP-ON-BURN-1",
+            "verbs": [
+              "LAMP-ON",
+              "BURN"
+            ],
+            "direct_object": "MATCH",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? LAMP-ON BURN> <EQUAL? ,PRSO ,MATCH>>"
+            },
+            "handler": "MATCH-FUNCTION",
+            "output_text": [
+              "I'm afraid that you have run out of matches.",
+              "This room is drafty, and the match goes out instantly.",
+              "One of the matches starts to burn."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <G? ,MATCH-COUNT 0> <NOT <G? ,MATCH-COUNT 0>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "increment_variable",
+                    "target": "MATCH-COUNT",
+                    "amount": -1,
+                    "source_expression": "<SETG MATCH-COUNT <- ,MATCH-COUNT 1>>"
+                  }
+                ],
+                "output_text": [
+                  "I'm afraid that you have run out of matches."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <G? ,MATCH-COUNT 0> <EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>>"
+                },
+                "effects": [
+                  {
+                    "operation": "increment_variable",
+                    "target": "MATCH-COUNT",
+                    "amount": -1,
+                    "source_expression": "<SETG MATCH-COUNT <- ,MATCH-COUNT 1>>"
+                  }
+                ],
+                "output_text": [
+                  "This room is drafty, and the match goes out instantly."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <G? ,MATCH-COUNT 0> <NOT <OR <NOT <G? ,MATCH-COUNT 0>> <EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>>> <NOT ,LIT>>"
+                },
+                "effects": [
+                  {
+                    "operation": "increment_variable",
+                    "target": "MATCH-COUNT",
+                    "amount": -1,
+                    "source_expression": "<SETG MATCH-COUNT <- ,MATCH-COUNT 1>>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "MATCH",
+                    "flag": "FLAMEBIT",
+                    "source_expression": "<FSET ,MATCH ,FLAMEBIT>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "MATCH",
+                    "flag": "ONBIT",
+                    "source_expression": "<FSET ,MATCH ,ONBIT>"
+                  },
+                  {
+                    "operation": "enable_event",
+                    "target": "I-MATCH",
+                    "source_expression": "<ENABLE <QUEUE I-MATCH 2>>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "LIT",
+                    "value": true,
+                    "source_expression": "<SETG LIT T>"
+                  }
+                ],
+                "output_text": [
+                  "One of the matches starts to burn."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <G? ,MATCH-COUNT 0> <NOT <OR <NOT <G? ,MATCH-COUNT 0>> <EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>>> <NOT <OR <NOT ,LIT>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "increment_variable",
+                    "target": "MATCH-COUNT",
+                    "amount": -1,
+                    "source_expression": "<SETG MATCH-COUNT <- ,MATCH-COUNT 1>>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "MATCH",
+                    "flag": "FLAMEBIT",
+                    "source_expression": "<FSET ,MATCH ,FLAMEBIT>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "MATCH",
+                    "flag": "ONBIT",
+                    "source_expression": "<FSET ,MATCH ,ONBIT>"
+                  },
+                  {
+                    "operation": "enable_event",
+                    "target": "I-MATCH",
+                    "source_expression": "<ENABLE <QUEUE I-MATCH 2>>"
+                  }
+                ],
+                "output_text": [
+                  "One of the matches starts to burn."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <OR <G? ,MATCH-COUNT 0>>> <NOT <G? ,MATCH-COUNT 0>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "I'm afraid that you have run out of matches."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <OR <G? ,MATCH-COUNT 0>>> <EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "This room is drafty, and the match goes out instantly."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <OR <G? ,MATCH-COUNT 0>>> <NOT <OR <NOT <G? ,MATCH-COUNT 0>> <EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>>> <NOT ,LIT>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_flag",
+                    "target": "MATCH",
+                    "flag": "FLAMEBIT",
+                    "source_expression": "<FSET ,MATCH ,FLAMEBIT>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "MATCH",
+                    "flag": "ONBIT",
+                    "source_expression": "<FSET ,MATCH ,ONBIT>"
+                  },
+                  {
+                    "operation": "enable_event",
+                    "target": "I-MATCH",
+                    "source_expression": "<ENABLE <QUEUE I-MATCH 2>>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "LIT",
+                    "value": true,
+                    "source_expression": "<SETG LIT T>"
+                  }
+                ],
+                "output_text": [
+                  "One of the matches starts to burn."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <OR <G? ,MATCH-COUNT 0>>> <NOT <OR <NOT <G? ,MATCH-COUNT 0>> <EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>>> <NOT <OR <NOT ,LIT>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_flag",
+                    "target": "MATCH",
+                    "flag": "FLAMEBIT",
+                    "source_expression": "<FSET ,MATCH ,FLAMEBIT>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "MATCH",
+                    "flag": "ONBIT",
+                    "source_expression": "<FSET ,MATCH ,ONBIT>"
+                  },
+                  {
+                    "operation": "enable_event",
+                    "target": "I-MATCH",
+                    "source_expression": "<ENABLE <QUEUE I-MATCH 2>>"
+                  }
+                ],
+                "output_text": [
+                  "One of the matches starts to burn."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-MATCH-FUNCTION"
+            ]
+          },
+          {
+            "id": "MATCH-FUNCTION-LAMP-OFF-2",
+            "verbs": [
+              "LAMP-OFF"
+            ],
+            "direct_object": "MATCH",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? LAMP-OFF> <FSET? ,MATCH ,FLAMEBIT>>"
+            },
+            "handler": "MATCH-FUNCTION",
+            "output_text": [
+              "The match is out.",
+              "It's pitch black in here!"
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT ,LIT>"
+                },
+                "effects": [
+                  {
+                    "operation": "clear_flag",
+                    "target": "MATCH",
+                    "flag": "FLAMEBIT",
+                    "source_expression": "<FCLEAR ,MATCH ,FLAMEBIT>"
+                  },
+                  {
+                    "operation": "clear_flag",
+                    "target": "MATCH",
+                    "flag": "ONBIT",
+                    "source_expression": "<FCLEAR ,MATCH ,ONBIT>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "LIT",
+                    "value": "<LIT? ,HERE>",
+                    "source_expression": "<SETG LIT <LIT? ,HERE>>"
+                  },
+                  {
+                    "operation": "disable_event",
+                    "target": "I-MATCH",
+                    "source_expression": "<QUEUE I-MATCH 0>"
+                  }
+                ],
+                "output_text": [
+                  "The match is out.",
+                  "It's pitch black in here!"
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <NOT ,LIT>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "clear_flag",
+                    "target": "MATCH",
+                    "flag": "FLAMEBIT",
+                    "source_expression": "<FCLEAR ,MATCH ,FLAMEBIT>"
+                  },
+                  {
+                    "operation": "clear_flag",
+                    "target": "MATCH",
+                    "flag": "ONBIT",
+                    "source_expression": "<FCLEAR ,MATCH ,ONBIT>"
+                  },
+                  {
+                    "operation": "set_variable",
+                    "target": "LIT",
+                    "value": "<LIT? ,HERE>",
+                    "source_expression": "<SETG LIT <LIT? ,HERE>>"
+                  },
+                  {
+                    "operation": "disable_event",
+                    "target": "I-MATCH",
+                    "source_expression": "<QUEUE I-MATCH 0>"
+                  }
+                ],
+                "output_text": [
+                  "The match is out."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-MATCH-FUNCTION"
+            ]
+          },
+          {
+            "id": "MATCH-FUNCTION-COUNT-OPEN-3",
+            "verbs": [
+              "COUNT",
+              "OPEN"
+            ],
+            "direct_object": "MATCH",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? COUNT OPEN>"
+            },
+            "handler": "MATCH-FUNCTION",
+            "output_text": [
+              "You have ",
+              "no",
+              " match",
+              "es.",
+              "."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <G? .CNT 0>> <NOT <1? .CNT>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "You have ",
+                  "no",
+                  " match",
+                  "es."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <G? .CNT 0>> <NOT <OR <NOT <1? .CNT>>>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "You have ",
+                  "no",
+                  " match",
+                  "."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <OR <NOT <G? .CNT 0>>>> <NOT <1? .CNT>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "You have ",
+                  " match",
+                  "es."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <OR <NOT <G? .CNT 0>>>> <NOT <OR <NOT <1? .CNT>>>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "You have ",
+                  " match",
+                  "."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-MATCH-FUNCTION"
+            ]
+          },
+          {
+            "id": "MATCH-FUNCTION-EXAMINE-4",
+            "verbs": [
+              "EXAMINE"
+            ],
+            "direct_object": "MATCH",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? EXAMINE>"
+            },
+            "handler": "MATCH-FUNCTION",
+            "output_text": [
+              "The match is burning.",
+              "The matchbook isn't very interesting, except for what's written on it."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<FSET? ,MATCH ,ONBIT>"
+                },
+                "effects": [],
+                "output_text": [
+                  "The match is burning."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <FSET? ,MATCH ,ONBIT>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "The matchbook isn't very interesting, except for what's written on it."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-MATCH-FUNCTION"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-MATCH"
+        ]
+      },
+      {
+        "id": "GUIDE",
+        "kind": "object",
+        "description": "tour guidebook",
+        "location": "DAM-LOBBY",
+        "synonyms": [
+          "GUIDE",
+          "BOOK",
+          "BOOKS",
+          "GUIDEBOOKS"
+        ],
+        "adjectives": [
+          "TOUR",
+          "GUIDE"
+        ],
+        "source_flags": [
+          "READBIT",
+          "TAKEBIT",
+          "BURNBIT"
+        ],
+        "source_properties": {
+          "FDESC": "Some guidebooks entitled \"Flood Control Dam #3\" are on the reception\ndesk."
+        },
+        "initial_facts": [
+          {
+            "subject": "GUIDE",
+            "predicate": "location",
+            "value": "DAM-LOBBY",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-GUIDE"
+            ]
+          },
+          {
+            "subject": "GUIDE",
+            "predicate": "flag_set",
+            "value": "READBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-GUIDE"
+            ]
+          },
+          {
+            "subject": "GUIDE",
+            "predicate": "flag_set",
+            "value": "TAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-GUIDE"
+            ]
+          },
+          {
+            "subject": "GUIDE",
+            "predicate": "flag_set",
+            "value": "BURNBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-GUIDE"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-GUIDE-TAKE",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "GUIDE",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "GENERIC-GUIDE-READ",
+            "verbs": [
+              "READ"
+            ],
+            "direct_object": "GUIDE",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-GUIDE"
+        ]
+      }
+    ],
+    "dependencies": [
+      {
+        "id": "I-MATCH",
+        "kind": "event",
+        "description": null,
+        "initial_location": null,
+        "source_flags": [],
+        "reason": "Enabled by transition TRANSITION-6-MATCH-FUNCTION-LAMP-ON-BURN-1.",
+        "source_refs": [
+          "SRC-ROUTINE-I-MATCH"
+        ]
+      }
+    ],
+    "state_variables": [
+      {
+        "id": "MATCH.FLAMEBIT",
+        "kind": "object_flag",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<FCLEAR ,MATCH ,FLAMEBIT>",
+        "source_refs": []
+      },
+      {
+        "id": "MATCH.ONBIT",
+        "kind": "object_flag",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<FCLEAR ,MATCH ,ONBIT>",
+        "source_refs": []
+      },
+      {
+        "id": "LIT",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL LIT <>>",
+        "source_refs": [
+          "SRC-GLOBAL-LIT"
+        ]
+      },
+      {
+        "id": "MATCH-COUNT",
+        "kind": "global",
+        "value_type": "integer",
+        "initial_value": 6,
+        "source_expression": "<GLOBAL MATCH-COUNT 6>",
+        "source_refs": [
+          "SRC-GLOBAL-MATCH-COUNT"
+        ]
+      }
+    ],
+    "states": [
+      {
+        "id": "INITIAL",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "flag_clear",
+              "object": "MATCH",
+              "flag": "FLAMEBIT"
+            },
+            {
+              "op": "flag_clear",
+              "object": "MATCH",
+              "flag": "ONBIT"
+            },
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "LIT"
+              },
+              "right": {
+                "value": false
+              }
+            },
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "MATCH-COUNT"
+              },
+              "right": {
+                "value": 6
+              }
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "DAM-LOBBY",
+            "predicate": "source_description",
+            "value": "This room appears to have been the waiting room for groups touring\nthe dam. There are open doorways here to the north and east marked\n\"Private\", and there is a path leading south over the top of the dam.",
+            "basis": "explicit_text",
+            "source_text": "This room appears to have been the waiting room for groups touring\nthe dam. There are open doorways here to the north and east marked\n\"Private\", and there is a path leading south over the top of the dam.",
+            "source_refs": [
+              "SRC-ROOM-DAM-LOBBY"
+            ]
+          },
+          {
+            "subject": "MATCH.FLAMEBIT",
+            "predicate": "initial_value",
+            "value": false,
+            "basis": "source_property",
+            "source_refs": []
+          },
+          {
+            "subject": "MATCH.ONBIT",
+            "predicate": "initial_value",
+            "value": false,
+            "basis": "source_property",
+            "source_refs": []
+          },
+          {
+            "subject": "LIT",
+            "predicate": "initial_value",
+            "value": false,
+            "basis": "source_property",
+            "source_refs": [
+              "SRC-GLOBAL-LIT"
+            ]
+          },
+          {
+            "subject": "MATCH-COUNT",
+            "predicate": "initial_value",
+            "value": 6,
+            "basis": "source_property",
+            "source_refs": [
+              "SRC-GLOBAL-MATCH-COUNT"
+            ]
+          }
+        ],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROOM-DAM-LOBBY"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-2",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AFTER <SETG MATCH-COUNT <- ,MATCH-COUNT 1>>>"
+        },
+        "facts": [
+          {
+            "subject": "DAM-LOBBY",
+            "predicate": "source_text",
+            "value": "I'm afraid that you have run out of matches.",
+            "basis": "explicit_text",
+            "source_text": "I'm afraid that you have run out of matches.",
+            "source_refs": [
+              "SRC-ROUTINE-MATCH-FUNCTION"
+            ]
+          }
+        ],
+        "entry_text": [
+          "I'm afraid that you have run out of matches."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-MATCH-FUNCTION"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-3",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "flag_set",
+              "object": "MATCH",
+              "flag": "FLAMEBIT"
+            },
+            {
+              "op": "flag_set",
+              "object": "MATCH",
+              "flag": "ONBIT"
+            },
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "LIT"
+              },
+              "right": {
+                "value": true
+              }
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "DAM-LOBBY",
+            "predicate": "source_text",
+            "value": "One of the matches starts to burn.",
+            "basis": "explicit_text",
+            "source_text": "One of the matches starts to burn.",
+            "source_refs": [
+              "SRC-ROUTINE-MATCH-FUNCTION"
+            ]
+          }
+        ],
+        "entry_text": [
+          "One of the matches starts to burn."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-MATCH-FUNCTION"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-4",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "flag_set",
+              "object": "MATCH",
+              "flag": "FLAMEBIT"
+            },
+            {
+              "op": "flag_set",
+              "object": "MATCH",
+              "flag": "ONBIT"
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "DAM-LOBBY",
+            "predicate": "source_text",
+            "value": "One of the matches starts to burn.",
+            "basis": "explicit_text",
+            "source_text": "One of the matches starts to burn.",
+            "source_refs": [
+              "SRC-ROUTINE-MATCH-FUNCTION"
+            ]
+          }
+        ],
+        "entry_text": [
+          "One of the matches starts to burn."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-MATCH-FUNCTION"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-5",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "flag_clear",
+              "object": "MATCH",
+              "flag": "FLAMEBIT"
+            },
+            {
+              "op": "flag_clear",
+              "object": "MATCH",
+              "flag": "ONBIT"
+            },
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "LIT"
+              },
+              "right": {
+                "value": "<LIT? ,HERE>"
+              }
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "DAM-LOBBY",
+            "predicate": "source_text",
+            "value": "The match is out.",
+            "basis": "explicit_text",
+            "source_text": "The match is out.",
+            "source_refs": [
+              "SRC-ROUTINE-MATCH-FUNCTION"
+            ]
+          },
+          {
+            "subject": "DAM-LOBBY",
+            "predicate": "source_text",
+            "value": "It's pitch black in here!",
+            "basis": "explicit_text",
+            "source_text": "It's pitch black in here!",
+            "source_refs": [
+              "SRC-ROUTINE-MATCH-FUNCTION"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The match is out.",
+          "It's pitch black in here!"
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-MATCH-FUNCTION"
+        ]
+      }
+    ],
+    "transitions": [
+      {
+        "id": "TRANSITION-1-MATCH-FUNCTION-LAMP-ON-BURN-1",
+        "trigger": {
+          "type": "action",
+          "verb": "LAMP-ON",
+          "direct_object": "MATCH",
+          "routine": "MATCH-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? LAMP-ON BURN> <EQUAL? ,PRSO ,MATCH>> <G? ,MATCH-COUNT 0> <NOT <G? ,MATCH-COUNT 0>>>"
+        },
+        "to_state": "ACTION-STATE-2",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "increment_variable",
+            "target": "MATCH-COUNT",
+            "amount": -1,
+            "source_expression": "<SETG MATCH-COUNT <- ,MATCH-COUNT 1>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "I'm afraid that you have run out of matches."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-MATCH-FUNCTION"
+        ]
+      },
+      {
+        "id": "TRANSITION-2-MATCH-FUNCTION-LAMP-ON-BURN-1",
+        "trigger": {
+          "type": "action",
+          "verb": "LAMP-ON",
+          "direct_object": "MATCH",
+          "routine": "MATCH-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? LAMP-ON BURN> <EQUAL? ,PRSO ,MATCH>> <G? ,MATCH-COUNT 0> <EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>>"
+        },
+        "to_state": "ACTION-STATE-2",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "increment_variable",
+            "target": "MATCH-COUNT",
+            "amount": -1,
+            "source_expression": "<SETG MATCH-COUNT <- ,MATCH-COUNT 1>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "This room is drafty, and the match goes out instantly."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-MATCH-FUNCTION"
+        ]
+      },
+      {
+        "id": "TRANSITION-3-MATCH-FUNCTION-LAMP-ON-BURN-1",
+        "trigger": {
+          "type": "action",
+          "verb": "LAMP-ON",
+          "direct_object": "MATCH",
+          "routine": "MATCH-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? LAMP-ON BURN> <EQUAL? ,PRSO ,MATCH>> <G? ,MATCH-COUNT 0> <NOT <OR <NOT <G? ,MATCH-COUNT 0>> <EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>>> <NOT ,LIT>>"
+        },
+        "to_state": "ACTION-STATE-3",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "increment_variable",
+            "target": "MATCH-COUNT",
+            "amount": -1,
+            "source_expression": "<SETG MATCH-COUNT <- ,MATCH-COUNT 1>>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "MATCH",
+            "flag": "FLAMEBIT",
+            "source_expression": "<FSET ,MATCH ,FLAMEBIT>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "MATCH",
+            "flag": "ONBIT",
+            "source_expression": "<FSET ,MATCH ,ONBIT>"
+          },
+          {
+            "operation": "enable_event",
+            "target": "I-MATCH",
+            "source_expression": "<ENABLE <QUEUE I-MATCH 2>>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "LIT",
+            "value": true,
+            "source_expression": "<SETG LIT T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "One of the matches starts to burn."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-MATCH-FUNCTION"
+        ]
+      },
+      {
+        "id": "TRANSITION-4-MATCH-FUNCTION-LAMP-ON-BURN-1",
+        "trigger": {
+          "type": "action",
+          "verb": "LAMP-ON",
+          "direct_object": "MATCH",
+          "routine": "MATCH-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? LAMP-ON BURN> <EQUAL? ,PRSO ,MATCH>> <G? ,MATCH-COUNT 0> <NOT <OR <NOT <G? ,MATCH-COUNT 0>> <EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>>> <NOT <OR <NOT ,LIT>>>>"
+        },
+        "to_state": "ACTION-STATE-4",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "increment_variable",
+            "target": "MATCH-COUNT",
+            "amount": -1,
+            "source_expression": "<SETG MATCH-COUNT <- ,MATCH-COUNT 1>>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "MATCH",
+            "flag": "FLAMEBIT",
+            "source_expression": "<FSET ,MATCH ,FLAMEBIT>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "MATCH",
+            "flag": "ONBIT",
+            "source_expression": "<FSET ,MATCH ,ONBIT>"
+          },
+          {
+            "operation": "enable_event",
+            "target": "I-MATCH",
+            "source_expression": "<ENABLE <QUEUE I-MATCH 2>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "One of the matches starts to burn."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-MATCH-FUNCTION"
+        ]
+      },
+      {
+        "id": "TRANSITION-5-MATCH-FUNCTION-LAMP-ON-BURN-1",
+        "trigger": {
+          "type": "action",
+          "verb": "LAMP-ON",
+          "direct_object": "MATCH",
+          "routine": "MATCH-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? LAMP-ON BURN> <EQUAL? ,PRSO ,MATCH>> <NOT <OR <G? ,MATCH-COUNT 0>>> <NOT <OR <NOT <G? ,MATCH-COUNT 0>> <EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>>> <NOT ,LIT>>"
+        },
+        "to_state": "ACTION-STATE-3",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "MATCH",
+            "flag": "FLAMEBIT",
+            "source_expression": "<FSET ,MATCH ,FLAMEBIT>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "MATCH",
+            "flag": "ONBIT",
+            "source_expression": "<FSET ,MATCH ,ONBIT>"
+          },
+          {
+            "operation": "enable_event",
+            "target": "I-MATCH",
+            "source_expression": "<ENABLE <QUEUE I-MATCH 2>>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "LIT",
+            "value": true,
+            "source_expression": "<SETG LIT T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "One of the matches starts to burn."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-MATCH-FUNCTION"
+        ]
+      },
+      {
+        "id": "TRANSITION-6-MATCH-FUNCTION-LAMP-ON-BURN-1",
+        "trigger": {
+          "type": "action",
+          "verb": "LAMP-ON",
+          "direct_object": "MATCH",
+          "routine": "MATCH-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? LAMP-ON BURN> <EQUAL? ,PRSO ,MATCH>> <NOT <OR <G? ,MATCH-COUNT 0>>> <NOT <OR <NOT <G? ,MATCH-COUNT 0>> <EQUAL? ,HERE ,LOWER-SHAFT ,TIMBER-ROOM>>> <NOT <OR <NOT ,LIT>>>>"
+        },
+        "to_state": "ACTION-STATE-4",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "MATCH",
+            "flag": "FLAMEBIT",
+            "source_expression": "<FSET ,MATCH ,FLAMEBIT>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "MATCH",
+            "flag": "ONBIT",
+            "source_expression": "<FSET ,MATCH ,ONBIT>"
+          },
+          {
+            "operation": "enable_event",
+            "target": "I-MATCH",
+            "source_expression": "<ENABLE <QUEUE I-MATCH 2>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "One of the matches starts to burn."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-MATCH-FUNCTION"
+        ]
+      },
+      {
+        "id": "TRANSITION-7-MATCH-FUNCTION-LAMP-OFF-2",
+        "trigger": {
+          "type": "action",
+          "verb": "LAMP-OFF",
+          "direct_object": "MATCH",
+          "routine": "MATCH-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? LAMP-OFF> <FSET? ,MATCH ,FLAMEBIT>> <NOT ,LIT>>"
+        },
+        "to_state": "ACTION-STATE-5",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "clear_flag",
+            "target": "MATCH",
+            "flag": "FLAMEBIT",
+            "source_expression": "<FCLEAR ,MATCH ,FLAMEBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "MATCH",
+            "flag": "ONBIT",
+            "source_expression": "<FCLEAR ,MATCH ,ONBIT>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "LIT",
+            "value": "<LIT? ,HERE>",
+            "source_expression": "<SETG LIT <LIT? ,HERE>>"
+          },
+          {
+            "operation": "disable_event",
+            "target": "I-MATCH",
+            "source_expression": "<QUEUE I-MATCH 0>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The match is out.",
+          "It's pitch black in here!"
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-MATCH-FUNCTION"
+        ]
+      },
+      {
+        "id": "TRANSITION-8-MATCH-FUNCTION-LAMP-OFF-2",
+        "trigger": {
+          "type": "action",
+          "verb": "LAMP-OFF",
+          "direct_object": "MATCH",
+          "routine": "MATCH-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? LAMP-OFF> <FSET? ,MATCH ,FLAMEBIT>> <NOT <OR <NOT ,LIT>>>>"
+        },
+        "to_state": "ACTION-STATE-5",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "clear_flag",
+            "target": "MATCH",
+            "flag": "FLAMEBIT",
+            "source_expression": "<FCLEAR ,MATCH ,FLAMEBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "MATCH",
+            "flag": "ONBIT",
+            "source_expression": "<FCLEAR ,MATCH ,ONBIT>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "LIT",
+            "value": "<LIT? ,HERE>",
+            "source_expression": "<SETG LIT <LIT? ,HERE>>"
+          },
+          {
+            "operation": "disable_event",
+            "target": "I-MATCH",
+            "source_expression": "<QUEUE I-MATCH 0>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The match is out."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-MATCH-FUNCTION"
+        ]
+      },
+      {
+        "id": "EVENT-9-I-MATCH",
+        "trigger": {
+          "type": "clock",
+          "routine": "I-MATCH",
+          "event": "I-MATCH"
+        },
+        "from": {
+          "op": "true"
+        },
+        "to_state": "ACTION-STATE-5",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "clear_flag",
+            "target": "MATCH",
+            "flag": "FLAMEBIT",
+            "source_expression": "<FCLEAR ,MATCH ,FLAMEBIT>"
+          },
+          {
+            "operation": "clear_flag",
+            "target": "MATCH",
+            "flag": "ONBIT",
+            "source_expression": "<FCLEAR ,MATCH ,ONBIT>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "LIT",
+            "value": "<LIT? ,HERE>",
+            "source_expression": "<SETG LIT <LIT? ,HERE>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The match has gone out."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-I-MATCH"
+        ]
+      }
+    ],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values.",
+      "ACTION-STATE conditions describe source mutations and may overlap; arbitrary ZIL was not executed."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-GLOBAL-LIT",
+        "file": "gverbs.zil",
+        "line_start": 1626,
+        "line_end": 1626,
+        "subject": "LIT"
+      },
+      {
+        "id": "SRC-GLOBAL-MATCH-COUNT",
+        "file": "1actions.zil",
+        "line_start": 2263,
+        "line_end": 2263,
+        "subject": "MATCH-COUNT"
+      },
+      {
+        "id": "SRC-OBJECT-GUIDE",
+        "file": "1dungeon.zil",
+        "line_start": 1001,
+        "line_end": 1034,
+        "subject": "GUIDE"
+      },
+      {
+        "id": "SRC-OBJECT-MATCH",
+        "file": "1dungeon.zil",
+        "line_start": 614,
+        "line_end": 639,
+        "subject": "MATCH"
+      },
+      {
+        "id": "SRC-ROOM-DAM-LOBBY",
+        "file": "1dungeon.zil",
+        "line_start": 2147,
+        "line_end": 2157,
+        "subject": "DAM-LOBBY"
+      },
+      {
+        "id": "SRC-ROUTINE-I-MATCH",
+        "file": "1actions.zil",
+        "line_start": 2308,
+        "line_end": 2313,
+        "subject": "I-MATCH"
+      },
+      {
+        "id": "SRC-ROUTINE-MATCH-FUNCTION",
+        "file": "1actions.zil",
+        "line_start": 2265,
+        "line_end": 2306,
+        "subject": "MATCH-FUNCTION"
+      }
+    ]
+  }
+}

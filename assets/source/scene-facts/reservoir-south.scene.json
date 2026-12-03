@@ -1,0 +1,1798 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "RESERVOIR-SOUTH",
+    "title": "Reservoir South",
+    "descriptions": [
+      {
+        "id": "M-LOOK-1",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,LOW-TIDE ,GATES-OPEN>"
+        },
+        "text": [
+          "You are in a long room, to the north of which was formerly a lake.\nHowever, with the water level lowered, there is merely a wide stream\nrunning through the center of the room.",
+          "There is a path along the stream to the east or west, a steep pathway\nclimbing southwest along the edge of a chasm, and a path leading into a\ncanyon to the southeast."
+        ],
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH",
+          "SRC-ROUTINE-RESERVOIR-SOUTH-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-2",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": ",GATES-OPEN"
+        },
+        "text": [
+          "You are in a long room. To the north is a large lake, too deep\nto cross. You notice, however, that the water level appears to be\ndropping at a rapid rate. Before long, it might be possible to cross\nto the other side from here.",
+          "There is a path along the stream to the east or west, a steep pathway\nclimbing southwest along the edge of a chasm, and a path leading into a\ncanyon to the southeast."
+        ],
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH",
+          "SRC-ROUTINE-RESERVOIR-SOUTH-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-3",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": ",LOW-TIDE"
+        },
+        "text": [
+          "You are in a long room, to the north of which is a wide area which\nwas formerly a reservoir, but now is merely a stream. You notice,\nhowever, that the level of the stream is rising quickly and that\nbefore long it will be impossible to cross here.",
+          "There is a path along the stream to the east or west, a steep pathway\nclimbing southwest along the edge of a chasm, and a path leading into a\ncanyon to the southeast."
+        ],
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH",
+          "SRC-ROUTINE-RESERVOIR-SOUTH-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-4",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<NOT <OR <AND ,LOW-TIDE ,GATES-OPEN> ,GATES-OPEN ,LOW-TIDE>>"
+        },
+        "text": [
+          "You are in a long room on the south shore of a large lake, far\ntoo deep and wide for crossing.",
+          "There is a path along the stream to the east or west, a steep pathway\nclimbing southwest along the edge of a chasm, and a path leading into a\ncanyon to the southeast."
+        ],
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH",
+          "SRC-ROUTINE-RESERVOIR-SOUTH-FCN"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH"
+        ]
+      },
+      {
+        "id": "EXIT-SE",
+        "directions": [
+          "se"
+        ],
+        "destination": "DEEP-CANYON",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH"
+        ]
+      },
+      {
+        "id": "EXIT-SW",
+        "directions": [
+          "sw"
+        ],
+        "destination": "CHASM-ROOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH"
+        ]
+      },
+      {
+        "id": "EXIT-EAST",
+        "directions": [
+          "east"
+        ],
+        "destination": "DAM-ROOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH"
+        ]
+      },
+      {
+        "id": "EXIT-WEST",
+        "directions": [
+          "west"
+        ],
+        "destination": "STREAM-VIEW",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH"
+        ]
+      },
+      {
+        "id": "EXIT-NORTH",
+        "directions": [
+          "north"
+        ],
+        "destination": "RESERVOIR",
+        "condition": {
+          "op": "source_expression",
+          "expression": "LOW-TIDE"
+        },
+        "blocked_text": [
+          "You would drown."
+        ],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH"
+        ]
+      }
+    ],
+    "objects": [
+      {
+        "id": "GLOBAL-WATER",
+        "kind": "local_global",
+        "description": "water",
+        "location": "LOCAL-GLOBALS",
+        "synonyms": [
+          "WATER",
+          "QUANTITY"
+        ],
+        "adjectives": [],
+        "source_flags": [
+          "DRINKBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "GLOBAL-WATER",
+            "predicate": "location",
+            "value": "LOCAL-GLOBALS",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-GLOBAL-WATER"
+            ]
+          },
+          {
+            "subject": "GLOBAL-WATER",
+            "predicate": "flag_set",
+            "value": "DRINKBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-GLOBAL-WATER"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "WATER-F-SGIVE-1",
+            "verbs": [
+              "SGIVE"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? SGIVE>"
+            },
+            "handler": "WATER-F",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-THROUGH-BOARD-2",
+            "verbs": [
+              "THROUGH",
+              "BOARD"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? THROUGH BOARD>"
+            },
+            "handler": "WATER-F",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-FILL-3",
+            "verbs": [
+              "FILL"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? FILL>"
+            },
+            "handler": "WATER-F",
+            "output_text": [],
+            "effects": [
+              {
+                "operation": "set_variable",
+                "target": "PRSA",
+                "value": "V?PUT",
+                "source_expression": "<SETG PRSA ,V?PUT>"
+              },
+              {
+                "operation": "set_variable",
+                "target": "PRSI",
+                "value": "PRSO",
+                "source_expression": "<SETG PRSI ,PRSO>"
+              },
+              {
+                "operation": "set_variable",
+                "target": "PRSO",
+                "value": ".W",
+                "source_expression": "<SETG PRSO .W>"
+              }
+            ],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-TAKE-PUT-4",
+            "verbs": [
+              "TAKE",
+              "PUT"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TAKE PUT>"
+            },
+            "handler": "WATER-F",
+            "output_text": [],
+            "effects": [
+              {
+                "operation": "remove_object",
+                "target": "W",
+                "source_expression": "<REMOVE-CAREFULLY .W>"
+              }
+            ],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-TAKE-PUT-5",
+            "verbs": [
+              "TAKE",
+              "PUT"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? TAKE PUT> <NOT .PI?>>"
+            },
+            "handler": "WATER-F",
+            "output_text": [
+              "There is now a puddle in the bottom of the ",
+              ".",
+              "The water leaks out of the ",
+              " and evaporates immediately.",
+              "The bottle is closed.",
+              "The bottle is now full of water.",
+              "The water slips through your fingers.",
+              "It's in the bottle. Perhaps you should take that instead.",
+              "The water slips through your fingers."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND .AV <OR <EQUAL? .AV ,PRSI> <AND <NOT ,PRSI> <NOT <IN? .W .AV>>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "PRSO",
+                    "destination": "AV",
+                    "source_expression": "<MOVE ,PRSO .AV>"
+                  }
+                ],
+                "output_text": [
+                  "There is now a puddle in the bottom of the ",
+                  "."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND ,PRSI <NOT <EQUAL? ,PRSI ,BOTTLE>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "W",
+                    "source_expression": "<REMOVE-CAREFULLY .W>"
+                  }
+                ],
+                "output_text": [
+                  "The water leaks out of the ",
+                  " and evaporates immediately."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <IN? ,BOTTLE ,WINNER> <NOT <FSET? ,BOTTLE ,OPENBIT>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_parser_referent",
+                    "target": "BOTTLE",
+                    "source_expression": "<THIS-IS-IT ,BOTTLE>"
+                  }
+                ],
+                "output_text": [
+                  "The bottle is closed."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <IN? ,BOTTLE ,WINNER> <NOT <FIRST? ,BOTTLE>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "move_object",
+                    "target": "WATER",
+                    "destination": "BOTTLE",
+                    "source_expression": "<MOVE ,WATER ,BOTTLE>"
+                  }
+                ],
+                "output_text": [
+                  "The bottle is now full of water."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <IN? ,BOTTLE ,WINNER> <NOT <OR <NOT <FSET? ,BOTTLE ,OPENBIT>> <NOT <FIRST? ,BOTTLE>>>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "The water slips through your fingers."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <IN? ,PRSO ,BOTTLE> <VERB? TAKE> <NOT ,PRSI>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "It's in the bottle. Perhaps you should take that instead."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <AND .AV <OR <EQUAL? .AV ,PRSI> <AND <NOT ,PRSI> <NOT <IN? .W .AV>>>>> <AND ,PRSI <NOT <EQUAL? ,PRSI ,BOTTLE>>> <IN? ,BOTTLE ,WINNER> <AND <IN? ,PRSO ,BOTTLE> <VERB? TAKE> <NOT ,PRSI>>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "The water slips through your fingers."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-DROP-GIVE-6",
+            "verbs": [
+              "DROP",
+              "GIVE"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? DROP GIVE>"
+            },
+            "handler": "WATER-F",
+            "output_text": [
+              "The bottle is closed.",
+              "There is now a puddle in the bottom of the ",
+              ".",
+              "The water spills to the floor and evaporates immediately."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>> .AV>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "WATER",
+                    "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "WATER",
+                    "destination": "AV",
+                    "source_expression": "<MOVE ,WATER .AV>"
+                  }
+                ],
+                "output_text": [
+                  "The bottle is closed.",
+                  "There is now a puddle in the bottom of the ",
+                  "."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>> <NOT <OR .AV>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "WATER",
+                    "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "WATER",
+                    "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+                  }
+                ],
+                "output_text": [
+                  "The bottle is closed.",
+                  "The water spills to the floor and evaporates immediately."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <OR <AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>>>> .AV>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "WATER",
+                    "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "WATER",
+                    "destination": "AV",
+                    "source_expression": "<MOVE ,WATER .AV>"
+                  }
+                ],
+                "output_text": [
+                  "There is now a puddle in the bottom of the ",
+                  "."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <NOT <OR <AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>>>> <NOT <OR .AV>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "WATER",
+                    "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+                  },
+                  {
+                    "operation": "remove_object",
+                    "target": "WATER",
+                    "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+                  }
+                ],
+                "output_text": [
+                  "The water spills to the floor and evaporates immediately."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-THROW-7",
+            "verbs": [
+              "THROW"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? THROW>"
+            },
+            "handler": "WATER-F",
+            "output_text": [
+              "The water splashes on the walls and evaporates immediately."
+            ],
+            "effects": [
+              {
+                "operation": "remove_object",
+                "target": "WATER",
+                "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+              }
+            ],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-TAKE-8",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <IN? ,PRSO ,BOTTLE> <VERB? TAKE> <NOT ,PRSI>>"
+            },
+            "handler": "WATER-F",
+            "output_text": [
+              "It's in the bottle. Perhaps you should take that instead."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-PUT-9",
+            "verbs": [
+              "PUT"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? PUT> <GLOBAL-IN? ,RIVER ,HERE>>"
+            },
+            "handler": "WATER-F",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "id": "WATER-F-DROP-10",
+            "verbs": [
+              "DROP"
+            ],
+            "direct_object": "GLOBAL-WATER",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>>"
+            },
+            "handler": "WATER-F",
+            "output_text": [
+              "The bottle is closed."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-GLOBAL-WATER"
+        ]
+      },
+      {
+        "id": "PSEUDO-LAKE",
+        "kind": "pseudo_object",
+        "description": "lake",
+        "location": "RESERVOIR-SOUTH",
+        "synonyms": [
+          "LAKE"
+        ],
+        "adjectives": [],
+        "source_flags": [],
+        "source_properties": {
+          "ACTION": "LAKE-PSEUDO"
+        },
+        "initial_facts": [
+          {
+            "subject": "PSEUDO-LAKE",
+            "predicate": "location",
+            "value": "RESERVOIR-SOUTH",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-ROOM-RESERVOIR-SOUTH"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "LAKE-PSEUDO-CROSS-1",
+            "verbs": [
+              "CROSS"
+            ],
+            "direct_object": "PSEUDO-LAKE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? CROSS>"
+            },
+            "handler": "LAKE-PSEUDO",
+            "output_text": [
+              "It's too wide to cross."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-LAKE-PSEUDO"
+            ]
+          },
+          {
+            "id": "LAKE-PSEUDO-THROUGH-2",
+            "verbs": [
+              "THROUGH"
+            ],
+            "direct_object": "PSEUDO-LAKE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? THROUGH>"
+            },
+            "handler": "LAKE-PSEUDO",
+            "output_text": [
+              "You can't swim in this lake."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-LAKE-PSEUDO"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH",
+          "SRC-ROUTINE-LAKE-PSEUDO"
+        ]
+      },
+      {
+        "id": "PSEUDO-CHASM",
+        "kind": "pseudo_object",
+        "description": "chasm",
+        "location": "RESERVOIR-SOUTH",
+        "synonyms": [
+          "CHASM"
+        ],
+        "adjectives": [],
+        "source_flags": [],
+        "source_properties": {
+          "ACTION": "CHASM-PSEUDO"
+        },
+        "initial_facts": [
+          {
+            "subject": "PSEUDO-CHASM",
+            "predicate": "location",
+            "value": "RESERVOIR-SOUTH",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-ROOM-RESERVOIR-SOUTH"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "CHASM-PSEUDO-LEAP-PUT-1",
+            "verbs": [
+              "LEAP",
+              "PUT"
+            ],
+            "direct_object": "PSEUDO-CHASM",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<OR <VERB? LEAP> <AND <VERB? PUT> <EQUAL? ,PRSO ,ME>>>"
+            },
+            "handler": "CHASM-PSEUDO",
+            "output_text": [
+              "You look before leaping, and realize that you would never survive."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-CHASM-PSEUDO"
+            ]
+          },
+          {
+            "id": "CHASM-PSEUDO-CROSS-2",
+            "verbs": [
+              "CROSS"
+            ],
+            "direct_object": "PSEUDO-CHASM",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? CROSS>"
+            },
+            "handler": "CHASM-PSEUDO",
+            "output_text": [
+              "It's too far to jump, and there's no bridge."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-CHASM-PSEUDO"
+            ]
+          },
+          {
+            "id": "CHASM-PSEUDO-PUT-THROW-OFF-3",
+            "verbs": [
+              "PUT",
+              "THROW-OFF"
+            ],
+            "direct_object": "PSEUDO-CHASM",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? PUT THROW-OFF> <EQUAL? ,PRSI ,PSEUDO-OBJECT>>"
+            },
+            "handler": "CHASM-PSEUDO",
+            "output_text": [
+              "The ",
+              " drops out of sight into the chasm."
+            ],
+            "effects": [
+              {
+                "operation": "remove_object",
+                "target": "PRSO",
+                "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+              }
+            ],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-CHASM-PSEUDO"
+            ],
+            "indirect_object": "PSEUDO-OBJECT"
+          }
+        ],
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH",
+          "SRC-ROUTINE-CHASM-PSEUDO"
+        ]
+      }
+    ],
+    "dependencies": [
+      {
+        "id": "PSEUDO-OBJECT",
+        "kind": "object",
+        "description": "pseudo",
+        "initial_location": "LOCAL-GLOBALS",
+        "source_flags": [],
+        "reason": "Referenced as an indirect object by CHASM-PSEUDO-PUT-THROW-OFF-3.",
+        "source_refs": [
+          "SRC-OBJECT-PSEUDO-OBJECT"
+        ]
+      }
+    ],
+    "state_variables": [
+      {
+        "id": "GATES-OPEN",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL GATES-OPEN <>>",
+        "source_refs": [
+          "SRC-GLOBAL-GATES-OPEN"
+        ]
+      },
+      {
+        "id": "LOW-TIDE",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL LOW-TIDE <>>",
+        "source_refs": [
+          "SRC-GLOBAL-LOW-TIDE"
+        ]
+      },
+      {
+        "id": "PRSA",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL PRSA <>>",
+        "source_refs": [
+          "SRC-GLOBAL-PRSA"
+        ]
+      },
+      {
+        "id": "PRSI",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL PRSI <>>",
+        "source_refs": [
+          "SRC-GLOBAL-PRSI"
+        ]
+      },
+      {
+        "id": "PRSO",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL PRSO <>>",
+        "source_refs": [
+          "SRC-GLOBAL-PRSO"
+        ]
+      }
+    ],
+    "states": [
+      {
+        "id": "LOOK-STATE-1",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AND ,LOW-TIDE ,GATES-OPEN>"
+        },
+        "facts": [
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_description",
+            "value": "You are in a long room, to the north of which was formerly a lake.\nHowever, with the water level lowered, there is merely a wide stream\nrunning through the center of the room.",
+            "basis": "explicit_text",
+            "source_text": "You are in a long room, to the north of which was formerly a lake.\nHowever, with the water level lowered, there is merely a wide stream\nrunning through the center of the room.",
+            "source_refs": [
+              "SRC-ROOM-RESERVOIR-SOUTH",
+              "SRC-ROUTINE-RESERVOIR-SOUTH-FCN"
+            ]
+          },
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_description",
+            "value": "There is a path along the stream to the east or west, a steep pathway\nclimbing southwest along the edge of a chasm, and a path leading into a\ncanyon to the southeast.",
+            "basis": "explicit_text",
+            "source_text": "There is a path along the stream to the east or west, a steep pathway\nclimbing southwest along the edge of a chasm, and a path leading into a\ncanyon to the southeast.",
+            "source_refs": [
+              "SRC-ROOM-RESERVOIR-SOUTH",
+              "SRC-ROUTINE-RESERVOIR-SOUTH-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are in a long room, to the north of which was formerly a lake.\nHowever, with the water level lowered, there is merely a wide stream\nrunning through the center of the room.",
+          "There is a path along the stream to the east or west, a steep pathway\nclimbing southwest along the edge of a chasm, and a path leading into a\ncanyon to the southeast."
+        ],
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH",
+          "SRC-ROUTINE-RESERVOIR-SOUTH-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-2",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": ",GATES-OPEN"
+        },
+        "facts": [
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_description",
+            "value": "You are in a long room. To the north is a large lake, too deep\nto cross. You notice, however, that the water level appears to be\ndropping at a rapid rate. Before long, it might be possible to cross\nto the other side from here.",
+            "basis": "explicit_text",
+            "source_text": "You are in a long room. To the north is a large lake, too deep\nto cross. You notice, however, that the water level appears to be\ndropping at a rapid rate. Before long, it might be possible to cross\nto the other side from here.",
+            "source_refs": [
+              "SRC-ROOM-RESERVOIR-SOUTH",
+              "SRC-ROUTINE-RESERVOIR-SOUTH-FCN"
+            ]
+          },
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_description",
+            "value": "There is a path along the stream to the east or west, a steep pathway\nclimbing southwest along the edge of a chasm, and a path leading into a\ncanyon to the southeast.",
+            "basis": "explicit_text",
+            "source_text": "There is a path along the stream to the east or west, a steep pathway\nclimbing southwest along the edge of a chasm, and a path leading into a\ncanyon to the southeast.",
+            "source_refs": [
+              "SRC-ROOM-RESERVOIR-SOUTH",
+              "SRC-ROUTINE-RESERVOIR-SOUTH-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are in a long room. To the north is a large lake, too deep\nto cross. You notice, however, that the water level appears to be\ndropping at a rapid rate. Before long, it might be possible to cross\nto the other side from here.",
+          "There is a path along the stream to the east or west, a steep pathway\nclimbing southwest along the edge of a chasm, and a path leading into a\ncanyon to the southeast."
+        ],
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH",
+          "SRC-ROUTINE-RESERVOIR-SOUTH-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-3",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": ",LOW-TIDE"
+        },
+        "facts": [
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_description",
+            "value": "You are in a long room, to the north of which is a wide area which\nwas formerly a reservoir, but now is merely a stream. You notice,\nhowever, that the level of the stream is rising quickly and that\nbefore long it will be impossible to cross here.",
+            "basis": "explicit_text",
+            "source_text": "You are in a long room, to the north of which is a wide area which\nwas formerly a reservoir, but now is merely a stream. You notice,\nhowever, that the level of the stream is rising quickly and that\nbefore long it will be impossible to cross here.",
+            "source_refs": [
+              "SRC-ROOM-RESERVOIR-SOUTH",
+              "SRC-ROUTINE-RESERVOIR-SOUTH-FCN"
+            ]
+          },
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_description",
+            "value": "There is a path along the stream to the east or west, a steep pathway\nclimbing southwest along the edge of a chasm, and a path leading into a\ncanyon to the southeast.",
+            "basis": "explicit_text",
+            "source_text": "There is a path along the stream to the east or west, a steep pathway\nclimbing southwest along the edge of a chasm, and a path leading into a\ncanyon to the southeast.",
+            "source_refs": [
+              "SRC-ROOM-RESERVOIR-SOUTH",
+              "SRC-ROUTINE-RESERVOIR-SOUTH-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are in a long room, to the north of which is a wide area which\nwas formerly a reservoir, but now is merely a stream. You notice,\nhowever, that the level of the stream is rising quickly and that\nbefore long it will be impossible to cross here.",
+          "There is a path along the stream to the east or west, a steep pathway\nclimbing southwest along the edge of a chasm, and a path leading into a\ncanyon to the southeast."
+        ],
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH",
+          "SRC-ROUTINE-RESERVOIR-SOUTH-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-4",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<NOT <OR <AND ,LOW-TIDE ,GATES-OPEN> ,GATES-OPEN ,LOW-TIDE>>"
+        },
+        "facts": [
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_description",
+            "value": "You are in a long room on the south shore of a large lake, far\ntoo deep and wide for crossing.",
+            "basis": "explicit_text",
+            "source_text": "You are in a long room on the south shore of a large lake, far\ntoo deep and wide for crossing.",
+            "source_refs": [
+              "SRC-ROOM-RESERVOIR-SOUTH",
+              "SRC-ROUTINE-RESERVOIR-SOUTH-FCN"
+            ]
+          },
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_description",
+            "value": "There is a path along the stream to the east or west, a steep pathway\nclimbing southwest along the edge of a chasm, and a path leading into a\ncanyon to the southeast.",
+            "basis": "explicit_text",
+            "source_text": "There is a path along the stream to the east or west, a steep pathway\nclimbing southwest along the edge of a chasm, and a path leading into a\ncanyon to the southeast.",
+            "source_refs": [
+              "SRC-ROOM-RESERVOIR-SOUTH",
+              "SRC-ROUTINE-RESERVOIR-SOUTH-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are in a long room on the south shore of a large lake, far\ntoo deep and wide for crossing.",
+          "There is a path along the stream to the east or west, a steep pathway\nclimbing southwest along the edge of a chasm, and a path leading into a\ncanyon to the southeast."
+        ],
+        "source_refs": [
+          "SRC-ROOM-RESERVOIR-SOUTH",
+          "SRC-ROUTINE-RESERVOIR-SOUTH-FCN"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-5",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "PRSA"
+              },
+              "right": {
+                "value": "V?PUT"
+              }
+            },
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "PRSI"
+              },
+              "right": {
+                "value": "PRSO"
+              }
+            },
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "PRSO"
+              },
+              "right": {
+                "value": ".W"
+              }
+            }
+          ]
+        },
+        "facts": [],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-6",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AFTER <REMOVE-CAREFULLY .W>>"
+        },
+        "facts": [],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-7",
+        "stable": true,
+        "condition": {
+          "op": "located_in",
+          "object": "PRSO",
+          "location": "AV"
+        },
+        "facts": [
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_text",
+            "value": "There is now a puddle in the bottom of the ",
+            "basis": "explicit_text",
+            "source_text": "There is now a puddle in the bottom of the ",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_text",
+            "value": ".",
+            "basis": "explicit_text",
+            "source_text": ".",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          }
+        ],
+        "entry_text": [
+          "There is now a puddle in the bottom of the ",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-8",
+        "stable": true,
+        "condition": {
+          "op": "located_in",
+          "object": "WATER",
+          "location": "BOTTLE"
+        },
+        "facts": [
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_text",
+            "value": "The bottle is now full of water.",
+            "basis": "explicit_text",
+            "source_text": "The bottle is now full of water.",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The bottle is now full of water."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-9",
+        "stable": true,
+        "condition": {
+          "op": "located_in",
+          "object": "WATER",
+          "location": "AV"
+        },
+        "facts": [
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_text",
+            "value": "The bottle is closed.",
+            "basis": "explicit_text",
+            "source_text": "The bottle is closed.",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_text",
+            "value": "There is now a puddle in the bottom of the ",
+            "basis": "explicit_text",
+            "source_text": "There is now a puddle in the bottom of the ",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_text",
+            "value": ".",
+            "basis": "explicit_text",
+            "source_text": ".",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The bottle is closed.",
+          "There is now a puddle in the bottom of the ",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-10",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AFTER <REMOVE-CAREFULLY ,WATER> <REMOVE-CAREFULLY ,WATER>>"
+        },
+        "facts": [
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_text",
+            "value": "The bottle is closed.",
+            "basis": "explicit_text",
+            "source_text": "The bottle is closed.",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          },
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_text",
+            "value": "The water spills to the floor and evaporates immediately.",
+            "basis": "explicit_text",
+            "source_text": "The water spills to the floor and evaporates immediately.",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The bottle is closed.",
+          "The water spills to the floor and evaporates immediately."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-11",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AFTER <REMOVE-CAREFULLY ,WATER>>"
+        },
+        "facts": [
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_text",
+            "value": "The water splashes on the walls and evaporates immediately.",
+            "basis": "explicit_text",
+            "source_text": "The water splashes on the walls and evaporates immediately.",
+            "source_refs": [
+              "SRC-ROUTINE-WATER-F"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The water splashes on the walls and evaporates immediately."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-12",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AFTER <REMOVE-CAREFULLY ,PRSO>>"
+        },
+        "facts": [
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_text",
+            "value": "The ",
+            "basis": "explicit_text",
+            "source_text": "The ",
+            "source_refs": [
+              "SRC-ROUTINE-CHASM-PSEUDO"
+            ]
+          },
+          {
+            "subject": "RESERVOIR-SOUTH",
+            "predicate": "source_text",
+            "value": " drops out of sight into the chasm.",
+            "basis": "explicit_text",
+            "source_text": " drops out of sight into the chasm.",
+            "source_refs": [
+              "SRC-ROUTINE-CHASM-PSEUDO"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The ",
+          " drops out of sight into the chasm."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-CHASM-PSEUDO"
+        ]
+      }
+    ],
+    "transitions": [
+      {
+        "id": "TRANSITION-1-WATER-F-FILL-3",
+        "trigger": {
+          "type": "action",
+          "verb": "FILL",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<VERB? FILL>"
+        },
+        "to_state": "ACTION-STATE-5",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_variable",
+            "target": "PRSA",
+            "value": "V?PUT",
+            "source_expression": "<SETG PRSA ,V?PUT>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "PRSI",
+            "value": "PRSO",
+            "source_expression": "<SETG PRSI ,PRSO>"
+          },
+          {
+            "operation": "set_variable",
+            "target": "PRSO",
+            "value": ".W",
+            "source_expression": "<SETG PRSO .W>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-2-WATER-F-TAKE-PUT-4",
+        "trigger": {
+          "type": "action",
+          "verb": "TAKE",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<VERB? TAKE PUT>"
+        },
+        "to_state": "ACTION-STATE-6",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "W",
+            "source_expression": "<REMOVE-CAREFULLY .W>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-3-WATER-F-TAKE-PUT-5",
+        "trigger": {
+          "type": "action",
+          "verb": "TAKE",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? TAKE PUT> <NOT .PI?>> <AND .AV <OR <EQUAL? .AV ,PRSI> <AND <NOT ,PRSI> <NOT <IN? .W .AV>>>>>>"
+        },
+        "to_state": "ACTION-STATE-7",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          },
+          {
+            "operation": "move_object",
+            "target": "PRSO",
+            "destination": "AV",
+            "source_expression": "<MOVE ,PRSO .AV>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "There is now a puddle in the bottom of the ",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-4-WATER-F-TAKE-PUT-5",
+        "trigger": {
+          "type": "action",
+          "verb": "TAKE",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? TAKE PUT> <NOT .PI?>> <AND ,PRSI <NOT <EQUAL? ,PRSI ,BOTTLE>>>>"
+        },
+        "to_state": "ACTION-STATE-6",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "W",
+            "source_expression": "<REMOVE-CAREFULLY .W>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The water leaks out of the ",
+          " and evaporates immediately."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-5-WATER-F-TAKE-PUT-5",
+        "trigger": {
+          "type": "action",
+          "verb": "TAKE",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? TAKE PUT> <NOT .PI?>> <IN? ,BOTTLE ,WINNER> <NOT <FSET? ,BOTTLE ,OPENBIT>>>"
+        },
+        "to_state": null,
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_parser_referent",
+            "target": "BOTTLE",
+            "source_expression": "<THIS-IS-IT ,BOTTLE>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The bottle is closed."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-6-WATER-F-TAKE-PUT-5",
+        "trigger": {
+          "type": "action",
+          "verb": "TAKE",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? TAKE PUT> <NOT .PI?>> <IN? ,BOTTLE ,WINNER> <NOT <FIRST? ,BOTTLE>>>"
+        },
+        "to_state": "ACTION-STATE-8",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "move_object",
+            "target": "WATER",
+            "destination": "BOTTLE",
+            "source_expression": "<MOVE ,WATER ,BOTTLE>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The bottle is now full of water."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-7-WATER-F-DROP-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "DROP",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? DROP GIVE> <AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>> .AV>"
+        },
+        "to_state": "ACTION-STATE-9",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "WATER",
+            "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+          },
+          {
+            "operation": "move_object",
+            "target": "WATER",
+            "destination": "AV",
+            "source_expression": "<MOVE ,WATER .AV>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The bottle is closed.",
+          "There is now a puddle in the bottom of the ",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-8-WATER-F-DROP-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "DROP",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? DROP GIVE> <AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>> <NOT <OR .AV>>>"
+        },
+        "to_state": "ACTION-STATE-10",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "WATER",
+            "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "WATER",
+            "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The bottle is closed.",
+          "The water spills to the floor and evaporates immediately."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-9-WATER-F-DROP-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "DROP",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? DROP GIVE> <NOT <OR <AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>>>> .AV>"
+        },
+        "to_state": "ACTION-STATE-9",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "WATER",
+            "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+          },
+          {
+            "operation": "move_object",
+            "target": "WATER",
+            "destination": "AV",
+            "source_expression": "<MOVE ,WATER .AV>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "There is now a puddle in the bottom of the ",
+          "."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-10-WATER-F-DROP-GIVE-6",
+        "trigger": {
+          "type": "action",
+          "verb": "DROP",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? DROP GIVE> <NOT <OR <AND <VERB? DROP> <IN? ,WATER ,BOTTLE> <NOT <FSET? ,BOTTLE ,OPENBIT>>>>> <NOT <OR .AV>>>"
+        },
+        "to_state": "ACTION-STATE-10",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "WATER",
+            "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+          },
+          {
+            "operation": "remove_object",
+            "target": "WATER",
+            "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The water spills to the floor and evaporates immediately."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-11-WATER-F-THROW-7",
+        "trigger": {
+          "type": "action",
+          "verb": "THROW",
+          "direct_object": "GLOBAL-WATER",
+          "routine": "WATER-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<VERB? THROW>"
+        },
+        "to_state": "ACTION-STATE-11",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "WATER",
+            "source_expression": "<REMOVE-CAREFULLY ,WATER>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The water splashes on the walls and evaporates immediately."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WATER-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-12-CHASM-PSEUDO-PUT-THROW-OFF-3",
+        "trigger": {
+          "type": "action",
+          "verb": "PUT",
+          "direct_object": "PSEUDO-CHASM",
+          "indirect_object": "PSEUDO-OBJECT",
+          "routine": "CHASM-PSEUDO"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? PUT THROW-OFF> <EQUAL? ,PRSI ,PSEUDO-OBJECT>>"
+        },
+        "to_state": "ACTION-STATE-12",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The ",
+          " drops out of sight into the chasm."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-CHASM-PSEUDO"
+        ]
+      }
+    ],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values.",
+      "ACTION-STATE conditions describe source mutations and may overlap; arbitrary ZIL was not executed."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-GLOBAL-GATES-OPEN",
+        "file": "1actions.zil",
+        "line_start": 1154,
+        "line_end": 1154,
+        "subject": "GATES-OPEN"
+      },
+      {
+        "id": "SRC-GLOBAL-LOW-TIDE",
+        "file": "1dungeon.zil",
+        "line_start": 1230,
+        "line_end": 1230,
+        "subject": "LOW-TIDE"
+      },
+      {
+        "id": "SRC-GLOBAL-PRSA",
+        "file": "gparser.zil",
+        "line_start": 14,
+        "line_end": 14,
+        "subject": "PRSA"
+      },
+      {
+        "id": "SRC-GLOBAL-PRSI",
+        "file": "gparser.zil",
+        "line_start": 15,
+        "line_end": 15,
+        "subject": "PRSI"
+      },
+      {
+        "id": "SRC-GLOBAL-PRSO",
+        "file": "gparser.zil",
+        "line_start": 16,
+        "line_end": 16,
+        "subject": "PRSO"
+      },
+      {
+        "id": "SRC-OBJECT-GLOBAL-WATER",
+        "file": "1dungeon.zil",
+        "line_start": 78,
+        "line_end": 83,
+        "subject": "GLOBAL-WATER"
+      },
+      {
+        "id": "SRC-OBJECT-PSEUDO-OBJECT",
+        "file": "gglobals.zil",
+        "line_start": 37,
+        "line_end": 40,
+        "subject": "PSEUDO-OBJECT"
+      },
+      {
+        "id": "SRC-ROOM-RESERVOIR-SOUTH",
+        "file": "1dungeon.zil",
+        "line_start": 1769,
+        "line_end": 1781,
+        "subject": "RESERVOIR-SOUTH"
+      },
+      {
+        "id": "SRC-ROUTINE-CHASM-PSEUDO",
+        "file": "1actions.zil",
+        "line_start": 3191,
+        "line_end": 3201,
+        "subject": "CHASM-PSEUDO"
+      },
+      {
+        "id": "SRC-ROUTINE-LAKE-PSEUDO",
+        "file": "1actions.zil",
+        "line_start": 3177,
+        "line_end": 3183,
+        "subject": "LAKE-PSEUDO"
+      },
+      {
+        "id": "SRC-ROUTINE-RESERVOIR-SOUTH-FCN",
+        "file": "1actions.zil",
+        "line_start": 1415,
+        "line_end": 1442,
+        "subject": "RESERVOIR-SOUTH-FCN"
+      },
+      {
+        "id": "SRC-ROUTINE-WATER-F",
+        "file": "1actions.zil",
+        "line_start": 157,
+        "line_end": 237,
+        "subject": "WATER-F"
+      }
+    ]
+  }
+}

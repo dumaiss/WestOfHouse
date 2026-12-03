@@ -1,0 +1,371 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "SMELLY-ROOM",
+    "title": "Smelly Room",
+    "descriptions": [
+      {
+        "id": "LDESC",
+        "trigger": "look",
+        "condition": {
+          "op": "true"
+        },
+        "text": [
+          "This is a small nondescript room. However, from the direction\nof a small descending staircase a foul odor can be detected. To the\nsouth is a narrow tunnel."
+        ],
+        "source_refs": [
+          "SRC-ROOM-SMELLY-ROOM"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-SMELLY-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-DOWN",
+        "directions": [
+          "down"
+        ],
+        "destination": "GAS-ROOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-SMELLY-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-SOUTH",
+        "directions": [
+          "south"
+        ],
+        "destination": "SHAFT-ROOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-SMELLY-ROOM"
+        ]
+      }
+    ],
+    "objects": [
+      {
+        "id": "STAIRS",
+        "kind": "local_global",
+        "description": "stairs",
+        "location": "LOCAL-GLOBALS",
+        "synonyms": [
+          "STAIRS",
+          "STEPS",
+          "STAIRCASE",
+          "STAIRWAY"
+        ],
+        "adjectives": [
+          "STONE",
+          "DARK",
+          "MARBLE",
+          "FORBIDDING",
+          "STEEP"
+        ],
+        "source_flags": [
+          "NDESCBIT",
+          "CLIMBBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "STAIRS",
+            "predicate": "location",
+            "value": "LOCAL-GLOBALS",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          },
+          {
+            "subject": "STAIRS",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          },
+          {
+            "subject": "STAIRS",
+            "predicate": "flag_set",
+            "value": "CLIMBBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-STAIRS-CLIMB",
+            "verbs": [
+              "CLIMB"
+            ],
+            "direct_object": "STAIRS",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "STAIRS-F-THROUGH-1",
+            "verbs": [
+              "THROUGH"
+            ],
+            "direct_object": "STAIRS",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? THROUGH>"
+            },
+            "handler": "STAIRS-F",
+            "output_text": [
+              "You should say whether you want to go up or down."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-STAIRS-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-STAIRS"
+        ]
+      },
+      {
+        "id": "PSEUDO-ODOR",
+        "kind": "pseudo_object",
+        "description": "odor",
+        "location": "SMELLY-ROOM",
+        "synonyms": [
+          "ODOR"
+        ],
+        "adjectives": [],
+        "source_flags": [],
+        "source_properties": {
+          "ACTION": "GAS-PSEUDO"
+        },
+        "initial_facts": [
+          {
+            "subject": "PSEUDO-ODOR",
+            "predicate": "location",
+            "value": "SMELLY-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-ROOM-SMELLY-ROOM"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GAS-PSEUDO-BREATHE-1",
+            "verbs": [
+              "BREATHE"
+            ],
+            "direct_object": "PSEUDO-ODOR",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? BREATHE>"
+            },
+            "handler": "GAS-PSEUDO",
+            "output_text": [
+              "There is too much gas to blow away."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-GAS-PSEUDO"
+            ]
+          },
+          {
+            "id": "GAS-PSEUDO-SMELL-2",
+            "verbs": [
+              "SMELL"
+            ],
+            "direct_object": "PSEUDO-ODOR",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? SMELL>"
+            },
+            "handler": "GAS-PSEUDO",
+            "output_text": [
+              "It smells like coal gas in here."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-GAS-PSEUDO"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-ROOM-SMELLY-ROOM",
+          "SRC-ROUTINE-GAS-PSEUDO"
+        ]
+      },
+      {
+        "id": "PSEUDO-GAS",
+        "kind": "pseudo_object",
+        "description": "gas",
+        "location": "SMELLY-ROOM",
+        "synonyms": [
+          "GAS"
+        ],
+        "adjectives": [],
+        "source_flags": [],
+        "source_properties": {
+          "ACTION": "GAS-PSEUDO"
+        },
+        "initial_facts": [
+          {
+            "subject": "PSEUDO-GAS",
+            "predicate": "location",
+            "value": "SMELLY-ROOM",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-ROOM-SMELLY-ROOM"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GAS-PSEUDO-BREATHE-1",
+            "verbs": [
+              "BREATHE"
+            ],
+            "direct_object": "PSEUDO-GAS",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? BREATHE>"
+            },
+            "handler": "GAS-PSEUDO",
+            "output_text": [
+              "There is too much gas to blow away."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-GAS-PSEUDO"
+            ]
+          },
+          {
+            "id": "GAS-PSEUDO-SMELL-2",
+            "verbs": [
+              "SMELL"
+            ],
+            "direct_object": "PSEUDO-GAS",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? SMELL>"
+            },
+            "handler": "GAS-PSEUDO",
+            "output_text": [
+              "It smells like coal gas in here."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-GAS-PSEUDO"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-ROOM-SMELLY-ROOM",
+          "SRC-ROUTINE-GAS-PSEUDO"
+        ]
+      }
+    ],
+    "dependencies": [],
+    "state_variables": [],
+    "states": [
+      {
+        "id": "INITIAL",
+        "stable": true,
+        "condition": {
+          "op": "true"
+        },
+        "facts": [
+          {
+            "subject": "SMELLY-ROOM",
+            "predicate": "source_description",
+            "value": "This is a small nondescript room. However, from the direction\nof a small descending staircase a foul odor can be detected. To the\nsouth is a narrow tunnel.",
+            "basis": "explicit_text",
+            "source_text": "This is a small nondescript room. However, from the direction\nof a small descending staircase a foul odor can be detected. To the\nsouth is a narrow tunnel.",
+            "source_refs": [
+              "SRC-ROOM-SMELLY-ROOM"
+            ]
+          }
+        ],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROOM-SMELLY-ROOM"
+        ]
+      }
+    ],
+    "transitions": [],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-OBJECT-STAIRS",
+        "file": "gglobals.zil",
+        "line_start": 102,
+        "line_end": 108,
+        "subject": "STAIRS"
+      },
+      {
+        "id": "SRC-ROOM-SMELLY-ROOM",
+        "file": "1dungeon.zil",
+        "line_start": 2463,
+        "line_end": 2474,
+        "subject": "SMELLY-ROOM"
+      },
+      {
+        "id": "SRC-ROUTINE-GAS-PSEUDO",
+        "file": "1actions.zil",
+        "line_start": 3226,
+        "line_end": 3230,
+        "subject": "GAS-PSEUDO"
+      },
+      {
+        "id": "SRC-ROUTINE-STAIRS-F",
+        "file": "gglobals.zil",
+        "line_start": 110,
+        "line_end": 113,
+        "subject": "STAIRS-F"
+      }
+    ]
+  }
+}

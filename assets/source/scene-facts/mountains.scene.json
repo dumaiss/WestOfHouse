@@ -1,0 +1,641 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "MOUNTAINS",
+    "title": "Forest",
+    "descriptions": [
+      {
+        "id": "LDESC",
+        "trigger": "look",
+        "condition": {
+          "op": "true"
+        },
+        "text": [
+          "The forest thins out, revealing impassable mountains."
+        ],
+        "source_refs": [
+          "SRC-ROOM-MOUNTAINS"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT",
+      "ONBIT",
+      "SACREDBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-MOUNTAINS"
+        ]
+      },
+      {
+        "id": "EXIT-UP",
+        "directions": [
+          "up"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(UP \"The mountains are impassable.\")"
+        },
+        "blocked_text": [
+          "The mountains are impassable."
+        ],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-MOUNTAINS"
+        ]
+      },
+      {
+        "id": "EXIT-NORTH",
+        "directions": [
+          "north"
+        ],
+        "destination": "FOREST-2",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-MOUNTAINS"
+        ]
+      },
+      {
+        "id": "EXIT-EAST",
+        "directions": [
+          "east"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(EAST \"The mountains are impassable.\")"
+        },
+        "blocked_text": [
+          "The mountains are impassable."
+        ],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-MOUNTAINS"
+        ]
+      },
+      {
+        "id": "EXIT-SOUTH",
+        "directions": [
+          "south"
+        ],
+        "destination": "FOREST-2",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-MOUNTAINS"
+        ]
+      },
+      {
+        "id": "EXIT-WEST",
+        "directions": [
+          "west"
+        ],
+        "destination": "FOREST-2",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-MOUNTAINS"
+        ]
+      }
+    ],
+    "objects": [
+      {
+        "id": "MOUNTAIN-RANGE",
+        "kind": "object",
+        "description": "mountain range",
+        "location": "MOUNTAINS",
+        "synonyms": [
+          "MOUNTAIN",
+          "RANGE"
+        ],
+        "adjectives": [
+          "IMPASSABLE",
+          "FLATHEAD"
+        ],
+        "source_flags": [
+          "NDESCBIT",
+          "CLIMBBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "MOUNTAIN-RANGE",
+            "predicate": "location",
+            "value": "MOUNTAINS",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-MOUNTAIN-RANGE"
+            ]
+          },
+          {
+            "subject": "MOUNTAIN-RANGE",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-MOUNTAIN-RANGE"
+            ]
+          },
+          {
+            "subject": "MOUNTAIN-RANGE",
+            "predicate": "flag_set",
+            "value": "CLIMBBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-MOUNTAIN-RANGE"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-MOUNTAIN-RANGE-CLIMB",
+            "verbs": [
+              "CLIMB"
+            ],
+            "direct_object": "MOUNTAIN-RANGE",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "MOUNTAIN-RANGE-F-CLIMB-UP-CLIMB-DOWN-CLIMB-FOO-1",
+            "verbs": [
+              "CLIMB-UP",
+              "CLIMB-DOWN",
+              "CLIMB-FOO"
+            ],
+            "direct_object": "MOUNTAIN-RANGE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? CLIMB-UP CLIMB-DOWN CLIMB-FOO>"
+            },
+            "handler": "MOUNTAIN-RANGE-F",
+            "output_text": [
+              "Don't you believe me? The mountains are impassable!"
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-MOUNTAIN-RANGE-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-MOUNTAIN-RANGE"
+        ]
+      },
+      {
+        "id": "TREE",
+        "kind": "local_global",
+        "description": "tree",
+        "location": "LOCAL-GLOBALS",
+        "synonyms": [
+          "TREE",
+          "BRANCH"
+        ],
+        "adjectives": [
+          "LARGE",
+          "STORM"
+        ],
+        "source_flags": [
+          "NDESCBIT",
+          "CLIMBBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "TREE",
+            "predicate": "location",
+            "value": "LOCAL-GLOBALS",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-TREE"
+            ]
+          },
+          {
+            "subject": "TREE",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-TREE"
+            ]
+          },
+          {
+            "subject": "TREE",
+            "predicate": "flag_set",
+            "value": "CLIMBBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-TREE"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-TREE-CLIMB",
+            "verbs": [
+              "CLIMB"
+            ],
+            "direct_object": "TREE",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-TREE"
+        ]
+      },
+      {
+        "id": "WHITE-HOUSE",
+        "kind": "local_global",
+        "description": "white house",
+        "location": "LOCAL-GLOBALS",
+        "synonyms": [
+          "HOUSE"
+        ],
+        "adjectives": [
+          "WHITE",
+          "BEAUTI",
+          "COLONI"
+        ],
+        "source_flags": [
+          "NDESCBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "WHITE-HOUSE",
+            "predicate": "location",
+            "value": "LOCAL-GLOBALS",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-WHITE-HOUSE"
+            ]
+          },
+          {
+            "subject": "WHITE-HOUSE",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-WHITE-HOUSE"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "WHITE-HOUSE-F-FIND-1",
+            "verbs": [
+              "FIND"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? FIND>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "It's right here! Are you blind or something?"
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-WALK-AROUND-2",
+            "verbs": [
+              "WALK-AROUND"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? WALK-AROUND>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-EXAMINE-3",
+            "verbs": [
+              "EXAMINE"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? EXAMINE>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "The house is a beautiful colonial house which is painted white.\nIt is clear that the owners must have been extremely wealthy."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-THROUGH-OPEN-4",
+            "verbs": [
+              "THROUGH",
+              "OPEN"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? THROUGH OPEN>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "The window is closed.",
+              "I can't see how to get in from here."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <EQUAL? ,HERE ,EAST-OF-HOUSE> <NOT <OR <FSET? ,KITCHEN-WINDOW ,OPENBIT>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_parser_referent",
+                    "target": "KITCHEN-WINDOW",
+                    "source_expression": "<THIS-IS-IT ,KITCHEN-WINDOW>"
+                  }
+                ],
+                "output_text": [
+                  "The window is closed."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <EQUAL? ,HERE ,EAST-OF-HOUSE>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "I can't see how to get in from here."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-BURN-5",
+            "verbs": [
+              "BURN"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? BURN>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "You must be joking."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-FIND-6",
+            "verbs": [
+              "FIND"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? FIND>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "Why not find your brains?"
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-WALK-AROUND-7",
+            "verbs": [
+              "WALK-AROUND"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? WALK-AROUND>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-FIND-8",
+            "verbs": [
+              "FIND"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? FIND>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "It seems to be to the west.",
+              "It was here just a minute ago...."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<EQUAL? ,HERE ,CLEARING>"
+                },
+                "effects": [],
+                "output_text": [
+                  "It seems to be to the west."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <EQUAL? ,HERE ,CLEARING>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "It was here just a minute ago...."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-WHITE-HOUSE"
+        ]
+      }
+    ],
+    "dependencies": [],
+    "state_variables": [],
+    "states": [
+      {
+        "id": "INITIAL",
+        "stable": true,
+        "condition": {
+          "op": "true"
+        },
+        "facts": [
+          {
+            "subject": "MOUNTAINS",
+            "predicate": "source_description",
+            "value": "The forest thins out, revealing impassable mountains.",
+            "basis": "explicit_text",
+            "source_text": "The forest thins out, revealing impassable mountains.",
+            "source_refs": [
+              "SRC-ROOM-MOUNTAINS"
+            ]
+          }
+        ],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROOM-MOUNTAINS"
+        ]
+      }
+    ],
+    "transitions": [
+      {
+        "id": "TRANSITION-1-WHITE-HOUSE-F-THROUGH-OPEN-4",
+        "trigger": {
+          "type": "action",
+          "verb": "THROUGH",
+          "direct_object": "WHITE-HOUSE",
+          "routine": "WHITE-HOUSE-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROUGH OPEN> <EQUAL? ,HERE ,EAST-OF-HOUSE> <NOT <OR <FSET? ,KITCHEN-WINDOW ,OPENBIT>>>>"
+        },
+        "to_state": null,
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_parser_referent",
+            "target": "KITCHEN-WINDOW",
+            "source_expression": "<THIS-IS-IT ,KITCHEN-WINDOW>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The window is closed."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WHITE-HOUSE-F"
+        ]
+      }
+    ],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-OBJECT-MOUNTAIN-RANGE",
+        "file": "1dungeon.zil",
+        "line_start": 70,
+        "line_end": 76,
+        "subject": "MOUNTAIN-RANGE"
+      },
+      {
+        "id": "SRC-OBJECT-TREE",
+        "file": "1dungeon.zil",
+        "line_start": 63,
+        "line_end": 68,
+        "subject": "TREE"
+      },
+      {
+        "id": "SRC-OBJECT-WHITE-HOUSE",
+        "file": "1dungeon.zil",
+        "line_start": 48,
+        "line_end": 54,
+        "subject": "WHITE-HOUSE"
+      },
+      {
+        "id": "SRC-ROOM-MOUNTAINS",
+        "file": "1dungeon.zil",
+        "line_start": 1337,
+        "line_end": 1347,
+        "subject": "MOUNTAINS"
+      },
+      {
+        "id": "SRC-ROUTINE-MOUNTAIN-RANGE-F",
+        "file": "1actions.zil",
+        "line_start": 152,
+        "line_end": 155,
+        "subject": "MOUNTAIN-RANGE-F"
+      },
+      {
+        "id": "SRC-ROUTINE-WHITE-HOUSE-F",
+        "file": "1actions.zil",
+        "line_start": 92,
+        "line_end": 127,
+        "subject": "WHITE-HOUSE-F"
+      }
+    ]
+  }
+}

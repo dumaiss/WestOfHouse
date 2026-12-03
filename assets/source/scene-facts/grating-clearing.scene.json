@@ -1,0 +1,1829 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "GRATING-CLEARING",
+    "title": "Clearing",
+    "descriptions": [
+      {
+        "id": "M-LOOK-1",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<FSET? ,GRATE ,OPENBIT>"
+        },
+        "text": [
+          "You are in a clearing, with a forest surrounding you on all sides. A\npath leads south.",
+          "There is an open grating, descending into darkness."
+        ],
+        "source_refs": [
+          "SRC-ROOM-GRATING-CLEARING",
+          "SRC-ROUTINE-CLEARING-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-2",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": ",GRATE-REVEALED"
+        },
+        "text": [
+          "You are in a clearing, with a forest surrounding you on all sides. A\npath leads south.",
+          "There is a grating securely fastened into the ground."
+        ],
+        "source_refs": [
+          "SRC-ROOM-GRATING-CLEARING",
+          "SRC-ROUTINE-CLEARING-FCN"
+        ]
+      },
+      {
+        "id": "M-LOOK-3",
+        "trigger": "look",
+        "condition": {
+          "op": "source_expression",
+          "expression": "<NOT <OR <FSET? ,GRATE ,OPENBIT> ,GRATE-REVEALED>>"
+        },
+        "text": [
+          "You are in a clearing, with a forest surrounding you on all sides. A\npath leads south."
+        ],
+        "source_refs": [
+          "SRC-ROOM-GRATING-CLEARING",
+          "SRC-ROUTINE-CLEARING-FCN"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT",
+      "ONBIT",
+      "SACREDBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-GRATING-CLEARING"
+        ]
+      },
+      {
+        "id": "EXIT-NORTH",
+        "directions": [
+          "north"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(NORTH \"The forest becomes impenetrable to the north.\")"
+        },
+        "blocked_text": [
+          "The forest becomes impenetrable to the north."
+        ],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-GRATING-CLEARING"
+        ]
+      },
+      {
+        "id": "EXIT-EAST",
+        "directions": [
+          "east"
+        ],
+        "destination": "FOREST-2",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-GRATING-CLEARING"
+        ]
+      },
+      {
+        "id": "EXIT-WEST",
+        "directions": [
+          "west"
+        ],
+        "destination": "FOREST-1",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-GRATING-CLEARING"
+        ]
+      },
+      {
+        "id": "EXIT-SOUTH",
+        "directions": [
+          "south"
+        ],
+        "destination": "PATH",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-GRATING-CLEARING"
+        ]
+      },
+      {
+        "id": "EXIT-DOWN",
+        "directions": [
+          "down"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(DOWN PER GRATING-EXIT)"
+        },
+        "blocked_text": [],
+        "effects": [
+          {
+            "operation": "call_routine",
+            "routine": "GRATING-EXIT",
+            "arguments": [],
+            "source_expression": "(DOWN PER GRATING-EXIT)"
+          }
+        ],
+        "source_refs": [
+          "SRC-ROOM-GRATING-CLEARING"
+        ]
+      }
+    ],
+    "objects": [
+      {
+        "id": "LEAVES",
+        "kind": "object",
+        "description": "pile of leaves",
+        "location": "GRATING-CLEARING",
+        "synonyms": [
+          "LEAVES",
+          "LEAF",
+          "PILE"
+        ],
+        "adjectives": [],
+        "source_flags": [
+          "TAKEBIT",
+          "BURNBIT",
+          "TRYTAKEBIT"
+        ],
+        "source_properties": {
+          "SIZE": 25,
+          "LDESC": "On the ground is a pile of leaves."
+        },
+        "initial_facts": [
+          {
+            "subject": "LEAVES",
+            "predicate": "location",
+            "value": "GRATING-CLEARING",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-LEAVES"
+            ]
+          },
+          {
+            "subject": "LEAVES",
+            "predicate": "flag_set",
+            "value": "TAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-LEAVES"
+            ]
+          },
+          {
+            "subject": "LEAVES",
+            "predicate": "flag_set",
+            "value": "BURNBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-LEAVES"
+            ]
+          },
+          {
+            "subject": "LEAVES",
+            "predicate": "flag_set",
+            "value": "TRYTAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-LEAVES"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-LEAVES-TAKE",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "LEAVES",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "LEAF-PILE-COUNT-1",
+            "verbs": [
+              "COUNT"
+            ],
+            "direct_object": "LEAVES",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? COUNT>"
+            },
+            "handler": "LEAF-PILE",
+            "output_text": [
+              "There are 69,105 leaves here."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-LEAF-PILE"
+            ]
+          },
+          {
+            "id": "LEAF-PILE-BURN-2",
+            "verbs": [
+              "BURN"
+            ],
+            "direct_object": "LEAVES",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? BURN>"
+            },
+            "handler": "LEAF-PILE",
+            "output_text": [
+              "The leaves burn.",
+              "The leaves burn, and so do you."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<IN? ,PRSO ,HERE>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  }
+                ],
+                "output_text": [
+                  "The leaves burn."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <IN? ,PRSO ,HERE>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "remove_object",
+                    "target": "PRSO",
+                    "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+                  }
+                ],
+                "output_text": [
+                  "The leaves burn, and so do you."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-LEAF-PILE"
+            ]
+          },
+          {
+            "id": "LEAF-PILE-CUT-3",
+            "verbs": [
+              "CUT"
+            ],
+            "direct_object": "LEAVES",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? CUT>"
+            },
+            "handler": "LEAF-PILE",
+            "output_text": [
+              "You rustle the leaves around, making quite a mess."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-LEAF-PILE"
+            ]
+          },
+          {
+            "id": "LEAF-PILE-MOVE-TAKE-4",
+            "verbs": [
+              "MOVE",
+              "TAKE"
+            ],
+            "direct_object": "LEAVES",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? MOVE TAKE>"
+            },
+            "handler": "LEAF-PILE",
+            "output_text": [
+              "Done."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? MOVE> ,GRATE-REVEALED <VERB? TAKE>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "Done."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? MOVE> ,GRATE-REVEALED <NOT <OR <VERB? TAKE>>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "Done."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? MOVE> <NOT <OR ,GRATE-REVEALED>> <VERB? TAKE>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "Done."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <VERB? MOVE> <NOT <OR ,GRATE-REVEALED>> <NOT <OR <VERB? TAKE>>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "Done."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-LEAF-PILE"
+            ]
+          },
+          {
+            "id": "LEAF-PILE-LOOK-UNDER-5",
+            "verbs": [
+              "LOOK-UNDER"
+            ],
+            "direct_object": "LEAVES",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? LOOK-UNDER> <NOT ,GRATE-REVEALED>>"
+            },
+            "handler": "LEAF-PILE",
+            "output_text": [
+              "Underneath the pile of leaves is a grating. As you release the leaves,\nthe grating is once again concealed from view."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-LEAF-PILE"
+            ]
+          },
+          {
+            "id": "LEAF-PILE-MOVE-6",
+            "verbs": [
+              "MOVE"
+            ],
+            "direct_object": "LEAVES",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? MOVE>"
+            },
+            "handler": "LEAF-PILE",
+            "output_text": [
+              "Done."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-LEAF-PILE"
+            ]
+          },
+          {
+            "id": "LEAF-PILE-TAKE-7",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "LEAVES",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? TAKE>"
+            },
+            "handler": "LEAF-PILE",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-LEAF-PILE"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-LEAVES"
+        ]
+      },
+      {
+        "id": "WHITE-HOUSE",
+        "kind": "local_global",
+        "description": "white house",
+        "location": "LOCAL-GLOBALS",
+        "synonyms": [
+          "HOUSE"
+        ],
+        "adjectives": [
+          "WHITE",
+          "BEAUTI",
+          "COLONI"
+        ],
+        "source_flags": [
+          "NDESCBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "WHITE-HOUSE",
+            "predicate": "location",
+            "value": "LOCAL-GLOBALS",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-WHITE-HOUSE"
+            ]
+          },
+          {
+            "subject": "WHITE-HOUSE",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-WHITE-HOUSE"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "WHITE-HOUSE-F-FIND-1",
+            "verbs": [
+              "FIND"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? FIND>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "It's right here! Are you blind or something?"
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-WALK-AROUND-2",
+            "verbs": [
+              "WALK-AROUND"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? WALK-AROUND>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-EXAMINE-3",
+            "verbs": [
+              "EXAMINE"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? EXAMINE>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "The house is a beautiful colonial house which is painted white.\nIt is clear that the owners must have been extremely wealthy."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-THROUGH-OPEN-4",
+            "verbs": [
+              "THROUGH",
+              "OPEN"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? THROUGH OPEN>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "The window is closed.",
+              "I can't see how to get in from here."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <EQUAL? ,HERE ,EAST-OF-HOUSE> <NOT <OR <FSET? ,KITCHEN-WINDOW ,OPENBIT>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_parser_referent",
+                    "target": "KITCHEN-WINDOW",
+                    "source_expression": "<THIS-IS-IT ,KITCHEN-WINDOW>"
+                  }
+                ],
+                "output_text": [
+                  "The window is closed."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <EQUAL? ,HERE ,EAST-OF-HOUSE>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "I can't see how to get in from here."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-BURN-5",
+            "verbs": [
+              "BURN"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? BURN>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "You must be joking."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-FIND-6",
+            "verbs": [
+              "FIND"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? FIND>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "Why not find your brains?"
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-WALK-AROUND-7",
+            "verbs": [
+              "WALK-AROUND"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? WALK-AROUND>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          },
+          {
+            "id": "WHITE-HOUSE-F-FIND-8",
+            "verbs": [
+              "FIND"
+            ],
+            "direct_object": "WHITE-HOUSE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? FIND>"
+            },
+            "handler": "WHITE-HOUSE-F",
+            "output_text": [
+              "It seems to be to the west.",
+              "It was here just a minute ago...."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<EQUAL? ,HERE ,CLEARING>"
+                },
+                "effects": [],
+                "output_text": [
+                  "It seems to be to the west."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <EQUAL? ,HERE ,CLEARING>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "It was here just a minute ago...."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-WHITE-HOUSE-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-WHITE-HOUSE"
+        ]
+      },
+      {
+        "id": "GRATE",
+        "kind": "local_global",
+        "description": "grating",
+        "location": "LOCAL-GLOBALS",
+        "synonyms": [
+          "GRATE",
+          "GRATING"
+        ],
+        "adjectives": [],
+        "source_flags": [
+          "DOORBIT",
+          "NDESCBIT",
+          "INVISIBLE"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "GRATE",
+            "predicate": "location",
+            "value": "LOCAL-GLOBALS",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-GRATE"
+            ]
+          },
+          {
+            "subject": "GRATE",
+            "predicate": "flag_set",
+            "value": "DOORBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-GRATE"
+            ]
+          },
+          {
+            "subject": "GRATE",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-GRATE"
+            ]
+          },
+          {
+            "subject": "GRATE",
+            "predicate": "flag_set",
+            "value": "INVISIBLE",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-GRATE"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-GRATE-OPEN-CLOSE",
+            "verbs": [
+              "OPEN",
+              "CLOSE"
+            ],
+            "direct_object": "GRATE",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "GRATE-FUNCTION-OPEN-1",
+            "verbs": [
+              "OPEN"
+            ],
+            "direct_object": "GRATE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? OPEN> <EQUAL? ,PRSI ,KEYS>>"
+            },
+            "handler": "GRATE-FUNCTION",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-GRATE-FUNCTION"
+            ],
+            "indirect_object": "KEYS"
+          },
+          {
+            "id": "GRATE-FUNCTION-LOCK-2",
+            "verbs": [
+              "LOCK"
+            ],
+            "direct_object": "GRATE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? LOCK>"
+            },
+            "handler": "GRATE-FUNCTION",
+            "output_text": [
+              "The grate is locked.",
+              "You can't lock it from this side."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<EQUAL? ,HERE ,GRATING-ROOM>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_variable",
+                    "target": "GRUNLOCK",
+                    "value": false,
+                    "source_expression": "<SETG GRUNLOCK <>>"
+                  }
+                ],
+                "output_text": [
+                  "The grate is locked."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<EQUAL? ,HERE ,GRATING-CLEARING>"
+                },
+                "effects": [],
+                "output_text": [
+                  "You can't lock it from this side."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-GRATE-FUNCTION"
+            ]
+          },
+          {
+            "id": "GRATE-FUNCTION-UNLOCK-3",
+            "verbs": [
+              "UNLOCK"
+            ],
+            "direct_object": "GRATE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? UNLOCK> <EQUAL? ,PRSO ,GRATE>>"
+            },
+            "handler": "GRATE-FUNCTION",
+            "output_text": [
+              "The grate is unlocked.",
+              "You can't reach the lock from here.",
+              "Can you unlock a grating with a ",
+              "?"
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <EQUAL? ,HERE ,GRATING-ROOM> <EQUAL? ,PRSI ,KEYS>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_variable",
+                    "target": "GRUNLOCK",
+                    "value": true,
+                    "source_expression": "<SETG GRUNLOCK T>"
+                  }
+                ],
+                "output_text": [
+                  "The grate is unlocked."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND <EQUAL? ,HERE ,GRATING-CLEARING> <EQUAL? ,PRSI ,KEYS>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "You can't reach the lock from here."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <AND <EQUAL? ,HERE ,GRATING-ROOM> <EQUAL? ,PRSI ,KEYS>> <AND <EQUAL? ,HERE ,GRATING-CLEARING> <EQUAL? ,PRSI ,KEYS>>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "Can you unlock a grating with a ",
+                  "?"
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-GRATE-FUNCTION"
+            ]
+          },
+          {
+            "id": "GRATE-FUNCTION-PICK-4",
+            "verbs": [
+              "PICK"
+            ],
+            "direct_object": "GRATE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? PICK>"
+            },
+            "handler": "GRATE-FUNCTION",
+            "output_text": [
+              "You can't pick the lock."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-GRATE-FUNCTION"
+            ]
+          },
+          {
+            "id": "GRATE-FUNCTION-OPEN-CLOSE-5",
+            "verbs": [
+              "OPEN",
+              "CLOSE"
+            ],
+            "direct_object": "GRATE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? OPEN CLOSE>"
+            },
+            "handler": "GRATE-FUNCTION",
+            "output_text": [
+              "The grating opens.",
+              "The grating opens to reveal trees above you.",
+              "The grating is closed.",
+              "A pile of leaves falls onto your head and to the ground.",
+              "The grating is locked."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND ,GRUNLOCK <FSET? ,GRATE ,OPENBIT> <AND <NOT <EQUAL? ,HERE ,CLEARING>> <NOT ,GRATE-REVEALED>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_variable",
+                    "target": "GRATE-REVEALED",
+                    "value": true,
+                    "source_expression": "<SETG GRATE-REVEALED T>"
+                  },
+                  {
+                    "operation": "move_object",
+                    "target": "LEAVES",
+                    "destination": "HERE",
+                    "source_expression": "<MOVE ,LEAVES ,HERE>"
+                  },
+                  {
+                    "operation": "set_flag",
+                    "target": "GRATING-ROOM",
+                    "flag": "ONBIT",
+                    "source_expression": "<FSET ,GRATING-ROOM ,ONBIT>"
+                  }
+                ],
+                "output_text": [
+                  "A pile of leaves falls onto your head and to the ground."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND ,GRUNLOCK <FSET? ,GRATE ,OPENBIT> <NOT <OR <AND <NOT <EQUAL? ,HERE ,CLEARING>> <NOT ,GRATE-REVEALED>>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "set_flag",
+                    "target": "GRATING-ROOM",
+                    "flag": "ONBIT",
+                    "source_expression": "<FSET ,GRATING-ROOM ,ONBIT>"
+                  }
+                ],
+                "output_text": []
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<AND ,GRUNLOCK <NOT <OR <FSET? ,GRATE ,OPENBIT>>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "clear_flag",
+                    "target": "GRATING-ROOM",
+                    "flag": "ONBIT",
+                    "source_expression": "<FCLEAR ,GRATING-ROOM ,ONBIT>"
+                  }
+                ],
+                "output_text": []
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR ,GRUNLOCK>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "The grating is locked."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-GRATE-FUNCTION"
+            ]
+          },
+          {
+            "id": "GRATE-FUNCTION-PUT-6",
+            "verbs": [
+              "PUT"
+            ],
+            "direct_object": "GRATE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<AND <VERB? PUT> <EQUAL? ,PRSI ,GRATE>>"
+            },
+            "handler": "GRATE-FUNCTION",
+            "output_text": [
+              "It won't fit through the grating.",
+              "The ",
+              " goes through the grating into the darkness below."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<G? <GETP ,PRSO ,P?SIZE> 20>"
+                },
+                "effects": [],
+                "output_text": [
+                  "It won't fit through the grating."
+                ]
+              },
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <G? <GETP ,PRSO ,P?SIZE> 20>>>"
+                },
+                "effects": [
+                  {
+                    "operation": "move_object",
+                    "target": "PRSO",
+                    "destination": "GRATING-ROOM",
+                    "source_expression": "<MOVE ,PRSO ,GRATING-ROOM>"
+                  }
+                ],
+                "output_text": [
+                  "The ",
+                  " goes through the grating into the darkness below."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-GRATE-FUNCTION"
+            ],
+            "indirect_object": "GRATE"
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-GRATE"
+        ]
+      }
+    ],
+    "dependencies": [
+      {
+        "id": "KEYS",
+        "kind": "object",
+        "description": "skeleton key",
+        "initial_location": "MAZE-5",
+        "source_flags": [
+          "TAKEBIT",
+          "TOOLBIT"
+        ],
+        "reason": "Referenced as an indirect object by GRATE-FUNCTION-OPEN-1.",
+        "source_refs": [
+          "SRC-OBJECT-KEYS"
+        ]
+      },
+      {
+        "id": "GRATING-EXIT",
+        "kind": "routine",
+        "description": null,
+        "initial_location": null,
+        "source_flags": [],
+        "reason": "Controls EXIT-DOWN.",
+        "source_refs": [
+          "SRC-ROUTINE-GRATING-EXIT"
+        ]
+      }
+    ],
+    "state_variables": [
+      {
+        "id": "LEAVES.location",
+        "kind": "object_location",
+        "value_type": "object_id",
+        "initial_value": "GRATING-CLEARING",
+        "source_expression": "<MOVE ,LEAVES ,HERE>",
+        "source_refs": [
+          "SRC-OBJECT-LEAVES"
+        ]
+      },
+      {
+        "id": "GRATING-ROOM.ONBIT",
+        "kind": "object_flag",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<FCLEAR ,GRATING-ROOM ,ONBIT>",
+        "source_refs": []
+      },
+      {
+        "id": "GRATE-REVEALED",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL GRATE-REVEALED <>>",
+        "source_refs": [
+          "SRC-GLOBAL-GRATE-REVEALED"
+        ]
+      },
+      {
+        "id": "GRUNLOCK",
+        "kind": "global",
+        "value_type": "boolean",
+        "initial_value": false,
+        "source_expression": "<GLOBAL GRUNLOCK <>>",
+        "source_refs": [
+          "SRC-GLOBAL-GRUNLOCK"
+        ]
+      }
+    ],
+    "states": [
+      {
+        "id": "LOOK-STATE-1",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<FSET? ,GRATE ,OPENBIT>"
+        },
+        "facts": [
+          {
+            "subject": "GRATING-CLEARING",
+            "predicate": "source_description",
+            "value": "You are in a clearing, with a forest surrounding you on all sides. A\npath leads south.",
+            "basis": "explicit_text",
+            "source_text": "You are in a clearing, with a forest surrounding you on all sides. A\npath leads south.",
+            "source_refs": [
+              "SRC-ROOM-GRATING-CLEARING",
+              "SRC-ROUTINE-CLEARING-FCN"
+            ]
+          },
+          {
+            "subject": "GRATING-CLEARING",
+            "predicate": "source_description",
+            "value": "There is an open grating, descending into darkness.",
+            "basis": "explicit_text",
+            "source_text": "There is an open grating, descending into darkness.",
+            "source_refs": [
+              "SRC-ROOM-GRATING-CLEARING",
+              "SRC-ROUTINE-CLEARING-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are in a clearing, with a forest surrounding you on all sides. A\npath leads south.",
+          "There is an open grating, descending into darkness."
+        ],
+        "source_refs": [
+          "SRC-ROOM-GRATING-CLEARING",
+          "SRC-ROUTINE-CLEARING-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-2",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": ",GRATE-REVEALED"
+        },
+        "facts": [
+          {
+            "subject": "GRATING-CLEARING",
+            "predicate": "source_description",
+            "value": "You are in a clearing, with a forest surrounding you on all sides. A\npath leads south.",
+            "basis": "explicit_text",
+            "source_text": "You are in a clearing, with a forest surrounding you on all sides. A\npath leads south.",
+            "source_refs": [
+              "SRC-ROOM-GRATING-CLEARING",
+              "SRC-ROUTINE-CLEARING-FCN"
+            ]
+          },
+          {
+            "subject": "GRATING-CLEARING",
+            "predicate": "source_description",
+            "value": "There is a grating securely fastened into the ground.",
+            "basis": "explicit_text",
+            "source_text": "There is a grating securely fastened into the ground.",
+            "source_refs": [
+              "SRC-ROOM-GRATING-CLEARING",
+              "SRC-ROUTINE-CLEARING-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are in a clearing, with a forest surrounding you on all sides. A\npath leads south.",
+          "There is a grating securely fastened into the ground."
+        ],
+        "source_refs": [
+          "SRC-ROOM-GRATING-CLEARING",
+          "SRC-ROUTINE-CLEARING-FCN"
+        ]
+      },
+      {
+        "id": "LOOK-STATE-3",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<NOT <OR <FSET? ,GRATE ,OPENBIT> ,GRATE-REVEALED>>"
+        },
+        "facts": [
+          {
+            "subject": "GRATING-CLEARING",
+            "predicate": "source_description",
+            "value": "You are in a clearing, with a forest surrounding you on all sides. A\npath leads south.",
+            "basis": "explicit_text",
+            "source_text": "You are in a clearing, with a forest surrounding you on all sides. A\npath leads south.",
+            "source_refs": [
+              "SRC-ROOM-GRATING-CLEARING",
+              "SRC-ROUTINE-CLEARING-FCN"
+            ]
+          }
+        ],
+        "entry_text": [
+          "You are in a clearing, with a forest surrounding you on all sides. A\npath leads south."
+        ],
+        "source_refs": [
+          "SRC-ROOM-GRATING-CLEARING",
+          "SRC-ROUTINE-CLEARING-FCN"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-4",
+        "stable": true,
+        "condition": {
+          "op": "source_expression",
+          "expression": "<AFTER <REMOVE-CAREFULLY ,PRSO>>"
+        },
+        "facts": [
+          {
+            "subject": "GRATING-CLEARING",
+            "predicate": "source_text",
+            "value": "The leaves burn.",
+            "basis": "explicit_text",
+            "source_text": "The leaves burn.",
+            "source_refs": [
+              "SRC-ROUTINE-LEAF-PILE"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The leaves burn."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-LEAF-PILE"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-5",
+        "stable": true,
+        "condition": {
+          "op": "eq",
+          "left": {
+            "state_variable": "GRUNLOCK"
+          },
+          "right": {
+            "value": false
+          }
+        },
+        "facts": [
+          {
+            "subject": "GRATING-CLEARING",
+            "predicate": "source_text",
+            "value": "The grate is locked.",
+            "basis": "explicit_text",
+            "source_text": "The grate is locked.",
+            "source_refs": [
+              "SRC-ROUTINE-GRATE-FUNCTION"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The grate is locked."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-GRATE-FUNCTION"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-6",
+        "stable": true,
+        "condition": {
+          "op": "eq",
+          "left": {
+            "state_variable": "GRUNLOCK"
+          },
+          "right": {
+            "value": true
+          }
+        },
+        "facts": [
+          {
+            "subject": "GRATING-CLEARING",
+            "predicate": "source_text",
+            "value": "The grate is unlocked.",
+            "basis": "explicit_text",
+            "source_text": "The grate is unlocked.",
+            "source_refs": [
+              "SRC-ROUTINE-GRATE-FUNCTION"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The grate is unlocked."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-GRATE-FUNCTION"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-7",
+        "stable": true,
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "left": {
+                "state_variable": "GRATE-REVEALED"
+              },
+              "right": {
+                "value": true
+              }
+            },
+            {
+              "op": "located_in",
+              "object": "LEAVES",
+              "location": "HERE"
+            },
+            {
+              "op": "flag_set",
+              "object": "GRATING-ROOM",
+              "flag": "ONBIT"
+            }
+          ]
+        },
+        "facts": [
+          {
+            "subject": "GRATING-CLEARING",
+            "predicate": "source_text",
+            "value": "A pile of leaves falls onto your head and to the ground.",
+            "basis": "explicit_text",
+            "source_text": "A pile of leaves falls onto your head and to the ground.",
+            "source_refs": [
+              "SRC-ROUTINE-GRATE-FUNCTION"
+            ]
+          }
+        ],
+        "entry_text": [
+          "A pile of leaves falls onto your head and to the ground."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-GRATE-FUNCTION"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-8",
+        "stable": true,
+        "condition": {
+          "op": "flag_set",
+          "object": "GRATING-ROOM",
+          "flag": "ONBIT"
+        },
+        "facts": [],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-GRATE-FUNCTION"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-9",
+        "stable": true,
+        "condition": {
+          "op": "flag_clear",
+          "object": "GRATING-ROOM",
+          "flag": "ONBIT"
+        },
+        "facts": [],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-GRATE-FUNCTION"
+        ]
+      },
+      {
+        "id": "ACTION-STATE-10",
+        "stable": true,
+        "condition": {
+          "op": "located_in",
+          "object": "PRSO",
+          "location": "GRATING-ROOM"
+        },
+        "facts": [
+          {
+            "subject": "GRATING-CLEARING",
+            "predicate": "source_text",
+            "value": "The ",
+            "basis": "explicit_text",
+            "source_text": "The ",
+            "source_refs": [
+              "SRC-ROUTINE-GRATE-FUNCTION"
+            ]
+          },
+          {
+            "subject": "GRATING-CLEARING",
+            "predicate": "source_text",
+            "value": " goes through the grating into the darkness below.",
+            "basis": "explicit_text",
+            "source_text": " goes through the grating into the darkness below.",
+            "source_refs": [
+              "SRC-ROUTINE-GRATE-FUNCTION"
+            ]
+          }
+        ],
+        "entry_text": [
+          "The ",
+          " goes through the grating into the darkness below."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-GRATE-FUNCTION"
+        ]
+      }
+    ],
+    "transitions": [
+      {
+        "id": "TRANSITION-1-LEAF-PILE-BURN-2",
+        "trigger": {
+          "type": "action",
+          "verb": "BURN",
+          "direct_object": "LEAVES",
+          "routine": "LEAF-PILE"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? BURN> <IN? ,PRSO ,HERE>>"
+        },
+        "to_state": "ACTION-STATE-4",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The leaves burn."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-LEAF-PILE"
+        ]
+      },
+      {
+        "id": "TRANSITION-2-LEAF-PILE-BURN-2",
+        "trigger": {
+          "type": "action",
+          "verb": "BURN",
+          "direct_object": "LEAVES",
+          "routine": "LEAF-PILE"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? BURN> <NOT <OR <IN? ,PRSO ,HERE>>>>"
+        },
+        "to_state": null,
+        "terminal": true,
+        "effects": [
+          {
+            "operation": "remove_object",
+            "target": "PRSO",
+            "source_expression": "<REMOVE-CAREFULLY ,PRSO>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The leaves burn, and so do you."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-LEAF-PILE"
+        ]
+      },
+      {
+        "id": "TRANSITION-3-WHITE-HOUSE-F-THROUGH-OPEN-4",
+        "trigger": {
+          "type": "action",
+          "verb": "THROUGH",
+          "direct_object": "WHITE-HOUSE",
+          "routine": "WHITE-HOUSE-F"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? THROUGH OPEN> <EQUAL? ,HERE ,EAST-OF-HOUSE> <NOT <OR <FSET? ,KITCHEN-WINDOW ,OPENBIT>>>>"
+        },
+        "to_state": null,
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_parser_referent",
+            "target": "KITCHEN-WINDOW",
+            "source_expression": "<THIS-IS-IT ,KITCHEN-WINDOW>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The window is closed."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-WHITE-HOUSE-F"
+        ]
+      },
+      {
+        "id": "TRANSITION-4-GRATE-FUNCTION-LOCK-2",
+        "trigger": {
+          "type": "action",
+          "verb": "LOCK",
+          "direct_object": "GRATE",
+          "routine": "GRATE-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? LOCK> <EQUAL? ,HERE ,GRATING-ROOM>>"
+        },
+        "to_state": "ACTION-STATE-5",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_variable",
+            "target": "GRUNLOCK",
+            "value": false,
+            "source_expression": "<SETG GRUNLOCK <>>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The grate is locked."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-GRATE-FUNCTION"
+        ]
+      },
+      {
+        "id": "TRANSITION-5-GRATE-FUNCTION-UNLOCK-3",
+        "trigger": {
+          "type": "action",
+          "verb": "UNLOCK",
+          "direct_object": "GRATE",
+          "routine": "GRATE-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? UNLOCK> <EQUAL? ,PRSO ,GRATE>> <AND <EQUAL? ,HERE ,GRATING-ROOM> <EQUAL? ,PRSI ,KEYS>>>"
+        },
+        "to_state": "ACTION-STATE-6",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_variable",
+            "target": "GRUNLOCK",
+            "value": true,
+            "source_expression": "<SETG GRUNLOCK T>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The grate is unlocked."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-GRATE-FUNCTION"
+        ]
+      },
+      {
+        "id": "TRANSITION-6-GRATE-FUNCTION-OPEN-CLOSE-5",
+        "trigger": {
+          "type": "action",
+          "verb": "OPEN",
+          "direct_object": "GRATE",
+          "routine": "GRATE-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? OPEN CLOSE> ,GRUNLOCK <FSET? ,GRATE ,OPENBIT> <AND <NOT <EQUAL? ,HERE ,CLEARING>> <NOT ,GRATE-REVEALED>>>"
+        },
+        "to_state": "ACTION-STATE-7",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_variable",
+            "target": "GRATE-REVEALED",
+            "value": true,
+            "source_expression": "<SETG GRATE-REVEALED T>"
+          },
+          {
+            "operation": "move_object",
+            "target": "LEAVES",
+            "destination": "HERE",
+            "source_expression": "<MOVE ,LEAVES ,HERE>"
+          },
+          {
+            "operation": "set_flag",
+            "target": "GRATING-ROOM",
+            "flag": "ONBIT",
+            "source_expression": "<FSET ,GRATING-ROOM ,ONBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "A pile of leaves falls onto your head and to the ground."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-GRATE-FUNCTION"
+        ]
+      },
+      {
+        "id": "TRANSITION-7-GRATE-FUNCTION-OPEN-CLOSE-5",
+        "trigger": {
+          "type": "action",
+          "verb": "OPEN",
+          "direct_object": "GRATE",
+          "routine": "GRATE-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? OPEN CLOSE> ,GRUNLOCK <FSET? ,GRATE ,OPENBIT> <NOT <OR <AND <NOT <EQUAL? ,HERE ,CLEARING>> <NOT ,GRATE-REVEALED>>>>>"
+        },
+        "to_state": "ACTION-STATE-8",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "set_flag",
+            "target": "GRATING-ROOM",
+            "flag": "ONBIT",
+            "source_expression": "<FSET ,GRATING-ROOM ,ONBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-GRATE-FUNCTION"
+        ]
+      },
+      {
+        "id": "TRANSITION-8-GRATE-FUNCTION-OPEN-CLOSE-5",
+        "trigger": {
+          "type": "action",
+          "verb": "OPEN",
+          "direct_object": "GRATE",
+          "routine": "GRATE-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <VERB? OPEN CLOSE> ,GRUNLOCK <NOT <OR <FSET? ,GRATE ,OPENBIT>>>>"
+        },
+        "to_state": "ACTION-STATE-9",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "clear_flag",
+            "target": "GRATING-ROOM",
+            "flag": "ONBIT",
+            "source_expression": "<FCLEAR ,GRATING-ROOM ,ONBIT>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [],
+        "source_refs": [
+          "SRC-ROUTINE-GRATE-FUNCTION"
+        ]
+      },
+      {
+        "id": "TRANSITION-9-GRATE-FUNCTION-PUT-6",
+        "trigger": {
+          "type": "action",
+          "verb": "PUT",
+          "direct_object": "GRATE",
+          "indirect_object": "GRATE",
+          "routine": "GRATE-FUNCTION"
+        },
+        "from": {
+          "op": "source_expression",
+          "expression": "<AND <AND <VERB? PUT> <EQUAL? ,PRSI ,GRATE>> <NOT <OR <G? <GETP ,PRSO ,P?SIZE> 20>>>>"
+        },
+        "to_state": "ACTION-STATE-10",
+        "terminal": false,
+        "effects": [
+          {
+            "operation": "move_object",
+            "target": "PRSO",
+            "destination": "GRATING-ROOM",
+            "source_expression": "<MOVE ,PRSO ,GRATING-ROOM>"
+          }
+        ],
+        "conditional_effects": [],
+        "output_text": [
+          "The ",
+          " goes through the grating into the darkness below."
+        ],
+        "source_refs": [
+          "SRC-ROUTINE-GRATE-FUNCTION"
+        ]
+      }
+    ],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values.",
+      "ACTION-STATE conditions describe source mutations and may overlap; arbitrary ZIL was not executed."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-GLOBAL-GRATE-REVEALED",
+        "file": "1actions.zil",
+        "line_start": 771,
+        "line_end": 771,
+        "subject": "GRATE-REVEALED"
+      },
+      {
+        "id": "SRC-GLOBAL-GRUNLOCK",
+        "file": "1actions.zil",
+        "line_start": 772,
+        "line_end": 772,
+        "subject": "GRUNLOCK"
+      },
+      {
+        "id": "SRC-OBJECT-GRATE",
+        "file": "1dungeon.zil",
+        "line_start": 474,
+        "line_end": 479,
+        "subject": "GRATE"
+      },
+      {
+        "id": "SRC-OBJECT-KEYS",
+        "file": "1dungeon.zil",
+        "line_start": 841,
+        "line_end": 847,
+        "subject": "KEYS"
+      },
+      {
+        "id": "SRC-OBJECT-LEAVES",
+        "file": "1dungeon.zil",
+        "line_start": 696,
+        "line_end": 703,
+        "subject": "LEAVES"
+      },
+      {
+        "id": "SRC-OBJECT-WHITE-HOUSE",
+        "file": "1dungeon.zil",
+        "line_start": 48,
+        "line_end": 54,
+        "subject": "WHITE-HOUSE"
+      },
+      {
+        "id": "SRC-ROOM-GRATING-CLEARING",
+        "file": "1dungeon.zil",
+        "line_start": 1388,
+        "line_end": 1398,
+        "subject": "GRATING-CLEARING"
+      },
+      {
+        "id": "SRC-ROUTINE-CLEARING-FCN",
+        "file": "1actions.zil",
+        "line_start": 815,
+        "line_end": 831,
+        "subject": "CLEARING-FCN"
+      },
+      {
+        "id": "SRC-ROUTINE-GRATE-FUNCTION",
+        "file": "1actions.zil",
+        "line_start": 850,
+        "line_end": 896,
+        "subject": "GRATE-FUNCTION"
+      },
+      {
+        "id": "SRC-ROUTINE-GRATING-EXIT",
+        "file": "1dungeon.zil",
+        "line_start": 1400,
+        "line_end": 1408,
+        "subject": "GRATING-EXIT"
+      },
+      {
+        "id": "SRC-ROUTINE-LEAF-PILE",
+        "file": "1actions.zil",
+        "line_start": 786,
+        "line_end": 813,
+        "subject": "LEAF-PILE"
+      },
+      {
+        "id": "SRC-ROUTINE-WHITE-HOUSE-F",
+        "file": "1actions.zil",
+        "line_start": 92,
+        "line_end": 127,
+        "subject": "WHITE-HOUSE-F"
+      }
+    ]
+  }
+}

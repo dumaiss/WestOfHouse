@@ -1,0 +1,471 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "NORTH-TEMPLE",
+    "title": "Temple",
+    "descriptions": [
+      {
+        "id": "LDESC",
+        "trigger": "look",
+        "condition": {
+          "op": "true"
+        },
+        "text": [
+          "This is the north end of a large temple. On the east wall is an\nancient inscription, probably a prayer in a long-forgotten language.\nBelow the prayer is a staircase leading down. The west wall is solid\ngranite. The exit to the north end of the room is through huge\nmarble pillars."
+        ],
+        "source_refs": [
+          "SRC-ROOM-NORTH-TEMPLE"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT",
+      "ONBIT",
+      "SACREDBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-NORTH-TEMPLE"
+        ]
+      },
+      {
+        "id": "EXIT-DOWN",
+        "directions": [
+          "down"
+        ],
+        "destination": "EGYPT-ROOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-NORTH-TEMPLE"
+        ]
+      },
+      {
+        "id": "EXIT-EAST",
+        "directions": [
+          "east"
+        ],
+        "destination": "EGYPT-ROOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-NORTH-TEMPLE"
+        ]
+      },
+      {
+        "id": "EXIT-NORTH",
+        "directions": [
+          "north"
+        ],
+        "destination": "TORCH-ROOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-NORTH-TEMPLE"
+        ]
+      },
+      {
+        "id": "EXIT-OUT",
+        "directions": [
+          "out"
+        ],
+        "destination": "TORCH-ROOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-NORTH-TEMPLE"
+        ]
+      },
+      {
+        "id": "EXIT-UP",
+        "directions": [
+          "up"
+        ],
+        "destination": "TORCH-ROOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-NORTH-TEMPLE"
+        ]
+      },
+      {
+        "id": "EXIT-SOUTH",
+        "directions": [
+          "south"
+        ],
+        "destination": "SOUTH-TEMPLE",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-NORTH-TEMPLE"
+        ]
+      }
+    ],
+    "objects": [
+      {
+        "id": "BELL",
+        "kind": "object",
+        "description": "brass bell",
+        "location": "NORTH-TEMPLE",
+        "synonyms": [
+          "BELL"
+        ],
+        "adjectives": [
+          "SMALL",
+          "BRASS"
+        ],
+        "source_flags": [
+          "TAKEBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "BELL",
+            "predicate": "location",
+            "value": "NORTH-TEMPLE",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-BELL"
+            ]
+          },
+          {
+            "subject": "BELL",
+            "predicate": "flag_set",
+            "value": "TAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-BELL"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-BELL-TAKE",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "BELL",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "BELL-F-RING-1",
+            "verbs": [
+              "RING"
+            ],
+            "direct_object": "BELL",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? RING>"
+            },
+            "handler": "BELL-F",
+            "output_text": [
+              "Ding, dong."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <AND <EQUAL? ,HERE ,LLD-ROOM> <NOT ,LLD-FLAG>>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "Ding, dong."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-BELL-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-BELL"
+        ]
+      },
+      {
+        "id": "PRAYER",
+        "kind": "object",
+        "description": "prayer",
+        "location": "NORTH-TEMPLE",
+        "synonyms": [
+          "PRAYER",
+          "INSCRIPTION"
+        ],
+        "adjectives": [
+          "ANCIENT",
+          "OLD"
+        ],
+        "source_flags": [
+          "READBIT",
+          "SACREDBIT",
+          "NDESCBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "PRAYER",
+            "predicate": "location",
+            "value": "NORTH-TEMPLE",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-PRAYER"
+            ]
+          },
+          {
+            "subject": "PRAYER",
+            "predicate": "flag_set",
+            "value": "READBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-PRAYER"
+            ]
+          },
+          {
+            "subject": "PRAYER",
+            "predicate": "flag_set",
+            "value": "SACREDBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-PRAYER"
+            ]
+          },
+          {
+            "subject": "PRAYER",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-PRAYER"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-PRAYER-READ",
+            "verbs": [
+              "READ"
+            ],
+            "direct_object": "PRAYER",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-PRAYER"
+        ]
+      },
+      {
+        "id": "STAIRS",
+        "kind": "local_global",
+        "description": "stairs",
+        "location": "LOCAL-GLOBALS",
+        "synonyms": [
+          "STAIRS",
+          "STEPS",
+          "STAIRCASE",
+          "STAIRWAY"
+        ],
+        "adjectives": [
+          "STONE",
+          "DARK",
+          "MARBLE",
+          "FORBIDDING",
+          "STEEP"
+        ],
+        "source_flags": [
+          "NDESCBIT",
+          "CLIMBBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "STAIRS",
+            "predicate": "location",
+            "value": "LOCAL-GLOBALS",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          },
+          {
+            "subject": "STAIRS",
+            "predicate": "flag_set",
+            "value": "NDESCBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          },
+          {
+            "subject": "STAIRS",
+            "predicate": "flag_set",
+            "value": "CLIMBBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-STAIRS"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-STAIRS-CLIMB",
+            "verbs": [
+              "CLIMB"
+            ],
+            "direct_object": "STAIRS",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "STAIRS-F-THROUGH-1",
+            "verbs": [
+              "THROUGH"
+            ],
+            "direct_object": "STAIRS",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? THROUGH>"
+            },
+            "handler": "STAIRS-F",
+            "output_text": [
+              "You should say whether you want to go up or down."
+            ],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-STAIRS-F"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-STAIRS"
+        ]
+      }
+    ],
+    "dependencies": [],
+    "state_variables": [],
+    "states": [
+      {
+        "id": "INITIAL",
+        "stable": true,
+        "condition": {
+          "op": "true"
+        },
+        "facts": [
+          {
+            "subject": "NORTH-TEMPLE",
+            "predicate": "source_description",
+            "value": "This is the north end of a large temple. On the east wall is an\nancient inscription, probably a prayer in a long-forgotten language.\nBelow the prayer is a staircase leading down. The west wall is solid\ngranite. The exit to the north end of the room is through huge\nmarble pillars.",
+            "basis": "explicit_text",
+            "source_text": "This is the north end of a large temple. On the east wall is an\nancient inscription, probably a prayer in a long-forgotten language.\nBelow the prayer is a staircase leading down. The west wall is solid\ngranite. The exit to the north end of the room is through huge\nmarble pillars.",
+            "source_refs": [
+              "SRC-ROOM-NORTH-TEMPLE"
+            ]
+          }
+        ],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROOM-NORTH-TEMPLE"
+        ]
+      }
+    ],
+    "transitions": [],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-OBJECT-BELL",
+        "file": "1dungeon.zil",
+        "line_start": 164,
+        "line_end": 170,
+        "subject": "BELL"
+      },
+      {
+        "id": "SRC-OBJECT-PRAYER",
+        "file": "1dungeon.zil",
+        "line_start": 747,
+        "line_end": 758,
+        "subject": "PRAYER"
+      },
+      {
+        "id": "SRC-OBJECT-STAIRS",
+        "file": "gglobals.zil",
+        "line_start": 102,
+        "line_end": 108,
+        "subject": "STAIRS"
+      },
+      {
+        "id": "SRC-ROOM-NORTH-TEMPLE",
+        "file": "1dungeon.zil",
+        "line_start": 2098,
+        "line_end": 2114,
+        "subject": "NORTH-TEMPLE"
+      },
+      {
+        "id": "SRC-ROUTINE-BELL-F",
+        "file": "1actions.zil",
+        "line_start": 343,
+        "line_end": 349,
+        "subject": "BELL-F"
+      },
+      {
+        "id": "SRC-ROUTINE-STAIRS-F",
+        "file": "gglobals.zil",
+        "line_start": 110,
+        "line_end": 113,
+        "subject": "STAIRS-F"
+      }
+    ]
+  }
+}

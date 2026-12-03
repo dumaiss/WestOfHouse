@@ -1,0 +1,129 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "MINE-4",
+    "title": "Coal Mine",
+    "descriptions": [
+      {
+        "id": "LDESC",
+        "trigger": "look",
+        "condition": {
+          "op": "true"
+        },
+        "text": [
+          "This is a nondescript part of a coal mine."
+        ],
+        "source_refs": [
+          "SRC-ROOM-MINE-4"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-MINE-4"
+        ]
+      },
+      {
+        "id": "EXIT-NORTH",
+        "directions": [
+          "north"
+        ],
+        "destination": "MINE-3",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-MINE-4"
+        ]
+      },
+      {
+        "id": "EXIT-WEST",
+        "directions": [
+          "west"
+        ],
+        "destination": "MINE-4",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-MINE-4"
+        ]
+      },
+      {
+        "id": "EXIT-DOWN",
+        "directions": [
+          "down"
+        ],
+        "destination": "LADDER-TOP",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-MINE-4"
+        ]
+      }
+    ],
+    "objects": [],
+    "dependencies": [],
+    "state_variables": [],
+    "states": [
+      {
+        "id": "INITIAL",
+        "stable": true,
+        "condition": {
+          "op": "true"
+        },
+        "facts": [
+          {
+            "subject": "MINE-4",
+            "predicate": "source_description",
+            "value": "This is a nondescript part of a coal mine.",
+            "basis": "explicit_text",
+            "source_text": "This is a nondescript part of a coal mine.",
+            "source_refs": [
+              "SRC-ROOM-MINE-4"
+            ]
+          }
+        ],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROOM-MINE-4"
+        ]
+      }
+    ],
+    "transitions": [],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-ROOM-MINE-4",
+        "file": "1dungeon.zil",
+        "line_start": 2592,
+        "line_end": 2599,
+        "subject": "MINE-4"
+      }
+    ]
+  }
+}

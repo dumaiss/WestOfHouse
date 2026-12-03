@@ -1,0 +1,177 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "DEAD-END-5",
+    "title": "Dead End",
+    "descriptions": [
+      {
+        "id": "LDESC",
+        "trigger": "look",
+        "condition": {
+          "op": "true"
+        },
+        "text": [
+          "You have come to a dead end in the mine."
+        ],
+        "source_refs": [
+          "SRC-ROOM-DEAD-END-5"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-DEAD-END-5"
+        ]
+      },
+      {
+        "id": "EXIT-NORTH",
+        "directions": [
+          "north"
+        ],
+        "destination": "LADDER-BOTTOM",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-DEAD-END-5"
+        ]
+      }
+    ],
+    "objects": [
+      {
+        "id": "COAL",
+        "kind": "object",
+        "description": "small pile of coal",
+        "location": "DEAD-END-5",
+        "synonyms": [
+          "COAL",
+          "PILE",
+          "HEAP"
+        ],
+        "adjectives": [
+          "SMALL"
+        ],
+        "source_flags": [
+          "TAKEBIT",
+          "BURNBIT"
+        ],
+        "source_properties": {
+          "SIZE": 20
+        },
+        "initial_facts": [
+          {
+            "subject": "COAL",
+            "predicate": "location",
+            "value": "DEAD-END-5",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-COAL"
+            ]
+          },
+          {
+            "subject": "COAL",
+            "predicate": "flag_set",
+            "value": "TAKEBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-COAL"
+            ]
+          },
+          {
+            "subject": "COAL",
+            "predicate": "flag_set",
+            "value": "BURNBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-COAL"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-COAL-TAKE",
+            "verbs": [
+              "TAKE"
+            ],
+            "direct_object": "COAL",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-COAL"
+        ]
+      }
+    ],
+    "dependencies": [],
+    "state_variables": [],
+    "states": [
+      {
+        "id": "INITIAL",
+        "stable": true,
+        "condition": {
+          "op": "true"
+        },
+        "facts": [
+          {
+            "subject": "DEAD-END-5",
+            "predicate": "source_description",
+            "value": "You have come to a dead end in the mine.",
+            "basis": "explicit_text",
+            "source_text": "You have come to a dead end in the mine.",
+            "source_refs": [
+              "SRC-ROOM-DEAD-END-5"
+            ]
+          }
+        ],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROOM-DEAD-END-5"
+        ]
+      }
+    ],
+    "transitions": [],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-OBJECT-COAL",
+        "file": "1dungeon.zil",
+        "line_start": 856,
+        "line_end": 862,
+        "subject": "COAL"
+      },
+      {
+        "id": "SRC-ROOM-DEAD-END-5",
+        "file": "1dungeon.zil",
+        "line_start": 2514,
+        "line_end": 2519,
+        "subject": "DEAD-END-5"
+      }
+    ]
+  }
+}

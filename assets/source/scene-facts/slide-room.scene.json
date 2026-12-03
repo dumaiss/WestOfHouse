@@ -1,0 +1,257 @@
+{
+  "schema": "scene_facts_v1",
+  "scene": {
+    "id": "SLIDE-ROOM",
+    "title": "Slide Room",
+    "descriptions": [
+      {
+        "id": "LDESC",
+        "trigger": "look",
+        "condition": {
+          "op": "true"
+        },
+        "text": [
+          "This is a small chamber, which appears to have been part of a\ncoal mine. On the south wall of the chamber the letters \"Granite\nWall\" are etched in the rock. To the east is a long passage, and\nthere is a steep metal slide twisting downward. To the north is\na small opening."
+        ],
+        "source_refs": [
+          "SRC-ROOM-SLIDE-ROOM"
+        ]
+      }
+    ],
+    "source_flags": [
+      "RLANDBIT"
+    ],
+    "exits": [
+      {
+        "id": "EXIT-IN",
+        "directions": [
+          "in"
+        ],
+        "destination": null,
+        "condition": {
+          "op": "source_expression",
+          "expression": "(IN ROOMS)"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-SLIDE-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-EAST",
+        "directions": [
+          "east"
+        ],
+        "destination": "COLD-PASSAGE",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-SLIDE-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-NORTH",
+        "directions": [
+          "north"
+        ],
+        "destination": "MINE-ENTRANCE",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-SLIDE-ROOM"
+        ]
+      },
+      {
+        "id": "EXIT-DOWN",
+        "directions": [
+          "down"
+        ],
+        "destination": "CELLAR",
+        "condition": {
+          "op": "true"
+        },
+        "blocked_text": [],
+        "effects": [],
+        "source_refs": [
+          "SRC-ROOM-SLIDE-ROOM"
+        ]
+      }
+    ],
+    "objects": [
+      {
+        "id": "SLIDE",
+        "kind": "local_global",
+        "description": "chute",
+        "location": "LOCAL-GLOBALS",
+        "synonyms": [
+          "CHUTE",
+          "RAMP",
+          "SLIDE"
+        ],
+        "adjectives": [
+          "STEEP",
+          "METAL",
+          "TWISTING"
+        ],
+        "source_flags": [
+          "CLIMBBIT"
+        ],
+        "source_properties": {},
+        "initial_facts": [
+          {
+            "subject": "SLIDE",
+            "predicate": "location",
+            "value": "LOCAL-GLOBALS",
+            "basis": "source_location",
+            "source_refs": [
+              "SRC-OBJECT-SLIDE"
+            ]
+          },
+          {
+            "subject": "SLIDE",
+            "predicate": "flag_set",
+            "value": "CLIMBBIT",
+            "basis": "source_flag",
+            "source_refs": [
+              "SRC-OBJECT-SLIDE"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "GENERIC-SLIDE-CLIMB",
+            "verbs": [
+              "CLIMB"
+            ],
+            "direct_object": "SLIDE",
+            "condition": {
+              "op": "true"
+            },
+            "handler": "GENERIC-PARSER",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": []
+          },
+          {
+            "id": "SLIDE-FUNCTION-THROUGH-CLIMB-UP-CLIMB-DOWN-CLIMB-FOO-PUT-1",
+            "verbs": [
+              "THROUGH",
+              "CLIMB-UP",
+              "CLIMB-DOWN",
+              "CLIMB-FOO",
+              "PUT"
+            ],
+            "direct_object": "SLIDE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<OR <VERB? THROUGH CLIMB-UP CLIMB-DOWN CLIMB-FOO> <AND <VERB? PUT> <EQUAL? ,PRSO ,ME>>>"
+            },
+            "handler": "SLIDE-FUNCTION",
+            "output_text": [
+              "You tumble down the slide...."
+            ],
+            "effects": [],
+            "conditional_effects": [
+              {
+                "condition": {
+                  "op": "source_expression",
+                  "expression": "<NOT <OR <EQUAL? ,HERE ,CELLAR>>>"
+                },
+                "effects": [],
+                "output_text": [
+                  "You tumble down the slide...."
+                ]
+              }
+            ],
+            "source_refs": [
+              "SRC-ROUTINE-SLIDE-FUNCTION"
+            ]
+          },
+          {
+            "id": "SLIDE-FUNCTION-PUT-2",
+            "verbs": [
+              "PUT"
+            ],
+            "direct_object": "SLIDE",
+            "condition": {
+              "op": "source_expression",
+              "expression": "<VERB? PUT>"
+            },
+            "handler": "SLIDE-FUNCTION",
+            "output_text": [],
+            "effects": [],
+            "conditional_effects": [],
+            "source_refs": [
+              "SRC-ROUTINE-SLIDE-FUNCTION"
+            ]
+          }
+        ],
+        "source_refs": [
+          "SRC-OBJECT-SLIDE"
+        ]
+      }
+    ],
+    "dependencies": [],
+    "state_variables": [],
+    "states": [
+      {
+        "id": "INITIAL",
+        "stable": true,
+        "condition": {
+          "op": "true"
+        },
+        "facts": [
+          {
+            "subject": "SLIDE-ROOM",
+            "predicate": "source_description",
+            "value": "This is a small chamber, which appears to have been part of a\ncoal mine. On the south wall of the chamber the letters \"Granite\nWall\" are etched in the rock. To the east is a long passage, and\nthere is a steep metal slide twisting downward. To the north is\na small opening.",
+            "basis": "explicit_text",
+            "source_text": "This is a small chamber, which appears to have been part of a\ncoal mine. On the south wall of the chamber the letters \"Granite\nWall\" are etched in the rock. To the east is a long passage, and\nthere is a steep metal slide twisting downward. To the north is\na small opening.",
+            "source_refs": [
+              "SRC-ROOM-SLIDE-ROOM"
+            ]
+          }
+        ],
+        "entry_text": [],
+        "source_refs": [
+          "SRC-ROOM-SLIDE-ROOM"
+        ]
+      }
+    ],
+    "transitions": [],
+    "notes": [
+      "Generated mechanically from ZIL source; unresolved expressions are preserved as source_expression values."
+    ],
+    "source_references": [
+      {
+        "id": "SRC-OBJECT-SLIDE",
+        "file": "1dungeon.zil",
+        "line_start": 263,
+        "line_end": 269,
+        "subject": "SLIDE"
+      },
+      {
+        "id": "SRC-ROOM-SLIDE-ROOM",
+        "file": "1dungeon.zil",
+        "line_start": 2601,
+        "line_end": 2614,
+        "subject": "SLIDE-ROOM"
+      },
+      {
+        "id": "SRC-ROUTINE-SLIDE-FUNCTION",
+        "file": "1actions.zil",
+        "line_start": 3086,
+        "line_end": 3096,
+        "subject": "SLIDE-FUNCTION"
+      }
+    ]
+  }
+}
