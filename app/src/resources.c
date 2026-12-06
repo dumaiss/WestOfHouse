@@ -7,9 +7,9 @@
 #include "resource_names.h"
 
 #include "resources_handles.h"
-/* The caches are the target's (Zephyr-80 Mk2 XMEM and views); the host
+/* The caches are the target's (Zephyr-80 XMEM and views); the host
  * tests read through the file. */
-#if defined(__SDCC) && defined(KOS_BOARD_MK2)
+#if defined(__SDCC)
 #define WOH_CACHE 1
 #include "zones.h"
 #endif

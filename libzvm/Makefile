@@ -1,15 +1,11 @@
 # Build against the exported KonaOS SDK; no OS checkout is modified.
 .DEFAULT_GOAL := all
-KOS_SDK_ROOT ?= ../../ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2
-KOS_BOARD ?= mk2
-ifneq ($(KOS_BOARD),mk2)
-$(error WestOfHouse requires KOS_BOARD=mk2)
-endif
-ifneq ($(shell cat "$(KOS_SDK_ROOT)/VERSION" 2>/dev/null),0.2.0 abi 1)
-$(error WestOfHouse requires KonaOS SDK 0.2.0 ABI 1)
+KOS_SDK_ROOT ?= ../../ZephyrOS/build/sys/kos-sdk-0.2.0
+ifneq ($(shell cat "$(KOS_SDK_ROOT)/VERSION" 2>/dev/null),0.2.0 abi 3)
+$(error WestOfHouse requires KonaOS SDK 0.2.0 ABI 3)
 endif
 ifeq ($(shell sed -n '/^S kos_seg_start Ref/p' "$(KOS_SDK_ROOT)/lib/crt0.rel"),)
-$(error WestOfHouse requires the Mk2 SDK crt0)
+$(error WestOfHouse requires the SDK crt0)
 endif
 # Target assembly and host C fixtures have separate output directories.
 KOS_BUILD := build/target

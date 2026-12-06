@@ -259,7 +259,7 @@ def pack(manifest, sdk, archive, build, table):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--sdk', type=Path, default=ROOT.parent/'ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2')
+    p.add_argument('--sdk', type=Path, default=ROOT.parent/'ZephyrOS/build/sys/kos-sdk-0.2.0')
     p.add_argument('--build', type=Path, default=ROOT/'build/assets')
     p.add_argument('--archive', type=Path, default=ROOT/'app/build/WestOfHouse/WOH.KPR')
     p.add_argument('--rebuild-images', action='store_true')

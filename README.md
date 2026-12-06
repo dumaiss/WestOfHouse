@@ -30,14 +30,14 @@ The leaflet has been updated. The rest of the empire is under construction.
 
 ---
 
-## Building for Zephyr-80 Mk2
+## Building for Zephyr-80
 
 From a source checkout, install the Python asset dependencies and build the
-sibling Mk2 SDK, reporting story and application:
+sibling SDK, reporting story and application:
 
 ```sh
 python3 -m pip install -r tools/assets/requirements.txt
-make -C ../ZephyrOS sdk BOARD=mk2
+make -C ../ZephyrOS sdk
 make -C libzvm story
 make -C app
 ```

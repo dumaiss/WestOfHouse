@@ -62,7 +62,7 @@ class ResourceTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'Invalid PCM'):build.pcm_header(bad)
 
     def test_incremental_and_deterministic_archive(self):
-        sdk=build.ROOT.parent/'ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2'
+        sdk=build.ROOT.parent/'ZephyrOS/build/sys/kos-sdk-0.2.0'
         with tempfile.TemporaryDirectory() as temp:
             folder=Path(temp);archive=folder/'WOH.KPR'
             pairs,changed=build.build_rows(self.manifest,sdk,folder,False)

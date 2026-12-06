@@ -15,15 +15,15 @@ owns no filesystem, terminal, TUI, XMEM mapper or allocation policy.
 ## Build
 
 Run from this directory. The target library requires SDCC's `sdasz80` and
-`sdar`, Python 3 and KonaOS SDK 0.2.0 ABI 1 for Mk2. A C99 compiler runs the
+`sdar`, Python 3 and KonaOS SDK 0.2.0 ABI 3. A C99 compiler runs the
 host fixtures. The default SDK path is
-`../../ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2`; override `KOS_SDK_ROOT` for
-another installation. The build checks the SDK version and Mk2 startup object
+`../../ZephyrOS/build/sys/kos-sdk-0.2.0`; override `KOS_SDK_ROOT` for
+another installation. The build checks the SDK version and startup object
 and rejects other `KOS_BOARD` values.
 
 ```sh
 make
-make library KOS_SDK_ROOT=/path/to/mk2-sdk
+make library KOS_SDK_ROOT=/path/to/kos-sdk
 make help
 ```
 

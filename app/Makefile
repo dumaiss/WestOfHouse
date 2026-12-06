@@ -1,15 +1,11 @@
 # WOH application and explicit KRES resource package.
 .DEFAULT_GOAL := all
-KOS_SDK_ROOT ?= ../../ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2
-KOS_BOARD ?= mk2
-ifneq ($(KOS_BOARD),mk2)
-$(error WestOfHouse requires KOS_BOARD=mk2)
-endif
-ifneq ($(shell cat "$(KOS_SDK_ROOT)/VERSION" 2>/dev/null),0.2.0 abi 1)
-$(error WestOfHouse requires KonaOS SDK 0.2.0 ABI 1)
+KOS_SDK_ROOT ?= ../../ZephyrOS/build/sys/kos-sdk-0.2.0
+ifneq ($(shell cat "$(KOS_SDK_ROOT)/VERSION" 2>/dev/null),0.2.0 abi 3)
+$(error WestOfHouse requires KonaOS SDK 0.2.0 ABI 3)
 endif
 ifeq ($(shell sed -n '/^S kos_seg_start Ref/p' "$(KOS_SDK_ROOT)/lib/crt0.rel"),)
-$(error WestOfHouse requires the Mk2 SDK crt0)
+$(error WestOfHouse requires the SDK crt0)
 endif
 KOS_BUILD := build/target
 EXE_LIB_DIR := build/lib
@@ -54,7 +50,7 @@ build/assets/inputs.json build/assets/woh_bindings.h &: tools/prepare.py $(STORY
 $(woh_COBJS): Makefile $(wildcard src/*.h) gfx/gfx_border.h build/assets/woh_bindings.h ../build/assets/resource_names.h
 
 build/lib/libzvm.lib: FORCE
-	$(MAKE) -C ../libzvm library KOS_BOARD=$(KOS_BOARD) KOS_SDK_ROOT=$(abspath $(KOS_SDK_ROOT))
+	$(MAKE) -C ../libzvm library KOS_SDK_ROOT=$(abspath $(KOS_SDK_ROOT))
 	mkdir -p $(@D)
 	cp ../libzvm/build/lib/libzvm.lib $@
 build/lib/libkres.lib: $(KOS_SDK_ROOT)/lib/libkres.lib

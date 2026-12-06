@@ -3,9 +3,6 @@
 #include <stdio.h>
 #include <string.h>
 /* The model is of the Zephyr-80 Mk2 target (its segment record). */
-#ifndef KOS_BOARD_MK2
-#define KOS_BOARD_MK2 1
-#endif
 #include "kos/types.h"
 #include "kos/errno.h"
 #include "kos/fs.h"

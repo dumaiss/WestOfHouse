@@ -48,11 +48,11 @@ archive declarations and validation reports are generated under `build/assets`.
 
 ## Build and inspect
 
-Use Python 3.10+, Pillow, jsonschema, the ZILf/ZAPF tools and the current Mk2 SDK:
+Use Python 3.10+, Pillow, jsonschema, the ZILf/ZAPF tools and the current SDK:
 
 ```sh
 python3 -m pip install -r tools/assets/requirements.txt
-make -C ../ZephyrOS sdk BOARD=mk2
+make -C ../ZephyrOS sdk
 make -C libzvm story
 python3 tools/assets/asset.py list --json
 python3 tools/assets/asset.py inspect room-180-state-1
