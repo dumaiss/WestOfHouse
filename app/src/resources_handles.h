@@ -12,4 +12,5 @@ extern kres_container resources_archive;
 extern kres_container resources_music_archive;
 extern kres_resource resources_story_res;
 extern kres_resource resources_music_res;
+extern char resources_origin_path[KOS_PATH_MAX];
 #endif

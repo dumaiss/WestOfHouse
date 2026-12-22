@@ -69,6 +69,14 @@ static char *append_u16(char *out, uint16_t value)
 int resources_open(const char *path)
 {
     kres_install(&kres_io_konaos_read, 0);
+    if (!path || !path[0]) {
+        if (kos_exec_origin(resources_origin_path, sizeof resources_origin_path) > 0 &&
+            kres_open(&resources_archive, resources_origin_path, KRES_OPEN_READ) == 0) {
+            archive_path = resources_origin_path;
+            return 0;
+        }
+        path = "WOH.KPR";
+    }
     archive_path = path;
     return kres_open(&resources_archive, path, KRES_OPEN_READ);
 }

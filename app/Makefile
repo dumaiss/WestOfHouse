@@ -1,8 +1,8 @@
 # WOH application and explicit KRES resource package.
 .DEFAULT_GOAL := all
-KOS_SDK_ROOT ?= ../../ZephyrOS/build/sys/kos-sdk-0.2.0
-ifneq ($(shell cat "$(KOS_SDK_ROOT)/VERSION" 2>/dev/null),0.2.0 abi 3)
-$(error WestOfHouse requires KonaOS SDK 0.2.0 ABI 3)
+KOS_SDK_ROOT ?= ../vendor/kos-sdk-0.2.0
+ifneq ($(shell cat "$(KOS_SDK_ROOT)/VERSION" 2>/dev/null),0.2.0 abi 4)
+$(error WestOfHouse requires KonaOS SDK 0.2.0 ABI 4)
 endif
 ifeq ($(shell sed -n '/^S kos_seg_start Ref/p' "$(KOS_SDK_ROOT)/lib/crt0.rel"),)
 $(error WestOfHouse requires the SDK crt0)
@@ -15,7 +15,6 @@ SDCC ?= sdcc
 SDAR ?= sdar
 CC ?= cc
 PYTHON ?= python3
-KOS_READER_FULL_SOURCE ?= ../../ZephyrOS/user/sdk/src/reader_full.c
 # The VM's hot core calls the story and output callbacks through pointers.
 KOS_POINTER_MEMBERS_zvm :=
 include $(KOS_SDK_ROOT)/mk/kos.mk
@@ -37,9 +36,9 @@ SOURCES := src/main.c src/game.c src/mapped_story.c src/mapped_story_page.asm sr
 # (resources_handles.c) are permanent.  `seginfo` goes with its
 # callers into `home`; libgfx's upload from XMEM goes with its one caller,
 # the scene cache, into `vm`.
-$(eval $(call exe_program,woh,.,$(SOURCES),STACK=768,STACK_TOP=0x8000,LIBS=zvm:gfx:kres:snd,ZONES=exec=4+2/code:story=6+1,OVERLAYS=home@exec:gfx@exec:kres@exec:vm@exec,DATASEGS=zdyn@exec,PERMANENT=game_output.c,PLACE=zdyn.asm=zdyn:libgfx.lib(gfx_mode.rel)=permanent:libgfx.lib(gfx_upload_xmem.rel)=vm:mapped_story.c=permanent:mapped_story_page.asm=permanent:libzvm.lib(zcore.rel)=permanent:libzvm.lib(zcold.rel)=vm:resources.c=kres:libkres.lib(kres_catalog.rel)=kres:libkres.lib(kres_xmem.rel)=kres:libkres.lib(kres_read.rel)=kres:libkres.lib(kres_state.rel)=kres:mapped_story_setup.c=vm:scene_cache.c=vm:consumer.c=vm:libkos.lib(seg.rel)=home,PRIVATE=resources.c:scene_cache.c,INCLUDES=src:gfx:build/assets:../build/assets:../tools/scene-hotspots:../libzvm/include:../libzvm/tests:$(KOS_SDK_ROOT)/include/kos))
+$(eval $(call exe_program,woh,.,$(SOURCES),STACK=768,STACK_TOP=0x8000,LIBS=zvm:gfx:kres:snd,ZONES=exec=4+2/code:story=6+1,OVERLAYS=home@exec:con@exec:gfx@exec:kres@exec:vm@exec,DATASEGS=zdyn@exec,PERMANENT=game_output.c,PLACE=zdyn.asm=zdyn:libgfx.lib(v9958_io.rel)=permanent:libgfx.lib(gfx_mode.rel)=con:libgfx.lib(v9958_gfx.rel)=con:libgfx.lib(gfx_console.rel)=con:libgfx.lib(gfx.rel)=con:libgfx.lib(gfx_palette.rel)=con:libgfx.lib(gfx_pointer_1.rel)=con:libgfx.lib(gfx_pointer_2.rel)=con:libgfx.lib(gfx_border.rel)=con:libgfx.lib(gfx_upload_xmem.rel)=vm:mapped_story.c=permanent:mapped_story_page.asm=permanent:libzvm.lib(zcore.rel)=permanent:libzvm.lib(zcold.rel)=vm:resources.c=kres:libkres.lib(kres_catalog.rel)=kres:libkres.lib(kres_xmem.rel)=kres:libkres.lib(kres_read.rel)=kres:libkres.lib(kres_state.rel)=kres:mapped_story_setup.c=vm:scene_cache.c=vm:consumer.c=vm:libkos.lib(seg.rel)=home,PRIVATE=resources.c:scene_cache.c,INCLUDES=src:gfx:build/assets:../build/assets:../tools/scene-hotspots:../libzvm/include:../libzvm/tests:$(KOS_SDK_ROOT)/include/kos))
 
-.PHONY: all bundle resources test clean FORCE
+.PHONY: all app bundle resources test clean FORCE
 all: bundle
 # The resource builder hashes inputs and writes only changed payloads/headers.
 resources:
@@ -53,6 +52,12 @@ build/lib/libzvm.lib: FORCE
 	$(MAKE) -C ../libzvm library KOS_SDK_ROOT=$(abspath $(KOS_SDK_ROOT))
 	mkdir -p $(@D)
 	cp ../libzvm/build/lib/libzvm.lib $@
+build/lib/libcon.lib: $(KOS_SDK_ROOT)/lib/libcon.lib
+	mkdir -p $(@D)
+	cp $< $@
+build/lib/libapp.lib: $(KOS_SDK_ROOT)/lib/libapp.lib
+	mkdir -p $(@D)
+	cp $< $@
 build/lib/libkres.lib: $(KOS_SDK_ROOT)/lib/libkres.lib
 	mkdir -p $(@D)
 	cp $< $@
@@ -65,13 +70,25 @@ build/gfx_border.rel: gfx/gfx_border.c gfx/gfx_border.h Makefile
 build/lib/libgfx.lib: $(KOS_SDK_ROOT)/lib/libgfx.lib build/gfx_border.rel tools/extend_gfx.py
 	$(PYTHON) tools/extend_gfx.py --sdk $(KOS_SDK_ROOT) --extra build/gfx_border.rel --output $@ --sdar $(SDAR)
 
-bundle: $(woh_EXE) resources
+app: build/WestOfHouse/WOH.APP
+
+build/WestOfHouse/WOH.APP: $(woh_EXE) resources icon.txt
+	$(PYTHON) tools/check_vm_residency.py build/target/user/woh/place/placement.json
+	rm -rf build/app-resources
+	$(KOS_SDK_ROOT)/tools/kres unpack build/WestOfHouse/WOH.KPR build/app-resources >/dev/null
+	$(PYTHON) $(KOS_SDK_ROOT)/tools/apppack.py $(woh_EXE) $@ \
+		--name "West of House" --version "1.0" --author "West of House" \
+		--description "Interactive fiction adventure with illustrated scenes and music." \
+		--icons icon.txt --resources build/app-resources
+	rm -rf build/app-resources
+
+bundle: $(woh_EXE) resources build/WestOfHouse/WOH.APP
 	$(PYTHON) tools/check_vm_residency.py build/target/user/woh/place/placement.json
 	mkdir -p build/WestOfHouse
 	cp $(woh_EXE) build/WestOfHouse/woh.exe
 	rm -f build/WestOfHouse/zork1.z3
-	cd build/WestOfHouse && sha256sum woh.exe WOH.KPR > SHA256SUMS
-	@printf '%s\n' 'Deploy: $(abspath build/WestOfHouse/woh.exe)' '        $(abspath build/WestOfHouse/WOH.KPR)'
+	cd build/WestOfHouse && sha256sum WOH.APP woh.exe WOH.KPR > SHA256SUMS
+	@printf '%s\n' 'Deploy: $(abspath build/WestOfHouse/WOH.APP)' '        $(abspath build/WestOfHouse/woh.exe)' '        $(abspath build/WestOfHouse/WOH.KPR)'
 
 test: resources build/assets/woh_bindings.h
 	mkdir -p build/host
@@ -79,10 +96,11 @@ test: resources build/assets/woh_bindings.h
 	build/host/test_panel
 	$(CC) -std=c99 -Wall -Wextra -Werror -Itests/host -I../libzvm/tests/host/include -I$(KOS_SDK_ROOT)/include/abi -I$(KOS_SDK_ROOT)/include -Isrc -Igfx tests/test_render.c src/render.c src/panel.c src/panel_edit.c src/menu.c tests/fixture.c -o build/host/test_render
 	build/host/test_render ../build/assets/runtime/scenes/room-180-state-1.img
-	$(CC) -std=c99 -Wall -Wextra -Werror -Wno-int-to-pointer-cast -no-pie -Itests/host -I../libzvm/tests/host/include -I$(KOS_SDK_ROOT)/include/abi -I$(KOS_SDK_ROOT)/include -Isrc -Ibuild/assets -I../build/assets -I../libzvm/include -I../libzvm/src -I../libzvm/tests tests/test_game.c src/game.c src/game_output.c src/panel.c src/panel_edit.c src/mapped_story.c src/mapped_story_run.c src/mapped_story_setup.c tests/host/views.c $(KOS_READER_FULL_SOURCE) $(wildcard ../libzvm/src/*.c) -o build/host/test_game
-	build/host/test_game "$(STORY)"
-	$(CC) -std=c99 -Wall -Wextra -Werror -Itests/host -I../libzvm/tests/host/include -I$(KOS_SDK_ROOT)/include/abi -I$(KOS_SDK_ROOT)/include -Isrc -Ibuild/assets -I../build/assets -I../tools/scene-hotspots tests/test_resources.c src/resources.c src/resources_handles.c ../../ZephyrOS/user/sdk/kres/src/kres_read.c ../../ZephyrOS/user/sdk/kres/src/kres_stream.c ../../ZephyrOS/user/sdk/kres/src/kres_state.c ../../ZephyrOS/user/sdk/kres/src/kres_util.c ../../ZephyrOS/user/sdk/kres/src/kres_reader.c $(KOS_READER_FULL_SOURCE) -o build/host/test_resources
-	build/host/test_resources build/WestOfHouse/WOH.KPR ../build/assets/runtime/scenes/room-180-state-1.img ../build/assets/runtime/ui/WoHTitle.img
+	# Disabled: test_game and test_resources compiled OS SDK C sources directly.
+	# $(CC) -std=c99 -Wall -Wextra -Werror -Wno-int-to-pointer-cast -no-pie -Itests/host -I../libzvm/tests/host/include -I$(KOS_SDK_ROOT)/include/abi -I$(KOS_SDK_ROOT)/include -Isrc -Ibuild/assets -I../build/assets -I../libzvm/include -I../libzvm/src -I../libzvm/tests tests/test_game.c src/game.c src/game_output.c src/panel.c src/panel_edit.c src/mapped_story.c src/mapped_story_run.c src/mapped_story_setup.c tests/host/views.c $(wildcard ../libzvm/src/*.c) -o build/host/test_game
+	# build/host/test_game "$(STORY)"
+	# $(CC) -std=c99 -Wall -Wextra -Werror -Itests/host -I../libzvm/tests/host/include -I$(KOS_SDK_ROOT)/include/abi -I$(KOS_SDK_ROOT)/include -Isrc -Ibuild/assets -I../build/assets -I../tools/scene-hotspots tests/test_resources.c src/resources.c src/resources_handles.c ... -o build/host/test_resources
+	# build/host/test_resources build/WestOfHouse/WOH.KPR ../build/assets/runtime/scenes/room-180-state-1.img ../build/assets/runtime/ui/WoHTitle.img
 	rm -rf build/host/archive
 	$(KOS_SDK_ROOT)/tools/kres unpack build/WestOfHouse/WOH.KPR build/host/archive >/dev/null
 	$(CC) -std=c99 -Wall -Wextra -Werror -Itests/host -I../libzvm/tests/host/include -I$(KOS_SDK_ROOT)/include/abi -I$(KOS_SDK_ROOT)/include -Isrc -Ibuild/assets -I../build/assets -I../tools/scene-hotspots tests/test_scene_cache.c src/menu.c ../tools/scene-hotspots/consumer.c -o build/host/test_scene_cache
@@ -92,9 +110,9 @@ test: resources build/assets/woh_bindings.h
 clean:
 	rm -rf build ../build/assets
 
-# Linux host mapping model: -no-pie keeps the model zone's address in uint32_t.
-.PHONY: test-mapped-story
-test-mapped-story:
-	mkdir -p build/host
-	$(CC) -std=c99 -Wall -Wextra -Werror -Wno-int-to-pointer-cast -no-pie -Itests/host -I../libzvm/tests/host/include -I$(KOS_SDK_ROOT)/include/abi -I$(KOS_SDK_ROOT)/include -Isrc -I../libzvm/include tests/test_mapped_story.c src/mapped_story.c src/mapped_story_run.c src/mapped_story_setup.c tests/host/views.c $(KOS_READER_FULL_SOURCE) -o build/host/test_mapped_story
-	build/host/test_mapped_story
+# Disabled: test-mapped-story compiled OS SDK reader_full.c directly.
+# .PHONY: test-mapped-story
+# test-mapped-story:
+# 	mkdir -p build/host
+# 	$(CC) -std=c99 -Wall -Wextra -Werror -Wno-int-to-pointer-cast -no-pie -Itests/host -I../libzvm/tests/host/include -I$(KOS_SDK_ROOT)/include/abi -I$(KOS_SDK_ROOT)/include -Isrc -I../libzvm/include tests/test_mapped_story.c src/mapped_story.c src/mapped_story_run.c src/mapped_story_setup.c tests/host/views.c -o build/host/test_mapped_story
+# 	build/host/test_mapped_story

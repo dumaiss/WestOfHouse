@@ -14,6 +14,41 @@ uint8_t ms_page_vid[MAPPED_STORY_PAGES];
 uint8_t ms_shown_vid;
 
 #if defined(__SDCC)
+/* Evict one non-shown prepared story view (round-robin) before preparing
+ * `page` into its own slot so we never consume the spare system views
+ * reserved for scene/catalog/hotspot loading under KView. */
+int ms_fault_c(mapped_story_t *m, uint16_t page)
+{
+	uint8_t i, v;
+	if (!m || page >= m->count) return -1;
+	if (m->page_view[page] != MAPPED_STORY_NONE) return 0;
+	v = m->spare;
+	for (i = 0; i < MAPPED_STORY_VIEWS; ++i) {
+		if (v >= MAPPED_STORY_VIEWS) v = 0;
+		if (m->view_page[v] != MAPPED_STORY_NONE &&
+		    !(m->held && m->shown == v)) {
+			(void)vfree(&m->views[v]);
+			m->view_page[v] = MAPPED_STORY_NONE;
+			m->page_view[v] = MAPPED_STORY_NONE;
+			ms_page_vid[v] = 0;
+			++v;
+			m->spare = v >= MAPPED_STORY_VIEWS ? 0 : v;
+			break;
+		}
+		++v;
+	}
+	if (xview(m->handle, (unsigned long)page * MAPPED_STORY_PAGE_SIZE,
+		  MAPPED_STORY_PAGE_SIZE, ZONE_STORY, &m->views[page]) != 0)
+		return -1;
+	m->view_page[page] = (uint8_t)page;
+	m->page_view[page] = (uint8_t)page;
+	ms_page_vid[page] = m->views[page].id;
+	++m->prepares;
+	return 0;
+}
+#endif
+
+#if defined(__SDCC)
 /* The offsets this file and mapped_story_page.asm read. */
 #define AT(field, offset) \
 	typedef char field##_at_##offset[__builtin_offsetof(mapped_story_t, field) == offset ? 1 : -1]
@@ -203,8 +238,11 @@ ms_open:
 	ld	a,(hl)			; its view slot
 	pop	de
 	cp	#0xFF
-	scf
-	ret	z
+	jr	nz,00306$
+	call	_ms_fault
+	ret	c
+	ld	a,c
+00306$:
 	ld	b,a
 	push	de
 	push	bc
@@ -247,6 +285,26 @@ ms_open:
 	ld	h,a
 	ld	l,e
 	or	a
+	ret
+
+; Fault in story page C for mapped story IY; keeps IY, BC, DE. Carry on error.
+_ms_fault::
+	push	de
+	push	bc
+	push	iy
+	push	iy
+	pop	hl
+	ld	e,c
+	ld	d,#0
+	call	_ms_fault_c
+	ld	a,d
+	or	e
+	pop	iy
+	pop	bc
+	pop	de
+	or	a
+	ret	z
+	scf
 	ret
 
 ; Outside the scope: close the shown view.

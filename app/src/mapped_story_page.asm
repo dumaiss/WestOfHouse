@@ -11,7 +11,7 @@
 ; pointer while the story zone shows story pages.
 	.module mapped_story_page
 	.globl _mapped_story_page
-	.globl _ms_open
+	.globl _ms_open, _ms_fault
 	.globl _ms_page_vid, _ms_shown_vid
 
 MS_COUNT	= 97		; mapped_story_t offsets (checked in mapped_story.c)
@@ -27,14 +27,14 @@ _mapped_story_page::
 	pop	iy
 	ld	a,MS_ACTIVE(iy)
 	or	a
-	jr	z,9$
+	jp	z,9$
 	ld	hl,#5
 	add	hl,sp
 	ld	a,(hl)			; address bits 24-31
 	dec	hl
 	or	(hl)
 	and	#0xFE			; bits 17-31 must be clear
-	jr	nz,9$
+	jp	nz,9$
 	ld	c,(hl)			; bit 16
 	dec	hl
 	ld	a,(hl)			; bits 8-15
@@ -49,7 +49,7 @@ _mapped_story_page::
 	add	a,a
 	or	b			; the page
 	cp	MS_COUNT(iy)
-	jr	nc,9$
+	jp	nc,9$
 	cp	MS_HELD_SLOT(iy)
 	jr	z,8$			; held and shown
 	ld	c,a
@@ -62,8 +62,17 @@ _mapped_story_page::
 	add	hl,de
 	ld	a,(hl)
 	or	a
-	jr	z,9$			; no view
-	ld	l,a
+	jr	nz,7$
+	call	_ms_fault
+	jr	c,9$
+	ld	hl,#_ms_page_vid
+	ld	e,c
+	ld	d,#0
+	add	hl,de
+	ld	a,(hl)
+	or	a
+	jp	z,9$
+7$:	ld	l,a
 	ld	a,(_ms_shown_vid)
 	ld	e,a
 	ld	h,#5			; REPLACE

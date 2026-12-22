@@ -192,14 +192,15 @@ static int keyboard(key_code_t key)
     return render_prompt(&panel,1);
 }
 
-/* Normal launch opens WOH.KPR in the inherited CWD. An optional archive
- * pathname follows the SDK convention: woh /games/kona/WOH.KPR. */
+/* Normal launch opens the running APP container (falling back to WOH.KPR
+ * in the inherited CWD when run bare). An optional archive pathname follows
+ * the SDK convention: woh /games/kona/WOH.KPR. */
 static int archive_location(int argc, char **argv)
 {
     unsigned int length;
     const char *directory;
     if (!argc) {
-        memcpy(story_path,"WOH.KPR",8u);
+        story_path[0] = 0;
         return 0;
     }
     directory = argv[0];
@@ -322,7 +323,7 @@ done:
     if (error) {
         printf("\rwoh: %s (code %d, VM %u, PC %lu)\r\n",error,result,
                (unsigned)vm_error,(unsigned long)pc);
-        printf("\rwoh: resource archive %s\r\n",story_path);
+        printf("\rwoh: resource archive %s\r\n",story_path[0] ? (const char *)story_path : "<self>");
         printf("\rPress any key to return to shell.\r\n");
         /* Do not let the shell clear the diagnostic before it can be read. */
         for (;;) {

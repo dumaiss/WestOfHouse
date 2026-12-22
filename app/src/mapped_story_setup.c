@@ -57,9 +57,14 @@ int mapped_story_init(mapped_story_t *m, kos_reader_t *reader, uint16_t dynamic_
 		uint32_t remain = reader->size - offset;
 		uint16_t n = remain > MAPPED_STORY_PAGE_SIZE ? MAPPED_STORY_PAGE_SIZE : (uint16_t)remain;
 		uint8_t *page = (uint8_t *)ZONE_STORY_BASE;
+		struct kview tmp;
 		int ok;
-		if (prepare(m, k) != 0 || vopen(&m->views[k]) != 0)
+		if (xview(m->handle, offset, MAPPED_STORY_PAGE_SIZE, ZONE_STORY, &tmp) != 0)
 			goto fail;
+		if (vopen(&tmp) != 0) {
+			(void)vfree(&tmp);
+			goto fail;
+		}
 		ok = kos_reader_read_full(reader, offset, page, n) == (int)n &&
 		     (offset >= MAPPED_STORY_RESIDENT ||
 		      xwrite(zdyn.handle, offset, page, n) == (int)n);
@@ -71,9 +76,30 @@ int mapped_story_init(mapped_story_t *m, kos_reader_t *reader, uint16_t dynamic_
 			for (; i < end; ++i)
 				sum = (uint16_t)(sum + page[i]);
 		}
-		(void)vclose(&m->views[k]);
+		(void)vclose(&tmp);
+		(void)vfree(&tmp);
 		if (!ok)
 			goto fail;
+	}
+	/* Pre-prepare page 0 (for zvm_init_memory header check) plus as many
+	 * non-resident pages as fit while leaving at least one view free for
+	 * scene/hotspot loading. Under KView (fewer free views), misses fault
+	 * in via round-robin eviction. */
+	if (prepare(m, 0) != 0)
+		goto fail;
+	{
+		uint8_t last = MAPPED_STORY_NONE;
+		for (k = 2; k < m->count; ++k) {
+			if (prepare(m, k) != 0) {
+				if (last != MAPPED_STORY_NONE) {
+					(void)vfree(&m->views[last]);
+					m->view_page[last] = m->page_view[last] = MAPPED_STORY_NONE;
+					ms_page_vid[last] = 0;
+				}
+				break;
+			}
+			last = k;
+		}
 	}
 	offset = reader->size;
 	m->bytes = offset;
