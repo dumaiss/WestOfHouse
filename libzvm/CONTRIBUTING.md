@@ -76,7 +76,7 @@ of SDK 0.2.0 ABI 1 for Mk2. See `make help` and the [README](README.md).
 
 Use the commands in [README](README.md) to select the affected layer:
 
-1. `make test-cache` exercises cache boundaries, eviction and backend failures.
+1. `make test-cache` is disabled: it needs KonaOS source that the SDK does not ship.
 2. `make test` exercises synthetic VM fixtures and builds the target archive.
 3. `make test-compact` compares the C execution paths and checks Z80 fetch.
 4. `make test-state-reporting` checks compiled-story state reporting.

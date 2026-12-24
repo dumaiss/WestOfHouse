@@ -8,7 +8,7 @@ import re
 import signal
 import subprocess
 import sys
-from check_run import check
+from check_run import check, sdk_root
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -23,7 +23,7 @@ def run(name, arguments, story, script, args):
     command = [sys.executable,str(args.sdk/'tools/exerun.py'),
         '--exe',str(ROOT/'build/WestOfHouse/woh.exe'),
         '--card',str(output/'card'),'--rundir',str(output/'run'),
-        '--mame',str(args.mame),'--flash',str(args.flash),'--plugins',str(args.plugins),
+        '--mame',str(args.mame),'--flash',str(args.flash or ''),'--plugins',str(args.plugins or ''),
         '--args',arguments,'--exit','--timeout','300',
         '--mame-args=-window -sound none -nothrottle -autoboot_script '+str(ROOT/'tests'/script)+' -autoboot_delay 0']
     if story: command += ['--asset',str(story)+'=WOH.KPR']
@@ -41,10 +41,10 @@ def run(name, arguments, story, script, args):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--sdk',type=Path,default=ROOT.parent.parent/'ZephyrOS/build/sys/kos-sdk-0.2.0')
-    parser.add_argument('--mame',type=Path,default=ROOT.parent.parent/'Zephyr-80/Code/MODERN/Emulator/mame/mamepbitzd')
-    parser.add_argument('--flash',type=Path,default=ROOT.parent.parent/'ZephyrOS/build/konaos.bin')
-    parser.add_argument('--plugins',type=Path,default=ROOT.parent.parent/'Zephyr-80/Code/MODERN/Emulator/mame/plugins')
+    parser.add_argument('--sdk',type=Path,default=sdk_root())
+    parser.add_argument('--mame',type=Path,default=Path(os.environ.get('KOS_MAME','mamepbitz')))
+    parser.add_argument('--flash',type=Path,default=Path(os.environ['KOS_FLASH']) if 'KOS_FLASH' in os.environ else None)
+    parser.add_argument('--plugins',type=Path,default=Path(os.environ['KOS_MAME_PLUGINS']) if 'KOS_MAME_PLUGINS' in os.environ else None)
     parser.add_argument('--mode',choices=['all','interface','errors'],default='all')
     parser.add_argument('--wall-timeout',type=int,default=240)
     parser.add_argument('--no-build',action='store_true')

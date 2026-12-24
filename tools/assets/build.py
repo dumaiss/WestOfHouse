@@ -17,8 +17,10 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'tools/scene-hotspots'))
+sys.path.insert(0, str(ROOT / 'tools'))
 from codec import encode, decode
 import catalog
+from sdk import sdk_root
 
 
 def read(path):
@@ -259,7 +261,7 @@ def pack(manifest, sdk, archive, build, table):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--sdk', type=Path, default=ROOT.parent/'ZephyrOS/build/sys/kos-sdk-0.2.0')
+    p.add_argument('--sdk', type=Path, default=sdk_root())
     p.add_argument('--build', type=Path, default=ROOT/'build/assets')
     p.add_argument('--archive', type=Path, default=ROOT/'app/build/WestOfHouse/WOH.KPR')
     p.add_argument('--rebuild-images', action='store_true')

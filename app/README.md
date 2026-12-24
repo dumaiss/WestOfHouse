@@ -26,12 +26,10 @@ receives the selected full command. Ctrl-Q exits the application.
 
 See [asset organization and maintenance](../assets/README.md) for catalog ownership,
 conversion, hotspot editing and KRES inspection.
-Use the current sibling SDK (`make sdk` in ZephyrOS); no OS rebuild is required.
-The SDK includes the focused KRES residency and decoder-only TUI changes.
-The default SDK is `../../ZephyrOS/build/sys/kos-sdk-0.2.0` relative
-to `app/`; override `KOS_SDK_ROOT` for another installation of SDK 0.2.0
-ABI 3. The build checks the SDK version and
-startup object. The VM archive is `libzvm/build/lib/libzvm.lib`, with
+The build uses the KonaOS dev kit release pinned in [sdk.mk](../sdk.mk). The
+dev container provides it; `python3 tools/sdk.py` downloads it elsewhere. Set
+`KOS_SDK_ROOT` for another installation of the same version. The build checks
+the SDK version and startup object. The VM archive is `libzvm/build/lib/libzvm.lib`, with
 assembly objects under `libzvm/build/target/libzvm/`; host fixtures live under
 `libzvm/build/host/`. The application
 preloads the complete story into 8 KiB mappable RAM objects. Its streaming VM

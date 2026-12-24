@@ -1,12 +1,6 @@
 # WOH application and explicit KRES resource package.
 .DEFAULT_GOAL := all
-KOS_SDK_ROOT ?= ../vendor/kos-sdk-0.2.0
-ifneq ($(shell cat "$(KOS_SDK_ROOT)/VERSION" 2>/dev/null),0.2.0 abi 4)
-$(error WestOfHouse requires KonaOS SDK 0.2.0 ABI 4)
-endif
-ifeq ($(shell sed -n '/^S kos_seg_start Ref/p' "$(KOS_SDK_ROOT)/lib/crt0.rel"),)
-$(error WestOfHouse requires the SDK crt0)
-endif
+include ../sdk.mk
 KOS_BUILD := build/target
 EXE_LIB_DIR := build/lib
 STORY ?= ../libzvm/build/ZORK1.Z3

@@ -1,0 +1,16 @@
+{
+  "name": "West of House (KonaOS SDK 0.3.0)",
+  "build": { "dockerfile": "Dockerfile", "options": ["--platform=linux/amd64"] },
+  "runArgs": ["--init", "--shm-size=1g", "--platform=linux/amd64"],
+  "remoteUser": "ubuntu",
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": { "label": "KonaOS desktop (noVNC)", "onAutoForward": "openBrowser" }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-vscode.cpptools"],
+      "settings": { "C_Cpp.errorSquiggles": "disabled" }
+    }
+  }
+}

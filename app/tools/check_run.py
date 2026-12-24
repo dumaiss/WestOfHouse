@@ -9,7 +9,9 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/'tools/state-reporting'))
+sys.path.insert(0,str(ROOT/'tools'))
 from host_vm import VM
+from sdk import sdk_root
 
 class NarrativeVM(VM):
     def _output(self, user, channel, byte):
@@ -73,6 +75,6 @@ def check(directory, sdk):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('directory',type=Path)
-    parser.add_argument('--sdk',type=Path,default=ROOT.parent/'ZephyrOS/build/sys/kos-sdk-0.2.0')
+    parser.add_argument('--sdk',type=Path,default=sdk_root())
     args=parser.parse_args()
     check(args.directory,args.sdk)

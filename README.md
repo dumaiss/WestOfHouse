@@ -32,20 +32,39 @@ The leaflet has been updated. The rest of the empire is under construction.
 
 ## Building for Zephyr-80
 
-From a source checkout, install the Python asset dependencies and build the
-sibling SDK, reporting story and application:
+The game builds with the published
+[KonaOS dev kit](https://github.com/dumaiss/KonaOS/releases/tag/sdk-0.3.0).
+Clone with `--recurse-submodules`, open the folder in VS Code and choose
+**Dev Containers: Reopen in Container**. Then build the reporting story and the
+application in its terminal:
 
 ```sh
-python3 -m pip install -r tools/assets/requirements.txt
-make -C ../ZephyrOS sdk
 make -C libzvm story
 make -C app
 ```
 
+To play the result on the KonaOS desktop, run this in the container, open
+<http://localhost:6080> (password `vscode`) and start `WOH` from the `fs` card:
+
+```sh
+/opt/kos-mame/start-desktop.sh -video soft -carddir "$PWD/app/build/WestOfHouse"
+```
+
+To build without the container, install SDCC 4.5, GNU Make, a C compiler and
+Python 3, then fetch the same SDK release before the two `make` commands:
+
+```sh
+python3 -m pip install -r tools/assets/requirements.txt
+python3 tools/sdk.py
+```
+
+[sdk.mk](sdk.mk) pins the kit version. To move to a new kit, change it there
+and in `.devcontainer/`.
+
 See [asset maintenance](assets/README.md) for add/edit/remove workflows and
 [developer documentation](docs/README.md) for source analysis.
 The complete deployment
-bundle is `app/build/WestOfHouse/`: `woh.exe`, `WOH.KPR` and `SHA256SUMS`.
+bundle is `app/build/WestOfHouse/`: `WOH.APP`, `woh.exe`, `WOH.KPR` and `SHA256SUMS`.
 The interpreter executes from permanent RAM and accesses the preloaded story
 through mapped RAM. See [application build and deployment](app/README.md).
 

@@ -15,10 +15,10 @@ owns no filesystem, terminal, TUI, XMEM mapper or allocation policy.
 ## Build
 
 Run from this directory. The target library requires SDCC's `sdasz80` and
-`sdar`, Python 3 and KonaOS SDK 0.2.0 ABI 3. A C99 compiler runs the
-host fixtures. The default SDK path is
-`../../ZephyrOS/build/sys/kos-sdk-0.2.0`; override `KOS_SDK_ROOT` for
-another installation. The build checks the SDK version and startup object
+`sdar`, Python 3 and the KonaOS SDK release pinned in [sdk.mk](../sdk.mk).
+A C99 compiler runs the host fixtures. The dev container provides all of
+these; elsewhere `python3 tools/sdk.py` downloads the SDK. Override
+`KOS_SDK_ROOT` for another installation. The build checks the SDK version and startup object
 and rejects other `KOS_BOARD` values.
 
 ```sh
@@ -36,12 +36,10 @@ backend, with a 768-byte native stack and the placement declared in
 
 ## Verification
 
-Cache tests reuse the platform reader implementation from
-`../../ZephyrOS/user/sdk/src/reader_full.c`; override `KOS_READER_FULL_SOURCE`
-when that source is elsewhere.
+The cache tests (`test-cache`) are disabled: they compile the KonaOS source
+`reader_full.c`, which the SDK does not ship.
 
 ```sh
-make test-cache              # Host cache boundaries and backend failures
 make test                    # Host VM fixtures and target archive
 make test-compact            # Streaming/reference C comparison and Z80 fetch
 make test-state-reporting    # Compiled-story state and regression tests

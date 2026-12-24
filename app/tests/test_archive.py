@@ -1,12 +1,15 @@
 import importlib.util
 import os
 from pathlib import Path
+import sys
 import tempfile
 import unittest
 from collections import Counter
 
 ROOT = Path(__file__).resolve().parents[1]
-SDK = Path(os.environ.get('WOH_SDK_ROOT',ROOT.parent.parent/'ZephyrOS/build-mk2/sys/kos-sdk-0.2.0-mk2'))
+sys.path.insert(0,str(ROOT.parent/'tools'))
+from sdk import sdk_root
+SDK = Path(os.environ.get('WOH_SDK_ROOT') or sdk_root())
 spec = importlib.util.spec_from_file_location('woh_extend',ROOT/'tools/extend_gfx.py')
 extension = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(extension)
